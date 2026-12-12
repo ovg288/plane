@@ -11,16 +11,16 @@ import pytest
 
 import plandy
 
-PLANE_ROOT = Path(plandy.__file__).resolve().parent
+PLANDY_ROOT = Path(plandy.__file__).resolve().parent
 ZXCVBN_IMPORT = re.compile(r"^\s*(?:from|import)\s+zxcvbn\b", re.MULTILINE)
 
 
 @pytest.mark.unit
 def test_only_password_util_imports_zxcvbn():
     importers = {
-        path.relative_to(PLANE_ROOT).as_posix()
-        for path in PLANE_ROOT.rglob("*.py")
-        if path.relative_to(PLANE_ROOT).parts[0] != "tests" and ZXCVBN_IMPORT.search(path.read_text(encoding="utf-8"))
+        path.relative_to(PLANDY_ROOT).as_posix()
+        for path in PLANDY_ROOT.rglob("*.py")
+        if path.relative_to(PLANDY_ROOT).parts[0] != "tests" and ZXCVBN_IMPORT.search(path.read_text(encoding="utf-8"))
     }
 
     assert importers == {"authentication/utils/password.py"}

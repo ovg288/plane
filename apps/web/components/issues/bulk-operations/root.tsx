@@ -2,7 +2,7 @@ import { observer } from "mobx-react";
 // ui
 import { Banner } from "@makeplandy/propel/components/banner";
 import { Button } from "@makeplandy/propel/components/button";
-import { MARKETING_PLANE_ONE_PAGE_LINK } from "@plandy/constants";
+import { MARKETING_PLANDY_ONE_PAGE_LINK } from "@plandy/constants";
 import { useTranslation } from "@plandy/i18n";
 import { cn } from "@plandy/utils";
 // hooks
@@ -39,7 +39,7 @@ export const IssueBulkOperationsRoot = observer(function IssueBulkOperationsRoot
             nativeButton={false}
             render={
               <a
-                href={MARKETING_PLANE_ONE_PAGE_LINK}
+                href={MARKETING_PLANDY_ONE_PAGE_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={t("bulk_operations.upgrade_banner.cta")}

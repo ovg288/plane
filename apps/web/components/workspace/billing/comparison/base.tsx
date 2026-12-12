@@ -6,7 +6,7 @@ import { Icon } from "@makeplandy/propel/components/icon";
 import { cn } from "@plandy/utils";
 // constants
 import type { TPlandyPlans } from "@/components/workspace/billing/comparison/plans";
-import { ComingSoonBadge, PLANE_PLANS, PLANS_LIST } from "@/components/workspace/billing/comparison/plans";
+import { ComingSoonBadge, PLANDY_PLANS, PLANS_LIST } from "@/components/workspace/billing/comparison/plans";
 // local imports
 import { PlanFeatureDetail } from "./feature-detail";
 
@@ -28,7 +28,7 @@ export const shouldRenderPlanDetail = (planKey: TPlandyPlans) => {
 export const PlansComparisonBase = observer(function PlansComparisonBase(props: TPlansComparisonBaseProps) {
   const { plandyDetails, isSelfManaged, isCompareAllFeaturesSectionOpen, setIsCompareAllFeaturesSectionOpen } = props;
   // plan details
-  const { planDetails, planHighlights, planComparison } = PLANE_PLANS;
+  const { planDetails, planHighlights, planComparison } = PLANDY_PLANS;
   const numberOfPlansToRender = Object.keys(planDetails).filter((planKey) =>
     shouldRenderPlanDetail(planKey as TPlandyPlans)
   ).length;

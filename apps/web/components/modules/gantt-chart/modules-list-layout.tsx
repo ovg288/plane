@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// PLane
+// PLANDY
 import { GANTT_TIMELINE_TYPE } from "@plandy/types";
 import type { IBlockUpdateData, IBlockUpdateDependencyData, IModule } from "@plandy/types";
 // components

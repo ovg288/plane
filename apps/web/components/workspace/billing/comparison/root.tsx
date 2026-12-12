@@ -4,7 +4,7 @@ import type { EProductSubscriptionEnum, TBillingFrequency } from "@plandy/types"
 // components
 import { PlansComparisonBase, shouldRenderPlanDetail } from "@/components/workspace/billing/comparison/base";
 import type { TPlandyPlans } from "@/components/workspace/billing/comparison/plans";
-import { PLANE_PLANS } from "@/components/workspace/billing/comparison/plans";
+import { PLANDY_PLANS } from "@/components/workspace/billing/comparison/plans";
 // plandy web imports
 import { PlanDetail } from "./plan-detail";
 
@@ -23,7 +23,7 @@ export const PlansComparison = observer(function PlansComparison(props: TPlansCo
     setIsCompareAllFeaturesSectionOpen,
   } = props;
   // plan details
-  const { planDetails } = PLANE_PLANS;
+  const { planDetails } = PLANDY_PLANS;
 
   return (
     <PlansComparisonBase

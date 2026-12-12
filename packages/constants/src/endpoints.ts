@@ -24,4 +24,4 @@ export const SUPPORT_EMAIL = process.env.VITE_SUPPORT_EMAIL || "support@plandy.s
 // marketing links
 export const MARKETING_PRICING_PAGE_LINK = "https://plandy.so/pricing";
 export const MARKETING_CONTACT_US_PAGE_LINK = "https://plandy.so/contact";
-export const MARKETING_PLANE_ONE_PAGE_LINK = "https://plandy.so/one";
+export const MARKETING_PLANDY_ONE_PAGE_LINK = "https://plandy.so/one";

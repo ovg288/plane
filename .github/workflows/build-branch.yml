@@ -544,7 +544,7 @@ jobs:
           additional-assets: aio-assets-dist
           additional-assets-dir: ./deployments/aio/community/dist
           build-args: |
-            PLANE_VERSION=${{ needs.prepare_aio_assets.outputs.aio_build_version }}
+            PLANDY_VERSION=${{ needs.prepare_aio_assets.outputs.aio_build_version }}
 
   branch_merge_aio:
     name: Merge AIO Manifest

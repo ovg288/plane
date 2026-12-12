@@ -1248,7 +1248,7 @@ export const PLANS_COMPARISON_LIST: TPlansComparisonDetails[] = [
   },
 ];
 
-export const PLANE_PLANS: PlandyPlans = {
+export const PLANDY_PLANS: PlandyPlans = {
   planDetails: {
     free: {
       id: EProductSubscriptionEnum.FREE,

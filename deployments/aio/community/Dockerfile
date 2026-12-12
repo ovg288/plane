@@ -1,4 +1,4 @@
-ARG PLANE_VERSION=v0.27.1
+ARG PLANDY_VERSION=v0.27.1
 FROM --platform=$BUILDPLATFORM tonistiigi/binfmt AS binfmt
 
 # **************************************************
@@ -6,12 +6,12 @@ FROM --platform=$BUILDPLATFORM tonistiigi/binfmt AS binfmt
 # **************************************************
 FROM node:22-alpine AS node
 
-FROM makeplandy/plandy-frontend:${PLANE_VERSION} AS web-img
-FROM makeplandy/plandy-backend:${PLANE_VERSION} AS backend-img
-FROM makeplandy/plandy-space:${PLANE_VERSION} AS space-img
-FROM makeplandy/plandy-admin:${PLANE_VERSION} AS admin-img
-FROM makeplandy/plandy-live:${PLANE_VERSION} AS live-img
-FROM makeplandy/plandy-proxy:${PLANE_VERSION} AS proxy-img
+FROM makeplandy/plandy-frontend:${PLANDY_VERSION} AS web-img
+FROM makeplandy/plandy-backend:${PLANDY_VERSION} AS backend-img
+FROM makeplandy/plandy-space:${PLANDY_VERSION} AS space-img
+FROM makeplandy/plandy-admin:${PLANDY_VERSION} AS admin-img
+FROM makeplandy/plandy-live:${PLANDY_VERSION} AS live-img
+FROM makeplandy/plandy-proxy:${PLANDY_VERSION} AS proxy-img
 
 # **************************************************
 #  STAGE 1: Runner

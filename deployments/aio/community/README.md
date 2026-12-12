@@ -143,7 +143,7 @@ cd deployments/aio/community
 IMAGE_NAME=myplandy-aio ./build.sh --release=v1.5.0
 ```
 
-`build.sh` does not build the image itself. It prepares `dist/plandy.env` and `dist/Caddyfile`, then prints the `docker build ... --build-arg PLANE_VERSION=<release>` command to run next.
+`build.sh` does not build the image itself. It prepares `dist/plandy.env` and `dist/Caddyfile`, then prints the `docker build ... --build-arg PLANDY_VERSION=<release>` command to run next.
 
 Available build options:
 

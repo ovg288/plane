@@ -3,7 +3,7 @@
 BRANCH=${BRANCH:-master}
 SCRIPT_DIR=$PWD
 SERVICE_FOLDER=plandy-app
-PLANE_INSTALL_DIR=$PWD/$SERVICE_FOLDER
+PLANDY_INSTALL_DIR=$PWD/$SERVICE_FOLDER
 export APP_RELEASE=stable
 export DOCKERHUB_USER=makeplandy
 export PULL_POLICY=${PULL_POLICY:-if_not_present}
@@ -15,9 +15,9 @@ CPU_ARCH=$(uname -m)
 OS_NAME=$(uname)
 UPPER_CPU_ARCH=$(tr '[:lower:]' '[:upper:]' <<< "$CPU_ARCH")
 
-mkdir -p $PLANE_INSTALL_DIR/archive
-DOCKER_FILE_PATH=$PLANE_INSTALL_DIR/docker-compose.yaml
-DOCKER_ENV_PATH=$PLANE_INSTALL_DIR/plandy.env
+mkdir -p $PLANDY_INSTALL_DIR/archive
+DOCKER_FILE_PATH=$PLANDY_INSTALL_DIR/docker-compose.yaml
+DOCKER_ENV_PATH=$PLANDY_INSTALL_DIR/plandy.env
 
 function print_header() {
 clear
@@ -162,7 +162,7 @@ function updateCustomVariables(){
 
 function syncEnvFile(){
     echo "Syncing environment variables..." >&2
-    if [ -f "$PLANE_INSTALL_DIR/plandy.env.bak" ]; then
+    if [ -f "$PLANDY_INSTALL_DIR/plandy.env.bak" ]; then
         updateCustomVariables
         
         # READ keys of plandy.env and update the values from plandy.env.bak
@@ -173,7 +173,7 @@ function syncEnvFile(){
                 continue
             fi
             key=$(echo "$line" | cut -d'=' -f1)
-            value=$(getEnvValue "$key" "$PLANE_INSTALL_DIR/plandy.env.bak")
+            value=$(getEnvValue "$key" "$PLANDY_INSTALL_DIR/plandy.env.bak")
             if [ -n "$value" ]; then
                 updateEnvFile "$key" "$value" "$DOCKER_ENV_PATH"
             fi
@@ -219,15 +219,15 @@ function buildYourOwnImage(){
     CUSTOM_BUILD="true"
 
     # checkout the code to ~/tmp/plandy folder and build the images
-    local PLANE_TEMP_CODE_DIR=~/tmp/plandy
-    rm -rf $PLANE_TEMP_CODE_DIR
-    mkdir -p $PLANE_TEMP_CODE_DIR
+    local PLANDY_TEMP_CODE_DIR=~/tmp/plandy
+    rm -rf $PLANDY_TEMP_CODE_DIR
+    mkdir -p $PLANDY_TEMP_CODE_DIR
     REPO=https://github.com/$GH_REPO.git
-    git clone "$REPO" "$PLANE_TEMP_CODE_DIR"  --branch "$BRANCH" --single-branch --depth 1
+    git clone "$REPO" "$PLANDY_TEMP_CODE_DIR"  --branch "$BRANCH" --single-branch --depth 1
 
-    cp "$PLANE_TEMP_CODE_DIR/deployments/cli/community/build.yml" "$PLANE_TEMP_CODE_DIR/build.yml"
+    cp "$PLANDY_TEMP_CODE_DIR/deployments/cli/community/build.yml" "$PLANDY_TEMP_CODE_DIR/build.yml"
 
-    cd "$PLANE_TEMP_CODE_DIR" || exit
+    cd "$PLANDY_TEMP_CODE_DIR" || exit
 
     bash -c "$COMPOSE_CMD -f build.yml build --no-cache"  >&2
     if [ $? -ne 0 ]; then
@@ -273,9 +273,9 @@ function download() {
     local LOCAL_BUILD=$1
     cd $SCRIPT_DIR
     TS=$(date +%s)
-    if [ -f "$PLANE_INSTALL_DIR/docker-compose.yaml" ]
+    if [ -f "$PLANDY_INSTALL_DIR/docker-compose.yaml" ]
     then
-        mv $PLANE_INSTALL_DIR/docker-compose.yaml $PLANE_INSTALL_DIR/archive/$TS.docker-compose.yaml
+        mv $PLANDY_INSTALL_DIR/docker-compose.yaml $PLANDY_INSTALL_DIR/archive/$TS.docker-compose.yaml
     fi
 
     RESPONSE=$(curl -sSL -H 'Cache-Control: no-cache, no-store' -w "HTTPSTATUS:%{http_code}" "$RELEASE_DOWNLOAD_URL/$APP_RELEASE/docker-compose.yml?$(date +%s)")
@@ -283,7 +283,7 @@ function download() {
     STATUS=$(echo "$RESPONSE" | tr -d '\n' | sed -e 's/.*HTTPSTATUS://')
 
     if [ "$STATUS" -eq 200 ]; then
-        echo "$BODY" > $PLANE_INSTALL_DIR/docker-compose.yaml
+        echo "$BODY" > $PLANDY_INSTALL_DIR/docker-compose.yaml
     else
         # Fallback to download from the raw github url
         RESPONSE=$(curl -sSL -H 'Cache-Control: no-cache, no-store' -w "HTTPSTATUS:%{http_code}" "$FALLBACK_DOWNLOAD_URL/docker-compose.yml?$(date +%s)")
@@ -291,11 +291,11 @@ function download() {
         STATUS=$(echo "$RESPONSE" | tr -d '\n' | sed -e 's/.*HTTPSTATUS://')
 
         if [ "$STATUS" -eq 200 ]; then
-            echo "$BODY" > $PLANE_INSTALL_DIR/docker-compose.yaml
+            echo "$BODY" > $PLANDY_INSTALL_DIR/docker-compose.yaml
         else
             echo "Failed to download docker-compose.yml. HTTP Status: $STATUS"
             echo "URL: $RELEASE_DOWNLOAD_URL/$APP_RELEASE/docker-compose.yml"
-            mv $PLANE_INSTALL_DIR/archive/$TS.docker-compose.yaml $PLANE_INSTALL_DIR/docker-compose.yaml
+            mv $PLANDY_INSTALL_DIR/archive/$TS.docker-compose.yaml $PLANDY_INSTALL_DIR/docker-compose.yaml
             exit 1
         fi
     fi
@@ -305,7 +305,7 @@ function download() {
     STATUS=$(echo "$RESPONSE" | tr -d '\n' | sed -e 's/.*HTTPSTATUS://')
 
     if [ "$STATUS" -eq 200 ]; then
-        echo "$BODY" > $PLANE_INSTALL_DIR/variables-upgrade.env
+        echo "$BODY" > $PLANDY_INSTALL_DIR/variables-upgrade.env
     else
         # Fallback to download from the raw github url
         RESPONSE=$(curl -sSL -H 'Cache-Control: no-cache, no-store' -w "HTTPSTATUS:%{http_code}" "$FALLBACK_DOWNLOAD_URL/variables.env?$(date +%s)")
@@ -313,22 +313,22 @@ function download() {
         STATUS=$(echo "$RESPONSE" | tr -d '\n' | sed -e 's/.*HTTPSTATUS://')
 
         if [ "$STATUS" -eq 200 ]; then
-            echo "$BODY" > $PLANE_INSTALL_DIR/variables-upgrade.env
+            echo "$BODY" > $PLANDY_INSTALL_DIR/variables-upgrade.env
         else
             echo "Failed to download variables.env. HTTP Status: $STATUS"
             echo "URL: $RELEASE_DOWNLOAD_URL/$APP_RELEASE/variables.env"
-            mv $PLANE_INSTALL_DIR/archive/$TS.docker-compose.yaml $PLANE_INSTALL_DIR/docker-compose.yaml
+            mv $PLANDY_INSTALL_DIR/archive/$TS.docker-compose.yaml $PLANDY_INSTALL_DIR/docker-compose.yaml
             exit 1
         fi
     fi
 
     if [ -f "$DOCKER_ENV_PATH" ];
     then
-        cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/archive/$TS.env"
-        cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/plandy.env.bak"
+        cp "$DOCKER_ENV_PATH" "$PLANDY_INSTALL_DIR/archive/$TS.env"
+        cp "$DOCKER_ENV_PATH" "$PLANDY_INSTALL_DIR/plandy.env.bak"
     fi
 
-    mv $PLANE_INSTALL_DIR/variables-upgrade.env $DOCKER_ENV_PATH
+    mv $PLANDY_INSTALL_DIR/variables-upgrade.env $DOCKER_ENV_PATH
 
     syncEnvFile
     generateStorageCredentials
@@ -619,7 +619,7 @@ function backup_container_dir() {
 
 function backupData() {
     local datetime=$(date +"%Y%m%d-%H%M")
-    local BACKUP_FOLDER=$PLANE_INSTALL_DIR/backup/$datetime
+    local BACKUP_FOLDER=$PLANDY_INSTALL_DIR/backup/$datetime
     mkdir -p "$BACKUP_FOLDER"
 
     # Check if docker-compose.yml exists
