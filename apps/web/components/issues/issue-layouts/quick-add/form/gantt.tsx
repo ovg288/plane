@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { Input } from "@makeplane/propel/components/input";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { Input } from "@makeplandy/propel/components/input";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 import type { TQuickAddIssueForm } from "../root";
 
 export const GanttQuickAddIssueForm = observer(function GanttQuickAddIssueForm(props: TQuickAddIssueForm) {

@@ -156,7 +156,7 @@ import {
   User,
   Sigma,
 } from "lucide-react";
-import { EpicOutline } from "@makeplane/propel/icons";
+import { EpicOutline } from "@makeplandy/propel/icons";
 
 export const LUCIDE_ICONS_LIST = [
   { name: "Activity", element: Activity },

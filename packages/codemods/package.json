@@ -1,5 +1,5 @@
 {
-  "name": "@plane/codemods",
+  "name": "@plandy/codemods",
   "version": "1.5.1",
   "private": true,
   "scripts": {

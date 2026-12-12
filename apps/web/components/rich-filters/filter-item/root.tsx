@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import type { IFilterInstance } from "@plane/shared-state";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import type { IFilterInstance } from "@plandy/shared-state";
 import type {
   SingleOrArray,
   TExternalFilter,
@@ -10,9 +10,9 @@ import type {
   TFilterValue,
   TFilterConditionNodeForDisplay,
   TAllAvailableOperatorsForDisplay,
-} from "@plane/types";
-import { Select } from "@plane/blocks/select";
-import { getOperatorForPayload } from "@plane/utils";
+} from "@plandy/types";
+import { Select } from "@plandy/blocks/select";
+import { getOperatorForPayload } from "@plandy/utils";
 // local imports
 import { FilterValueInput } from "../filter-value-input/root";
 import { FilterItemCloseButton } from "./close-button";
@@ -32,7 +32,7 @@ export const FilterItem = observer(function FilterItem<P extends TFilterProperty
   props: IFilterItemProps<P, E>
 ) {
   const { condition, filter, isDisabled = false, showTransition = true } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const filterConfig = condition?.property ? filter.configManager.getConfigByProperty(condition.property) : undefined;

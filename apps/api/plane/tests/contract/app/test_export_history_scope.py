@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,14 +10,14 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import ExporterHistory, User, WorkspaceMember
+from plandy.db.models import ExporterHistory, User, WorkspaceMember
 
 pytestmark = pytest.mark.contract
 
 
 def _make_user(prefix):
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"{prefix}-{unique}@plane.so", username=f"{prefix}_{unique}")
+    user = User.objects.create(email=f"{prefix}-{unique}@plandy.so", username=f"{prefix}_{unique}")
     user.set_password("test-password")
     user.save()
     return user

@@ -1,8 +1,8 @@
 import React, { useId, useState } from "react";
 
-import { SearchOutline, InfoOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { SearchOutline, InfoOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 import { adjustColorForContrast, DEFAULT_COLORS } from "../helper";
 import { LucideIconsList } from "./lucide-root";
 import { MaterialIconList } from "./material-root";

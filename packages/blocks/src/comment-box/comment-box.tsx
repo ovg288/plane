@@ -1,6 +1,6 @@
 import type { MouseEvent, ReactNode } from "react";
-import { Button } from "@makeplane/propel/components/button";
-import { cn } from "@plane/utils";
+import { Button } from "@makeplandy/propel/components/button";
+import { cn } from "@plandy/utils";
 
 export type CommentBoxProps = {
   /** The rich-text editor. */

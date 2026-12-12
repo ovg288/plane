@@ -1,10 +1,10 @@
 import type { Node as ProseMirrorNode } from "@tiptap/pm/model";
-// plane imports
-import type { ADDITIONAL_EXTENSIONS } from "@plane/utils";
-import { CORE_EXTENSIONS } from "@plane/utils";
+// plandy imports
+import type { ADDITIONAL_EXTENSIONS } from "@plandy/utils";
+import { CORE_EXTENSIONS } from "@plandy/utils";
 // extensions
 import { getImageBlockId } from "@/extensions/custom-image/utils";
-// plane editor imports
+// plandy editor imports
 import { ADDITIONAL_ASSETS_META_DATA_RECORD } from "@/constants/assets";
 // types
 import type { TEditorAsset } from "@/types";

@@ -1,7 +1,7 @@
 import { useMemo } from "react";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { TProjectLink } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { TProjectLink } from "@plandy/types";
 import { useHome } from "@/hooks/store/use-home";
 
 export type TLinkOperations = {

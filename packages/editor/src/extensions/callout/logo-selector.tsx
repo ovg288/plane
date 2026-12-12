@@ -1,7 +1,7 @@
-// plane imports
-import { EmojiPicker, Logo } from "@plane/blocks/emoji-icon-picker";
-import type { TLogoProps } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { EmojiPicker, Logo } from "@plandy/blocks/emoji-icon-picker";
+import type { TLogoProps } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // types
 import type { TCalloutBlockAttributes } from "./types";
 // utils

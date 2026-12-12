@@ -1,20 +1,20 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
-"""Unit tests for the object-storage credential settings in plane.settings.common."""
+"""Unit tests for the object-storage credential settings in plandy.settings.common."""
 
 import importlib.util
 import logging
 
 import pytest
 
-from plane.settings import common
+from plandy.settings import common
 
 
 def _load_common_settings():
     """Execute a fresh copy of common.py so module-level settings code re-runs against the current env."""
-    spec = importlib.util.spec_from_file_location("plane.settings._common_under_test", common.__file__)
+    spec = importlib.util.spec_from_file_location("plandy.settings._common_under_test", common.__file__)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -51,7 +51,7 @@ class TestStorageCredentialSettings:
         monkeypatch.setenv("AWS_ACCESS_KEY_ID", access_key)
         monkeypatch.setenv("AWS_SECRET_ACCESS_KEY", secret_key)
 
-        with caplog.at_level(logging.CRITICAL, logger="plane"):
+        with caplog.at_level(logging.CRITICAL, logger="plandy"):
             _load_common_settings()
 
         assert len(_storage_warnings(caplog)) == (1 if expect_warning else 0)

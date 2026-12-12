@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-import { CircleDashedOutline } from "@makeplane/propel/icons";
+import { CircleDashedOutline } from "@makeplandy/propel/icons";
 
 interface IHeaderGroupByCard {
   groupID: string;

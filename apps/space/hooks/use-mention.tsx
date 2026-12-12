@@ -1,8 +1,8 @@
 import { useRef, useEffect } from "react";
 import useSWR from "swr";
-// plane imports
-import { UserService } from "@plane/services";
-import type { IUser } from "@plane/types";
+// plandy imports
+import { UserService } from "@plandy/services";
+import type { IUser } from "@plandy/types";
 
 export const useMention = () => {
   const userService = new UserService();

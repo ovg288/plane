@@ -1,13 +1,13 @@
 import { useCallback, useMemo } from "react";
 import { observer } from "mobx-react";
 
-import { useTranslation } from "@plane/i18n";
-import { DeleteOutline, EditOutline, LinkOutline, NewTabOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
+import { useTranslation } from "@plandy/i18n";
+import { DeleteOutline, EditOutline, LinkOutline, NewTabOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
 import { LinkItemBlock } from "./link-item-block";
-// plane utils
-import { copyTextToClipboard } from "@plane/utils";
+// plandy utils
+import { copyTextToClipboard } from "@plandy/utils";
 // hooks
 import { useHome } from "@/hooks/store/use-home";
 // types

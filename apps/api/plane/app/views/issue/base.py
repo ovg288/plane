@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -32,19 +32,19 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import ROLE, allow_permission, visible_relation_prefetches
-from plane.app.serializers import (
+from plandy.app.permissions import ROLE, allow_permission, visible_relation_prefetches
+from plandy.app.serializers import (
     IssueCreateSerializer,
     IssueDetailSerializer,
     IssueListDetailSerializer,
     IssueSerializer,
     ProjectUserPropertySerializer,
 )
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.bgtasks.issue_description_version_task import issue_description_version_task
-from plane.bgtasks.recent_visited_task import recent_visited_task
-from plane.bgtasks.webhook_task import model_activity
-from plane.db.models import (
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.bgtasks.issue_description_version_task import issue_description_version_task
+from plandy.bgtasks.recent_visited_task import recent_visited_task
+from plandy.bgtasks.webhook_task import model_activity
+from plandy.db.models import (
     CycleIssue,
     FileAsset,
     IntakeIssue,
@@ -61,20 +61,20 @@ from plane.db.models import (
     WorkspaceMember,
     UserRecentVisit,
 )
-from plane.utils.filters import ComplexFilterBackend, IssueFilterSet
-from plane.utils.global_paginator import paginate
-from plane.utils.grouper import (
+from plandy.utils.filters import ComplexFilterBackend, IssueFilterSet
+from plandy.utils.global_paginator import paginate
+from plandy.utils.grouper import (
     issue_group_values,
     issue_on_results,
     issue_queryset_grouper,
 )
-from plane.utils.host import base_host
-from plane.utils.issue_delete import detach_sub_issues_not_created_by
-from plane.utils.serializers import writable_data
-from plane.utils.issue_filters import issue_filters
-from plane.utils.order_queryset import order_issue_queryset
-from plane.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
-from plane.utils.timezone_converter import user_timezone_converter
+from plandy.utils.host import base_host
+from plandy.utils.issue_delete import detach_sub_issues_not_created_by
+from plandy.utils.serializers import writable_data
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.order_queryset import order_issue_queryset
+from plandy.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
+from plandy.utils.timezone_converter import user_timezone_converter
 
 from .. import BaseAPIView, BaseViewSet
 

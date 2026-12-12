@@ -8,16 +8,16 @@ import {
   MoreHorizontalOutline,
   ToggleOffOutline,
   ToggleOnOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { Badge } from "@makeplane/propel/components/badge";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { IWebhook } from "@plane/types";
-import { renderFormattedDate } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { IWebhook } from "@plandy/types";
+import { renderFormattedDate } from "@plandy/utils";
 // components
 import type { DataTableColumn } from "@/components/common/data-table";
 import { DataTable } from "@/components/common/data-table";
@@ -32,7 +32,7 @@ const WebhookQuickActions = observer(function WebhookQuickActions(props: { works
   const { workspaceSlug, webhook } = props;
   // states
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // router
   const router = useAppRouter();
@@ -97,7 +97,7 @@ const WebhookQuickActions = observer(function WebhookQuickActions(props: { works
 export const WebhooksList = observer(function WebhooksList() {
   // router
   const { workspaceSlug } = useParams();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { webhooks } = useWebhook();

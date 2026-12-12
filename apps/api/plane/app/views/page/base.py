@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -30,14 +30,14 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import allow_permission, ROLE
-from plane.app.serializers import (
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.app.serializers import (
     PageSerializer,
     PageDetailSerializer,
     PageBinaryUpdateSerializer,
 )
-from plane.app.serializers.favorite import get_favorite_entities
-from plane.db.models import (
+from plandy.app.serializers.favorite import get_favorite_entities
+from plandy.db.models import (
     Page,
     PageLog,
     UserFavorite,
@@ -46,16 +46,16 @@ from plane.db.models import (
     Project,
     UserRecentVisit,
 )
-from plane.utils.error_codes import ERROR_CODES
-from plane.utils.order_queryset import PAGE_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.utils.error_codes import ERROR_CODES
+from plandy.utils.order_queryset import PAGE_ORDER_BY_ALLOWLIST, sanitize_order_by
 
 # Local imports
 from ..base import BaseAPIView, BaseViewSet
-from plane.bgtasks.page_transaction_task import page_transaction
-from plane.bgtasks.page_version_task import track_page_version
-from plane.bgtasks.recent_visited_task import recent_visited_task
-from plane.bgtasks.copy_s3_object import copy_s3_objects_of_description_and_assets
-from plane.app.permissions import ProjectPagePermission
+from plandy.bgtasks.page_transaction_task import page_transaction
+from plandy.bgtasks.page_version_task import track_page_version
+from plandy.bgtasks.recent_visited_task import recent_visited_task
+from plandy.bgtasks.copy_s3_object import copy_s3_objects_of_description_and_assets
+from plandy.app.permissions import ProjectPagePermission
 
 
 def unarchive_archive_page_and_descendants(page_id, archived_at):

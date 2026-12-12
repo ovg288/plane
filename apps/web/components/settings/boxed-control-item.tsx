@@ -1,9 +1,9 @@
 import { Field } from "@base-ui/react/field";
-import { FieldDescription } from "@makeplane/propel/components/field";
-import { FieldLabel } from "@makeplane/propel/elements/field";
+import { FieldDescription } from "@makeplandy/propel/components/field";
+import { FieldLabel } from "@makeplandy/propel/elements/field";
 
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 // local imports
 import { SettingsDocsLink } from "./docs-link";
 

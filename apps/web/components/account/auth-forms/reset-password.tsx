@@ -2,16 +2,16 @@ import { useEffect, useMemo, useState } from "react";
 import { observer } from "mobx-react";
 import { useSearchParams } from "next/navigation";
 // icons
-import { HideOutline, ShowOutline } from "@makeplane/propel/icons";
+import { HideOutline, ShowOutline } from "@makeplandy/propel/icons";
 // ui
-import { Banner } from "@makeplane/propel/components/banner";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { PasswordStrengthIndicator } from "@plane/blocks/auth";
+import { Banner } from "@makeplandy/propel/components/banner";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { PasswordStrengthIndicator } from "@plandy/blocks/auth";
 // components
-import { getPasswordStrength } from "@plane/utils";
+import { getPasswordStrength } from "@plandy/utils";
 // helpers
 import type { EAuthenticationErrorCodes, TAuthErrorInfo } from "@/helpers/authentication.helper";
 import { EErrorAlertType, authErrorHandler } from "@/helpers/authentication.helper";
@@ -55,7 +55,7 @@ export const ResetPasswordForm = observer(function ResetPasswordForm() {
   const [isPasswordInputFocused, setIsPasswordInputFocused] = useState(false);
   const [isRetryPasswordInputFocused, setIsRetryPasswordInputFocused] = useState(false);
   const [errorInfo, setErrorInfo] = useState<TAuthErrorInfo | undefined>(undefined);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const handleShowPassword = (key: keyof typeof showPassword) =>

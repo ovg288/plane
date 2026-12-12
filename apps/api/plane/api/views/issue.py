@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -42,7 +42,7 @@ from drf_spectacular.utils import (
 )
 
 # Module imports
-from plane.api.serializers import (
+from plandy.api.serializers import (
     IssueAttachmentSerializer,
     IssueActivitySerializer,
     IssueCommentSerializer,
@@ -60,15 +60,15 @@ from plane.api.serializers import (
     LabelCreateUpdateSerializer,
     RelatedIssueSerializer,
 )
-from plane.app.permissions import (
+from plandy.app.permissions import (
     ProjectAdminPermission,
     ProjectEntityPermission,
     ProjectLitePermission,
     ProjectMemberPermission,
     visible_issue_q,
 )
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Issue,
     IssueActivity,
     FileAsset,
@@ -82,22 +82,22 @@ from plane.db.models import (
     Workspace,
     WorkspaceMember,
 )
-from plane.settings.storage import S3Storage
-from plane.utils.path_validator import sanitize_filename
-from plane.utils.order_queryset import (
+from plandy.settings.storage import S3Storage
+from plandy.utils.path_validator import sanitize_filename
+from plandy.utils.order_queryset import (
     ACTIVITY_ORDER_BY_ALLOWLIST,
     ISSUE_ORDER_BY_ALLOWLIST,
     sanitize_order_by,
 )
-from plane.bgtasks.storage_metadata_task import get_asset_object_metadata
+from plandy.bgtasks.storage_metadata_task import get_asset_object_metadata
 from .base import BaseAPIView
-from plane.utils.host import base_host
-from plane.utils.issue_delete import detach_sub_issues_not_created_by
-from plane.utils.serializers import writable_data
-from plane.utils.issue_relation_mapper import get_actual_relation
-from plane.bgtasks.webhook_task import model_activity
-from plane.app.permissions import ROLE
-from plane.utils.openapi import (
+from plandy.utils.host import base_host
+from plandy.utils.issue_delete import detach_sub_issues_not_created_by
+from plandy.utils.serializers import writable_data
+from plandy.utils.issue_relation_mapper import get_actual_relation
+from plandy.bgtasks.webhook_task import model_activity
+from plandy.app.permissions import ROLE
+from plandy.utils.openapi import (
     work_item_docs,
     work_item_relation_docs,
     label_docs,
@@ -164,7 +164,7 @@ from plane.utils.openapi import (
     FORBIDDEN_RESPONSE,
     WORKSPACE_NOT_FOUND_RESPONSE,
 )
-from plane.bgtasks.work_item_link_task import crawl_work_item_link_title
+from plandy.bgtasks.work_item_link_task import crawl_work_item_link_title
 
 
 def user_has_issue_permission(user_id, project_id, allowed_roles=None):
@@ -376,9 +376,9 @@ class IssueListCreateAPIEndpoint(BaseAPIView):
             return Response(
                 {
                     "pql": (
-                        "PQL and structured filters are not supported on this Plane edition. "
+                        "PQL and structured filters are not supported on this Plandy edition. "
                         "Remove the pql/filters parameter and filter results client-side, or use "
-                        "a Plane edition that supports work item query filtering."
+                        "a Plandy edition that supports work item query filtering."
                     ),
                     "unsupported_parameters": unsupported_filters,
                 },

@@ -1,10 +1,10 @@
 import { Fragment } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import type { TCycleEstimateType } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
-import { getDate } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import type { TCycleEstimateType } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
+import { getDate } from "@plandy/utils";
 // components
 import ProgressChart from "@/components/core/sidebar/progress-chart";
 import { validateCycleSnapshot } from "@/components/cycles/analytics-sidebar/issue-progress";

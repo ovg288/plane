@@ -1,13 +1,13 @@
-# Plane Community All-In-One (AIO) Docker Image
+# Plandy Community All-In-One (AIO) Docker Image
 
-The Plane Community All-In-One Docker image packages all Plane services into a single container for easy deployment and testing. This image includes web interface, API server, background workers, live server, and more.
+The Plandy Community All-In-One Docker image packages all Plandy services into a single container for easy deployment and testing. This image includes web interface, API server, background workers, live server, and more.
 
 ## What's Included
 
 The AIO image contains the following services:
 
 - **Proxy** (Port 80, 443): Caddy reverse proxy, the only exposed entry point
-- **Web App**: Main Plane web interface, static files served by the proxy at `/`
+- **Web App**: Main Plandy web interface, static files served by the proxy at `/`
 - **Admin**: Instance admin (God mode), static files served by the proxy at `/god-mode`
 - **Space** (internal port 3002): Public project spaces at `/spaces`
 - **API Server** (internal port 3004): Backend API at `/api` and `/auth`
@@ -52,7 +52,7 @@ You must provide these environment variables:
 ### Basic Usage
 
 ```bash
-docker run --name plane-aio --rm -it \
+docker run --name plandy-aio --rm -it \
     -p 80:80 \
     -e DOMAIN_NAME=your-domain.com \
     -e DATABASE_URL=postgresql://user:pass@host:port/database \
@@ -64,7 +64,7 @@ docker run --name plane-aio --rm -it \
     -e AWS_S3_BUCKET_NAME=your-bucket \
     -e SECRET_KEY=your-unique-secret-key \
     -e LIVE_SERVER_SECRET_KEY=your-unique-live-server-secret \
-    makeplane/plane-aio-community:latest
+    makeplandy/plandy-aio-community:latest
 ```
 
 ### Example with IP Address
@@ -74,18 +74,18 @@ MYIP=192.168.68.169
 docker run --name myaio --rm -it \
     -p 80:80 \
     -e DOMAIN_NAME=${MYIP} \
-    -e DATABASE_URL=postgresql://plane:plane@${MYIP}:15432/plane \
+    -e DATABASE_URL=postgresql://plandy:plandy@${MYIP}:15432/plandy \
     -e REDIS_URL=redis://${MYIP}:16379 \
-    -e AMQP_URL=amqp://plane:plane@${MYIP}:15673/plane \
+    -e AMQP_URL=amqp://plandy:plandy@${MYIP}:15673/plandy \
     -e AWS_REGION=us-east-1 \
     -e AWS_ACCESS_KEY_ID=5MV45J9NF5TEFZWYCRAX \
     -e AWS_SECRET_ACCESS_KEY=7xMqAiAHsf2UUjMH+EwICXlyJL9TO30m8leEaDsL \
-    -e AWS_S3_BUCKET_NAME=plane-app \
+    -e AWS_S3_BUCKET_NAME=plandy-app \
     -e AWS_S3_ENDPOINT_URL=http://${MYIP}:19000 \
     -e FILE_SIZE_LIMIT=10485760 \
     -e SECRET_KEY=$(openssl rand -hex 32) \
     -e LIVE_SERVER_SECRET_KEY=$(openssl rand -hex 32) \
-    makeplane/plane-aio-community:latest
+    makeplandy/plandy-aio-community:latest
 ```
 
 ## Configuration Options
@@ -94,7 +94,7 @@ docker run --name myaio --rm -it \
 
 #### Network & Protocol
 
-- `SITE_ADDRESS`: Server bind address (default: `:80`). Set it to your domain (e.g. `plane.example.com`) to have Caddy serve HTTPS on 443 with an automatic certificate.
+- `SITE_ADDRESS`: Server bind address (default: `:80`). Set it to your domain (e.g. `plandy.example.com`) to have Caddy serve HTTPS on 443 with an automatic certificate.
 - `APP_PROTOCOL`: `http` or `https` (default: `http`). Used to build `WEB_URL` and `CORS_ALLOWED_ORIGINS` from `DOMAIN_NAME`.
 
 #### Security & Secrets
@@ -102,9 +102,9 @@ docker run --name myaio --rm -it \
 - `SECRET_KEY` (required): Django secret key. It also encrypts saved instance settings, so keep the same value across restarts and container recreation. No default is provided and none is generated.
 - `LIVE_SERVER_SECRET_KEY` (required): Live server secret. No default is provided and none is generated.
 
-Set both to unique, private values, either in `plane.env` (`variables.env`) or as environment variables. The container exits at startup if either is empty or still set to a default/placeholder value.
+Set both to unique, private values, either in `plandy.env` (`variables.env`) or as environment variables. The container exits at startup if either is empty or still set to a default/placeholder value.
 
-In v1.4.0 to v1.4.2 a container started without `SECRET_KEY` received a generated key that changed on every recreation. When upgrading such a container, read the current key from the running container's `/app/plane.env` and pass it as `SECRET_KEY`.
+In v1.4.0 to v1.4.2 a container started without `SECRET_KEY` received a generated key that changed on every recreation. When upgrading such a container, read the current key from the running container's `/app/plandy.env` and pass it as `SECRET_KEY`.
 
 - `REDIS_SSL_CERT_REQS`: For a `rediss://` `REDIS_URL`, the Redis server certificate and hostname are verified by default (`required`). Set it to `none` to skip verification.
 - `REDIS_SSL_CA_CERTS`: Path inside the container to a CA bundle, for a Redis server whose certificate is issued by a private CA. Mount the file with `-v`, for example `-v /path/to/redis-ca.pem:/certs/redis-ca.pem:ro -e REDIS_SSL_CA_CERTS=/certs/redis-ca.pem`.
@@ -140,15 +140,15 @@ To build the AIO image yourself:
 
 ```bash
 cd deployments/aio/community
-IMAGE_NAME=myplane-aio ./build.sh --release=v1.5.0
+IMAGE_NAME=myplandy-aio ./build.sh --release=v1.5.0
 ```
 
-`build.sh` does not build the image itself. It prepares `dist/plane.env` and `dist/Caddyfile`, then prints the `docker build ... --build-arg PLANE_VERSION=<release>` command to run next.
+`build.sh` does not build the image itself. It prepares `dist/plandy.env` and `dist/Caddyfile`, then prints the `docker build ... --build-arg PLANE_VERSION=<release>` command to run next.
 
 Available build options:
 
-- `--release`: Plane version to build (required)
-- `--image-name`: Custom image name (default: `makeplane/plane-aio-community`, or the `IMAGE_NAME` env var)
+- `--release`: Plandy version to build (required)
+- `--image-name`: Custom image name (default: `makeplandy/plandy-aio-community`, or the `IMAGE_NAME` env var)
 
 ## Troubleshooting
 
@@ -179,7 +179,7 @@ The container will validate required environment variables on startup and displa
 
 ### Environment variable precedence
 
-At startup the container writes the variables above into `/app/plane.env` and then exports every line of that file. Variables that the start script does not manage (`CERT_EMAIL`, `CERT_ACME_CA`, `CERT_ACME_DNS`, `DEBUG`, `GUNICORN_WORKERS`, `AUTHENTICATION_RATE_LIMIT`, `MINIO_ENDPOINT_SSL`, `WEBHOOK_ALLOWED_IPS`, `WEBHOOK_ALLOWED_HOSTS`, `API_BASE_URL`) keep the value from `/app/plane.env`, even if you pass them with `-e`. To change them, mount your own copy of the file: `-v /path/to/plane.env:/app/plane.env`.
+At startup the container writes the variables above into `/app/plandy.env` and then exports every line of that file. Variables that the start script does not manage (`CERT_EMAIL`, `CERT_ACME_CA`, `CERT_ACME_DNS`, `DEBUG`, `GUNICORN_WORKERS`, `AUTHENTICATION_RATE_LIMIT`, `MINIO_ENDPOINT_SSL`, `WEBHOOK_ALLOWED_IPS`, `WEBHOOK_ALLOWED_HOSTS`, `API_BASE_URL`) keep the value from `/app/plandy.env`, even if you pass them with `-e`. To change them, mount your own copy of the file: `-v /path/to/plandy.env:/app/plandy.env`.
 
 ## Production Considerations
 
@@ -192,4 +192,4 @@ At startup the container writes the variables above into `/app/plane.env` and th
 
 ## Support
 
-For issues and support, see the [AIO self-hosting docs](https://developers.plane.so/self-hosting/methods/docker-aio), ask on the [Forum](https://forum.plane.so), or open a [GitHub issue](https://github.com/makeplane/plane/issues).
+For issues and support, see the [AIO self-hosting docs](https://developers.plandy.so/self-hosting/methods/docker-aio), ask on the [Forum](https://forum.plandy.so), or open a [GitHub issue](https://github.com/makeplandy/plandy/issues).

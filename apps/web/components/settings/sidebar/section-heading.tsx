@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ListSectionHeading } from "@makeplane/propel/components/list";
+import { ListSectionHeading } from "@makeplandy/propel/components/list";
 
 /** Static category label above a group of settings sidebar rows. */
 export function SettingsSidebarSectionHeading({ children }: { children: ReactNode }) {

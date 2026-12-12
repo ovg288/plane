@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { getFileURL } from "@plane/utils";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { getFileURL } from "@plandy/utils";
 // components
 import { SingleProgressStats } from "@/components/core/sidebar/single-progress-stats";
 

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,7 +12,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Estimate, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Estimate, Project, ProjectMember, User, WorkspaceMember
 
 ESTIMATES_URL = "/api/workspaces/{slug}/estimates/"
 SEARCH_URL = "/api/workspaces/{slug}/entity-search/?query_type=project&query=Project"
@@ -21,7 +21,7 @@ SEARCH_URL = "/api/workspaces/{slug}/entity-search/?query_type=project&query=Pro
 def _client(workspace, workspace_role, project=None, is_active=True):
     """Session client for a new workspace user, optionally a member of ``project``."""
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"user-{unique_id}@plane.so", username=f"user_{unique_id}")
+    user = User.objects.create(email=f"user-{unique_id}@plandy.so", username=f"user_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=workspace_role)
     if project:
         ProjectMember.objects.create(

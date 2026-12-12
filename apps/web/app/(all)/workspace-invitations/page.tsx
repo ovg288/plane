@@ -2,14 +2,14 @@ import { observer } from "mobx-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import useSWR from "swr";
-// plane imports
-import { AnchorButton } from "@makeplane/propel/components/anchor-button";
-import { Button } from "@makeplane/propel/components/button";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
+// plandy imports
+import { AnchorButton } from "@makeplandy/propel/components/anchor-button";
+import { Button } from "@makeplandy/propel/components/button";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
 // components
 import { LogoSpinner } from "@/components/common/logo-spinner";
 // constants
-import { WORKSPACE_INVITATION } from "@plane/constants";
+import { WORKSPACE_INVITATION } from "@plandy/constants";
 // helpers
 import { EPageTypes } from "@/helpers/authentication.helper";
 // hooks
@@ -87,7 +87,7 @@ function WorkspaceInvitationPage() {
               align="center"
               assetKey="inbox"
               title={`You have been invited to ${invitationDetail.workspace.name}`}
-              description="Your workspace is where you'll create projects, collaborate on your work items, and organize different streams of work in your Plane account."
+              description="Your workspace is where you'll create projects, collaborate on your work items, and organize different streams of work in your Plandy account."
               actions={[
                 { label: "Accept", variant: "primary", onClick: handleAccept },
                 { label: "Ignore", variant: "secondary", onClick: handleReject },
@@ -100,7 +100,7 @@ function WorkspaceInvitationPage() {
               align="center"
               assetKey="project"
               title={`You are already a member of ${invitationDetail.workspace.name}`}
-              description="Your workspace is where you'll create projects, collaborate on your work items, and organize different streams of work in your Plane account."
+              description="Your workspace is where you'll create projects, collaborate on your work items, and organize different streams of work in your Plandy account."
               customButton={
                 <Button
                   variant="primary"
@@ -117,7 +117,7 @@ function WorkspaceInvitationPage() {
               align="center"
               assetKey="invalid-link"
               title="This invitation link is not active anymore."
-              description="Your workspace is where you'll create projects, collaborate on your work items, and organize different streams of work in your Plane account."
+              description="Your workspace is where you'll create projects, collaborate on your work items, and organize different streams of work in your Plandy account."
               customButton={
                 <div className="flex flex-col items-center gap-4">
                   <Button
@@ -132,14 +132,14 @@ function WorkspaceInvitationPage() {
                     <AnchorButton
                       variant="secondary"
                       size="md"
-                      href="https://github.com/makeplane"
+                      href="https://github.com/makeplandy"
                       external
                       label="Star us on GitHub"
                     />
                     <AnchorButton
                       variant="secondary"
                       size="md"
-                      href="https://forum.plane.so"
+                      href="https://forum.plandy.so"
                       external
                       label="Join our community of active creators"
                     />

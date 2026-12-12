@@ -1,8 +1,8 @@
 import { clone } from "lodash-es";
 import { action, computed, makeObservable, observable, runInAction } from "mobx";
-// plane imports
-import { SitesStateService } from "@plane/services";
-import type { IState } from "@plane/types";
+// plandy imports
+import { SitesStateService } from "@plandy/services";
+import type { IState } from "@plandy/types";
 // helpers
 import { sortStates } from "@/helpers/state.helper";
 // store

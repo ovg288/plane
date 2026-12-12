@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { MenuCheckboxItem, MenuSeparator } from "@makeplane/propel/components/menu";
-import type { TModuleStatus } from "@plane/blocks/icons";
-import type { TModuleDisplayFilters, TModuleFilters } from "@plane/types";
+// plandy imports
+import { MenuCheckboxItem, MenuSeparator } from "@makeplandy/propel/components/menu";
+import type { TModuleStatus } from "@plandy/blocks/icons";
+import type { TModuleDisplayFilters, TModuleFilters } from "@plandy/types";
 // local imports
 import { FilterLead } from "./lead";
 import { FilterMembers } from "./members";

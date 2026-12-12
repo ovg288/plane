@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
-// plane imports
-import type { EProductSubscriptionEnum, TBillingFrequency } from "@plane/types";
+// plandy imports
+import type { EProductSubscriptionEnum, TBillingFrequency } from "@plandy/types";
 // components
 import { PlansComparisonBase, shouldRenderPlanDetail } from "@/components/workspace/billing/comparison/base";
-import type { TPlanePlans } from "@/components/workspace/billing/comparison/plans";
+import type { TPlandyPlans } from "@/components/workspace/billing/comparison/plans";
 import { PLANE_PLANS } from "@/components/workspace/billing/comparison/plans";
-// plane web imports
+// plandy web imports
 import { PlanDetail } from "./plan-detail";
 
 type TPlansComparisonProps = {
@@ -27,8 +27,8 @@ export const PlansComparison = observer(function PlansComparison(props: TPlansCo
 
   return (
     <PlansComparisonBase
-      planeDetails={Object.entries(planDetails).map(([planKey, plan]) => {
-        const currentPlanKey = planKey as TPlanePlans;
+      plandyDetails={Object.entries(planDetails).map(([planKey, plan]) => {
+        const currentPlanKey = planKey as TPlandyPlans;
         if (!shouldRenderPlanDetail(currentPlanKey)) return null;
         return (
           <PlanDetail

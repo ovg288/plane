@@ -2,26 +2,26 @@ import { useCallback, useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // icons
-import { BarOutline, CyclesOutline, PreferencesOutline, RightSidePaneOutline } from "@makeplane/propel/icons";
-// plane imports
+import { BarOutline, CyclesOutline, PreferencesOutline, RightSidePaneOutline } from "@makeplandy/propel/icons";
+// plandy imports
 import {
   CYCLE_STATUS,
   EIssueFilterType,
   EUserPermissions,
   EUserPermissionsLevel,
   ISSUE_DISPLAY_FILTERS_BY_PAGE,
-} from "@plane/constants";
-import { usePlatformOS } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Button } from "@makeplane/propel/components/button";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IIssueDisplayFilterOptions, IIssueDisplayProperties, TCycleGroups } from "@plane/types";
-import { EIssuesStoreType, EIssueLayoutTypes } from "@plane/types";
-import { Breadcrumbs } from "@plane/blocks/breadcrumb";
-import { Header } from "@plane/blocks/layout";
+} from "@plandy/constants";
+import { usePlatformOS } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Button } from "@makeplandy/propel/components/button";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IIssueDisplayFilterOptions, IIssueDisplayProperties, TCycleGroups } from "@plandy/types";
+import { EIssuesStoreType, EIssueLayoutTypes } from "@plandy/types";
+import { Breadcrumbs } from "@plandy/blocks/breadcrumb";
+import { Header } from "@plandy/blocks/layout";
 // components
 import { WorkItemsModal } from "@/components/analytics/work-items/modal";
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
@@ -42,7 +42,7 @@ import { useProject } from "@/hooks/store/use-project";
 import { useUserPermissions } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";
 import useLocalStorage from "@/hooks/use-local-storage";
-// plane web imports
+// plandy web imports
 import { CommonProjectBreadcrumbs } from "@/components/breadcrumbs/common";
 import { useProjectCrumbProps } from "@/components/breadcrumbs/use-project-crumb-props";
 

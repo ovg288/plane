@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,8 +11,8 @@ from .issue import IssueIntakeSerializer, LabelLiteSerializer, IssueDetailSerial
 from .project import ProjectLiteSerializer
 from .state import StateLiteSerializer
 from .user import UserLiteSerializer
-from plane.db.models import Intake, IntakeIssue, Issue, StateGroup, State
-from plane.utils.timezone_converter import snooze_day_start
+from plandy.db.models import Intake, IntakeIssue, Issue, StateGroup, State
+from plandy.utils.timezone_converter import snooze_day_start
 
 
 class IntakeSerializer(BaseSerializer):

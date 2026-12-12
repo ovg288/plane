@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { Tabs as BaseTabs } from "@base-ui/react/tabs";
-// plane imports
-import { Tabs, TabsList, TabsPanel } from "@makeplane/propel/components/tabs";
-import { Tab as TabElement } from "@makeplane/propel/elements/tabs";
-import { TickCircleOutline } from "@makeplane/propel/icons";
+// plandy imports
+import { Tabs, TabsList, TabsPanel } from "@makeplandy/propel/components/tabs";
+import { Tab as TabElement } from "@makeplandy/propel/elements/tabs";
+import { TickCircleOutline } from "@makeplandy/propel/icons";
 // helpers
-import type { EProductSubscriptionEnum, TBillingFrequency, TSubscriptionPrice } from "@plane/types";
-import { cn, getBaseSubscriptionName, getSubscriptionName } from "@plane/utils";
+import type { EProductSubscriptionEnum, TBillingFrequency, TSubscriptionPrice } from "@plandy/types";
+import { cn, getBaseSubscriptionName, getSubscriptionName } from "@plandy/utils";
 
 export type TBasePaidPlanCardProps = {
   planVariant: EProductSubscriptionEnum;
@@ -33,8 +33,8 @@ export const BasePaidPlanCard = observer(function BasePaidPlanCard(props: TBaseP
   // states
   const [selectedPlan, setSelectedPlan] = useState<TBillingFrequency>("month");
   const basePlan = getBaseSubscriptionName(planVariant);
-  // Plane details
-  const planeName = getSubscriptionName(planVariant);
+  // Plandy details
+  const plandyName = getSubscriptionName(planVariant);
 
   return (
     <div className="flex flex-col rounded-xl border border-subtle bg-layer-2 px-3 py-6">
@@ -64,7 +64,7 @@ export const BasePaidPlanCard = observer(function BasePaidPlanCard(props: TBaseP
         {prices.map((price: TSubscriptionPrice) => (
           <TabsPanel key={price.key} value={price.recurring}>
             <div className="pt-3 text-center">
-              <div className="text-h4-medium">Plane {planeName}</div>
+              <div className="text-h4-medium">Plandy {plandyName}</div>
               {renderActionButton(price)}
             </div>
             <div className="px-2 pt-6 pb-2">

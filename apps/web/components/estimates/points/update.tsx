@@ -1,19 +1,19 @@
 import type { FormEvent } from "react";
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
-import { InfoOutline } from "@makeplane/propel/icons";
-import { Button } from "@makeplane/propel/components/button";
-import { EEstimateSystem, MAX_ESTIMATE_POINT_INPUT_LENGTH } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TEstimatePointsObject, TEstimateSystemKeys, TEstimateTypeErrorObject } from "@plane/types";
-import { cn, isEstimatePointValuesRepeated } from "@plane/utils";
+import { InfoOutline } from "@makeplandy/propel/icons";
+import { Button } from "@makeplandy/propel/components/button";
+import { EEstimateSystem, MAX_ESTIMATE_POINT_INPUT_LENGTH } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TEstimatePointsObject, TEstimateSystemKeys, TEstimateTypeErrorObject } from "@plandy/types";
+import { cn, isEstimatePointValuesRepeated } from "@plandy/utils";
 import { EstimateInputRoot } from "@/components/estimates/inputs/root";
 // helpers
 // hooks
 import { useEstimatePoint } from "@/hooks/store/estimates/use-estimate-point";
-// plane web constants
+// plandy web constants
 
 type TEstimatePointUpdate = {
   workspaceSlug: string;

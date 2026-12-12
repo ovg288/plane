@@ -1,8 +1,8 @@
 import { set } from "lodash-es";
 import { action, computed, makeObservable, observable, runInAction } from "mobx";
 import { computedFn } from "mobx-utils";
-// plane imports
-import { EMPTY_OPERATOR_LABEL } from "@plane/constants";
+// plandy imports
+import { EMPTY_OPERATOR_LABEL } from "@plandy/constants";
 import type {
   TSupportedOperators,
   TFilterConfig,
@@ -10,8 +10,8 @@ import type {
   TFilterValue,
   TOperatorSpecificConfigs,
   TAllAvailableOperatorsForDisplay,
-} from "@plane/types";
-import { FILTER_FIELD_TYPE } from "@plane/types";
+} from "@plandy/types";
+import { FILTER_FIELD_TYPE } from "@plandy/types";
 import {
   getOperatorLabel,
   getOperatorLabelI18nKey,
@@ -20,7 +20,7 @@ import {
   getDateOperatorLabelI18nKey,
   isDateFilterOperator,
   getOperatorForPayload,
-} from "@plane/utils";
+} from "@plandy/utils";
 
 type TOperatorOptionForDisplay = {
   value: TAllAvailableOperatorsForDisplay;

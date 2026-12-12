@@ -1,7 +1,7 @@
 from django.db import migrations
 
-from plane.utils.filters import LegacyToRichFiltersConverter
-from plane.utils.filters.filter_migrations import (
+from plandy.utils.filters import LegacyToRichFiltersConverter
+from plandy.utils.filters.filter_migrations import (
     migrate_models_filters_to_rich_filters,
     clear_models_rich_filters,
 )

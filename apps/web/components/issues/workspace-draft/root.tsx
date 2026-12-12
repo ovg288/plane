@@ -1,13 +1,13 @@
 import { Fragment } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-// plane imports
-import { EUserPermissionsLevel, EDraftIssuePaginationType } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { EUserWorkspaceRoles } from "@plane/types";
+// plandy imports
+import { EUserPermissionsLevel, EDraftIssuePaginationType } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { EUserWorkspaceRoles } from "@plandy/types";
 // components
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // hooks
 import { useCommandPalette } from "@/hooks/store/use-command-palette";
 import { useProject } from "@/hooks/store/use-project";
@@ -25,7 +25,7 @@ type TWorkspaceDraftIssuesRoot = {
 
 export const WorkspaceDraftIssuesRoot = observer(function WorkspaceDraftIssuesRoot(props: TWorkspaceDraftIssuesRoot) {
   const { workspaceSlug } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // hooks
   const { loader, paginationInfo, fetchIssues, issueIds } = useWorkspaceDraftIssues();

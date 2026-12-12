@@ -1,6 +1,6 @@
-// plane imports
-import type { IProject, TOperatorConfigMap, TSupportedOperators } from "@plane/types";
-import { COMPARISON_OPERATOR, EQUALITY_OPERATOR } from "@plane/types";
+// plandy imports
+import type { IProject, TOperatorConfigMap, TSupportedOperators } from "@plandy/types";
+import { COMPARISON_OPERATOR, EQUALITY_OPERATOR } from "@plandy/types";
 // local imports
 import type { IFilterIconConfig, TCreateDateFilterParams, TCreateFilterConfigParams } from "../../../rich-filters";
 import {

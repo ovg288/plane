@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,7 +11,7 @@ from .user import UserLiteSerializer, UserAdminLiteSerializer
 from .favorite import get_favorite_entities
 
 
-from plane.db.models import (
+from plandy.db.models import (
     FileAsset,
     Workspace,
     WorkspaceMember,
@@ -28,9 +28,9 @@ from plane.db.models import (
     Sticky,
     WorkspaceUserPreference,
 )
-from plane.utils.constants import RESTRICTED_WORKSPACE_SLUGS
-from plane.utils.url import contains_url
-from plane.utils.content_validator import (
+from plandy.utils.constants import RESTRICTED_WORKSPACE_SLUGS
+from plandy.utils.url import contains_url
+from plandy.utils.content_validator import (
     validate_html_content,
     validate_binary_data,
     has_alphanumeric,

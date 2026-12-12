@@ -1,6 +1,6 @@
-import { Pill, PillLabel } from "@makeplane/propel/elements/pill";
-import { Swatch } from "@makeplane/propel/elements/swatch";
-import { cn } from "@plane/utils";
+import { Pill, PillLabel } from "@makeplandy/propel/elements/pill";
+import { Swatch } from "@makeplandy/propel/elements/swatch";
+import { cn } from "@plandy/utils";
 
 /** Widest a label pill grows before its name truncates — Propel's pill cap. */
 export const LABEL_PILL_MAX_WIDTH_PX = 224;

@@ -1,9 +1,9 @@
 import { useMemo } from "react";
 import { observer } from "mobx-react";
-import { FilterOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { IIssueFilterOptions, IState } from "@plane/types";
-import { cn } from "@plane/utils";
+import { FilterOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { IIssueFilterOptions, IState } from "@plandy/types";
+import { cn } from "@plandy/utils";
 import {
   FilterAssignees,
   FilterDueDate,
@@ -25,7 +25,7 @@ type TSubIssueFiltersProps = {
 
 export const SubIssueFilters = observer(function SubIssueFilters(props: TSubIssueFiltersProps) {
   const { handleFiltersUpdate, filters, memberIds, states, availableFilters } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const isFilterEnabled = (filter: keyof IIssueFilterOptions) => !!availableFilters.includes(filter);

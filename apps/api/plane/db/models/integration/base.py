@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,8 +9,8 @@ import uuid
 from django.db import models
 
 # Module imports
-from plane.db.models import BaseModel
-from plane.db.mixins import AuditModel
+from plandy.db.models import BaseModel
+from plandy.db.mixins import AuditModel
 
 
 class Integration(AuditModel):

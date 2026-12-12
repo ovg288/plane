@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -24,7 +24,7 @@ def mock_redis():
     mock_redis_client.ttl.return_value = -1
 
     # Start the patch
-    with patch("plane.settings.redis.redis_instance", return_value=mock_redis_client):
+    with patch("plandy.settings.redis.redis_instance", return_value=mock_redis_client):
         yield mock_redis_client
 
 

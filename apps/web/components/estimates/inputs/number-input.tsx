@@ -1,5 +1,5 @@
-import { useTranslation } from "@plane/i18n";
-import { InputField } from "@makeplane/propel/components/input-field";
+import { useTranslation } from "@plandy/i18n";
+import { InputField } from "@makeplandy/propel/components/input-field";
 type TEstimateNumberInputProps = {
   value?: number;
   size?: "lg" | "xl";

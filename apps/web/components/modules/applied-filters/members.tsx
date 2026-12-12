@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { Avatar } from "@makeplane/propel/components/avatar";
+import { Avatar } from "@makeplandy/propel/components/avatar";
 // helpers
-import { getFileURL } from "@plane/utils";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { RemovableChip } from "@/components/common/removable-chip";

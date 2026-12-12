@@ -4,7 +4,7 @@ import {
   SuggestionMenuItemIcon,
   SuggestionMenuItemTitle,
   SuggestionMenuItemTrailing,
-} from "@makeplane/propel/elements/suggestion-menu";
+} from "@makeplandy/propel/elements/suggestion-menu";
 // types
 import type { ISlashCommandItem } from "@/types";
 

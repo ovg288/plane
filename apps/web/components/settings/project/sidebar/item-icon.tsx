@@ -1,4 +1,4 @@
-import type { IconGlyph } from "@makeplane/propel/components/icon";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
 import {
   CyclesOutline,
   EstimateOutline,
@@ -10,10 +10,10 @@ import {
   StateOutline,
   TriggerOutline,
   ViewsOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import type { ISvgIcons } from "@plane/blocks/icons";
-import type { TProjectSettingsTabs } from "@plane/types";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import type { TProjectSettingsTabs } from "@plandy/types";
 // components
 import { SettingIcon } from "@/components/icons/attachment";
 

@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import { useTheme } from "next-themes";
-import { EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import type { TCycleFilters } from "@plane/types";
-import { EUserProjectRoles } from "@plane/types";
+import { EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import type { TCycleFilters } from "@plandy/types";
+import { EUserProjectRoles } from "@plandy/types";
 // components
-import { Header, EHeaderVariant } from "@plane/blocks/layout";
-import { calculateTotalFilters } from "@plane/utils";
+import { Header, EHeaderVariant } from "@plandy/blocks/layout";
+import { calculateTotalFilters } from "@plandy/utils";
 // assets
 import darkEmptyState from "@/app/assets/empty-state/disabled-feature/cycles-dark.webp?url";
 import lightEmptyState from "@/app/assets/empty-state/disabled-feature/cycles-light.webp?url";
@@ -39,7 +39,7 @@ function ProjectCyclesPage({ params }: Route.ComponentProps) {
   const { workspaceSlug, projectId } = params;
   // theme hook
   const { resolvedTheme } = useTheme();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // cycle filters hook
   const { clearAllFilters, currentProjectFilters, updateFilters } = useCycleFilter();

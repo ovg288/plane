@@ -2,12 +2,12 @@ import type { ReactNode } from "react";
 import { useCallback, useMemo } from "react";
 import { sortBy } from "lodash-es";
 import { observer } from "mobx-react";
-// plane imports
-import { ProjectSelect as ProjectSelectBlock } from "@plane/blocks/property-select";
-import type { ProjectOption } from "@plane/blocks/property-select";
-import type { SelectPaginationParams, SelectTooltip, SelectTooltipOverride, SelectVariant } from "@plane/blocks/select";
-import { useTranslation } from "@plane/i18n";
-import type { TPaginatedResponse, TProject } from "@plane/types";
+// plandy imports
+import { ProjectSelect as ProjectSelectBlock } from "@plandy/blocks/property-select";
+import type { ProjectOption } from "@plandy/blocks/property-select";
+import type { SelectPaginationParams, SelectTooltip, SelectTooltipOverride, SelectVariant } from "@plandy/blocks/select";
+import { useTranslation } from "@plandy/i18n";
+import type { TPaginatedResponse, TProject } from "@plandy/types";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 

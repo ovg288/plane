@@ -8,13 +8,13 @@ import {
   RocketOutline,
   TickOutline,
   ViewsOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
-import type { TUserProfile } from "@plane/types";
-import { cn } from "@plane/utils";
-import { EOnboardingSteps } from "@plane/types";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
+import type { TUserProfile } from "@plandy/types";
+import { cn } from "@plandy/utils";
+import { EOnboardingSteps } from "@plandy/types";
 // hooks
 import { useUserProfile } from "@/hooks/store/user";
 // local components
@@ -91,7 +91,7 @@ export const RoleSetupStep = observer(function RoleSetupStep({ handleStepChange 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-10">
       {/* Header */}
-      <CommonOnboardingHeader title="What's your role?" description="Let's set up Plane for how you work." />
+      <CommonOnboardingHeader title="What's your role?" description="Let's set up Plandy for how you work." />
       {/* Role Selection */}
       <fieldset className="flex min-w-0 flex-col gap-3">
         <legend className="mb-3 text-body-sm-semibold text-placeholder">Select one</legend>

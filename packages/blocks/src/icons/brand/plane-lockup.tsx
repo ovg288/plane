@@ -1,8 +1,8 @@
 import * as React from "react";
 
-export type PlaneLockupProps = React.ComponentPropsWithoutRef<"svg">;
+export type PlandyLockupProps = React.ComponentPropsWithoutRef<"svg">;
 
-export function PlaneLockup({ width = "253", height = "53", className, color = "currentColor" }: PlaneLockupProps) {
+export function PlandyLockup({ width = "253", height = "53", className, color = "currentColor" }: PlandyLockupProps) {
   const clipPathId = React.useId();
   return (
     <svg

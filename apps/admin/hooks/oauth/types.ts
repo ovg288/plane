@@ -1,4 +1,4 @@
-import type { TInstanceAuthenticationMethodKeys } from "@plane/types";
+import type { TInstanceAuthenticationMethodKeys } from "@plandy/types";
 
 export type TGetAuthenticationModeProps = {
   disabled: boolean;

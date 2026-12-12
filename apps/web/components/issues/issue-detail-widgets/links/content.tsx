@@ -1,5 +1,5 @@
 import React from "react";
-import type { TIssueServiceType } from "@plane/types";
+import type { TIssueServiceType } from "@plandy/types";
 // components
 import { LinkList } from "../../issue-detail/links";
 // helper

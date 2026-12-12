@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -22,7 +22,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     DraftIssue,
     FileAsset,
     Issue,
@@ -42,10 +42,10 @@ def _no_activity(db):
     """Stub the deferred activity task (broker) and base_host (needs APP_BASE_URL
     / WEB_URL, unset in the test env) so the conversion path runs cleanly."""
     with (
-        mock.patch("plane.app.views.workspace.draft.issue_activity"),
-        mock.patch("plane.app.views.workspace.draft.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.workspace.draft.issue_activity"),
+        mock.patch("plandy.app.views.workspace.draft.base_host", return_value="http://testserver"),
         # draft.delete() cascades via a Celery task (soft-delete); stub the broker.
-        mock.patch("plane.db.mixins.soft_delete_related_objects"),
+        mock.patch("plandy.db.mixins.soft_delete_related_objects"),
     ):
         yield
 
@@ -82,7 +82,7 @@ def owned_draft(db, workspace, create_user):
 def attacker_client(db, workspace):
     """A workspace MEMBER (role 15) who does NOT own the draft."""
     uid = uuid4().hex[:8]
-    user = User.objects.create(email=f"attacker-{uid}@plane.so", username=f"attacker_{uid}")
+    user = User.objects.create(email=f"attacker-{uid}@plandy.so", username=f"attacker_{uid}")
     user.set_password("test-password")
     user.save()
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,14 +17,14 @@ from django.utils import timezone
 
 from uuid import uuid4
 
-from plane.bgtasks.cleanup_task import (
+from plandy.bgtasks.cleanup_task import (
     delete_api_logs,
     delete_email_notification_logs,
     delete_webhook_logs,
     process_cleanup_task,
 )
-from plane.db.models import APIActivityLog, EmailNotificationLog, WebhookLog
-from plane.tests.factories import UserFactory, WorkspaceFactory
+from plandy.db.models import APIActivityLog, EmailNotificationLog, WebhookLog
+from plandy.tests.factories import UserFactory, WorkspaceFactory
 
 
 def _make_api_log(created_at):

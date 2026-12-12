@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-import type { IconGlyph } from "@makeplane/propel/components/icon";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // components
 import { ButtonAvatars } from "@/components/dropdowns/member/avatar";
 // hooks

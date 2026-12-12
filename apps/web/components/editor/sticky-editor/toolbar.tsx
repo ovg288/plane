@@ -1,15 +1,15 @@
 import type React from "react";
 import { useEffect, useState, useCallback } from "react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Popover, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarToggle } from "@makeplane/propel/components/toolbar";
-import { Tooltip, TooltipProvider } from "@makeplane/propel/components/tooltip";
-import { DeleteOutline, PaletteOutline } from "@makeplane/propel/icons";
-import type { EditorRefApi, ToolbarMenuItem } from "@plane/editor";
-import { TOOLBAR_ITEMS } from "@plane/editor";
-import type { TSticky } from "@plane/types";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Popover, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarToggle } from "@makeplandy/propel/components/toolbar";
+import { Tooltip, TooltipProvider } from "@makeplandy/propel/components/tooltip";
+import { DeleteOutline, PaletteOutline } from "@makeplandy/propel/icons";
+import type { EditorRefApi, ToolbarMenuItem } from "@plandy/editor";
+import { TOOLBAR_ITEMS } from "@plandy/editor";
+import type { TSticky } from "@plandy/types";
 // local imports
 import { ColorPalette } from "./color-palette";
 

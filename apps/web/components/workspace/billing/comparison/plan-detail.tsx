@@ -1,15 +1,15 @@
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import {
   SUBSCRIPTION_REDIRECTION_URLS,
   SUBSCRIPTION_WITH_BILLING_FREQUENCY,
   TALK_TO_SALES_URL,
-} from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import type { TBillingFrequency } from "@plane/types";
-import { EProductSubscriptionEnum } from "@plane/types";
-import { getSubscriptionName } from "@plane/utils";
+} from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import type { TBillingFrequency } from "@plandy/types";
+import { EProductSubscriptionEnum } from "@plandy/types";
+import { getSubscriptionName } from "@plandy/utils";
 // components
 import { DiscountInfo } from "@/components/license/modal/card/discount-info";
 import type { TPlanDetail } from "@/components/workspace/billing/comparison/plans";
@@ -25,7 +25,7 @@ type TPlanDetailProps = {
 
 export const PlanDetail = observer(function PlanDetail(props: TPlanDetailProps) {
   const { subscriptionType, planDetail, billingFrequency, setBillingFrequency } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // subscription details
   const subscriptionName = getSubscriptionName(subscriptionType);

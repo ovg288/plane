@@ -1,6 +1,6 @@
 import { Outlet, redirect } from "react-router";
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 // local
 import { ensureTrailingSlash } from "./compat/next/helper";
 import { AppProvider } from "./provider";

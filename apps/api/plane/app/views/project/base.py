@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,17 +16,17 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import ROLE, ProjectMemberPermission, allow_permission
-from plane.app.serializers import (
+from plandy.app.permissions import ROLE, ProjectMemberPermission, allow_permission
+from plandy.app.serializers import (
     DeployBoardSerializer,
     ProjectListSerializer,
     ProjectSerializer,
 )
-from plane.app.serializers.favorite import get_favorite_entities
-from plane.app.views.base import BaseAPIView, BaseViewSet
-from plane.bgtasks.recent_visited_task import recent_visited_task
-from plane.bgtasks.webhook_task import model_activity, webhook_activity
-from plane.db.models import (
+from plandy.app.serializers.favorite import get_favorite_entities
+from plandy.app.views.base import BaseAPIView, BaseViewSet
+from plandy.bgtasks.recent_visited_task import recent_visited_task
+from plandy.bgtasks.webhook_task import model_activity, webhook_activity
+from plandy.db.models import (
     UserFavorite,
     DeployBoard,
     Intake,
@@ -40,9 +40,9 @@ from plane.db.models import (
     Workspace,
     WorkspaceMember,
 )
-from plane.db.models.intake import IntakeIssueStatus
-from plane.utils.host import base_host
-from plane.utils.order_queryset import PROJECT_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.db.models.intake import IntakeIssueStatus
+from plandy.utils.host import base_host
+from plandy.utils.order_queryset import PROJECT_ORDER_BY_ALLOWLIST, sanitize_order_by
 
 
 class ProjectViewSet(BaseViewSet):

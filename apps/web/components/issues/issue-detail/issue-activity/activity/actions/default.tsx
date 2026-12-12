@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane imports
-import { WorkItemsOutline } from "@makeplane/propel/icons";
-import { EInboxIssueSource } from "@plane/types";
+// plandy imports
+import { WorkItemsOutline } from "@makeplandy/propel/icons";
+import { EInboxIssueSource } from "@plandy/types";
 // hooks
-import { capitalizeFirstLetter } from "@plane/utils";
+import { capitalizeFirstLetter } from "@plandy/utils";
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // local imports
 import { IssueActivityBlockComponent } from "./";

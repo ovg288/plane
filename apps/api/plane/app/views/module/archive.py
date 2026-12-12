@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -28,12 +28,12 @@ from django.db import models
 # Third party imports
 from rest_framework import status
 from rest_framework.response import Response
-from plane.app.permissions import ProjectEntityPermission
-from plane.app.serializers import ModuleDetailSerializer
-from plane.db.models import Issue, Module, ModuleLink, UserFavorite, Project
-from plane.utils.analytics_plot import burndown_plot
-from plane.utils.estimate import estimate_value_as_float
-from plane.utils.timezone_converter import user_timezone_converter
+from plandy.app.permissions import ProjectEntityPermission
+from plandy.app.serializers import ModuleDetailSerializer
+from plandy.db.models import Issue, Module, ModuleLink, UserFavorite, Project
+from plandy.utils.analytics_plot import burndown_plot
+from plandy.utils.estimate import estimate_value_as_float
+from plandy.utils.timezone_converter import user_timezone_converter
 
 
 # Module imports

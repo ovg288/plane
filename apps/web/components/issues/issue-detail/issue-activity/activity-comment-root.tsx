@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import type { E_SORT_ORDER, TActivityFilters } from "@plane/constants";
-import { BASE_ACTIVITY_FILTER_TYPES, EActivityFilterType, filterActivityOnSelectedFilters } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TCommentsOperations } from "@plane/types";
+// plandy imports
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import type { E_SORT_ORDER, TActivityFilters } from "@plandy/constants";
+import { BASE_ACTIVITY_FILTER_TYPES, EActivityFilterType, filterActivityOnSelectedFilters } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TCommentsOperations } from "@plandy/types";
 // components
 import { CommentCard } from "@/components/comments/card/root";
 // hooks

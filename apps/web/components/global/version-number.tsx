@@ -1,8 +1,8 @@
 // assets
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 import packageJson from "package.json";
 
-export function PlaneVersionNumber() {
+export function PlandyVersionNumber() {
   const { t } = useTranslation();
   return (
     <span>

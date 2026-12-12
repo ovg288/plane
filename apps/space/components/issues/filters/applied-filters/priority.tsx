@@ -1,9 +1,9 @@
-import { PriorityIcon } from "@plane/blocks/icons";
-import { useTranslation } from "@plane/i18n";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import type { TIssuePriorities } from "@plane/blocks/icons";
+import { PriorityIcon } from "@plandy/blocks/icons";
+import { useTranslation } from "@plandy/i18n";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import type { TIssuePriorities } from "@plandy/blocks/icons";
 
 type Props = {
   handleRemove: (val: string) => void;

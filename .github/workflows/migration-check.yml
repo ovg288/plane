@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 15
     if: github.event_name == 'workflow_dispatch' || github.event.pull_request.draft == false
     env:
-      DJANGO_SETTINGS_MODULE: plane.settings.production
+      DJANGO_SETTINGS_MODULE: plandy.settings.production
       # No database or redis is contacted: `check` and `makemigrations --check`
       # read the migration graph off disk. These only need to parse.
       SECRET_KEY: ci-migration-check
@@ -68,14 +68,14 @@ jobs:
       # numbered a migration off the same parent), on a dependency pointing at
       # a migration that does not exist, on models whose changes were never
       # written to a migration at all, and (exit 2, from the makemigrations
-      # override in plane/db) on a migrations_lockfile.txt that does not match
+      # override in plandy/db) on a migrations_lockfile.txt that does not match
       # the migration graph. The lockfile fails only PRs that touch migrations
       # or the lockfile; on any other PR a stale lockfile is a warning, so one
       # bad merge into the base branch does not turn every PR red.
       - name: Migration graph and model/migration drift
         working-directory: apps/api
         run: |
-          if git diff --quiet HEAD^1 HEAD -- 'plane/*/migrations/*.py' migrations_lockfile.txt; then
+          if git diff --quiet HEAD^1 HEAD -- 'plandy/*/migrations/*.py' migrations_lockfile.txt; then
             uv run --no-sync python manage.py makemigrations --check --dry-run --lockfile-warn-only
           else
             uv run --no-sync python manage.py makemigrations --check --dry-run
@@ -115,6 +115,6 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           FILES=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/files" --paginate --jq '.[].filename')
-          if grep -q '^apps/api/plane/[^/]*/migrations/0[^/]*\.py$' <<< "$FILES"; then
+          if grep -q '^apps/api/plandy/[^/]*/migrations/0[^/]*\.py$' <<< "$FILES"; then
             gh pr edit "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --add-label "🔄migrations"
           fi

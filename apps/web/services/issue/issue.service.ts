@@ -1,6 +1,6 @@
-// plane imports
-import { API_BASE_URL } from "@plane/constants";
-import { EIssueServiceType } from "@plane/types";
+// plandy imports
+import { API_BASE_URL } from "@plandy/constants";
+import { EIssueServiceType } from "@plandy/types";
 import type {
   TIssueParams,
   IIssueDisplayProperties,
@@ -11,7 +11,7 @@ import type {
   TIssueServiceType,
   TIssuesResponse,
   TIssueSubIssues,
-} from "@plane/types";
+} from "@plandy/types";
 // services
 import { APIService } from "@/services/api.service";
 

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import type { TRowVariant } from "./helper";
 import { ERowVariant, rowStyle } from "./helper";
 
@@ -21,6 +21,6 @@ const Row = React.forwardRef(function Row(props: RowProps, ref: React.ForwardedR
   );
 });
 
-Row.displayName = "plane-ui-row";
+Row.displayName = "plandy-ui-row";
 
 export { Row, ERowVariant };

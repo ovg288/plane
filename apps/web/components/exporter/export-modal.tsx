@@ -3,12 +3,12 @@ import { intersection } from "lodash-es";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // types
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
-import type { IUser, IImporterService } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUser, IImporterService } from "@plandy/types";
 // ui
-import { Checkbox } from "@makeplane/propel/components/checkbox";
+import { Checkbox } from "@makeplandy/propel/components/checkbox";
 import {
   Dialog,
   DialogActions,
@@ -18,7 +18,7 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 // components
 import { ProjectSelect } from "@/components/dropdowns/project/project-select";
 // hooks

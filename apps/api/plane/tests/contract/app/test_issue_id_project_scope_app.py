@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,7 +19,7 @@ from django.core.files.uploadedfile import SimpleUploadedFile
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     CommentReaction,
     FileAsset,
     Issue,
@@ -46,16 +46,16 @@ def _no_side_effects(db):
     storage.url.return_value = "http://testserver/a.txt"
     with (
         mock.patch.object(FileAsset._meta.get_field("asset"), "storage", storage),
-        mock.patch("plane.app.views.issue.link.issue_activity"),
-        mock.patch("plane.app.views.issue.link.crawl_work_item_link_title"),
-        mock.patch("plane.app.views.issue.link.base_host", return_value="http://testserver"),
-        mock.patch("plane.app.views.issue.attachment.issue_activity"),
-        mock.patch("plane.app.views.issue.attachment.base_host", return_value="http://testserver"),
-        mock.patch("plane.app.views.issue.attachment.S3Storage") as s3,
-        mock.patch("plane.app.views.issue.reaction.issue_activity"),
-        mock.patch("plane.app.views.issue.reaction.base_host", return_value="http://testserver"),
-        mock.patch("plane.app.views.issue.comment.issue_activity"),
-        mock.patch("plane.app.views.issue.comment.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.link.issue_activity"),
+        mock.patch("plandy.app.views.issue.link.crawl_work_item_link_title"),
+        mock.patch("plandy.app.views.issue.link.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.attachment.issue_activity"),
+        mock.patch("plandy.app.views.issue.attachment.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.attachment.S3Storage") as s3,
+        mock.patch("plandy.app.views.issue.reaction.issue_activity"),
+        mock.patch("plandy.app.views.issue.reaction.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.comment.issue_activity"),
+        mock.patch("plandy.app.views.issue.comment.base_host", return_value="http://testserver"),
     ):
         s3.return_value.generate_presigned_post.return_value = {}
         yield
@@ -63,7 +63,7 @@ def _no_side_effects(db):
 
 def _user(prefix):
     uid = uuid4().hex[:8]
-    return User.objects.create(email=f"{prefix}-{uid}@plane.so", username=f"{prefix}_{uid}")
+    return User.objects.create(email=f"{prefix}-{uid}@plandy.so", username=f"{prefix}_{uid}")
 
 
 def _issue(workspace, owner, identifier):

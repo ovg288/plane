@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ from unittest.mock import patch
 import pytest
 from rest_framework import status
 
-from plane.db.models import Issue, Project, ProjectMember, State, User
+from plandy.db.models import Issue, Project, ProjectMember, State, User
 
 
 @pytest.fixture
@@ -53,7 +53,7 @@ def create_issue(db, project, workspace, create_user):
 def assignee_user(db):
     """Create a second user that can be assigned to a work item."""
     user = User.objects.create(
-        email="assignee@plane.so",
+        email="assignee@plandy.so",
         username="assignee-user",
         first_name="Assignee",
         last_name="User",
@@ -69,7 +69,7 @@ class TestIssueNotificationContract:
     Contract: creating and updating/assigning a work item through the external
     REST API (``/api/v1/...``) must trigger notifications, i.e. ``issue_activity``
     is dispatched with ``notification=True`` so subscribers and assignees are
-    notified the same way the web app does. See makeplane/plane#9306.
+    notified the same way the web app does. See makeplandy/plandy#9306.
     """
 
     def get_list_url(self, workspace_slug, project_id):
@@ -85,7 +85,7 @@ class TestIssueNotificationContract:
         """Creating a work item via the external API dispatches a notifying activity."""
         url = self.get_list_url(workspace.slug, project.id)
 
-        with patch("plane.api.views.issue.issue_activity") as mock_issue_activity:
+        with patch("plandy.api.views.issue.issue_activity") as mock_issue_activity:
             response = api_key_client.post(url, {"name": "New Issue"}, format="json")
 
         assert response.status_code == status.HTTP_201_CREATED
@@ -101,7 +101,7 @@ class TestIssueNotificationContract:
         """Updating a work item via the external API dispatches a notifying activity."""
         url = self.get_detail_url(workspace.slug, project.id, create_issue.id)
 
-        with patch("plane.api.views.issue.issue_activity") as mock_issue_activity:
+        with patch("plandy.api.views.issue.issue_activity") as mock_issue_activity:
             response = api_key_client.patch(url, {"name": "Renamed Issue"}, format="json")
 
         assert response.status_code == status.HTTP_200_OK
@@ -124,7 +124,7 @@ class TestIssueNotificationContract:
         )
         url = self.get_detail_url(workspace.slug, project.id, create_issue.id)
 
-        with patch("plane.api.views.issue.issue_activity") as mock_issue_activity:
+        with patch("plandy.api.views.issue.issue_activity") as mock_issue_activity:
             response = api_key_client.patch(url, {"assignees": [str(assignee_user.id)]}, format="json")
 
         assert response.status_code == status.HTTP_200_OK

@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Tabs, TabsList, Tab, TabsPanel } from "@makeplane/propel/components/tabs";
-import { useTranslation } from "@plane/i18n";
-import type { TWorkItemFilterCondition } from "@plane/shared-state";
-import type { TCycleDistribution, TCycleEstimateDistribution, TCyclePlotType } from "@plane/types";
-import { toFilterArray } from "@plane/utils";
+// plandy imports
+import { Tabs, TabsList, Tab, TabsPanel } from "@makeplandy/propel/components/tabs";
+import { useTranslation } from "@plandy/i18n";
+import type { TWorkItemFilterCondition } from "@plandy/shared-state";
+import type { TCycleDistribution, TCycleEstimateDistribution, TCyclePlotType } from "@plandy/types";
+import { toFilterArray } from "@plandy/utils";
 // components
 import type { TAssigneeData } from "@/components/core/sidebar/progress-stats/assignee";
 import { AssigneeStatComponent } from "@/components/core/sidebar/progress-stats/assignee";
@@ -40,7 +40,7 @@ export const CycleProgressStats = observer(function CycleProgressStats(props: TC
     selectedFilters,
     totalIssuesCount,
   } = props;
-  // plane imports
+  // plandy imports
   const { t } = useTranslation();
   // store imports
   const { storedValue: currentTab, setValue: setCycleTab } = useLocalStorage(

@@ -1,10 +1,10 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 from django.db.models import Prefetch, Q
 
-from plane.db.models import Issue, IssueRelation, WorkspaceMember, ProjectMember
+from plandy.db.models import Issue, IssueRelation, WorkspaceMember, ProjectMember
 from functools import wraps
 from rest_framework.response import Response
 from rest_framework import status
@@ -129,7 +129,7 @@ def issue_hidden_from_guest_user(user_id, project_id, issue_id, slug=None):
     without one (e.g. background tasks deciding who to notify). ``slug``, when
     given, also scopes both lookups to that workspace.
     """
-    from plane.db.models import Issue
+    from plandy.db.models import Issue
 
     scope = {"project_id": project_id}
     if slug is not None:

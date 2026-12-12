@@ -1,10 +1,10 @@
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import { SortDescendingOutline } from "@makeplane/propel/icons";
-// plane imports
-import { PROJECT_ORDER_BY_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TProjectOrderByOptions } from "@plane/types";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import { SortDescendingOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { PROJECT_ORDER_BY_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TProjectOrderByOptions } from "@plandy/types";
 
 type Props = {
   onChange: (value: TProjectOrderByOptions) => void;

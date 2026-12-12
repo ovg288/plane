@@ -1,9 +1,9 @@
-import { FullScreenOutline } from "@makeplane/propel/icons";
+import { FullScreenOutline } from "@makeplandy/propel/icons";
 import { useEffect, useRef, useState } from "react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { ToolbarButton } from "@makeplane/propel/elements/toolbar";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ToolbarButton } from "@makeplandy/propel/elements/toolbar";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 // local imports
 import { ImageFullScreenModal } from "./modal";
 

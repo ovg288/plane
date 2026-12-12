@@ -10,15 +10,15 @@ import {
   StarOffOutline,
   StarOutline,
   UnlockedOutline,
-} from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-// plane imports
-import { setToast } from "@plane/blocks/toast";
-import { EPageAccess } from "@plane/types";
-import { copyTextToClipboard } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+// plandy imports
+import { setToast } from "@plandy/blocks/toast";
+import { EPageAccess } from "@plandy/types";
+import { copyTextToClipboard } from "@plandy/utils";
 // components
 import type { TPowerKCommandConfig } from "@/components/power-k/core/types";
-// plane web imports
+// plandy web imports
 import { EPageStoreType, usePageStore } from "@/hooks/store";
 
 export const usePowerKPageContextBasedActions = (): TPowerKCommandConfig[] => {

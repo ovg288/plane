@@ -1,6 +1,6 @@
 import { useState } from "react";
 // ui
-import { Button } from "@makeplane/propel/components/button";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   Dialog,
   DialogActions,
@@ -11,7 +11,7 @@ import {
   DialogInfo,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 
 type Props = {
   isOpen: boolean;

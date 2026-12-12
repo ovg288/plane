@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import type { EProductSubscriptionEnum, IPaymentProduct, TSubscriptionPrice } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import type { EProductSubscriptionEnum, IPaymentProduct, TSubscriptionPrice } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
 // local imports
 import { DiscountInfo } from "./discount-info";
 
@@ -13,7 +13,7 @@ export type TCheckoutParams = {
 };
 
 type Props = {
-  planeName: string;
+  plandyName: string;
   planVariant: EProductSubscriptionEnum;
   isLoading?: boolean;
   product: IPaymentProduct | undefined;
@@ -28,7 +28,7 @@ type Props = {
 
 export const PlanCheckoutButton = observer(function PlanCheckoutButton(props: Props) {
   const {
-    planeName,
+    plandyName,
     planVariant,
     isLoading,
     product,
@@ -83,7 +83,7 @@ export const PlanCheckoutButton = observer(function PlanCheckoutButton(props: Pr
               }}
               disabled={!!upgradeLoaderType}
               label={
-                upgradeLoaderType === planVariant ? "Redirecting to Stripe" : (upgradeCTA ?? `Upgrade to ${planeName}`)
+                upgradeLoaderType === planVariant ? "Redirecting to Stripe" : (upgradeCTA ?? `Upgrade to ${plandyName}`)
               }
             />
           </div>

@@ -1,14 +1,14 @@
 import React, { useRef, useState } from "react";
 import { omit } from "lodash-es";
 import { observer } from "mobx-react";
-import { CopyOutline, DeleteOutline, EditOutline, SquareStackOutline } from "@makeplane/propel/icons";
-// plane utils
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TWorkspaceDraftIssue } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
-import { Row } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+import { CopyOutline, DeleteOutline, EditOutline, SquareStackOutline } from "@makeplandy/propel/icons";
+// plandy utils
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TWorkspaceDraftIssue } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
+import { Row } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 // hooks
 import { useAppTheme } from "@/hooks/store/use-app-theme";
 import { useProject } from "@/hooks/store/use-project";

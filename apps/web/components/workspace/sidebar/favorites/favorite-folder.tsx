@@ -20,21 +20,21 @@ import {
   DragDropOutline,
   MoreHorizontalOutline,
   StarFilled,
-} from "@makeplane/propel/icons";
-// plane imports
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { FavoriteFolderIcon } from "@plane/blocks/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IFavorite, InstructionType } from "@plane/types";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ListItem, ListItemLabel } from "@makeplane/propel/components/list";
-import { ListItemButton } from "@makeplane/propel/elements/list";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { DropIndicator } from "@plane/blocks/common";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { FavoriteFolderIcon } from "@plandy/blocks/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IFavorite, InstructionType } from "@plandy/types";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ListItem, ListItemLabel } from "@makeplandy/propel/components/list";
+import { ListItemButton } from "@makeplandy/propel/elements/list";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { DropIndicator } from "@plandy/blocks/common";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // hooks
 import { useFavorite } from "@/hooks/store/use-favorite";
 import { usePlatformOS } from "@/hooks/use-platform-os";

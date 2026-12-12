@@ -1,5 +1,5 @@
-// plane imports
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { Loader } from "@plandy/blocks/skeleton";
 
 export function IssueActivityLoader() {
   return (

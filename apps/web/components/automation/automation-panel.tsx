@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 
 type PanelProps = {
   isOpen: boolean;

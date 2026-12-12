@@ -6,9 +6,9 @@ import type { Express, Request, Response, Router } from "express";
 import express from "express";
 import expressWs from "express-ws";
 import helmet from "helmet";
-// plane imports
-import { registerController } from "@plane/decorators";
-import { logger, loggerMiddleware } from "@plane/logger";
+// plandy imports
+import { registerController } from "@plandy/decorators";
+import { logger, loggerMiddleware } from "@plandy/logger";
 // controllers
 import { CONTROLLERS } from "@/controllers";
 // env

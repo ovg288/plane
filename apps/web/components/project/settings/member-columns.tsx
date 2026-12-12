@@ -1,18 +1,18 @@
 import { observer } from "mobx-react";
 import Link from "next/link";
 import { Controller, useForm } from "react-hook-form";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { MoreHorizontalOutline, UserMinusOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Select } from "@plane/blocks/select";
-import { setToast } from "@plane/blocks/toast";
-import { ROLE, EUserPermissions } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { EUserProjectRoles, IUser, IWorkspaceMember, TProjectMembership } from "@plane/types";
-import { getFileURL } from "@plane/utils";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { MoreHorizontalOutline, UserMinusOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Select } from "@plandy/blocks/select";
+import { setToast } from "@plandy/blocks/toast";
+import { ROLE, EUserPermissions } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { EUserProjectRoles, IUser, IWorkspaceMember, TProjectMembership } from "@plandy/types";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useUser, useUserPermissions } from "@/hooks/store/user";
@@ -43,7 +43,7 @@ type AccountTypeProps = {
 
 export function NameColumn(props: NameProps) {
   const { rowData, workspaceSlug, isAdmin, currentUser, setRemoveMemberModal } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const { avatar_url, display_name, email, first_name, id, last_name } = rowData.member;
@@ -90,7 +90,7 @@ export function NameColumn(props: NameProps) {
 
 export const AccountTypeColumn = observer(function AccountTypeColumn(props: AccountTypeProps) {
   const { rowData, projectId, workspaceSlug } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const {

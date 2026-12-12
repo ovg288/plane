@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { ETabIndices } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TIssue } from "@plane/types";
+// plandy imports
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { ETabIndices } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssue } from "@plandy/types";
 
 // helpers
-import { getTabIndex } from "@plane/utils";
+import { getTabIndex } from "@plandy/utils";
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";
 

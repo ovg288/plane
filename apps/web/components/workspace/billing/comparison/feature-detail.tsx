@@ -1,6 +1,6 @@
-import { DeactivatedOutline, MinusOutline, TickCircleOutline } from "@makeplane/propel/icons";
-import type { EProductSubscriptionEnum } from "@plane/types";
-// plane imports
+import { DeactivatedOutline, MinusOutline, TickCircleOutline } from "@makeplandy/propel/icons";
+import type { EProductSubscriptionEnum } from "@plandy/types";
+// plandy imports
 // constants
 import type { TPlanFeatureData } from "@/components/workspace/billing/comparison/plans";
 

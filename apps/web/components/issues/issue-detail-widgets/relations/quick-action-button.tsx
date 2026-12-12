@@ -1,18 +1,18 @@
 import React from "react";
 import { observer } from "mobx-react";
 
-import { useTranslation } from "@plane/i18n";
-import { AddOutline } from "@makeplane/propel/icons";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-// plane imports
-import type { TIssueServiceType } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { AddOutline } from "@makeplandy/propel/icons";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+// plandy imports
+import type { TIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // components
 import { handleTriggerClick, handleTriggerKeyDown } from "@/components/common/trigger-guard";
 import { useTimeLineRelationOptions } from "@/components/relations";
 // types
-import type { TIssueRelationTypes } from "@plane/types";
+import type { TIssueRelationTypes } from "@plandy/types";
 
 type Props = {
   issueId: string;

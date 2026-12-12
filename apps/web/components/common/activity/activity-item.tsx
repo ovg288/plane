@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
 
-import type { TProjectActivity } from "@plane/types";
+import type { TProjectActivity } from "@plandy/types";
 import { ActivityBlockComponent } from "./activity-block";
 import { iconsMap, messages } from "./helper";
 

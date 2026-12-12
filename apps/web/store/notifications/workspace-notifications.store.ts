@@ -1,9 +1,9 @@
 import { orderBy, isEmpty, update, set } from "lodash-es";
 import { action, makeObservable, observable, runInAction } from "mobx";
 import { computedFn } from "mobx-utils";
-// plane imports
-import type { TNotificationTab } from "@plane/constants";
-import { ENotificationTab, ENotificationLoader, ENotificationQueryParamType } from "@plane/constants";
+// plandy imports
+import type { TNotificationTab } from "@plandy/constants";
+import { ENotificationTab, ENotificationLoader, ENotificationQueryParamType } from "@plandy/constants";
 import type {
   TNotification,
   TNotificationFilter,
@@ -11,9 +11,9 @@ import type {
   TNotificationPaginatedInfo,
   TNotificationPaginatedInfoQueryParams,
   TUnreadNotificationsCount,
-} from "@plane/types";
+} from "@plandy/types";
 // helpers
-import { convertToEpoch } from "@plane/utils";
+import { convertToEpoch } from "@plandy/utils";
 // services
 import workspaceNotificationService from "@/services/workspace-notification.service";
 // store

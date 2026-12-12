@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-// plane imports
-import { StateSelect } from "@plane/blocks/property-select";
-import type { StateOption } from "@plane/blocks/property-select";
-import type { SelectVariant } from "@plane/blocks/select";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy imports
+import { StateSelect } from "@plandy/blocks/property-select";
+import type { StateOption } from "@plandy/blocks/property-select";
+import type { SelectVariant } from "@plandy/blocks/select";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // helpers
 import { READ_ONLY_SELECT_CLASSNAME, toSinglePage } from "@/helpers/select.helper";
 // hooks

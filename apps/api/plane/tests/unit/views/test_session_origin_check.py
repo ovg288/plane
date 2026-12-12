@@ -1,17 +1,17 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
-"""Cookie-authenticated writes must come from the request's own origin or a configured Plane origin."""
+"""Cookie-authenticated writes must come from the request's own origin or a configured Plandy origin."""
 
 import pytest
 from django.test import RequestFactory, override_settings
 from rest_framework.exceptions import PermissionDenied
 
-from plane.authentication.session import BaseSessionAuthentication, allowed_origins
+from plandy.authentication.session import BaseSessionAuthentication, allowed_origins
 
 ORIGIN_SETTINGS = {
-    "WEB_URL": "https://plane.example.com",
+    "WEB_URL": "https://plandy.example.com",
     "APP_BASE_URL": None,
     "ADMIN_BASE_URL": "https://admin.example.com/god-mode/",
     "SPACE_BASE_URL": None,
@@ -45,7 +45,7 @@ class TestSessionOriginCheck:
     @pytest.mark.parametrize(
         "origin",
         [
-            "https://plane.example.com",
+            "https://plandy.example.com",
             "https://admin.example.com",
             "http://localhost:3000",
             "https://trusted.example.com",
@@ -57,7 +57,7 @@ class TestSessionOriginCheck:
     @pytest.mark.parametrize("method", ["POST", "PUT", "PATCH", "DELETE"])
     @pytest.mark.parametrize(
         "origin",
-        ["https://evil.example.com", "https://plane.example.com.evil.com", "http://localhost:3999", "null", ""],
+        ["https://evil.example.com", "https://plandy.example.com.evil.com", "http://localhost:3999", "null", ""],
     )
     def test_other_origins_are_refused_on_writes(self, method, origin):
         with pytest.raises(PermissionDenied):

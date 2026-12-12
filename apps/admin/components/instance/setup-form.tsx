@@ -1,17 +1,17 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 // icons
-import { HideOutline, ShowOutline } from "@makeplane/propel/icons";
-// plane internal packages
-import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
-import { Checkbox } from "@makeplane/propel/components/checkbox";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { PasswordStrengthIndicator } from "@plane/blocks/auth";
-import { Banner } from "@makeplane/propel/components/banner";
-import { getPasswordStrength, validatePersonName, validateCompanyName } from "@plane/utils";
+import { HideOutline, ShowOutline } from "@makeplandy/propel/icons";
+// plandy internal packages
+import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
+import { Checkbox } from "@makeplandy/propel/components/checkbox";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { PasswordStrengthIndicator } from "@plandy/blocks/auth";
+import { Banner } from "@makeplandy/propel/components/banner";
+import { getPasswordStrength, validatePersonName, validateCompanyName } from "@plandy/utils";
 // components
 import { AuthHeader } from "@/app/(all)/(home)/auth-header";
 import { FormHeader } from "./form-header";
@@ -135,8 +135,8 @@ export function InstanceSetupForm() {
       <div className="mt-10 flex w-full flex-grow flex-col items-center justify-center py-6">
         <div className="relative flex w-full max-w-[22.5rem] flex-col gap-6">
           <FormHeader
-            heading="Setup your Plane Instance"
-            subHeading="Post setup you will be able to manage this Plane instance."
+            heading="Setup your Plandy Instance"
+            subHeading="Post setup you will be able to manage this Plandy instance."
           />
           {errorData.type &&
             errorData?.message &&
@@ -307,15 +307,15 @@ export function InstanceSetupForm() {
               <div>
                 <Checkbox
                   id="is_telemetry_enabled"
-                  aria-label="Allow Plane to anonymously collect usage events"
+                  aria-label="Allow Plandy to anonymously collect usage events"
                   onCheckedChange={(checked) => handleFormChange("is_telemetry_enabled", checked)}
                   checked={formData.is_telemetry_enabled}
                 />
               </div>
               <label className="cursor-pointer text-body-xs-medium text-tertiary" htmlFor="is_telemetry_enabled">
-                Allow Plane to anonymously collect usage events.{" "}
+                Allow Plandy to anonymously collect usage events.{" "}
                 <a
-                  href="https://developers.plane.so/self-hosting/telemetry"
+                  href="https://developers.plandy.so/self-hosting/telemetry"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="shrink-0 text-body-xs-medium text-accent-primary hover:underline"

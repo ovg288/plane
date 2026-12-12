@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
-import { IconButton as IconButtonElement } from "@makeplane/propel/elements/icon-button";
+import { IconButton as IconButtonElement } from "@makeplandy/propel/elements/icon-button";
 import {
   ArrowExpandOutline,
   ArrowNarrowRightOutline,
@@ -9,15 +9,15 @@ import {
   LinkOutline,
   ModalPeekOutline,
   SidePeekOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TNameDescriptionLoader } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
-import { Select } from "@plane/blocks/select";
-import { copyUrlToClipboard, generateWorkItemLink } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TNameDescriptionLoader } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
+import { Select } from "@plandy/blocks/select";
+import { copyUrlToClipboard, generateWorkItemLink } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useIssues } from "@/hooks/store/use-issues";
@@ -28,8 +28,8 @@ import { usePlatformOS } from "@/hooks/use-platform-os";
 import { IssueSubscription } from "../issue-detail/subscription";
 import { WorkItemDetailQuickActions } from "../issue-layouts/quick-action-dropdowns";
 import { NameDescriptionUpdateStatus } from "../issue-update-status";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 export type TPeekModes = "side-peek" | "modal" | "full-screen";
 

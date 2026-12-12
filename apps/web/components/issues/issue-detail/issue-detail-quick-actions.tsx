@@ -1,14 +1,14 @@
 import { useRef } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { LinkOutline } from "@makeplane/propel/icons";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { EIssuesStoreType } from "@plane/types";
-import { generateWorkItemLink, copyTextToClipboard } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { LinkOutline } from "@makeplandy/propel/icons";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { EIssuesStoreType } from "@plandy/types";
+import { generateWorkItemLink, copyTextToClipboard } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useIssues } from "@/hooks/store/use-issues";

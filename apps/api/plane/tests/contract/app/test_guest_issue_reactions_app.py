@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,8 +17,8 @@ from unittest.mock import patch
 import pytest
 from rest_framework import status
 
-from plane.db.models import IssueReaction
-from plane.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
+from plandy.db.models import IssueReaction
+from plandy.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
     foreign_issue,
     guest,
     guest_client,
@@ -35,7 +35,7 @@ def _url(workspace, project, issue, code=""):
 
 @pytest.fixture(autouse=True)
 def _no_activity():
-    with patch("plane.app.views.issue.reaction.issue_activity") as task:
+    with patch("plandy.app.views.issue.reaction.issue_activity") as task:
         yield task
 
 

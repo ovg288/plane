@@ -1,13 +1,13 @@
 import { observer } from "mobx-react";
 import { Menu as BaseMenu } from "@base-ui/react/menu";
-import { MenuGroup, MenuLabel } from "@makeplane/propel/components/menu";
-import { Toggle, ToggleLabel } from "@makeplane/propel/elements/toggle";
-// plane constants
-import { ISSUE_DISPLAY_PROPERTIES } from "@plane/constants";
-// plane i18n
-import { useTranslation } from "@plane/i18n";
+import { MenuGroup, MenuLabel } from "@makeplandy/propel/components/menu";
+import { Toggle, ToggleLabel } from "@makeplandy/propel/elements/toggle";
+// plandy constants
+import { ISSUE_DISPLAY_PROPERTIES } from "@plandy/constants";
+// plandy i18n
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { IIssueDisplayProperties } from "@plane/types";
+import type { IIssueDisplayProperties } from "@plandy/types";
 
 type Props = {
   displayProperties: IIssueDisplayProperties;

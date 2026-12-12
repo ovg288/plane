@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
 // components
 import { PageHead } from "@/components/core/page-title";
 import { DownloadActivityButton } from "@/components/profile/activity/download-button";

@@ -1,13 +1,13 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
 import { useForm, Controller, useFieldArray } from "react-hook-form";
-// plane imports
-import { ROLE, EUserPermissions } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { AddOutline, ChevronDownOutline, CloseOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import { Select } from "@plane/blocks/select";
+// plandy imports
+import { ROLE, EUserPermissions } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { AddOutline, ChevronDownOutline, CloseOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import { Select } from "@plandy/blocks/select";
 import {
   Dialog,
   DialogActions,
@@ -18,7 +18,7 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 // components
 import { MemberSelect } from "@/components/dropdowns/member/member-select";
 // hooks
@@ -58,7 +58,7 @@ const defaultValues: FormValues = {
 
 export const SendProjectInvitationModal = observer(function SendProjectInvitationModal(props: Props) {
   const { isOpen, onClose, onSuccess, projectId, workspaceSlug } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getProjectRoleByWorkspaceSlugAndProjectId } = useUserPermissions();

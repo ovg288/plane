@@ -1,7 +1,7 @@
 import { useMemo } from "react";
-import { setPromiseToast, setToast } from "@plane/blocks/toast";
-import type { TIssueServiceType } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import { setPromiseToast, setToast } from "@plandy/blocks/toast";
+import type { TIssueServiceType } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // types

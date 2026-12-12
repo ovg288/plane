@@ -1,11 +1,11 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { DueDateOutline } from "@makeplane/propel/icons";
-import { DateSelect } from "@plane/blocks/property-select";
-import { useTranslation } from "@plane/i18n";
+import { DueDateOutline } from "@makeplandy/propel/icons";
+import { DateSelect } from "@plandy/blocks/property-select";
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { TIssue } from "@plane/types";
-import { cn, getDate, renderFormattedPayloadDate, getIssueDueDateClassName } from "@plane/utils";
+import type { TIssue } from "@plandy/types";
+import { cn, getDate, renderFormattedPayloadDate, getIssueDueDateClassName } from "@plandy/utils";
 // hooks
 import { useProjectState } from "@/hooks/store/use-project-state";
 import { useUserProfile } from "@/hooks/store/user";
@@ -22,7 +22,7 @@ export const SpreadsheetDueDateColumn = observer(function SpreadsheetDueDateColu
   // store hooks
   const { getStateById } = useProjectState();
   const { data: userProfile } = useUserProfile();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const stateDetails = getStateById(issue.state_id);

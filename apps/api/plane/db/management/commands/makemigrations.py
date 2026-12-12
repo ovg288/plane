@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from django.db.migrations.loader import MigrationLoader
 LOCKFILE = Path(settings.BASE_DIR).parent / "migrations_lockfile.txt"
 
 HEADER = """\
-# Latest migration of every Plane app. `python manage.py makemigrations` rewrites
+# Latest migration of every Plandy app. `python manage.py makemigrations` rewrites
 # this file; never edit it by hand.
 #
 # A merge conflict here means another PR added a migration to the same app first:
@@ -40,11 +40,11 @@ def mismatches(locked, leaves):
     ]
 
 
-def plane_leaves():
+def plandy_leaves():
     # makemigrations may have just written a migration file in this process.
     importlib.invalidate_caches()
     graph = MigrationLoader(None, ignore_no_migrations=True).graph
-    return {app: name for app, name in graph.leaf_nodes() if apps.get_app_config(app).name.startswith("plane.")}
+    return {app: name for app, name in graph.leaf_nodes() if apps.get_app_config(app).name.startswith("plandy.")}
 
 
 class Command(makemigrations.Command):
@@ -64,7 +64,7 @@ class Command(makemigrations.Command):
 
     def handle(self, *app_labels, **options):
         super().handle(*app_labels, **options)
-        leaves = plane_leaves()
+        leaves = plandy_leaves()
         if options["check_changes"]:
             self.check_lockfile(leaves, warn_only=options["lockfile_warn_only"])
         elif not options["dry_run"]:

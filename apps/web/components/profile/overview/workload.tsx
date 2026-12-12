@@ -1,9 +1,9 @@
-// plane imports
-import { STATE_GROUPS } from "@plane/constants";
+// plandy imports
+import { STATE_GROUPS } from "@plandy/constants";
 // types
-import { useTranslation } from "@plane/i18n";
-import type { IUserStateDistribution } from "@plane/types";
-import { Card } from "@plane/blocks/card";
+import { useTranslation } from "@plandy/i18n";
+import type { IUserStateDistribution } from "@plandy/types";
+import { Card } from "@plandy/blocks/card";
 // constants
 
 type Props = {

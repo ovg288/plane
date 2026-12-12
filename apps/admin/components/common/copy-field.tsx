@@ -1,12 +1,12 @@
 import { useId } from "react";
 import type { ReactNode } from "react";
-// plane internal packages
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { CopyOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import { copyTextToClipboard } from "@plane/utils";
+// plandy internal packages
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { CopyOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import { copyTextToClipboard } from "@plandy/utils";
 
 type Props = {
   label: string;
@@ -23,7 +23,7 @@ export type TCopyField = {
 
 export function CopyField(props: Props) {
   const { label, url, description } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // ids linking the copy button to the field it copies
   const labelId = useId();

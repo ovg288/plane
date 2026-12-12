@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Badge } from "@makeplane/propel/components/badge";
-import { Icon } from "@makeplane/propel/components/icon";
-import { ArchiveOutline } from "@makeplane/propel/icons";
-import { renderFormattedDate } from "@plane/utils";
+// plandy imports
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ArchiveOutline } from "@makeplandy/propel/icons";
+import { renderFormattedDate } from "@plandy/utils";
 // store
 import type { TPageInstance } from "@/store/pages/base-page";
 

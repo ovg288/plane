@@ -1,14 +1,14 @@
 import { memo } from "react";
-import { ChevronDownOutline, DeactivatedOutline } from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Popover, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplane/propel/components/toolbar";
-// plane editor
-import { COLORS_LIST } from "@plane/editor";
-import type { TEditorCommands } from "@plane/editor";
+import { ChevronDownOutline, DeactivatedOutline } from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Popover, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplandy/propel/components/toolbar";
+// plandy editor
+import { COLORS_LIST } from "@plandy/editor";
+import type { TEditorCommands } from "@plandy/editor";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   handleColorSelect: (

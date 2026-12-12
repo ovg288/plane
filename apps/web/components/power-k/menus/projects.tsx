@@ -1,8 +1,8 @@
 import React from "react";
 // components
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-// plane imports
-import type { TPartialProject } from "@plane/types";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+// plandy imports
+import type { TPartialProject } from "@plandy/types";
 // local imports
 import { PowerKMenuBuilder } from "./builder";
 

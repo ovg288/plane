@@ -7,7 +7,7 @@ FROM python:3.12.12-alpine
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
 ENV PIP_DISABLE_PIP_VERSION_CHECK=1 
-ENV INSTANCE_CHANGELOG_URL=https://sites.plane.so/pages/691ef037bcfe416a902e48cb55f59891/
+ENV INSTANCE_CHANGELOG_URL=https://sites.plandy.so/pages/691ef037bcfe416a902e48cb55f59891/
 # uv installs the locked dependencies straight into the image's Python
 # (/usr/local), so python, gunicorn and celery resolve exactly as with pip.
 ENV UV_PROJECT_ENVIRONMENT=/usr/local
@@ -66,13 +66,13 @@ RUN rm -rf /usr/local/lib/python3.12/site-packages/pip \
 
 # Add in Django deps and generate Django's static files
 COPY manage.py manage.py
-COPY plane plane/
+COPY plandy plandy/
 COPY templates templates/
 
 RUN apk --no-cache add "bash~=5.3"
 COPY ./bin ./bin/
 
-RUN mkdir -p /code/plane/logs
+RUN mkdir -p /code/plandy/logs
 RUN chmod +x ./bin/*
 RUN chmod -R 777 /code
 

@@ -2,7 +2,7 @@
 
 import django.core.validators
 from django.db import migrations, models
-import plane.db.models.asset
+import plandy.db.models.asset
 
 
 class Migration(migrations.Migration):
@@ -16,12 +16,12 @@ class Migration(migrations.Migration):
             model_name="fileasset",
             name="asset",
             field=models.FileField(
-                upload_to=plane.db.models.asset.get_upload_path,
+                upload_to=plandy.db.models.asset.get_upload_path,
                 validators=[
                     django.core.validators.FileExtensionValidator(
                         allowed_extensions=["jpg", "jpeg", "png"]
                     ),
-                    plane.db.models.asset.file_size,
+                    plandy.db.models.asset.file_size,
                 ],
             ),
         ),

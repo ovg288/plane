@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { NETWORK_CHOICES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { NETWORK_CHOICES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { FilterSubmenu } from "@/components/common/filters/filter-submenu";
 // local imports
@@ -14,7 +14,7 @@ type Props = {
 
 export const FilterAccess = observer(function FilterAccess(props: Props) {
   const { appliedFilters, handleUpdate } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const options = NETWORK_CHOICES.map((access) => ({

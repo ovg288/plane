@@ -7,11 +7,11 @@ import {
   CopyOutline,
   DeleteOutline,
   ToggleFilled,
-} from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { MenuItemContent, MenuItemTitle, MenuItemTrailing, MenuSeparator } from "@makeplane/propel/elements/menu";
+} from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { MenuItemContent, MenuItemTitle, MenuItemTrailing, MenuSeparator } from "@makeplandy/propel/elements/menu";
 // extensions
-import type { ISvgIcons } from "@plane/blocks/icons";
+import type { ISvgIcons } from "@plandy/blocks/icons";
 import { FloatingMenuItem } from "@/components/menus/floating-menu/root";
 import { findTable, getSelectedColumns } from "@/extensions/table/table/utilities/helpers";
 // local imports

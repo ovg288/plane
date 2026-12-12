@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { mutate } from "swr";
-// plane imports
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
-import { setToast } from "@plane/blocks/toast";
-import { APITokenService } from "@plane/services";
-import type { IApiToken } from "@plane/types";
-import { renderFormattedDate, csvDownload } from "@plane/utils";
+// plandy imports
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import { APITokenService } from "@plandy/services";
+import type { IApiToken } from "@plandy/types";
+import { renderFormattedDate, csvDownload } from "@plandy/utils";
 // constants
-import { API_TOKENS_LIST } from "@plane/constants";
+import { API_TOKENS_LIST } from "@plandy/constants";
 // local imports
 import { CreateApiTokenForm } from "./form";
 import { GeneratedTokenDetails } from "./generated-token-details";

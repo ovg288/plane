@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,9 +16,9 @@ from opentelemetry.sdk.metrics.export import PeriodicExportingMetricReader
 from opentelemetry.sdk.resources import Resource
 
 # Module imports
-from plane.utils.otlp_endpoints import get_otlp_grpc_endpoint, get_otlp_http_metrics_url
-from plane.license.models import Instance
-from plane.db.models import (
+from plandy.utils.otlp_endpoints import get_otlp_grpc_endpoint, get_otlp_http_metrics_url
+from plandy.license.models import Instance
+from plandy.db.models import (
     User,
     Workspace,
     Project,
@@ -85,13 +85,13 @@ def _collect_and_push_metrics() -> None:
     protocol = (os.environ.get("OTLP_METRICS_PROTOCOL") or "grpc").strip().lower()
     export_endpoint = get_otlp_grpc_endpoint() if protocol == "grpc" else get_otlp_http_metrics_url()
 
-    service_name = os.environ.get("SERVICE_NAME", "plane-ce-api")
+    service_name = os.environ.get("SERVICE_NAME", "plandy-ce-api")
 
     # Create resource with instance identification for the collector
     resource = Resource.create({
         "service.name": service_name,
         "instance_id": str(instance.instance_id or ""),
-        "plane.instance.type": "self-hosted",
+        "plandy.instance.type": "self-hosted",
     })
 
     # Configure the OTLP metric exporter (HTTP or gRPC)
@@ -122,8 +122,8 @@ def _collect_and_push_metrics() -> None:
         module_issue_count = ModuleIssue.objects.count()
         page_count = Page.objects.exclude(owned_by__is_bot=True, access=1).count()
 
-        # Derive domain from WEB_URL env var (e.g. https://plane.acmecorp.com -> plane.acmecorp.com).
-        # Prepend "//" for scheme-less values (e.g. "plane.acmecorp.com") so urlparse
+        # Derive domain from WEB_URL env var (e.g. https://plandy.acmecorp.com -> plandy.acmecorp.com).
+        # Prepend "//" for scheme-less values (e.g. "plandy.acmecorp.com") so urlparse
         # populates netloc correctly instead of treating the host as a path component.
         web_url = os.environ.get("WEB_URL", "")
         if web_url and "://" not in web_url:
@@ -172,47 +172,47 @@ def _collect_and_push_metrics() -> None:
 
         # Register observable gauges for instance metrics
         meter.create_observable_gauge(
-            name="plane_instance_users_total",
-            description="Total number of users in the Plane instance",
+            name="plandy_instance_users_total",
+            description="Total number of users in the Plandy instance",
             callbacks=[users_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_workspaces_total",
+            name="plandy_instance_workspaces_total",
             description="Total number of workspaces",
             callbacks=[workspaces_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_projects_total",
+            name="plandy_instance_projects_total",
             description="Total number of projects across all workspaces",
             callbacks=[projects_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_issues_total",
+            name="plandy_instance_issues_total",
             description="Total number of issues across all projects",
             callbacks=[issues_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_modules_total",
+            name="plandy_instance_modules_total",
             description="Total number of modules",
             callbacks=[modules_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_cycles_total",
+            name="plandy_instance_cycles_total",
             description="Total number of cycles",
             callbacks=[cycles_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_cycle_issues_total",
+            name="plandy_instance_cycle_issues_total",
             description="Total number of issues in cycles",
             callbacks=[cycle_issues_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_module_issues_total",
+            name="plandy_instance_module_issues_total",
             description="Total number of issues in modules",
             callbacks=[module_issues_callback],
         )
         meter.create_observable_gauge(
-            name="plane_instance_pages_total",
+            name="plandy_instance_pages_total",
             description="Total number of pages",
             callbacks=[pages_callback],
         )
@@ -312,32 +312,32 @@ def _collect_and_push_metrics() -> None:
 
         # Register observable gauges for workspace metrics
         meter.create_observable_gauge(
-            name="plane_workspace_projects_total",
+            name="plandy_workspace_projects_total",
             description="Number of projects per workspace",
             callbacks=[ws_projects_callback],
         )
         meter.create_observable_gauge(
-            name="plane_workspace_issues_total",
+            name="plandy_workspace_issues_total",
             description="Number of issues per workspace",
             callbacks=[ws_issues_callback],
         )
         meter.create_observable_gauge(
-            name="plane_workspace_modules_total",
+            name="plandy_workspace_modules_total",
             description="Number of modules per workspace",
             callbacks=[ws_modules_callback],
         )
         meter.create_observable_gauge(
-            name="plane_workspace_cycles_total",
+            name="plandy_workspace_cycles_total",
             description="Number of cycles per workspace",
             callbacks=[ws_cycles_callback],
         )
         meter.create_observable_gauge(
-            name="plane_workspace_members_total",
+            name="plandy_workspace_members_total",
             description="Number of members per workspace",
             callbacks=[ws_members_callback],
         )
         meter.create_observable_gauge(
-            name="plane_workspace_pages_total",
+            name="plandy_workspace_pages_total",
             description="Number of pages per workspace",
             callbacks=[ws_pages_callback],
         )

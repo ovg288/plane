@@ -28,11 +28,11 @@ import {
   TimeTrackingOutline,
   ToDoOutline,
   WorkItemsOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 // components
 
 import { store } from "@/lib/store-context";
-import type { TProjectActivity } from "@plane/types";
+import type { TProjectActivity } from "@plandy/types";
 
 type ActivityIconMap = {
   [key: string]: FC<{ className?: string }>;
@@ -96,7 +96,7 @@ export const messages = (activity: TProjectActivity): { message: string | ReactN
     case "archived_at":
       return {
         message: newValue === "restore" ? "restored the project" : "archived the project",
-        customUserName: newValue === "archive" ? "Plane" : undefined,
+        customUserName: newValue === "archive" ? "Plandy" : undefined,
       };
     case "name":
       return {

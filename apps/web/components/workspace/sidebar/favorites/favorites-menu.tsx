@@ -9,27 +9,27 @@ import { dropTargetForElements } from "@atlaskit/pragmatic-drag-and-drop/element
 import { orderBy } from "lodash-es";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { CreateFolderOutline } from "@makeplane/propel/icons";
-import { IS_FAVORITE_MENU_OPEN } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { CreateFolderOutline } from "@makeplandy/propel/icons";
+import { IS_FAVORITE_MENU_OPEN } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IFavorite } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IFavorite } from "@plandy/types";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // hooks
 import { useFavorite } from "@/hooks/store/use-favorite";
 import useLocalStorage from "@/hooks/use-local-storage";
-// plane web components
+// plandy web components
 import { FavoriteFolder } from "./favorite-folder";
 import { FavoriteRoot } from "./favorite-items";
 import type { TargetData } from "./favorites.helpers";
 import { getInstructionFromPayload } from "./favorites.helpers";
 import { NewFavoriteFolder } from "./new-fav-folder";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 export const SidebarFavoritesMenu = observer(function SidebarFavoritesMenu() {
   // states

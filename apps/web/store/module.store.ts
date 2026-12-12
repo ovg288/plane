@@ -2,9 +2,9 @@ import { update, concat, set, sortBy } from "lodash-es";
 import { action, computed, observable, makeObservable, runInAction } from "mobx";
 import { computedFn } from "mobx-utils";
 // types
-import type { IModule, ILinkDetails, TModulePlotType } from "@plane/types";
-import type { DistributionUpdates } from "@plane/utils";
-import { updateDistribution, orderModules, shouldFilterModule } from "@plane/utils";
+import type { IModule, ILinkDetails, TModulePlotType } from "@plandy/types";
+import type { DistributionUpdates } from "@plandy/utils";
+import { updateDistribution, orderModules, shouldFilterModule } from "@plandy/utils";
 // helpers
 // services
 import { ModuleService } from "@/services/module.service";

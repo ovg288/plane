@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,8 +17,8 @@ from unittest import mock
 import pytest
 from rest_framework import status
 
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import Issue, IssueActivity, Module, ModuleIssue, Project, ProjectMember
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import Issue, IssueActivity, Module, ModuleIssue, Project, ProjectMember
 
 
 @pytest.fixture
@@ -51,8 +51,8 @@ def issues(module, create_user):
 def queued_activity():
     """Run each queued issue_activity task in-process instead of through Celery."""
     with (
-        mock.patch("plane.api.views.module.issue_activity") as queued,
-        mock.patch("plane.bgtasks.issue_activities_task.notifications"),
+        mock.patch("plandy.api.views.module.issue_activity") as queued,
+        mock.patch("plandy.bgtasks.issue_activities_task.notifications"),
     ):
         queued.delay.side_effect = issue_activity
         yield queued

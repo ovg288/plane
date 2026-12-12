@@ -21,11 +21,11 @@ import {
   PriorityMedium,
   RelatesToOutline,
   WorkItemsOutline,
-} from "@makeplane/propel/icons";
-import { BlockedIcon, BlockerIcon } from "@plane/blocks/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IIssueActivity } from "@plane/types";
-import { renderFormattedDate, generateWorkItemLink, capitalizeFirstLetter } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+import { BlockedIcon, BlockerIcon } from "@plandy/blocks/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IIssueActivity } from "@plandy/types";
+import { renderFormattedDate, generateWorkItemLink, capitalizeFirstLetter } from "@plandy/utils";
 // helpers
 import { useLabel } from "@/hooks/store/use-label";
 import { usePlatformOS } from "@/hooks/use-platform-os";

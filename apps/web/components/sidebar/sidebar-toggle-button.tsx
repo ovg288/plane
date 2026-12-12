@@ -1,15 +1,15 @@
 import { observer } from "mobx-react";
-import { LeftSidePaneOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+import { LeftSidePaneOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 // hooks
 import { useAppTheme } from "@/hooks/store/use-app-theme";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 export const AppSidebarToggleButton = observer(function AppSidebarToggleButton() {
   // store hooks
   const { sidebarCollapsed, toggleSidebar, sidebarPeek, toggleSidebarPeek } = useAppTheme();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   return (

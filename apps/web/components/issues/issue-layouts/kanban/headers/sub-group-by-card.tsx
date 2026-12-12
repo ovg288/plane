@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { ChevronDownOutline, ChevronUpOutline, CircleOutline } from "@makeplane/propel/icons";
-// Plane
-import type { TIssueGroupByOptions, TIssueKanbanFilters } from "@plane/types";
+import { ChevronDownOutline, ChevronUpOutline, CircleOutline } from "@makeplandy/propel/icons";
+// Plandy
+import type { TIssueGroupByOptions, TIssueKanbanFilters } from "@plandy/types";
 
 interface IHeaderSubGroupByCard {
   icon?: React.ReactNode;

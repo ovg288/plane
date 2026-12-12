@@ -2,16 +2,16 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 // icons
-import { CloseCircleOutline, HideOutline, InfoOutline, ShowOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Banner } from "@makeplane/propel/components/banner";
-import { Icon } from "@makeplane/propel/components/icon";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { PasswordStrengthIndicator } from "@plane/blocks/auth";
-import { getPasswordStrength } from "@plane/utils";
+import { CloseCircleOutline, HideOutline, InfoOutline, ShowOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Banner } from "@makeplandy/propel/components/banner";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { PasswordStrengthIndicator } from "@plandy/blocks/auth";
+import { getPasswordStrength } from "@plandy/utils";
 // helpers
 import { EAuthModes, EAuthSteps } from "@/helpers/authentication.helper";
 // services
@@ -41,7 +41,7 @@ const authService = new AuthService();
 
 export const AuthPasswordForm = observer(function AuthPasswordForm(props: Props) {
   const { email, isSMTPConfigured, handleAuthStep, handleEmailClear, mode, nextPath } = props;
-  // plane imports
+  // plandy imports
   const { t } = useTranslation();
   // ref
   const formRef = useRef<HTMLFormElement>(null);

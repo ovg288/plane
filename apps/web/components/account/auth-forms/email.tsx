@@ -2,13 +2,13 @@ import type { FormEvent } from "react";
 import { useMemo, useRef, useState } from "react";
 import { observer } from "mobx-react";
 // icons
-import { CloseCircleOutline, WarningCircleOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import type { IEmailCheckData } from "@plane/types";
-import { checkEmailValidity } from "@plane/utils";
+import { CloseCircleOutline, WarningCircleOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import type { IEmailCheckData } from "@plandy/types";
+import { checkEmailValidity } from "@plandy/utils";
 // helpers
 type TAuthEmailForm = {
   defaultEmail: string;
@@ -20,7 +20,7 @@ export const AuthEmailForm = observer(function AuthEmailForm(props: TAuthEmailFo
   // states
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [email, setEmail] = useState(defaultEmail);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   const emailError = useMemo(
     () => (email && !checkEmailValidity(email) ? { email: "auth.common.email.errors.invalid" } : undefined),

@@ -1,7 +1,7 @@
-import { CalendarOutline, DueDateOutline, StartDateOutline } from "@makeplane/propel/icons";
-// plane imports
-import type { TStateGroups } from "@plane/types";
-import { cn, getIssueDueDateClassName, renderFormattedDate } from "@plane/utils";
+import { CalendarOutline, DueDateOutline, StartDateOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import type { TStateGroups } from "@plandy/types";
+import { cn, getIssueDueDateClassName, renderFormattedDate } from "@plandy/utils";
 
 type Props = {
   startDate: string | null;

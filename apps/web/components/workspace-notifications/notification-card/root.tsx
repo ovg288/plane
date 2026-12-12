@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { ENotificationLoader, ENotificationQueryParamType } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { ENotificationLoader, ENotificationQueryParamType } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { NotificationItem } from "@/components/workspace-notifications/sidebar/notification-card/item";
 // hooks

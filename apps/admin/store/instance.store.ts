@@ -1,9 +1,9 @@
 import { set } from "lodash-es";
 import { observable, action, computed, makeObservable, runInAction } from "mobx";
-// plane internal packages
-import type { TInstanceStatus } from "@plane/constants";
-import { EInstanceStatus } from "@plane/constants";
-import { InstanceService } from "@plane/services";
+// plandy internal packages
+import type { TInstanceStatus } from "@plandy/constants";
+import { EInstanceStatus } from "@plandy/constants";
+import { InstanceService } from "@plandy/services";
 import type {
   IInstance,
   IInstanceAdmin,
@@ -11,7 +11,7 @@ import type {
   IFormattedInstanceConfiguration,
   IInstanceInfo,
   IInstanceConfig,
-} from "@plane/types";
+} from "@plandy/types";
 // root store
 import type { RootStore } from "@/store/root.store";
 

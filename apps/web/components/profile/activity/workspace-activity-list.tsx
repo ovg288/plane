@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 import { useParams } from "next/navigation";
 import useSWR from "swr";
-// plane imports
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { USER_PROFILE_ACTIVITY } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { USER_PROFILE_ACTIVITY } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // services
 import { UserService } from "@/services/user.service";
 // components
@@ -26,7 +26,7 @@ export function WorkspaceActivityListPage(props: Props) {
   const { cursor, perPage, isFirstPage, updateResultsCount, updateTotalPages } = props;
   // router
   const { workspaceSlug, userId } = useParams();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const { data: userProfileActivity } = useSWR(

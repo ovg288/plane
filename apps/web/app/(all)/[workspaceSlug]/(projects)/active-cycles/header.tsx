@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { CyclesOutline } from "@makeplane/propel/icons";
-import { Breadcrumbs } from "@plane/blocks/breadcrumb";
-import { Header } from "@plane/blocks/layout";
+import { CyclesOutline } from "@makeplandy/propel/icons";
+import { Breadcrumbs } from "@plandy/blocks/breadcrumb";
+import { Header } from "@plandy/blocks/layout";
 // components
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
-// plane web components
+// plandy web components
 import { UpgradeBadge } from "@/components/workspace/upgrade-badge";
 
 export const WorkspaceActiveCycleHeader = observer(function WorkspaceActiveCycleHeader() {

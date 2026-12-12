@@ -1,7 +1,7 @@
 import React from "react";
-// plane imports
-import type { SingleOrArray, IFilterOption, TFilterValue } from "@plane/types";
-import { cn, toFilterArray } from "@plane/utils";
+// plandy imports
+import type { SingleOrArray, IFilterOption, TFilterValue } from "@plandy/types";
+import { cn, toFilterArray } from "@plandy/utils";
 import { EMPTY_FILTER_PLACEHOLDER_TEXT } from "../../shared";
 
 type TSelectedOptionsDisplayProps<V extends TFilterValue> = {

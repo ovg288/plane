@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Project, ProjectMember, User, WorkspaceMember
 
 PREF_URL = "/api/workspaces/{slug}/projects/{project_id}/preferences/member/{member_id}/"
 MEMBER_URL = "/api/workspaces/{slug}/projects/{project_id}/members/{pk}/"
@@ -23,7 +23,7 @@ PERSONAL_FIELDS = ("preferences", "view_props", "default_props")
 
 def _member(workspace, project, *, role):
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"pref-{role}-{unique}@plane.so", username=f"pref_{role}_{unique}")
+    user = User.objects.create(email=f"pref-{role}-{unique}@plandy.so", username=f"pref_{role}_{unique}")
     user.set_password("test-password")
     user.save()
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=role, is_active=True)

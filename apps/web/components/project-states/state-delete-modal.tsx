@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// Plane imports
-import { ConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
-import type { IState } from "@plane/types";
+// Plandy imports
+import { ConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import type { IState } from "@plandy/types";
 // hooks
 import { useProjectState } from "@/hooks/store/use-project-state";
 

@@ -1,5 +1,5 @@
 import React from "react";
-import { AccentureLogo, DolbyLogo, SonyLogo, ZerodhaLogo } from "@plane/blocks/icons";
+import { AccentureLogo, DolbyLogo, SonyLogo, ZerodhaLogo } from "@plandy/blocks/icons";
 
 const BRAND_LOGOS: {
   id: string;
@@ -27,7 +27,7 @@ export function AuthFooter() {
   return (
     <div className="flex flex-col items-center gap-6">
       <span className="text-body-xs-regular whitespace-nowrap text-tertiary">
-        Join 10,000+ teams building with Plane
+        Join 10,000+ teams building with Plandy
       </span>
       <div className="flex w-full flex-wrap items-center justify-center gap-x-10 gap-y-4">
         {BRAND_LOGOS.map((brand) => (

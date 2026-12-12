@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 import useSWR from "swr";
-// plane imports
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { cn } from "@plane/utils";
+// plandy imports
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { cn } from "@plandy/utils";
 // components
 import { PageHead } from "@/components/core/page-title";
 import { ModuleLayoutRoot } from "@/components/issues/issue-layouts/roots/module-layout-root";

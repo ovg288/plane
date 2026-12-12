@@ -1,6 +1,6 @@
 import { Field } from "@base-ui/react/field";
-import { FieldDescription } from "@makeplane/propel/components/field";
-import { FieldLabel } from "@makeplane/propel/elements/field";
+import { FieldDescription } from "@makeplandy/propel/components/field";
+import { FieldLabel } from "@makeplandy/propel/elements/field";
 
 type Props = {
   control: React.ReactNode;

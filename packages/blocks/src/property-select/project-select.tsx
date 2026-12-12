@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { Logo } from "../emoji-icon-picker/logo";
-import { ChevronDownOutline, ProjectsOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
-import type { TLogoProps, TPaginatedResponse } from "@plane/types";
+import { ChevronDownOutline, ProjectsOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
+import type { TLogoProps, TPaginatedResponse } from "@plandy/types";
 import { Select } from "../select/select";
 import { splitSelectVariant } from "../select/utils";
 import type { SelectPaginationParams, SelectTooltip, SelectVariant } from "../select/types";

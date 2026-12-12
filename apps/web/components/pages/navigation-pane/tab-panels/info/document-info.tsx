@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import type { TDocumentInfo } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import { getReadTimeFromWordsCount } from "@plane/utils";
+// plandy imports
+import type { TDocumentInfo } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import { getReadTimeFromWordsCount } from "@plandy/utils";
 // store
 import type { TPageInstance } from "@/store/pages/base-page";
 

@@ -1,18 +1,18 @@
 import { observer } from "mobx-react";
 import { useRouter } from "next/navigation";
-import { useTranslation } from "@plane/i18n";
-import { MoreHorizontalOutline, RemoveOutline } from "@makeplane/propel/icons";
-import type { TIssue } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { MoreHorizontalOutline, RemoveOutline } from "@makeplandy/propel/icons";
+import type { TIssue } from "@plandy/types";
 // component
 import { IssueIdentifier } from "@/components/issues/issue-detail/issue-identifier";
 // ui
-import { ControlLink } from "@plane/blocks/layout";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuGroup, MenuItem, MenuLabel, MenuTrigger } from "@makeplane/propel/components/menu";
+import { ControlLink } from "@plandy/blocks/layout";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuGroup, MenuItem, MenuLabel, MenuTrigger } from "@makeplandy/propel/components/menu";
 // helpers
-import { generateWorkItemLink } from "@plane/utils";
+import { generateWorkItemLink } from "@plandy/utils";
 // hooks
 import { useIssues } from "@/hooks/store/use-issues";
 import { useProject } from "@/hooks/store/use-project";

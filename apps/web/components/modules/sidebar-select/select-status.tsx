@@ -3,12 +3,12 @@ import React from "react";
 // react-hook-form
 import type { Control, UseFormWatch } from "react-hook-form";
 import { Controller } from "react-hook-form";
-import { MODULE_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { StateOutline } from "@makeplane/propel/icons";
-import type { IModule } from "@plane/types";
+import { MODULE_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { StateOutline } from "@makeplandy/propel/icons";
+import type { IModule } from "@plandy/types";
 // ui
-import { Select } from "@plane/blocks/select";
+import { Select } from "@plandy/blocks/select";
 // types
 // common
 // constants

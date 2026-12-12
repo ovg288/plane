@@ -1,5 +1,5 @@
-// plane imports
-import type { TCrumbLabelProps } from "@plane/blocks/breadcrumb";
+// plandy imports
+import type { TCrumbLabelProps } from "@plandy/blocks/breadcrumb";
 // local components
 import { useProjectNavigationPreferences } from "@/hooks/use-navigation-preferences";
 import { ProjectBreadcrumb } from "./project";

@@ -1,6 +1,6 @@
-// plane imports
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { cn } from "@plane/utils";
+// plandy imports
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { cn } from "@plandy/utils";
 // components
 import { AppHeader } from "@/components/core/app-header";
 

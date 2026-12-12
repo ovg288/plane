@@ -1,18 +1,18 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import { useParams, useRouter } from "next/navigation";
-import { EUserPermissionsLevel, EPageAccess } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { setToast } from "@plane/blocks/toast";
-import type { TPage, TPageNavigationTabs } from "@plane/types";
-import { EUserProjectRoles } from "@plane/types";
+import { EUserPermissionsLevel, EPageAccess } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { setToast } from "@plandy/blocks/toast";
+import type { TPage, TPageNavigationTabs } from "@plandy/types";
+import { EUserProjectRoles } from "@plandy/types";
 // components
 import { PageLoader } from "@/components/pages/loaders/page-loader";
 import { useProject } from "@/hooks/store/use-project";
 import { useUserPermissions } from "@/hooks/store/user";
-// plane web hooks
+// plandy web hooks
 import { EPageStoreType, usePageStore } from "@/hooks/store";
 
 type Props = {
@@ -23,7 +23,7 @@ type Props = {
 
 export const PagesListMainContent = observer(function PagesListMainContent(props: Props) {
   const { children, pageType, storeType } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { currentProjectDetails } = useProject();

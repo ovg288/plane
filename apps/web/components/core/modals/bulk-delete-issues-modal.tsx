@@ -4,15 +4,15 @@ import { useParams } from "next/navigation";
 import { useTheme } from "next-themes";
 import type { SubmitHandler } from "react-hook-form";
 import { useForm } from "react-hook-form";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Combobox, ComboboxList, ComboboxSearch } from "@makeplane/propel/components/combobox";
-import { Dialog, DialogActions, DialogContent, DialogMain, DialogTitle } from "@makeplane/propel/components/dialog";
-import { setToast } from "@plane/blocks/toast";
-import type { ISearchIssueResponse, IUser } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Combobox, ComboboxList, ComboboxSearch } from "@makeplandy/propel/components/combobox";
+import { Dialog, DialogActions, DialogContent, DialogMain, DialogTitle } from "@makeplandy/propel/components/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import type { ISearchIssueResponse, IUser } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
 // assets
 import darkIssuesAsset from "@/app/assets/empty-state/search/issues-dark.webp?url";
 import lightIssuesAsset from "@/app/assets/empty-state/search/issues-light.webp?url";

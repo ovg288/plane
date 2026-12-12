@@ -1,4 +1,4 @@
-import { logger } from "@plane/logger";
+import { logger } from "@plandy/logger";
 import { AppError } from "@/lib/errors";
 import { Server } from "./server";
 

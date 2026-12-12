@@ -1,15 +1,15 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 # Module imports
-from plane.db.models import (
+from plandy.db.models import (
     ProjectMember,
     ProjectMemberInvite,
     WorkspaceMember,
     WorkspaceMemberInvite,
 )
-from plane.utils.cache import invalidate_cache_directly
+from plandy.utils.cache import invalidate_cache_directly
 
 
 def can_claim_invites_by_email(user):

@@ -1,7 +1,7 @@
 import { useState } from "react";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useCycle } from "@/hooks/store/use-cycle";
 import { useAppRouter } from "@/hooks/use-app-router";

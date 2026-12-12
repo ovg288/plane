@@ -1,9 +1,9 @@
 import type { Dispatch, ReactElement, SetStateAction } from "react";
 import React, { useCallback, useEffect, useState, useRef } from "react";
 // helpers
-import { usePlatformOS } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { usePlatformOS } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 
 interface ResizableSidebarProps {
   showPeek?: boolean;

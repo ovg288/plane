@@ -1,6 +1,6 @@
 import React from "react";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 interface OnboardingStepIndicatorProps {
   currentStep: number;

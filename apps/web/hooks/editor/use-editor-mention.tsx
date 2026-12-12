@@ -1,12 +1,12 @@
 import { useCallback } from "react";
-// plane editor
-import { Avatar } from "@makeplane/propel/components/avatar";
-import type { TMentionSection, TMentionSuggestion } from "@plane/editor";
-// plane types
-import type { TSearchEntities, TSearchEntityRequestPayload, TSearchResponse, TUserSearchResponse } from "@plane/types";
+// plandy editor
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import type { TMentionSection, TMentionSuggestion } from "@plandy/editor";
+// plandy types
+import type { TSearchEntities, TSearchEntityRequestPayload, TSearchResponse, TUserSearchResponse } from "@plandy/types";
 // helpers
-import { getFileURL } from "@plane/utils";
-// plane web hooks
+import { getFileURL } from "@plandy/utils";
+// plandy web hooks
 import { useAdditionalEditorMention } from "@/hooks/use-additional-editor-mention";
 
 type TArgs = {

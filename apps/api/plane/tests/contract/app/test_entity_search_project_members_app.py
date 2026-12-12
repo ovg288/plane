@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,14 +10,14 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Project, ProjectMember, User, WorkspaceMember
 
 URL = "/api/workspaces/{slug}/entity-search/"
 
 
 def _user(workspace, role=15):
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"es-{unique}@plane.so", username=f"es_{unique}")
+    user = User.objects.create(email=f"es-{unique}@plandy.so", username=f"es_{unique}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=role, is_active=True)
     return user
 

@@ -1,10 +1,10 @@
 import type { Request, Response } from "express";
 import { z } from "zod";
 // helpers
-import { Controller, Middleware, Post } from "@plane/decorators";
-import { convertHTMLDocumentToAllFormats } from "@plane/editor/server";
+import { Controller, Middleware, Post } from "@plandy/decorators";
+import { convertHTMLDocumentToAllFormats } from "@plandy/editor/server";
 // logger
-import { logger } from "@plane/logger";
+import { logger } from "@plandy/logger";
 import { requireSecretKey } from "@/lib/auth-middleware";
 import type { TConvertDocumentRequestBody } from "@/types";
 

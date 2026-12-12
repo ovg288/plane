@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,7 +16,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Issue, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Issue, Project, ProjectMember, User, WorkspaceMember
 
 SUB_ISSUES_URL = "/api/workspaces/{slug}/projects/{project_id}/issues/{issue_id}/sub-issues/"
 LINKS_URL = "/api/workspaces/{slug}/projects/{project_id}/issues/{issue_id}/issue-links/"
@@ -41,7 +41,7 @@ def project(db, workspace, create_user):
 @pytest.fixture
 def guest(db, workspace, project):
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"guest-{unique_id}@plane.so", username=f"guest_{unique_id}")
+    user = User.objects.create(email=f"guest-{unique_id}@plandy.so", username=f"guest_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=5)
     ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=5)
     return user

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,21 +20,21 @@ from rest_framework.response import Response
 
 # Module imports
 from .. import BaseViewSet
-from plane.app.serializers import CycleIssueSerializer
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import Cycle, CycleIssue, Issue, FileAsset, IssueLink
-from plane.utils.grouper import (
+from plandy.app.serializers import CycleIssueSerializer
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import Cycle, CycleIssue, Issue, FileAsset, IssueLink
+from plandy.utils.grouper import (
     issue_group_values,
     issue_on_results,
     issue_queryset_grouper,
 )
-from plane.utils.issue_filters import issue_filters
-from plane.utils.order_queryset import order_issue_queryset
-from plane.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
-from plane.app.permissions import allow_permission, ROLE
-from plane.utils.host import base_host
-from plane.utils.filters import ComplexFilterBackend
-from plane.utils.filters import IssueFilterSet
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.order_queryset import order_issue_queryset
+from plandy.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.utils.host import base_host
+from plandy.utils.filters import ComplexFilterBackend
+from plandy.utils.filters import IssueFilterSet
 
 
 class CycleIssueViewSet(BaseViewSet):

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,9 +16,9 @@ from django.urls import reverse
 from django.utils import timezone
 from zxcvbn import matching
 
-from plane.authentication.utils.password import ZXCVBN_MAX_LENGTH
-from plane.db.models import User
-from plane.license.models import Instance
+from plandy.authentication.utils.password import ZXCVBN_MAX_LENGTH
+from plandy.db.models import User
+from plandy.license.models import Instance
 
 LONG_STRONG_PASSWORD = "Xk9#mQ2$vL7@pR4!" * 20  # 320 chars
 
@@ -49,9 +49,9 @@ def django_client():
 
 @pytest.mark.contract
 @pytest.mark.parametrize("url_name", ["sign-up", "space-sign-up"])
-@patch("plane.authentication.adapter.base.user_activation_email")
+@patch("plandy.authentication.adapter.base.user_activation_email")
 def test_sign_up_scores_bounded_password_windows(_mock_email, url_name, django_client, setup_instance):
-    email = f"{url_name}@plane.so"
+    email = f"{url_name}@plandy.so"
     with patch.object(matching, "omnimatch", wraps=matching.omnimatch) as omnimatch:
         django_client.post(reverse(url_name), {"email": email, "password": LONG_STRONG_PASSWORD})
 
@@ -61,17 +61,17 @@ def test_sign_up_scores_bounded_password_windows(_mock_email, url_name, django_c
 
 
 @pytest.mark.contract
-@patch("plane.authentication.adapter.base.user_activation_email")
+@patch("plandy.authentication.adapter.base.user_activation_email")
 def test_sign_up_accepts_long_password_with_strong_tail(_mock_email, django_client, setup_instance):
     password = "password" * 16 + "Xk9#mQ2$vL7@pR4!"
-    django_client.post(reverse("sign-up"), {"email": "tail@plane.so", "password": password})
+    django_client.post(reverse("sign-up"), {"email": "tail@plandy.so", "password": password})
 
-    assert User.objects.get(email="tail@plane.so").check_password(password)
+    assert User.objects.get(email="tail@plandy.so").check_password(password)
 
 
 @pytest.mark.contract
 def test_sign_up_still_rejects_weak_password(django_client, setup_instance):
-    response = django_client.post(reverse("sign-up"), {"email": "weak@plane.so", "password": "password"})
+    response = django_client.post(reverse("sign-up"), {"email": "weak@plandy.so", "password": "password"})
 
     assert "PASSWORD_TOO_WEAK" in response.url
-    assert not User.objects.filter(email="weak@plane.so").exists()
+    assert not User.objects.filter(email="weak@plandy.so").exists()

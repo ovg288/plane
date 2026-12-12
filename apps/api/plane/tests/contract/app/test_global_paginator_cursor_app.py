@@ -1,8 +1,8 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
-"""Endpoints paginated by ``plane.utils.global_paginator`` reject a bad ``cursor`` with 400.
+"""Endpoints paginated by ``plandy.utils.global_paginator`` reject a bad ``cursor`` with 400.
 
 A cursor that isn't ``page_size:page:offset`` raised ``ValueError``, a page size of 0
 raised ``ZeroDivisionError`` and a negative one raised on the queryset slice, so each
@@ -12,7 +12,7 @@ returned 500.
 import pytest
 from rest_framework import status
 
-from plane.db.models import Issue, Project, ProjectMember, State
+from plandy.db.models import Issue, Project, ProjectMember, State
 
 BAD_CURSORS = ["abc", "10:0", "x:0:0", "0:0:0", "-5:0:0", "10:-1:0"]
 

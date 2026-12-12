@@ -1,5 +1,5 @@
-import { Button } from "@makeplane/propel/components/button";
-import type { ButtonSize, ButtonVariant as PropelButtonVariant } from "@makeplane/propel/components/button";
+import { Button } from "@makeplandy/propel/components/button";
+import type { ButtonSize, ButtonVariant as PropelButtonVariant } from "@makeplandy/propel/components/button";
 import type { ActionButton, ButtonVariant } from "./types";
 
 /**
@@ -25,7 +25,7 @@ const VARIANT_MAP: Record<ButtonVariant, PropelButtonVariant> = {
 };
 
 // Safely detects a non-production build without requiring @types/node — same idiom as
-// `combobox.tsx` and `@plane/blocks`' toast manager.
+// `combobox.tsx` and `@plandy/blocks`' toast manager.
 const __DEV__ = (() => {
   const proc = (globalThis as { process?: { env?: { NODE_ENV?: string } } }).process;
   return proc ? proc.env?.NODE_ENV !== "production" : false;

@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 export type AnimatedCounterProps = {
   count: number;

@@ -1,8 +1,8 @@
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import { DialogActions, DialogInfo } from "@makeplane/propel/components/dialog";
-import { PlaneLogo } from "@plane/blocks/icons";
+import { Button } from "@makeplandy/propel/components/button";
+import { DialogActions, DialogInfo } from "@makeplandy/propel/components/dialog";
+import { PlandyLogo } from "@plandy/blocks/icons";
 
 export function ProductUpdatesFooter() {
   const { t } = useTranslation();
@@ -11,7 +11,7 @@ export function ProductUpdatesFooter() {
       <DialogInfo>
         <div className="flex items-center gap-2">
           <a
-            href="https://go.plane.so/p-docs"
+            href="https://go.plandy.so/p-docs"
             target="_blank"
             className="text-body-xs-regular text-secondary underline-offset-1 outline-none hover:text-primary hover:underline"
             rel="noreferrer"
@@ -22,7 +22,7 @@ export function ProductUpdatesFooter() {
             <circle cx={1} cy={1} r={1} />
           </svg>
           <a
-            href="https://go.plane.so/p-changelog"
+            href="https://go.plandy.so/p-changelog"
             target="_blank"
             className="text-body-xs-regular text-secondary underline-offset-1 outline-none hover:text-primary hover:underline"
             rel="noreferrer"
@@ -33,7 +33,7 @@ export function ProductUpdatesFooter() {
             <circle cx={1} cy={1} r={1} />
           </svg>
           <a
-            href="mailto:support@plane.so"
+            href="mailto:support@plandy.so"
             target="_blank"
             className="text-body-xs-regular text-secondary underline-offset-1 outline-none hover:text-primary hover:underline"
             rel="noreferrer"
@@ -44,7 +44,7 @@ export function ProductUpdatesFooter() {
             <circle cx={1} cy={1} r={1} />
           </svg>
           <a
-            href="https://forum.plane.so"
+            href="https://forum.plandy.so"
             target="_blank"
             className="text-body-xs-regular text-secondary underline-offset-1 outline-none hover:text-primary hover:underline"
             rel="noreferrer"
@@ -59,10 +59,10 @@ export function ProductUpdatesFooter() {
         stretch="auto"
         nativeButton={false}
         render={
-          <a href="https://plane.so/pages" target="_blank" rel="noreferrer" aria-label={t("powered_by_plane_pages")} />
+          <a href="https://plandy.so/pages" target="_blank" rel="noreferrer" aria-label={t("powered_by_plandy_pages")} />
         }
-        icon={<PlaneLogo className="h-4 w-auto text-primary" />}
-        label={t("powered_by_plane_pages")}
+        icon={<PlandyLogo className="h-4 w-auto text-primary" />}
+        label={t("powered_by_plandy_pages")}
       />
     </DialogActions>
   );

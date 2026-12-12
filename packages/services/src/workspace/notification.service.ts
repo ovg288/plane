@@ -1,10 +1,10 @@
-import { API_BASE_URL } from "@plane/constants";
+import { API_BASE_URL } from "@plandy/constants";
 import type {
   TUnreadNotificationsCount,
   TNotificationPaginatedInfo,
   TNotification,
   TNotificationPaginatedInfoQueryParams,
-} from "@plane/types";
+} from "@plandy/types";
 // services
 import { APIService } from "../api.service";
 

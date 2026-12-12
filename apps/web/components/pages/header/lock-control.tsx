@@ -1,11 +1,11 @@
 import { useState, useEffect, useRef } from "react";
 import { observer } from "mobx-react";
-import { LockedOutline, UnlockedOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { Button } from "@makeplane/propel/components/button";
+import { LockedOutline, UnlockedOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { Button } from "@makeplandy/propel/components/button";
 // hooks
 import { usePageOperations } from "@/hooks/use-page-operations";
 // store

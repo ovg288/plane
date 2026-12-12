@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ import hashlib
 from django.conf import settings
 from cryptography.fernet import Fernet
 
-from plane.utils.exception_logger import log_exception
+from plandy.utils.exception_logger import log_exception
 
 
 def derive_key(secret_key):

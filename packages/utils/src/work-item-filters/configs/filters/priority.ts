@@ -1,8 +1,8 @@
-// plane imports
-import type { TIssuePriorities } from "@plane/constants";
-import { ISSUE_PRIORITIES } from "@plane/constants";
-import type { TFilterProperty, TSupportedOperators } from "@plane/types";
-import { EQUALITY_OPERATOR, COLLECTION_OPERATOR } from "@plane/types";
+// plandy imports
+import type { TIssuePriorities } from "@plandy/constants";
+import { ISSUE_PRIORITIES } from "@plandy/constants";
+import type { TFilterProperty, TSupportedOperators } from "@plandy/types";
+import { EQUALITY_OPERATOR, COLLECTION_OPERATOR } from "@plandy/types";
 // local imports
 import type { TCreateFilterConfigParams, IFilterIconConfig, TCreateFilterConfig } from "../../../rich-filters";
 import { createFilterConfig, getMultiSelectConfig, createOperatorConfigEntry } from "../../../rich-filters";

@@ -1,8 +1,8 @@
 import type { ReactElement, Ref, ReactNode } from "react";
 import { useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
 import { Combobox as BaseCombobox } from "@base-ui/react/combobox";
-import { TickOutline } from "@makeplane/propel/icons";
-import { ComboboxItem, ComboboxItemIndicator, ComboboxList } from "@makeplane/propel/components/combobox";
+import { TickOutline } from "@makeplandy/propel/icons";
+import { ComboboxItem, ComboboxItemIndicator, ComboboxList } from "@makeplandy/propel/components/combobox";
 import {
   ComboboxCheckboxItemIndicator,
   ComboboxItem as ComboboxItemRow,
@@ -10,7 +10,7 @@ import {
   ComboboxItemControl,
   ComboboxItemTitle,
   ComboboxItemTrailing,
-} from "@makeplane/propel/elements/combobox";
+} from "@makeplandy/propel/elements/combobox";
 import { useVirtualizer } from "@tanstack/react-virtual";
 
 /**
@@ -25,7 +25,7 @@ export type SelectVirtualizer = {
 
 /**
  * One rendered row: an option, or the non-interactive heading that opens a section. The heading is
- * Plane-owned chrome rather than propel's `ComboboxGroupLabel`, which needs a `Combobox.Group`
+ * Plandy-owned chrome rather than propel's `ComboboxGroupLabel`, which needs a `Combobox.Group`
  * ancestor — impossible here, since virtualized rows are absolutely-positioned siblings. It is
  * therefore `role="presentation"`: it labels the section visually, but assistive tech announces
  * each option on its own, as the legacy grouped `CustomSearchSelect` sections also did.

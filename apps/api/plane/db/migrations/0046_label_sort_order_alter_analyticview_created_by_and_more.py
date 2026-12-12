@@ -3,7 +3,7 @@
 from django.conf import settings
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.issue
+import plandy.db.models.issue
 import uuid
 import random
 
@@ -954,7 +954,7 @@ class Migration(migrations.Migration):
             model_name="issueproperty",
             name="properties",
             field=models.JSONField(
-                default=plane.db.models.issue.get_default_properties
+                default=plandy.db.models.issue.get_default_properties
             ),
         ),
         migrations.AlterField(

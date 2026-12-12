@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane-i18n
-import { useTranslation } from "@plane/i18n";
+// plandy-i18n
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { TIssueServiceType } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import type { TIssueServiceType } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
 // helper
-import { getFileName } from "@plane/utils";
+import { getFileName } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // types

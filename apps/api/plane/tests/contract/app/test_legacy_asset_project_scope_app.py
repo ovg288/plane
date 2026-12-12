@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,14 +14,14 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import DraftIssue, FileAsset, Issue, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import DraftIssue, FileAsset, Issue, Project, ProjectMember, User, WorkspaceMember
 
 ENTITY = FileAsset.EntityTypeContext
 
 
 def _user(prefix):
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"{prefix}-{unique}@plane.so", username=f"{prefix}_{unique}")
+    user = User.objects.create(email=f"{prefix}-{unique}@plandy.so", username=f"{prefix}_{unique}")
     user.set_password("test-password")
     user.save()
     return user

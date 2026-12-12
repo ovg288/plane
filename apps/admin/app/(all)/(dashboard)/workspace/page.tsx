@@ -2,26 +2,26 @@ import { useState } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 import useSWR from "swr";
-import { LoadingOutline as LoaderIcon } from "@makeplane/propel/icons";
+import { LoadingOutline as LoaderIcon } from "@makeplandy/propel/icons";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import { Switch } from "@makeplane/propel/components/switch";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { useTranslation } from "@plane/i18n";
-import type { TInstanceConfigurationKeys } from "@plane/types";
-import { cn } from "@plane/utils";
+import { Button } from "@makeplandy/propel/components/button";
+import { Switch } from "@makeplandy/propel/components/switch";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { useTranslation } from "@plandy/i18n";
+import type { TInstanceConfigurationKeys } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // components
 import { PageWrapper } from "@/components/common/page-wrapper";
-import { Skeleton } from "@plane/blocks/skeleton";
+import { Skeleton } from "@plandy/blocks/skeleton";
 import { WorkspaceListItem } from "@/components/workspace/list-item";
-import { setPromiseToast } from "@plane/blocks/toast";
+import { setPromiseToast } from "@plandy/blocks/toast";
 // hooks
 import { useInstance, useWorkspace } from "@/hooks/store";
 // types
 import type { Route } from "./+types/page";
 
 const WorkspaceManagementPage = observer(function WorkspaceManagementPage(_props: Route.ComponentProps) {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);

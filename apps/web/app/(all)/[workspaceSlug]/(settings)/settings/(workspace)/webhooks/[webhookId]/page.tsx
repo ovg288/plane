@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { setToast } from "@plane/blocks/toast";
-import type { IWebhook } from "@plane/types";
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWebhook } from "@plandy/types";
 // ui
 // components
 import { LogoSpinner } from "@/components/common/logo-spinner";

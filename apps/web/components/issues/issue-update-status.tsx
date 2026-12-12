@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { RefreshOutline } from "@makeplane/propel/icons";
+import { RefreshOutline } from "@makeplandy/propel/icons";
 // types
-import type { TNameDescriptionLoader } from "@plane/types";
+import type { TNameDescriptionLoader } from "@plandy/types";
 
 type Props = {
   isSubmitting: TNameDescriptionLoader;

@@ -2,13 +2,13 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { xor } from "lodash-es";
 import { observer } from "mobx-react";
 import { useTheme } from "next-themes";
-import { Combobox, ComboboxItem, ComboboxList, ComboboxSearch } from "@makeplane/propel/components/combobox";
-// plane ui
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { Dialog, DialogActions, DialogContent, DialogMain, DialogTitle } from "@makeplane/propel/components/dialog";
+import { Combobox, ComboboxItem, ComboboxList, ComboboxSearch } from "@makeplandy/propel/components/combobox";
+// plandy ui
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { Dialog, DialogActions, DialogContent, DialogMain, DialogTitle } from "@makeplandy/propel/components/dialog";
 // assets
 import darkProjectAsset from "@/app/assets/empty-state/search/project-dark.webp?url";
 import lightProjectAsset from "@/app/assets/empty-state/search/project-light.webp?url";
@@ -35,7 +35,7 @@ export const ProjectMultiSelectModal = observer(function ProjectMultiSelectModal
   const moveButtonRef = useRef<HTMLButtonElement>(null);
   // theme hook
   const { resolvedTheme } = useTheme();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getProjectById } = useProject();

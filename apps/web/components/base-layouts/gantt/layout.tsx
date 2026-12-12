@@ -1,13 +1,13 @@
 import { useCallback, useMemo } from "react";
 import { observer } from "mobx-react";
-import { GANTT_TIMELINE_TYPE } from "@plane/types";
+import { GANTT_TIMELINE_TYPE } from "@plandy/types";
 import type {
   IBaseLayoutsGanttItem,
   IBaseLayoutsGanttProps,
   TGanttBlockUpdateData,
   IBlockUpdateDependencyData,
-} from "@plane/types";
-import { cn } from "@plane/utils";
+} from "@plandy/types";
+import { cn } from "@plandy/utils";
 import { TimeLineTypeContext } from "@/components/gantt-chart/contexts";
 import { GanttChartRoot } from "@/components/gantt-chart/root";
 import { BaseGanttSidebar } from "./sidebar";

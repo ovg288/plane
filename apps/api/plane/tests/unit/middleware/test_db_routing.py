@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -26,7 +26,7 @@ from django.views import View
 from rest_framework.views import APIView
 from rest_framework.viewsets import ViewSet
 
-from plane.middleware.db_routing import ReadReplicaRoutingMiddleware
+from plandy.middleware.db_routing import ReadReplicaRoutingMiddleware
 
 
 # Pytest fixtures
@@ -85,8 +85,8 @@ class TestReadReplicaRoutingMiddleware:
         expected_methods = {"GET", "HEAD", "OPTIONS"}
         assert middleware.READ_ONLY_METHODS == expected_methods
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
-    @patch("plane.middleware.db_routing.clear_read_replica_context")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.clear_read_replica_context")
     def test_call_routes_write_methods_to_primary(
         self, mock_clear, mock_set, middleware, post_request, mock_get_response
     ):
@@ -97,7 +97,7 @@ class TestReadReplicaRoutingMiddleware:
         mock_clear.assert_called_once()
         assert response == mock_get_response.return_value
 
-    @patch("plane.middleware.db_routing.clear_read_replica_context")
+    @patch("plandy.middleware.db_routing.clear_read_replica_context")
     def test_call_with_read_methods_waits_for_process_view(
         self, mock_clear, middleware, get_request, mock_get_response
     ):
@@ -107,14 +107,14 @@ class TestReadReplicaRoutingMiddleware:
         mock_clear.assert_called_once()
         assert response == mock_get_response.return_value
 
-    @patch("plane.middleware.db_routing.clear_read_replica_context")
+    @patch("plandy.middleware.db_routing.clear_read_replica_context")
     def test_call_always_cleans_up_context(self, mock_clear, middleware, get_request):
         """Test __call__ always cleans up context."""
         middleware(get_request)
 
         mock_clear.assert_called_once()
 
-    @patch("plane.middleware.db_routing.clear_read_replica_context")
+    @patch("plandy.middleware.db_routing.clear_read_replica_context")
     def test_call_cleans_up_context_on_exception(self, mock_clear, middleware, get_request, mock_get_response):
         """Test __call__ cleans up context even if get_response raises."""
         mock_get_response.side_effect = Exception("Test exception")
@@ -129,7 +129,7 @@ class TestReadReplicaRoutingMiddleware:
 class TestProcessView:
     """Test cases for process_view method functionality."""
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
     def test_with_read_method_and_replica_true(self, mock_set, middleware, get_request):
         """Test process_view with GET request and use_read_replica=True."""
         view_func = Mock()
@@ -140,7 +140,7 @@ class TestProcessView:
         mock_set.assert_called_once_with(True)
         assert result is None
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
     def test_with_read_method_and_replica_false(self, mock_set, middleware, get_request):
         """Test process_view with GET request and use_read_replica=False."""
         view_func = Mock()
@@ -151,7 +151,7 @@ class TestProcessView:
         mock_set.assert_called_once_with(False)
         assert result is None
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
     def test_with_read_method_and_no_replica_attribute(self, mock_set, middleware, get_request):
         """Test process_view with GET request and no use_read_replica attr."""
         view_func = Mock(spec=[])  # No use_read_replica attribute
@@ -304,7 +304,7 @@ class TestAttributeDetection:
 class TestExceptionHandling:
     """Test cases for exception handling and cleanup."""
 
-    @patch("plane.middleware.db_routing.clear_read_replica_context")
+    @patch("plandy.middleware.db_routing.clear_read_replica_context")
     def test_process_exception_cleans_up_context(self, mock_clear, middleware, request_factory):
         """Test process_exception cleans up context."""
         request = request_factory.get("/api/test/")
@@ -315,8 +315,8 @@ class TestExceptionHandling:
         mock_clear.assert_called_once()
         assert result is None  # Don't handle the exception
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
-    @patch("plane.middleware.db_routing.clear_read_replica_context")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.clear_read_replica_context")
     def test_integration_full_request_cycle(self, mock_clear, mock_set, middleware, request_factory, mock_get_response):
         """Test complete request cycle from __call__ through process_view."""
         request = request_factory.get("/api/test/")
@@ -336,7 +336,7 @@ class TestExceptionHandling:
 class TestRealViewIntegration:
     """Test middleware with real Django/DRF view classes."""
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
     def test_with_django_class_based_view(self, mock_set, middleware, request_factory):
         """Test middleware with actual Django CBV."""
 
@@ -351,7 +351,7 @@ class TestRealViewIntegration:
 
         mock_set.assert_called_once_with(True)
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
     def test_with_drf_api_view(self, mock_set, middleware, request_factory):
         """Test middleware with DRF APIView."""
 
@@ -366,7 +366,7 @@ class TestRealViewIntegration:
 
         mock_set.assert_called_once_with(True)
 
-    @patch("plane.middleware.db_routing.set_use_read_replica")
+    @patch("plandy.middleware.db_routing.set_use_read_replica")
     def test_with_drf_viewset(self, mock_set, middleware, request_factory):
         """Test middleware with DRF ViewSet."""
 

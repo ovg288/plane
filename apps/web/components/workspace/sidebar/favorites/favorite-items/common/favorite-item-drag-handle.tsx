@@ -1,11 +1,11 @@
 import React from "react";
 import { observer } from "mobx-react";
 // ui
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { DragHandle } from "@plane/blocks/common";
-import { useTranslation } from "@plane/i18n";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { DragHandle } from "@plandy/blocks/common";
+import { useTranslation } from "@plandy/i18n";
 // helper
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";
 

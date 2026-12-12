@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { ChevronRightOutline } from "@makeplane/propel/icons";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Switch } from "@makeplane/propel/components/switch";
-import { joinUrlPath } from "@plane/utils";
+import { ChevronRightOutline } from "@makeplandy/propel/icons";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Switch } from "@makeplandy/propel/components/switch";
+import { joinUrlPath } from "@plandy/utils";
 
 type Props = {
   workspaceSlug: string;

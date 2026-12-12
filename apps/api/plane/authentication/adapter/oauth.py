@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,14 +9,14 @@ from django.db import DatabaseError, IntegrityError
 # Django imports
 from django.utils import timezone
 
-from plane.authentication.adapter.error import (
+from plandy.authentication.adapter.error import (
     AUTHENTICATION_ERROR_CODES,
     AuthenticationException,
 )
 
 # Module imports
-from plane.db.models import Account
-from plane.utils.exception_logger import log_exception
+from plandy.db.models import Account
+from plandy.utils.exception_logger import log_exception
 
 from .base import Adapter
 

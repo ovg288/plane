@@ -1,6 +1,6 @@
-// plane imports
-import type { TLogoProps } from "@plane/types";
-import { sanitizeHTML } from "@plane/utils";
+// plandy imports
+import type { TLogoProps } from "@plandy/types";
+import { sanitizeHTML } from "@plandy/utils";
 // types
 import type { TCalloutBlockAttributes, TCalloutBlockEmojiAttributes, TCalloutBlockIconAttributes } from "./types";
 import { ECalloutAttributeNames } from "./types";

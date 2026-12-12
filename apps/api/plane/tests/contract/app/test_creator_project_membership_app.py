@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,18 +12,18 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Issue, IssueComment, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Issue, IssueComment, Project, ProjectMember, User, WorkspaceMember
 
 
 @pytest.fixture(autouse=True)
 def _no_activity(db):
     """Stub the deferred tasks (broker) and base_host (needs APP_BASE_URL / WEB_URL)."""
     with (
-        mock.patch("plane.app.views.issue.comment.issue_activity"),
-        mock.patch("plane.app.views.issue.comment.model_activity"),
-        mock.patch("plane.app.views.issue.comment.base_host", return_value="http://testserver"),
-        mock.patch("plane.app.views.issue.base.issue_activity"),
-        mock.patch("plane.app.views.issue.base.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.comment.issue_activity"),
+        mock.patch("plandy.app.views.issue.comment.model_activity"),
+        mock.patch("plandy.app.views.issue.comment.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.base.issue_activity"),
+        mock.patch("plandy.app.views.issue.base.base_host", return_value="http://testserver"),
     ):
         yield
 
@@ -41,7 +41,7 @@ def project(db, workspace, create_user):
 def creator(db, workspace, project):
     """A workspace MEMBER who is a project GUEST and created an issue and a comment."""
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"creator-{unique_id}@plane.so", username=f"creator_{unique_id}")
+    user = User.objects.create(email=f"creator-{unique_id}@plandy.so", username=f"creator_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     ProjectMember.objects.create(workspace=workspace, project=project, member=user, role=5)
     return user

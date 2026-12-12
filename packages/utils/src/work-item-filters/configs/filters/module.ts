@@ -1,6 +1,6 @@
-// plane imports
-import type { IModule, TFilterProperty } from "@plane/types";
-import { EQUALITY_OPERATOR, COLLECTION_OPERATOR } from "@plane/types";
+// plandy imports
+import type { IModule, TFilterProperty } from "@plandy/types";
+import { EQUALITY_OPERATOR, COLLECTION_OPERATOR } from "@plandy/types";
 // local imports
 import type { TCreateFilterConfigParams, IFilterIconConfig, TCreateFilterConfig } from "../../../rich-filters";
 import { createFilterConfig, getMultiSelectConfig, createOperatorConfigEntry } from "../../../rich-filters";

@@ -3,20 +3,20 @@ import type { ColumnDef, Row, RowData } from "@tanstack/react-table";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import useSWR from "swr";
-import { ProjectsOutline, UserOutline } from "@makeplane/propel/icons";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { useTranslation } from "@plane/i18n";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-// plane package imports
-import type { AnalyticsTableDataMap, WorkItemInsightColumns } from "@plane/types";
-// plane web components
+import { ProjectsOutline, UserOutline } from "@makeplandy/propel/icons";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { useTranslation } from "@plandy/i18n";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+// plandy package imports
+import type { AnalyticsTableDataMap, WorkItemInsightColumns } from "@plandy/types";
+// plandy web components
 
-import { getFileURL } from "@plane/utils";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useAnalytics } from "@/hooks/store/use-analytics";
 import { useProject } from "@/hooks/store/use-project";
 import { AnalyticsService } from "@/services/analytics.service";
-// plane web components
+// plandy web components
 import { exportCSV } from "../export";
 import { InsightTable } from "../insight-table";
 

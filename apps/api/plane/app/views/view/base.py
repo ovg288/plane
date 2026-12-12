@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -23,10 +23,10 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import allow_permission, ROLE
-from plane.app.serializers import IssueViewSerializer, ViewIssueListSerializer
-from plane.app.serializers.favorite import get_favorite_entities
-from plane.db.models import (
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.app.serializers import IssueViewSerializer, ViewIssueListSerializer
+from plandy.app.serializers.favorite import get_favorite_entities
+from plandy.db.models import (
     Issue,
     FileAsset,
     IssueLink,
@@ -41,13 +41,13 @@ from plane.db.models import (
     IssueLabel,
     ModuleIssue,
 )
-from plane.utils.issue_filters import issue_filters
-from plane.utils.order_queryset import VIEW_ORDER_BY_ALLOWLIST, order_issue_queryset, sanitize_order_by
-from plane.bgtasks.recent_visited_task import recent_visited_task
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.order_queryset import VIEW_ORDER_BY_ALLOWLIST, order_issue_queryset, sanitize_order_by
+from plandy.bgtasks.recent_visited_task import recent_visited_task
 from .. import BaseViewSet
-from plane.db.models import UserFavorite
-from plane.utils.filters import ComplexFilterBackend
-from plane.utils.filters import IssueFilterSet
+from plandy.db.models import UserFavorite
+from plandy.utils.filters import ComplexFilterBackend
+from plandy.utils.filters import IssueFilterSet
 
 
 class WorkspaceViewViewSet(BaseViewSet):

@@ -1,10 +1,10 @@
 import React from "react";
 import { Command } from "cmdk";
 
-import { TickOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-// plane imports
-import { cn } from "@plane/utils";
+import { TickOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+// plandy imports
+import { cn } from "@plandy/utils";
 // local imports
 import { KeySequenceBadge, ShortcutBadge } from "./command-item-shortcut-badge";
 

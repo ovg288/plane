@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import { useParams, usePathname } from "next/navigation";
-import { SIDEBAR_WIDTH } from "@plane/constants";
-import { useLocalStorage } from "@plane/hooks";
+import { SIDEBAR_WIDTH } from "@plandy/constants";
+import { useLocalStorage } from "@plandy/hooks";
 // components
 import { ResizableSidebar } from "@/components/sidebar/resizable-sidebar";
 // hooks

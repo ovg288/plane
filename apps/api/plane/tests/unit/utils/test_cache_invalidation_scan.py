@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,7 +10,7 @@ from unittest.mock import patch
 import pytest
 from django.core.cache import cache, caches
 
-from plane.utils.cache import invalidate_cache_directly
+from plandy.utils.cache import invalidate_cache_directly
 
 USER_ID = "11111111-1111-1111-1111-111111111111"
 

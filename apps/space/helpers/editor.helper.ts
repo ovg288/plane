@@ -1,8 +1,8 @@
-// plane imports
-import { MAX_FILE_SIZE } from "@plane/constants";
-import type { TFileHandler } from "@plane/editor";
-import { SitesFileService } from "@plane/services";
-import { getFileURL, isValidAssetId } from "@plane/utils";
+// plandy imports
+import { MAX_FILE_SIZE } from "@plandy/constants";
+import type { TFileHandler } from "@plandy/editor";
+import { SitesFileService } from "@plandy/services";
+import { getFileURL, isValidAssetId } from "@plandy/utils";
 // services
 const sitesFileService = new SitesFileService();
 

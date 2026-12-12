@@ -4,7 +4,7 @@ from django.db import migrations, transaction
 from django.db.models import OuterRef, Subquery
 
 import logging
-logger = logging.getLogger("plane.migrations")
+logger = logging.getLogger("plandy.migrations")
 
 BATCH_SIZE = 4000
 

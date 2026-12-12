@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import type { TModulePlotType, TStateGroups } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import type { TModulePlotType, TStateGroups } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 /** Bar and grid order: done first, then work in flight, then not started, then dropped. */
 const STATE_GROUP_ORDER: TStateGroups[] = ["completed", "started", "unstarted", "backlog", "cancelled"];
@@ -43,7 +43,7 @@ export const ModuleProgressSummary = observer(function ModuleProgressSummary(pro
     selectedStateGroups,
     onStateGroupClick,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   if (total === 0)

@@ -1,5 +1,5 @@
-import { API_BASE_URL } from "@plane/constants";
-import type { CycleDateCheckData, ICycle, TIssuesResponse, IWorkspaceActiveCyclesResponse } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { CycleDateCheckData, ICycle, TIssuesResponse, IWorkspaceActiveCyclesResponse } from "@plandy/types";
 import { APIService } from "../api.service";
 
 /**

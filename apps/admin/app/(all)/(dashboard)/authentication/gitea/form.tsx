@@ -1,8 +1,8 @@
 import { isEmpty } from "lodash-es";
 import { useWatch } from "react-hook-form";
-// plane internal packages
-import { API_BASE_URL } from "@plane/constants";
-import type { IFormattedInstanceConfiguration, TInstanceGiteaAuthenticationConfigurationKeys } from "@plane/types";
+// plandy internal packages
+import { API_BASE_URL } from "@plandy/constants";
+import type { IFormattedInstanceConfiguration, TInstanceGiteaAuthenticationConfigurationKeys } from "@plandy/types";
 // components
 import { CodeBlock } from "@/components/common/code-block";
 import type { TControllerInputFormField } from "@/components/common/controller-input";

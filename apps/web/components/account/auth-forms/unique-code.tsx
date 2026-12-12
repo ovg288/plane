@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import { CloseCircleOutline, TickCircleOutline } from "@makeplane/propel/icons";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { API_BASE_URL } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
+import { CloseCircleOutline, TickCircleOutline } from "@makeplandy/propel/icons";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { API_BASE_URL } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
 // constants
 // helpers
 import { EAuthModes } from "@/helpers/authentication.helper";
@@ -45,7 +45,7 @@ export function AuthUniqueCodeForm(props: TAuthUniqueCodeForm) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   // timer
   const { timer: resendTimerCode, setTimer: setResendCodeTimer } = useTimer(0);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const handleFormChange = (key: keyof TUniqueCodeFormValues, value: string) =>

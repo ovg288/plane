@@ -1,13 +1,13 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import { ModuleOutline } from "@makeplane/propel/icons";
-import { Breadcrumbs } from "@plane/blocks/breadcrumb";
-import { Header } from "@plane/blocks/layout";
+import { Button } from "@makeplandy/propel/components/button";
+import { ModuleOutline } from "@makeplandy/propel/icons";
+import { Breadcrumbs } from "@plandy/blocks/breadcrumb";
+import { Header } from "@plandy/blocks/layout";
 // components
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
 import { ModuleViewHeader } from "@/components/modules";
@@ -15,7 +15,7 @@ import { ModuleViewHeader } from "@/components/modules";
 import { useCommandPalette } from "@/hooks/store/use-command-palette";
 import { useProject } from "@/hooks/store/use-project";
 import { useUserPermissions } from "@/hooks/store/user";
-// plane web imports
+// plandy web imports
 import { CommonProjectBreadcrumbs } from "@/components/breadcrumbs/common";
 import { useProjectCrumbProps } from "@/components/breadcrumbs/use-project-crumb-props";
 

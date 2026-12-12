@@ -1,5 +1,5 @@
-import { SearchOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+import { SearchOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 
 type Props = {
   isActive?: boolean;

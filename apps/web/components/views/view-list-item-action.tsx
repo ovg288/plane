@@ -1,17 +1,17 @@
 import React, { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { GlobeOutline, LockOutline } from "@makeplane/propel/icons";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel, IS_FAVORITE_MENU_OPEN } from "@plane/constants";
-import { useLocalStorage } from "@plane/hooks";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { useTranslation } from "@plane/i18n";
-import type { IProjectView } from "@plane/types";
-import { EViewAccess } from "@plane/types";
-import { FavoriteStar } from "@plane/blocks/common";
-import { getPublishViewLink } from "@plane/utils";
+import { GlobeOutline, LockOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel, IS_FAVORITE_MENU_OPEN } from "@plandy/constants";
+import { useLocalStorage } from "@plandy/hooks";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { useTranslation } from "@plandy/i18n";
+import type { IProjectView } from "@plandy/types";
+import { EViewAccess } from "@plandy/types";
+import { FavoriteStar } from "@plandy/blocks/common";
+import { getPublishViewLink } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useProjectView } from "@/hooks/store/use-project-view";

@@ -1,12 +1,12 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-// plane types
-// plane ui
-import { InputField } from "@makeplane/propel/components/input-field";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import type { TLinkEditableFields } from "@plane/types";
+// plandy types
+// plandy ui
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import type { TLinkEditableFields } from "@plandy/types";
 import {
   Dialog,
   DialogActions,
@@ -16,7 +16,7 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 import type { TLinkOperations } from "./use-links";
 
 export type TLinkOperationsModal = Exclude<TLinkOperations, "remove">;

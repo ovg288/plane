@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
-import { useTranslation } from "@plane/i18n";
-import { PlaneLockup } from "@plane/blocks/icons";
+import { useTranslation } from "@plandy/i18n";
+import { PlandyLockup } from "@plandy/blocks/icons";
 import { PageHead } from "@/components/core/page-title";
 import { EAuthModes, withNextPath } from "@/helpers/authentication.helper";
 import { useInstance } from "@/hooks/store/use-instance";
@@ -10,7 +10,7 @@ import { useInstance } from "@/hooks/store/use-instance";
 const authContentMap = {
   [EAuthModes.SIGN_IN]: {
     pageTitle: "Sign up",
-    text: "auth.common.new_to_plane",
+    text: "auth.common.new_to_plandy",
     linkText: "Sign up",
     linkHref: "/sign-up",
   },
@@ -62,10 +62,10 @@ export function AuthHeaderBase(props: TAuthHeaderBase) {
   const { pageTitle, additionalAction } = props;
   return (
     <>
-      <PageHead title={pageTitle + " - Plane"} />
+      <PageHead title={pageTitle + " - Plandy"} />
       <div className="sticky top-0 flex w-full flex-shrink-0 items-center justify-between gap-6">
         <Link href="/">
-          <PlaneLockup height={20} width={95} className="text-primary" />
+          <PlandyLockup height={20} width={95} className="text-primary" />
         </Link>
         {additionalAction}
       </div>

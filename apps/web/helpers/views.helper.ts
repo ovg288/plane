@@ -1,9 +1,9 @@
-import type { IconGlyph } from "@makeplane/propel/components/icon";
-import { VIEW_ACCESS_SPECIFIERS as VIEW_ACCESS_SPECIFIERS_CONSTANTS } from "@plane/constants";
-import { GlobeOutline, LockOutline } from "@makeplane/propel/icons";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
+import { VIEW_ACCESS_SPECIFIERS as VIEW_ACCESS_SPECIFIERS_CONSTANTS } from "@plandy/constants";
+import { GlobeOutline, LockOutline } from "@makeplandy/propel/icons";
 
-import type { ISvgIcons } from "@plane/blocks/icons";
-import { EViewAccess } from "@plane/types";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import { EViewAccess } from "@plandy/types";
 
 const VIEW_ACCESS_ICONS = {
   [EViewAccess.PUBLIC]: GlobeOutline,

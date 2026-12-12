@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,7 +11,7 @@ GET /api/v1/workspaces/<slug>/projects/<project_id>/project-members-lite/
 import pytest
 from rest_framework import status
 
-from plane.db.models import Project, ProjectMember
+from plandy.db.models import Project, ProjectMember
 
 _LITE_MEMBER_FIELDS = (
     "id",
@@ -61,7 +61,7 @@ class TestWorkspaceMembersLite:
         assert response.status_code == status.HTTP_200_OK
         assert "results" in response.data
         emails = {item["email"] for item in response.data["results"]}
-        assert "test@plane.so" in emails
+        assert "test@plandy.so" in emails
 
     @pytest.mark.django_db
     def test_lite_member_shape(self, api_key_client, workspace):
@@ -91,7 +91,7 @@ class TestProjectMembersLite:
         assert response.status_code == status.HTTP_200_OK
         assert "results" in response.data
         emails = {item["email"] for item in response.data["results"]}
-        assert "test@plane.so" in emails
+        assert "test@plandy.so" in emails
 
     @pytest.mark.django_db
     def test_lite_member_shape(self, api_key_client, workspace, project):

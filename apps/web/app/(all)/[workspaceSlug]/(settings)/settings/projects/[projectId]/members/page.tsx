@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { NotAuthorizedView } from "@/components/auth-screens/not-authorized-view";
 import { PageHead } from "@/components/core/page-title";
@@ -19,7 +19,7 @@ import { MembersProjectSettingsHeader } from "./header";
 function MembersSettingsPage({ params }: Route.ComponentProps) {
   // router
   const { workspaceSlug, projectId } = params;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { currentProjectDetails } = useProject();

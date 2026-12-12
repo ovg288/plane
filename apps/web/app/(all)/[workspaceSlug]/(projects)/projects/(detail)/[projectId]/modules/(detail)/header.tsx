@@ -2,23 +2,23 @@ import { useCallback, useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // icons
-import { BarOutline, ModuleOutline, PreferencesOutline, RightSidePaneOutline } from "@makeplane/propel/icons";
-// plane imports
+import { BarOutline, ModuleOutline, PreferencesOutline, RightSidePaneOutline } from "@makeplandy/propel/icons";
+// plandy imports
 import {
   EIssueFilterType,
   ISSUE_DISPLAY_FILTERS_BY_PAGE,
   EUserPermissions,
   EUserPermissionsLevel,
-} from "@plane/constants";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plane/types";
-import { EIssuesStoreType, EIssueLayoutTypes } from "@plane/types";
-import { Breadcrumbs } from "@plane/blocks/breadcrumb";
-import { Header } from "@plane/blocks/layout";
+} from "@plandy/constants";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plandy/types";
+import { EIssuesStoreType, EIssueLayoutTypes } from "@plandy/types";
+import { Breadcrumbs } from "@plandy/blocks/breadcrumb";
+import { Header } from "@plandy/blocks/layout";
 // components
 import { WorkItemsModal } from "@/components/analytics/work-items/modal";
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
@@ -41,7 +41,7 @@ import { useAppRouter } from "@/hooks/use-app-router";
 import { useIssuesActions } from "@/hooks/use-issues-actions";
 import useLocalStorage from "@/hooks/use-local-storage";
 import { usePlatformOS } from "@/hooks/use-platform-os";
-// plane web imports
+// plandy web imports
 import { CommonProjectBreadcrumbs } from "@/components/breadcrumbs/common";
 import { useProjectCrumbProps } from "@/components/breadcrumbs/use-project-crumb-props";
 

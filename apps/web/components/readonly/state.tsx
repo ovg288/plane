@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { StateGroupIcon } from "@plane/blocks/icons";
-import { Loader } from "@plane/blocks/skeleton";
-import { cn } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import { Loader } from "@plandy/blocks/skeleton";
+import { cn } from "@plandy/utils";
 // hooks
 import { useProjectState } from "@/hooks/store/use-project-state";
 

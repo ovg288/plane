@@ -1,13 +1,13 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 # Module imports
 from ..base import BaseAPIView
-from plane.db.models.workspace import WorkspaceHomePreference
-from plane.app.permissions import allow_permission, ROLE
-from plane.db.models import Workspace
-from plane.app.serializers.workspace import WorkspaceHomePreferenceSerializer
+from plandy.db.models.workspace import WorkspaceHomePreference
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.db.models import Workspace
+from plandy.app.serializers.workspace import WorkspaceHomePreferenceSerializer
 
 # Third party imports
 from rest_framework.response import Response
@@ -31,7 +31,7 @@ class WorkspaceHomePreferenceViewSet(BaseAPIView):
         keys = [
             key
             for key, _ in WorkspaceHomePreference.HomeWidgetKeys.choices
-            if key not in ["quick_tutorial", "new_at_plane"]
+            if key not in ["quick_tutorial", "new_at_plandy"]
         ]
 
         sort_order_counter = 1

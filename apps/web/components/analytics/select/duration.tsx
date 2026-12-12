@@ -1,10 +1,10 @@
 // react
 import React from "react";
-import { CalendarOutline } from "@makeplane/propel/icons";
-// plane package imports
-import { ANALYTICS_DURATION_FILTER_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Select } from "@plane/blocks/select";
+import { CalendarOutline } from "@makeplandy/propel/icons";
+// plandy package imports
+import { ANALYTICS_DURATION_FILTER_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Select } from "@plandy/blocks/select";
 
 type TDurationOption = (typeof ANALYTICS_DURATION_FILTER_OPTIONS)[number];
 

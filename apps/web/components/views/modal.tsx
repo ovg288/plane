@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
 // types
-import { setToast } from "@plane/blocks/toast";
-import type { IProjectView } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import type { IProjectView } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
 // ui
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
 // hooks
 import { useIssues } from "@/hooks/store/use-issues";
 import { useProjectView } from "@/hooks/store/use-project-view";

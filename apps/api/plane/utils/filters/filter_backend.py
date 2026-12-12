@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from django_filters.utils import translate_validation
 from rest_framework import filters
 from rest_framework.exceptions import ValidationError as DRFValidationError
 
-from plane.utils.exception_logger import log_exception
+from plandy.utils.exception_logger import log_exception
 
 
 class ComplexFilterBackend(filters.BaseFilterBackend):
@@ -22,7 +22,7 @@ class ComplexFilterBackend(filters.BaseFilterBackend):
     Filter backend that supports complex JSON filtering.
 
     For full, up-to-date examples and usage, see the package README
-    at `plane/utils/filters/README.md`.
+    at `plandy/utils/filters/README.md`.
     """
 
     filter_param = "filters"

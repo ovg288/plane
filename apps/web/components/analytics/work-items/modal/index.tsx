@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from "react";
 import { observer } from "mobx-react";
-// plane package imports
-import { ModalPortal } from "@plane/blocks/portal";
-import type { ICycle, IModule, IProject } from "@plane/types";
+// plandy package imports
+import { ModalPortal } from "@plandy/blocks/portal";
+import type { ICycle, IModule, IProject } from "@plandy/types";
 import { useAnalytics } from "@/hooks/store/use-analytics";
-// plane web components
+// plandy web components
 import { WorkItemsModalMainContent } from "./content";
 import { WorkItemsModalHeader } from "./header";
 

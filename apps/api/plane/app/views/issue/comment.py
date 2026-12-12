@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,12 +17,12 @@ from rest_framework import status
 
 # Module imports
 from .. import BaseViewSet
-from plane.app.serializers import IssueCommentSerializer, CommentReactionSerializer
-from plane.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
-from plane.db.models import IssueComment, ProjectMember, CommentReaction, Project, Issue
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.utils.host import base_host
-from plane.bgtasks.webhook_task import model_activity
+from plandy.app.serializers import IssueCommentSerializer, CommentReactionSerializer
+from plandy.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
+from plandy.db.models import IssueComment, ProjectMember, CommentReaction, Project, Issue
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.utils.host import base_host
+from plandy.bgtasks.webhook_task import model_activity
 from .relation import issue_in_project
 
 # Only the content and visibility are client-writable; actor, parent and the

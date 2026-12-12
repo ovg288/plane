@@ -1,9 +1,9 @@
 import type { ColumnDef, Row, Table } from "@tanstack/react-table";
-import { ExportOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import type { AnalyticsTableDataMap, TAnalyticsTabsBase } from "@plane/types";
+import { ExportOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import type { AnalyticsTableDataMap, TAnalyticsTabsBase } from "@plandy/types";
 import { DataTable } from "./data-table";
 import { TableLoader } from "./loader";
 interface InsightTableProps<T extends Exclude<TAnalyticsTabsBase, "overview">> {

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,19 +9,19 @@ from django.http import HttpResponseRedirect
 from django.views import View
 
 # Module imports
-from plane.authentication.provider.credentials.email import EmailProvider
-from plane.authentication.utils.login import user_login
-from plane.authentication.rate_limit import throttle_auth_redirect
-from plane.license.models import Instance
-from plane.authentication.utils.host import base_host
-from plane.authentication.utils.redirection_path import get_redirection_path
-from plane.authentication.utils.user_auth_workflow import post_user_auth_workflow
-from plane.db.models import User
-from plane.authentication.adapter.error import (
+from plandy.authentication.provider.credentials.email import EmailProvider
+from plandy.authentication.utils.login import user_login
+from plandy.authentication.rate_limit import throttle_auth_redirect
+from plandy.license.models import Instance
+from plandy.authentication.utils.host import base_host
+from plandy.authentication.utils.redirection_path import get_redirection_path
+from plandy.authentication.utils.user_auth_workflow import post_user_auth_workflow
+from plandy.db.models import User
+from plandy.authentication.adapter.error import (
     AuthenticationException,
     AUTHENTICATION_ERROR_CODES,
 )
-from plane.utils.path_validator import get_safe_redirect_url
+from plandy.utils.path_validator import get_safe_redirect_url
 
 
 class SignInAuthEndpoint(View):

@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-import { MenuCheckboxItem, MenuSeparator } from "@makeplane/propel/components/menu";
-import type { TPageFilterProps, TPageFilters } from "@plane/types";
+import { MenuCheckboxItem, MenuSeparator } from "@makeplandy/propel/components/menu";
+import type { TPageFilterProps, TPageFilters } from "@plandy/types";
 // components
 import { FilterCreatedDate } from "@/components/common/filters/created-at";
 import { FilterCreatedBy } from "@/components/common/filters/created-by";

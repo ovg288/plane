@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,7 +11,7 @@ from unittest import mock
 import pytest
 from rest_framework.test import APIClient
 
-from plane.db.models import DeployBoard, FileAsset, Project
+from plandy.db.models import DeployBoard, FileAsset, Project
 
 
 @pytest.mark.contract
@@ -42,7 +42,7 @@ def test_static_asset_disposition_follows_allow_list(
         is_uploaded=True,
     )
 
-    with mock.patch("plane.settings.storage.boto3") as mock_boto3:
+    with mock.patch("plandy.settings.storage.boto3") as mock_boto3:
         s3_client = mock_boto3.client.return_value
         s3_client.generate_presigned_url.return_value = "https://signed.example/avatar"
         response = APIClient().get(f"/api/assets/v2/static/{asset.id}/")
@@ -81,7 +81,7 @@ def test_spaces_asset_disposition_follows_allow_list(
         is_uploaded=True,
     )
 
-    with mock.patch("plane.settings.storage.boto3") as mock_boto3:
+    with mock.patch("plandy.settings.storage.boto3") as mock_boto3:
         s3_client = mock_boto3.client.return_value
         s3_client.generate_presigned_url.return_value = "https://signed.example/description"
         response = APIClient().get(f"/api/public/assets/v2/anchor/{deploy_board.anchor}/{asset.id}/")
@@ -116,7 +116,7 @@ def test_static_asset_with_non_string_attributes_still_redirects(
         is_uploaded=True,
     )
 
-    with mock.patch("plane.settings.storage.boto3") as mock_boto3:
+    with mock.patch("plandy.settings.storage.boto3") as mock_boto3:
         s3_client = mock_boto3.client.return_value
         s3_client.generate_presigned_url.return_value = "https://signed.example/avatar"
         response = APIClient().get(f"/api/assets/v2/static/{asset.id}/")

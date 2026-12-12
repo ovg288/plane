@@ -1,9 +1,9 @@
 import { isEmpty } from "lodash-es";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspaceMember } from "@plane/types";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspaceMember } from "@plandy/types";
 // components
 import { DataTable } from "@/components/common/data-table";
 import { MembersLayoutLoader } from "@/components/ui/loader/layouts/members-layout-loader";
@@ -14,7 +14,7 @@ import { useMember } from "@/hooks/store/use-member";
 import { useWorkspace } from "@/hooks/store/use-workspace";
 import { useUser, useUserPermissions, useUserSettings } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";
-// plane web imports
+// plandy web imports
 import { useMemberColumns } from "@/components/workspace/settings/useMemberColumns";
 
 type Props = {

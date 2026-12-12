@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,11 +20,11 @@ from django.test import Client
 from django.urls import reverse
 from django.utils import timezone
 
-from plane.db.models import User, WorkspaceMemberInvite
-from plane.license.models import Instance
-from plane.settings.redis import redis_instance
+from plandy.db.models import User, WorkspaceMemberInvite
+from plandy.license.models import Instance
+from plandy.settings.redis import redis_instance
 
-INVITEE_EMAIL = "invitee@plane.so"
+INVITEE_EMAIL = "invitee@plandy.so"
 PASSWORD = "a-Much-Stronger-Pass-2024!"
 
 
@@ -81,21 +81,21 @@ class TestSignUpDisabledInvitee:
         assert not User.objects.filter(email=INVITEE_EMAIL).exists()
 
     def test_another_invites_token_does_not_admit_a_different_email(self, workspace, invite):
-        response = _password_sign_up("squatter@plane.so", _link(invite, invite.token))
+        response = _password_sign_up("squatter@plandy.so", _link(invite, invite.token))
 
         assert _error_code(response) == "5015"
-        assert not User.objects.filter(email="squatter@plane.so").exists()
+        assert not User.objects.filter(email="squatter@plandy.so").exists()
 
     def test_uninvited_email_is_rejected(self):
-        response = _password_sign_up("nobody@plane.so")
+        response = _password_sign_up("nobody@plandy.so")
 
         assert _error_code(response) == "5015"
-        assert not User.objects.filter(email="nobody@plane.so").exists()
+        assert not User.objects.filter(email="nobody@plandy.so").exists()
 
     def test_magic_code_sign_up_by_an_invitee_is_allowed(self, invite):
         ri = redis_instance()
         ri.delete(f"magic_{INVITEE_EMAIL}", f"magic_{INVITEE_EMAIL}:issued")
-        with patch("plane.bgtasks.magic_link_code_task.magic_link.delay"):
+        with patch("plandy.bgtasks.magic_link_code_task.magic_link.delay"):
             Client().post(reverse("magic-generate"), {"email": INVITEE_EMAIL}, content_type="application/json")
         code = json.loads(ri.get(f"magic_{INVITEE_EMAIL}"))["token"]
 

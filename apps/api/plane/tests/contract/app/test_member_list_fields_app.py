@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,8 +11,8 @@ The views pass ``fields=("id", "member", "role")`` to ``WorkSpaceMemberSerialize
 import pytest
 from rest_framework.test import APIClient
 
-from plane.db.models import Project, ProjectMember, WorkspaceMember
-from plane.tests.factories import UserFactory
+from plandy.db.models import Project, ProjectMember, WorkspaceMember
+from plandy.tests.factories import UserFactory
 
 ALLOWED = {"id", "member", "role"}
 NON_GUEST_WORKSPACE_FIELDS = ALLOWED | {"is_active", "created_at"}

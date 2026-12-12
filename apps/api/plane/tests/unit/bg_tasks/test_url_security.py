@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,8 +16,8 @@ import pytest
 import requests
 from unittest.mock import MagicMock, patch
 
-from plane.utils.ip_address import is_blocked_ip, resolve_and_validate, validate_url
-from plane.utils.url_security import (
+from plandy.utils.ip_address import is_blocked_ip, resolve_and_validate, validate_url
+from plandy.utils.url_security import (
     PinnedIPAdapter,
     pinned_fetch,
     pinned_fetch_following_redirects,
@@ -94,12 +94,12 @@ class TestIsBlockedIp:
 @pytest.mark.unit
 class TestResolveAndValidate:
     def test_returns_public_ips(self):
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr("93.184.216.34")]
             assert resolve_and_validate("example.com") == ["93.184.216.34"]
 
     def test_raises_on_private(self):
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr("10.0.0.1")]
             with pytest.raises(ValueError, match="private/internal"):
                 resolve_and_validate("internal.example.com")
@@ -108,21 +108,21 @@ class TestResolveAndValidate:
         # A hostname that resolves to BOTH a public and a private IP must fail
         # closed — an attacker could otherwise steer the connection to the
         # private one.
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr("93.184.216.34"), _addr("127.0.0.1")]
             with pytest.raises(ValueError, match="private/internal"):
                 resolve_and_validate("rebinder.example.com")
 
     def test_allowlist_permits_private(self):
         allowed = [ipaddress.ip_network("10.0.0.0/8")]
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr("10.0.0.5")]
             assert resolve_and_validate("internal", allowed_ips=allowed) == ["10.0.0.5"]
 
     def test_unresolvable_raises(self):
         import socket as _socket
 
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.side_effect = _socket.gaierror()
             with pytest.raises(ValueError, match="could not be resolved"):
                 resolve_and_validate("nope.invalid")
@@ -133,8 +133,8 @@ class TestResolveAndValidate:
 # ---------------------------------------------------------------------------
 @pytest.mark.unit
 class TestPinnedFetch:
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_connects_to_validated_ip_not_hostname(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["93.184.216.34"]
         session = mock_session_cls.return_value
@@ -158,8 +158,8 @@ class TestPinnedFetch:
         assert session.trust_env is False
         assert kwargs["proxies"] == {"http": None, "https": None}
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_non_default_port_in_host_header(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["93.184.216.34"]
         session = mock_session_cls.return_value
@@ -172,8 +172,8 @@ class TestPinnedFetch:
         assert url == "http://93.184.216.34:8080/x"
         assert kwargs["headers"]["Host"] == "example.com:8080"
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_ipv6_validated_ip_is_bracketed(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["2606:4700:4700::1111"]
         session = mock_session_cls.return_value
@@ -184,7 +184,7 @@ class TestPinnedFetch:
         _, url = session.request.call_args.args
         assert url == "https://[2606:4700:4700::1111]:443/x"
 
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_blocked_target_raises_before_any_request(self, mock_resolve):
         mock_resolve.side_effect = ValueError(
             "Access to private/internal networks is not allowed"
@@ -192,8 +192,8 @@ class TestPinnedFetch:
         with pytest.raises(ValueError, match="private/internal"):
             pinned_fetch("POST", "https://attacker.com/hook")
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_tries_next_ip_on_connection_error(self, mock_resolve, mock_session_cls):
         # Dual-stack host: first validated IP is unreachable, second works.
         mock_resolve.return_value = ["93.184.216.34", "93.184.216.35"]
@@ -206,8 +206,8 @@ class TestPinnedFetch:
         assert resp.status_code == 200
         assert session.request.call_count == 2
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_allowed_host_skips_block_check_but_still_pins(self, mock_resolve, mock_session_cls):
         # Trusted host (e.g. internal docker service) whose IP is private: the
         # block check is skipped, but the connection is STILL pinned to the
@@ -237,8 +237,8 @@ class TestPinnedFetch:
 # ---------------------------------------------------------------------------
 @pytest.mark.unit
 class TestPinnedFetchRedirects:
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_no_redirect_returns_response(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["93.184.216.34"]
         session = mock_session_cls.return_value
@@ -248,8 +248,8 @@ class TestPinnedFetchRedirects:
         assert resp.status_code == 200
         assert final == "https://example.com/a"
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_follows_and_revalidates_each_hop(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["93.184.216.34"]
         session = mock_session_cls.return_value
@@ -266,8 +266,8 @@ class TestPinnedFetchRedirects:
         assert mock_resolve.call_args_list[0].args[0] == "example.com"
         assert mock_resolve.call_args_list[1].args[0] == "other.com"
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_blocks_redirect_to_private_ip(self, mock_resolve, mock_session_cls):
         # First hop resolves public; redirect target resolves private -> blocked
         mock_resolve.side_effect = [
@@ -281,8 +281,8 @@ class TestPinnedFetchRedirects:
         with pytest.raises(ValueError, match="private/internal"):
             pinned_fetch_following_redirects("GET", "https://evil.com/r")
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_too_many_redirects(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["93.184.216.34"]
         session = mock_session_cls.return_value
@@ -321,7 +321,7 @@ class TestPinnedIPAdapter:
 class TestValidateUrlHardening:
     @pytest.mark.parametrize("ip", ["100.64.0.1", "224.0.0.1", "0.0.0.0"])
     def test_rejects_newly_covered_ranges(self, ip):
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr(ip)]
             with pytest.raises(ValueError, match="private/internal"):
                 validate_url("http://attacker.example.com")
@@ -332,8 +332,8 @@ class TestValidateUrlHardening:
 # ---------------------------------------------------------------------------
 @pytest.mark.unit
 class TestReviewFixes:
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_url_embedded_credentials_become_basic_auth(self, mock_resolve, mock_session_cls):
         # user:pass@host -> Basic Auth preserved as auth=, userinfo stripped from URL
         mock_resolve.return_value = ["93.184.216.34"]
@@ -348,8 +348,8 @@ class TestReviewFixes:
         assert kwargs["auth"] == ("user", "p@ss")  # percent-decoded
         assert kwargs["headers"]["Host"] == "example.com"
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_no_credentials_passes_auth_none(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["93.184.216.34"]
         session = mock_session_cls.return_value
@@ -357,8 +357,8 @@ class TestReviewFixes:
         pinned_fetch("GET", "https://example.com/x")
         assert session.request.call_args.kwargs["auth"] is None
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_ipv6_literal_host_header_is_bracketed(self, mock_resolve, mock_session_cls):
         mock_resolve.return_value = ["2606:4700:4700::1111"]
         session = mock_session_cls.return_value
@@ -372,13 +372,13 @@ class TestReviewFixes:
     def test_idna_unicode_error_is_treated_as_unresolvable(self):
         # getaddrinfo can raise UnicodeError (IDNA) before any lookup; it must
         # surface as ValueError so webhook_send_task records a URL rejection.
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.side_effect = UnicodeError("label empty or too long")
             with pytest.raises(ValueError, match="could not be resolved"):
                 resolve_and_validate("xn--bad-name")
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_stream_defers_session_close_until_response_close(self, mock_resolve, mock_session_cls):
         # With stream=True the size cap can bound memory only if the session
         # stays open until the body is read; closing the response closes it.

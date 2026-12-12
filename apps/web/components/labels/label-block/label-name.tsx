@@ -1,4 +1,4 @@
-import { GroupOutline, LabelsFilled } from "@makeplane/propel/icons";
+import { GroupOutline, LabelsFilled } from "@makeplandy/propel/icons";
 
 interface ILabelName {
   name: string;

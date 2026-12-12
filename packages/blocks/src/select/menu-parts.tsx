@@ -1,7 +1,7 @@
 import { cloneElement } from "react";
 import type { ComponentProps, CSSProperties, ReactElement } from "react";
-import { ComboboxItem, ComboboxPopup } from "@makeplane/propel/elements/combobox";
-import { cn } from "@plane/utils";
+import { ComboboxItem, ComboboxPopup } from "@makeplandy/propel/elements/combobox";
+import { cn } from "@plandy/utils";
 
 /**
  * Propel's `elements` take no `className`; a caller's classes ride on the element they render as.

@@ -1,6 +1,6 @@
 import type { MutableRefObject } from "react";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import type {
   GroupByColumnTypes,
   IGroupByColumn,
@@ -12,12 +12,12 @@ import type {
   TIssueKanbanFilters,
   TIssueGroupByOptions,
   TIssueOrderByOptions,
-} from "@plane/types";
-import { ERowVariant, Row } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+} from "@plandy/types";
+import { ERowVariant, Row } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 // hooks
 import { useIssueStoreType } from "@/hooks/use-issue-layout-store";
-// plane web imports
+// plandy web imports
 import { useWorkFlowFDragNDrop } from "@/components/workflow";
 // local imports
 import type { TRenderQuickActions } from "../list/list-view-types";

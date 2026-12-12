@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,8 +11,8 @@ from django.test import Client
 from django.urls import reverse
 from django.utils import timezone
 
-from plane.authentication.adapter.error import AUTHENTICATION_ERROR_CODES, AuthenticationException
-from plane.license.models import Instance
+from plandy.authentication.adapter.error import AUTHENTICATION_ERROR_CODES, AuthenticationException
+from plandy.license.models import Instance
 
 EXTERNAL_NEXT_PATH = "https://example.com/board"
 
@@ -49,7 +49,7 @@ class TestGiteaErrorRedirectNextPath:
             error_message="GITEA_NOT_CONFIGURED",
         )
 
-        with patch("plane.authentication.views.space.gitea.GiteaOAuthProvider", side_effect=not_configured):
+        with patch("plandy.authentication.views.space.gitea.GiteaOAuthProvider", side_effect=not_configured):
             response = Client().get(reverse("space-gitea-initiate"), {"next_path": EXTERNAL_NEXT_PATH})
 
         assert response.status_code == 302

@@ -1,16 +1,16 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import type {
   SingleOrArray,
   IFilterOption,
   TFilterProperty,
   TMultiSelectFilterFieldConfig,
   TFilterConditionNodeForDisplay,
-} from "@plane/types";
-import { useTranslation } from "@plane/i18n";
-import { Select } from "@plane/blocks/select";
-import { cn, toFilterArray, getFilterValueLength } from "@plane/utils";
+} from "@plandy/types";
+import { useTranslation } from "@plandy/i18n";
+import { Select } from "@plandy/blocks/select";
+import { cn, toFilterArray, getFilterValueLength } from "@plandy/utils";
 // local imports
 import { SelectedOptionsDisplay } from "./selected-options-display";
 import { loadOptions } from "./shared";
@@ -26,7 +26,7 @@ export const MultiSelectFilterValueInput = observer(function MultiSelectFilterVa
   props: TMultiSelectFilterValueInputProps<P>
 ) {
   const { config, condition, isDisabled, onChange } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [options, setOptions] = useState<IFilterOption<string>[]>([]);

@@ -1,15 +1,15 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ArrowNarrowRightOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tabs } from "@makeplane/propel/components/tabs";
+import { ArrowNarrowRightOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tabs } from "@makeplandy/propel/components/tabs";
 // hooks
 import { useQueryParams } from "@/hooks/use-query-params";
-// plane web components
+// plandy web components
 import type { TPageNavigationPaneTab } from "@/components/pages/navigation-pane/tab-panels";
 // store
 import type { EPageStoreType } from "@/hooks/store";

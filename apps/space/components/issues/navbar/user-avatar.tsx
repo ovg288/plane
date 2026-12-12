@@ -2,15 +2,15 @@ import { useEffect, useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { Link } from "react-router";
 import { usePathname, useSearchParams } from "next/navigation";
-// plane imports
-import { API_BASE_URL } from "@plane/constants";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { LogOutOutline } from "@makeplane/propel/icons";
-import { AuthService } from "@plane/services";
-import { getFileURL } from "@plane/utils";
+// plandy imports
+import { API_BASE_URL } from "@plandy/constants";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { LogOutOutline } from "@makeplandy/propel/icons";
+import { AuthService } from "@plandy/services";
+import { getFileURL } from "@plandy/utils";
 // helpers
 import { queryParamGenerator } from "@/helpers/query-param-generator";
 // hooks

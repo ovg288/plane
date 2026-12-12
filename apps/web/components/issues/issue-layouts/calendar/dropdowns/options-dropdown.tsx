@@ -9,16 +9,16 @@ import {
   MenuRadioItem,
   MenuSeparator,
   MenuTrigger,
-} from "@makeplane/propel/components/menu";
-import { ChevronUpOutline, MoreVerticalOutline } from "@makeplane/propel/icons";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-// plane imports
-import type { TSupportedFilterTypeForUpdate } from "@plane/constants";
-import { CALENDAR_LAYOUTS, EIssueFilterType } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TCalendarLayouts, TSupportedFilterForUpdate } from "@plane/types";
+} from "@makeplandy/propel/components/menu";
+import { ChevronUpOutline, MoreVerticalOutline } from "@makeplandy/propel/icons";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+// plandy imports
+import type { TSupportedFilterTypeForUpdate } from "@plandy/constants";
+import { CALENDAR_LAYOUTS, EIssueFilterType } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TCalendarLayouts, TSupportedFilterForUpdate } from "@plandy/types";
 // hooks
 import { useCalendarView } from "@/hooks/store/use-calendar-view";
 import useSize from "@/hooks/use-window-size";

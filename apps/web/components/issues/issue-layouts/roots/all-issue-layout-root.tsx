@@ -2,11 +2,11 @@ import React, { useCallback, useMemo } from "react";
 import { observer } from "mobx-react";
 import { useParams, useSearchParams } from "next/navigation";
 import useSWR from "swr";
-// plane imports
-import { ISSUE_DISPLAY_FILTERS_BY_PAGE } from "@plane/constants";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import type { EIssueLayoutTypes } from "@plane/types";
-import { EIssuesStoreType, STATIC_VIEW_TYPES } from "@plane/types";
+// plandy imports
+import { ISSUE_DISPLAY_FILTERS_BY_PAGE } from "@plandy/constants";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import type { EIssueLayoutTypes } from "@plandy/types";
+import { EIssuesStoreType, STATIC_VIEW_TYPES } from "@plandy/types";
 // assets
 // components
 import { IssuePeekOverview } from "@/components/issues/peek-overview";

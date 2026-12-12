@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-// plane imports
-import { ISSUE_PRIORITIES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { PriorityIcon } from "@plane/blocks/icons";
-import type { TIssuePriorities } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { ISSUE_PRIORITIES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { PriorityIcon } from "@plandy/blocks/icons";
+import type { TIssuePriorities } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 export type TReadonlyPriorityProps = {
   className?: string;

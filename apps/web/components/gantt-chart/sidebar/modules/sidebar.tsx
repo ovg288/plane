@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 // ui
-import { GANTT_TIMELINE_TYPE } from "@plane/types";
-import type { IBlockUpdateData } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
+import { GANTT_TIMELINE_TYPE } from "@plandy/types";
+import type { IBlockUpdateData } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
 // components
 // hooks
 import { useTimeLineChart } from "@/hooks/use-timeline-chart";

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,7 +13,7 @@ import uuid
 import pytest
 from rest_framework import status
 
-from plane.db.models import Page, PageVersion, Project, ProjectMember, ProjectPage, User
+from plandy.db.models import Page, PageVersion, Project, ProjectMember, ProjectPage, User
 
 
 def _urls(slug, project_id, page_id, version_id):
@@ -41,7 +41,7 @@ class TestPageGuestViewScope:
     owns a public page in it."""
 
     def _setup(self, workspace, guest, guest_view_all_features):
-        owner = User.objects.create(email=f"owner-{uuid.uuid4().hex[:8]}@plane.so", username=uuid.uuid4().hex[:8])
+        owner = User.objects.create(email=f"owner-{uuid.uuid4().hex[:8]}@plandy.so", username=uuid.uuid4().hex[:8])
         project = Project.objects.create(
             name="Project", identifier="PGV", workspace=workspace, guest_view_all_features=guest_view_all_features
         )

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane utils
-import { cn, renderFormattedDate } from "@plane/utils";
+// plandy utils
+import { cn, renderFormattedDate } from "@plandy/utils";
 //helpers
 //
 //hooks

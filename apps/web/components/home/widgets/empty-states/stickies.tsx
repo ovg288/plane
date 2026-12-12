@@ -1,5 +1,5 @@
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
 
 export function StickiesEmptyState() {
   const { t } = useTranslation();

@@ -3,8 +3,8 @@
 from django.conf import settings
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.api
-import plane.db.models.webhook
+import plandy.db.models.api
+import plandy.db.models.webhook
 import uuid
 
 
@@ -44,8 +44,8 @@ class Migration(migrations.Migration):
                     "url",
                     models.URLField(
                         validators=[
-                            plane.db.models.webhook.validate_schema,
-                            plane.db.models.webhook.validate_domain,
+                            plandy.db.models.webhook.validate_schema,
+                            plandy.db.models.webhook.validate_domain,
                         ]
                     ),
                 ),
@@ -53,7 +53,7 @@ class Migration(migrations.Migration):
                 (
                     "secret_key",
                     models.CharField(
-                        default=plane.db.models.webhook.generate_token,
+                        default=plandy.db.models.webhook.generate_token,
                         max_length=255,
                     ),
                 ),
@@ -134,7 +134,7 @@ class Migration(migrations.Migration):
             name="token",
             field=models.CharField(
                 db_index=True,
-                default=plane.db.models.api.generate_token,
+                default=plandy.db.models.api.generate_token,
                 max_length=255,
                 unique=True,
             ),

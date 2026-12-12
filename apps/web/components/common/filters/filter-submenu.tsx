@@ -1,14 +1,14 @@
 import type { ReactNode } from "react";
 import { useState } from "react";
-// plane imports
+// plandy imports
 import {
   MenuCheckboxItem,
   MenuSearch,
   MenuSubmenu,
   MenuSubmenuContent,
   MenuSubmenuTrigger,
-} from "@makeplane/propel/components/menu";
-import { useTranslation } from "@plane/i18n";
+} from "@makeplandy/propel/components/menu";
+import { useTranslation } from "@plandy/i18n";
 
 export type TFilterSubmenuOption<V extends string | number = string> = {
   value: V;
@@ -45,7 +45,7 @@ export function FilterSubmenuCount({ count }: { count: number }) {
  */
 export function FilterSubmenu<V extends string | number = string>(props: Props<V>) {
   const { label, options, appliedFilters, onToggle, searchable = false, children, onOpenChange } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [searchQuery, setSearchQuery] = useState("");

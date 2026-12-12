@@ -1,11 +1,11 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { IntakeStateSelect as IntakeStateSelectBlock } from "@plane/blocks/property-select";
-import type { IntakeStateOption } from "@plane/blocks/property-select";
-import type { SelectPaginationParams, SelectVariant } from "@plane/blocks/select";
-import { useTranslation } from "@plane/i18n";
-import type { IIntakeState, TPaginatedResponse } from "@plane/types";
+// plandy imports
+import { IntakeStateSelect as IntakeStateSelectBlock } from "@plandy/blocks/property-select";
+import type { IntakeStateOption } from "@plandy/blocks/property-select";
+import type { SelectPaginationParams, SelectVariant } from "@plandy/blocks/select";
+import { useTranslation } from "@plandy/i18n";
+import type { IIntakeState, TPaginatedResponse } from "@plandy/types";
 // hooks
 import { useProjectState } from "@/hooks/store/use-project-state";
 

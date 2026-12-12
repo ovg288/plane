@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -24,7 +24,7 @@ are actually a member of.
 import pytest
 from rest_framework import status
 
-from plane.db.models import (
+from plandy.db.models import (
     Issue,
     Project,
     ProjectMember,
@@ -170,7 +170,7 @@ class TestSubIssuesCrossProjectScope:
         task does an unscoped lookup + updated_at bump on whatever id it receives).
         """
         mock_activity = mocker.patch(
-            "plane.app.views.issue.sub_issue.issue_activity.delay"
+            "plandy.app.views.issue.sub_issue.issue_activity.delay"
         )
         url = SUB_ISSUES_URL.format(
             slug=workspace.slug, project_id=project_a.id, issue_id=parent_a.id

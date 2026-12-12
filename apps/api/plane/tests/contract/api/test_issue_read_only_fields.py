@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,9 +13,9 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.api.serializers import IssueSerializer
-from plane.db.models import APIToken, Issue, Project, ProjectMember, WorkspaceMember
-from plane.tests.factories import UserFactory
+from plandy.api.serializers import IssueSerializer
+from plandy.db.models import APIToken, Issue, Project, ProjectMember, WorkspaceMember
+from plandy.tests.factories import UserFactory
 
 
 READ_ONLY_FIELDS = [
@@ -43,8 +43,8 @@ def test_patch_does_not_set_read_only_field(workspace, create_user, field, value
     client.credentials(HTTP_X_API_KEY=token.token)
 
     with (
-        mock.patch("plane.api.views.issue.issue_activity") as issue_activity,
-        mock.patch("plane.api.views.issue.model_activity") as model_activity,
+        mock.patch("plandy.api.views.issue.issue_activity") as issue_activity,
+        mock.patch("plandy.api.views.issue.model_activity") as model_activity,
     ):
         response = client.patch(
             f"/api/v1/workspaces/{workspace.slug}/projects/{project.id}/work-items/{issue.id}/",

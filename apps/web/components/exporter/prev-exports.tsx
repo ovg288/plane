@@ -1,19 +1,19 @@
 import { useCallback, useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import useSWR, { mutate } from "swr";
-import { RefreshOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Pagination } from "@makeplane/propel/components/pagination";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import type { IExportData } from "@plane/types";
+import { RefreshOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Pagination } from "@makeplandy/propel/components/pagination";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import type { IExportData } from "@plandy/types";
 // components
 import { DataTable } from "@/components/common/data-table";
 import { ImportExportSettingsLoader } from "@/components/ui/loader/settings/import-and-export";
 // constants
-import { EXPORT_SERVICES_LIST } from "@plane/constants";
+import { EXPORT_SERVICES_LIST } from "@plandy/constants";
 // services
 import { IntegrationService } from "@/services/integrations";
 // local imports

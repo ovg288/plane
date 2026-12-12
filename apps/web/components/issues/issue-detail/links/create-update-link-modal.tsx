@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { useTranslation } from "@plane/i18n";
-// plane types
-import { Button } from "@makeplane/propel/components/button";
-import type { TIssueLinkEditableFields, TIssueServiceType } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+// plandy types
+import { Button } from "@makeplandy/propel/components/button";
+import type { TIssueLinkEditableFields, TIssueServiceType } from "@plandy/types";
 import {
   Dialog,
   DialogActions,
@@ -14,8 +14,8 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { InputField } from "@makeplane/propel/components/input-field";
+} from "@makeplandy/propel/components/dialog";
+import { InputField } from "@makeplandy/propel/components/input-field";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // types

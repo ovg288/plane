@@ -1,7 +1,7 @@
-// plane imports
-import { API_BASE_URL } from "@plane/constants";
-import { EIssueServiceType } from "@plane/types";
-import type { TDescriptionVersionsListResponse, TDescriptionVersionDetails, TIssueServiceType } from "@plane/types";
+// plandy imports
+import { API_BASE_URL } from "@plandy/constants";
+import { EIssueServiceType } from "@plandy/types";
+import type { TDescriptionVersionsListResponse, TDescriptionVersionDetails, TIssueServiceType } from "@plandy/types";
 // helpers
 // services
 import { APIService } from "@/services/api.service";

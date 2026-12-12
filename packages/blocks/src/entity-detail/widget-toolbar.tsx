@@ -1,15 +1,15 @@
 import { Children, Fragment, isValidElement } from "react";
 import type { ReactNode } from "react";
-import { Icon } from "@makeplane/propel/components/icon";
+import { Icon } from "@makeplandy/propel/components/icon";
 import {
   Toolbar,
   ToolbarButton,
   ToolbarGroup,
   ToolbarMenuTriggerButton,
   ToolbarSeparator,
-} from "@makeplane/propel/components/toolbar";
-import type { ToolbarButtonProps, ToolbarMenuTriggerButtonProps } from "@makeplane/propel/components/toolbar";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
+} from "@makeplandy/propel/components/toolbar";
+import type { ToolbarButtonProps, ToolbarMenuTriggerButtonProps } from "@makeplandy/propel/components/toolbar";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
 
 export type EntityDetailWidgetToolbarProps = {
   /** `EntityDetailWidgetToolbarGroup`s; falsy children are skipped, so groups can render conditionally. */

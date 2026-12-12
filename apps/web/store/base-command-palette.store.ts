@@ -1,10 +1,10 @@
 import { observable, action, computed, makeObservable, runInAction } from "mobx";
 import { computedFn } from "mobx-utils";
-// plane imports
-import type { TCreateModalStoreTypes, TCreatePageModal } from "@plane/constants";
-import { DEFAULT_CREATE_PAGE_MODAL_DATA, EPageAccess } from "@plane/constants";
-import type { TProfileSettingsTabs } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
+// plandy imports
+import type { TCreateModalStoreTypes, TCreatePageModal } from "@plandy/constants";
+import { DEFAULT_CREATE_PAGE_MODAL_DATA, EPageAccess } from "@plandy/constants";
+import type { TProfileSettingsTabs } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
 // lib
 import { store } from "@/lib/store-context";
 

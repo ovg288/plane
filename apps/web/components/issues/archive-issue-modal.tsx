@@ -1,10 +1,10 @@
 import { useState } from "react";
 // i18n
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // types
-import { ConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
-import type { TDeDupeIssue, TIssue } from "@plane/types";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import type { TDeDupeIssue, TIssue } from "@plandy/types";
 // hooks
 import { useIssues } from "@/hooks/store/use-issues";
 import { useProject } from "@/hooks/store/use-project";

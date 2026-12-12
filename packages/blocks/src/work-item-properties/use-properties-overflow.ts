@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { measureTextWidth } from "@plane/utils";
+import { measureTextWidth } from "@plandy/utils";
 import { partitionWorkItemProperties } from "./partition";
 import type { WorkItemPropertyEntry, WorkItemPropertyVariant } from "./types";
 

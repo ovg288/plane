@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,8 +8,8 @@ ignored and not recorded as activity."""
 import pytest
 from rest_framework import status
 
-from plane.celery import app as celery_app
-from plane.db.models import Intake, IntakeIssue, Issue, IssueActivity, Project, ProjectMember, State
+from plandy.celery import app as celery_app
+from plandy.db.models import Intake, IntakeIssue, Issue, IssueActivity, Project, ProjectMember, State
 
 
 @pytest.fixture(autouse=True)

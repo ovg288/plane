@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { setPromiseToast } from "@plane/blocks/toast";
-import type { IProject } from "@plane/types";
-import { Switch } from "@makeplane/propel/components/switch";
+// plandy imports
+import { setPromiseToast } from "@plandy/blocks/toast";
+import type { IProject } from "@plandy/types";
+import { Switch } from "@makeplandy/propel/components/switch";
 // components
 import { SettingsBoxedControlItem } from "@/components/settings/boxed-control-item";
 // hooks

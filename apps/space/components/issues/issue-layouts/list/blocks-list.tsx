@@ -1,6 +1,6 @@
 import type { MutableRefObject } from "react";
 // types
-import type { IIssueDisplayProperties } from "@plane/types";
+import type { IIssueDisplayProperties } from "@plandy/types";
 import { IssueBlock } from "./block";
 
 interface Props {

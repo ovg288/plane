@@ -1,6 +1,6 @@
 import React from "react";
 // ui
-import { Loader } from "@plane/blocks/skeleton";
+import { Loader } from "@plandy/blocks/skeleton";
 import { InboxSidebarLoader } from "./inbox-sidebar-loader";
 
 export function InboxLayoutLoader() {

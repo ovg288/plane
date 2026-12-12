@@ -1,15 +1,15 @@
 import { observer } from "mobx-react";
 
-import { CopyOutline, DeleteOutline, EditOutline } from "@makeplane/propel/icons";
-// plane types
-import { Icon as PropelIcon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { ILinkDetails } from "@plane/types";
-// plane ui
-import { getIconForLink, copyTextToClipboard, calculateTimeAgo } from "@plane/utils";
+import { CopyOutline, DeleteOutline, EditOutline } from "@makeplandy/propel/icons";
+// plandy types
+import { Icon as PropelIcon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { ILinkDetails } from "@plandy/types";
+// plandy ui
+import { getIconForLink, copyTextToClipboard, calculateTimeAgo } from "@plandy/utils";
 // helpers
 //
 // hooks
@@ -25,7 +25,7 @@ type Props = {
 
 export const ModulesLinksListItem = observer(function ModulesLinksListItem(props: Props) {
   const { handleDeleteLink, handleEditLink, isEditingAllowed, link } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getUserDetails } = useMember();

@@ -1,12 +1,12 @@
 import React, { useState } from "react";
 import { observer } from "mobx-react";
 // types
-import { PROJECT_ERROR_MESSAGES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { TIssue } from "@plane/types";
+import { PROJECT_ERROR_MESSAGES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssue } from "@plandy/types";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
 // constants
 // hooks
 import { useProject } from "@/hooks/store/use-project";

@@ -1,10 +1,10 @@
-@import "@plane/tailwind-config/index.css";
-@import "@plane/editor/styles";
+@import "@plandy/tailwind-config/index.css";
+@import "@plandy/editor/styles";
 @plugin "@tailwindcss/typography";
 
 /* stickies and editor colors
  * Text colors and the themed light/dark background ramps come from
- * @plane/editor/styles (imported above), which is their single source of truth.
+ * @plandy/editor/styles (imported above), which is their single source of truth.
  * Only the un-themed :root fallback below is kept: the editor package declares
  * background colors solely under [data-theme*="light"] / [data-theme*="dark"],
  * so without this they are undefined until a theme lands on the element. */

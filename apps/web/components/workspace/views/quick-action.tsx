@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { MoreHorizontalOutline } from "@makeplane/propel/icons";
-import { getRenderableItems, resolveItemVariant } from "@plane/blocks/context-menu";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspaceView } from "@plane/types";
-import { copyUrlToClipboard } from "@plane/utils";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { MoreHorizontalOutline } from "@makeplandy/propel/icons";
+import { getRenderableItems, resolveItemVariant } from "@plandy/blocks/context-menu";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspaceView } from "@plandy/types";
+import { copyUrlToClipboard } from "@plandy/utils";
 // helpers
 import { useViewMenuItems } from "@/components/common/quick-actions-helper";
 // hooks
@@ -29,7 +29,7 @@ export const WorkspaceViewQuickActions = observer(function WorkspaceViewQuickAct
   // states
   const [updateViewModal, setUpdateViewModal] = useState(false);
   const [deleteViewModal, setDeleteViewModal] = useState(false);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { data } = useUser();

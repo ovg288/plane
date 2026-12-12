@@ -1,11 +1,11 @@
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { BarChart } from "@plane/blocks/charts/bar-chart";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import type { IUserProfileData } from "@plane/types";
-import { Card } from "@plane/blocks/card";
-import { Loader } from "@plane/blocks/skeleton";
-import { capitalizeFirstLetter } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { BarChart } from "@plandy/blocks/charts/bar-chart";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import type { IUserProfileData } from "@plandy/types";
+import { Card } from "@plandy/blocks/card";
+import { Loader } from "@plandy/blocks/skeleton";
+import { capitalizeFirstLetter } from "@plandy/utils";
 
 type Props = {
   userProfile: IUserProfileData | undefined;

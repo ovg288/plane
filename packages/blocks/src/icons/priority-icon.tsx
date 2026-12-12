@@ -1,6 +1,6 @@
 import * as React from "react";
-import { cn } from "@plane/utils";
-import { PriorityUrgent, PriorityNone, PriorityHigh, PriorityLow, PriorityMedium } from "@makeplane/propel/icons";
+import { cn } from "@plandy/utils";
+import { PriorityUrgent, PriorityNone, PriorityHigh, PriorityLow, PriorityMedium } from "@makeplandy/propel/icons";
 
 export type IssuePriority = "urgent" | "high" | "medium" | "low" | "none";
 

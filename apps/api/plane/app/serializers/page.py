@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,11 +8,11 @@ import base64
 
 # Module imports
 from .base import BaseSerializer
-from plane.utils.content_validator import (
+from plandy.utils.content_validator import (
     validate_binary_data,
     validate_html_content,
 )
-from plane.db.models import (
+from plandy.db.models import (
     Page,
     PageLabel,
     Label,

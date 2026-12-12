@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,7 +13,7 @@ from django.core.files.storage import FileSystemStorage
 from django.core.files.uploadedfile import SimpleUploadedFile
 from rest_framework import status
 
-from plane.db.models import FileAsset, Issue, Project, ProjectMember
+from plandy.db.models import FileAsset, Issue, Project, ProjectMember
 
 ROUTES = ["workspace", "user", "issue_attachment"]
 
@@ -40,8 +40,8 @@ def urls(workspace, create_user):
 def _upload(client, url, name, content_type, content=b"x"):
     upload = SimpleUploadedFile(name, content, content_type=content_type)
     with (
-        mock.patch("plane.app.views.issue.attachment.issue_activity"),
-        mock.patch("plane.app.views.issue.attachment.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.attachment.issue_activity"),
+        mock.patch("plandy.app.views.issue.attachment.base_host", return_value="http://testserver"),
     ):
         return client.post(url, {"asset": upload}, format="multipart")
 

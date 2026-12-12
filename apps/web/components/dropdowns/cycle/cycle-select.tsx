@@ -1,12 +1,12 @@
 import { useCallback, useMemo } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { CycleSelect as CycleSelectBlock } from "@plane/blocks/property-select";
-import type { CycleOption } from "@plane/blocks/property-select";
-import type { SelectPaginationParams, SelectTooltip, SelectTooltipOverride, SelectVariant } from "@plane/blocks/select";
-import { useTranslation } from "@plane/i18n";
-import type { ICycle, TCycleGroups, TPaginatedResponse } from "@plane/types";
+// plandy imports
+import { CycleSelect as CycleSelectBlock } from "@plandy/blocks/property-select";
+import type { CycleOption } from "@plandy/blocks/property-select";
+import type { SelectPaginationParams, SelectTooltip, SelectTooltipOverride, SelectVariant } from "@plandy/blocks/select";
+import { useTranslation } from "@plandy/i18n";
+import type { ICycle, TCycleGroups, TPaginatedResponse } from "@plandy/types";
 // hooks
 import { useCycle } from "@/hooks/store/use-cycle";
 

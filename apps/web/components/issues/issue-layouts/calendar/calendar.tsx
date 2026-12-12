@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { combine } from "@atlaskit/pragmatic-drag-and-drop/combine";
 import { autoScrollForElements } from "@atlaskit/pragmatic-drag-and-drop-auto-scroll/element";
 import { observer } from "mobx-react";
-// plane constants
-import type { TSupportedFilterTypeForUpdate } from "@plane/constants";
+// plandy constants
+import type { TSupportedFilterTypeForUpdate } from "@plandy/constants";
 // types
 import type {
   TGroupedIssues,
@@ -12,13 +12,13 @@ import type {
   TPaginationData,
   ICalendarWeek,
   TSupportedFilterForUpdate,
-} from "@plane/types";
-import { EIssuesStoreType, EIssueLayoutTypes } from "@plane/types";
+} from "@plandy/types";
+import { EIssuesStoreType, EIssueLayoutTypes } from "@plandy/types";
 // ui
-import { Spinner } from "@plane/blocks/spinner";
-import { renderFormattedPayloadDate, cn } from "@plane/utils";
+import { Spinner } from "@plandy/blocks/spinner";
+import { renderFormattedPayloadDate, cn } from "@plandy/utils";
 // constants
-import { MONTHS_LIST } from "@plane/constants";
+import { MONTHS_LIST } from "@plandy/constants";
 // helpers
 // hooks
 import { useIssues } from "@/hooks/store/use-issues";

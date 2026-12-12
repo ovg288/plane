@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,8 +16,8 @@ from uuid import uuid4
 import pytest
 from rest_framework.test import APIClient
 
-from plane.bgtasks.analytic_plot_export import analytic_export_task
-from plane.db.models import AnalyticView, Issue, Project, ProjectMember, State, User, WorkspaceMember
+from plandy.bgtasks.analytic_plot_export import analytic_export_task
+from plandy.db.models import AnalyticView, Issue, Project, ProjectMember, State, User, WorkspaceMember
 
 
 @pytest.fixture
@@ -37,7 +37,7 @@ def project(db, workspace, create_user):
 def guest(project):
     """A workspace member who is only a guest of ``project``, with one work item of their own."""
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"guest-{unique}@plane.so", username=f"guest_{unique}")
+    user = User.objects.create(email=f"guest-{unique}@plandy.so", username=f"guest_{unique}")
     WorkspaceMember.objects.create(workspace=project.workspace, member=user, role=15)
     ProjectMember.objects.create(project=project, member=user, workspace=project.workspace, role=5)
     issue = Issue.objects.create(
@@ -63,7 +63,7 @@ def counts(user, slug, project):
         query={},
         query_dict={"x_axis": "priority", "y_axis": "issue_count"},
     )
-    with patch("plane.bgtasks.analytic_plot_export.send_export_email") as send:
+    with patch("plandy.bgtasks.analytic_plot_export.send_export_email") as send:
         analytic_export_task(
             email=user.email, data={"x_axis": "state_id", "y_axis": "issue_count"}, slug=slug, user_id=str(user.id)
         )

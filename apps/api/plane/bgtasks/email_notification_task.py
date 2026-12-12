@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,11 +17,11 @@ from django.template.loader import render_to_string
 from django.utils import timezone
 
 # Module imports
-from plane.db.models import EmailNotificationLog, Issue, User
-from plane.license.utils.instance_value import get_email_configuration
-from plane.settings.redis import redis_instance
-from plane.utils.email import generate_plain_text_from_html
-from plane.utils.exception_logger import log_exception
+from plandy.db.models import EmailNotificationLog, Issue, User
+from plandy.license.utils.instance_value import get_email_configuration
+from plandy.settings.redis import redis_instance
+from plandy.utils.email import generate_plain_text_from_html
+from plandy.utils.exception_logger import log_exception
 
 
 def remove_unwanted_characters(input_text):
@@ -288,7 +288,7 @@ def send_email_notification(issue_id, notification_data, receiver_id, email_noti
                 )
                 msg.attach_alternative(html_content, "text/html")
                 msg.send()
-                logging.getLogger("plane.worker").info("Email Sent Successfully")
+                logging.getLogger("plandy.worker").info("Email Sent Successfully")
 
                 # Update the logs
                 EmailNotificationLog.objects.filter(pk__in=email_notification_ids).update(sent_at=timezone.now())
@@ -302,7 +302,7 @@ def send_email_notification(issue_id, notification_data, receiver_id, email_noti
                 release_lock(lock_id=lock_id)
                 return
         else:
-            logging.getLogger("plane.worker").info("Duplicate email received skipping")
+            logging.getLogger("plandy.worker").info("Duplicate email received skipping")
             return
     except (Issue.DoesNotExist, User.DoesNotExist):
         release_lock(lock_id=lock_id)

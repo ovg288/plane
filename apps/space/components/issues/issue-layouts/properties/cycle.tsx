@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
-// plane imports
-import { CycleSelect } from "@plane/blocks/property-select";
-import type { CycleOption } from "@plane/blocks/property-select";
-import type { SelectVariant } from "@plane/blocks/select";
-import { useTranslation } from "@plane/i18n";
-import type { TCycleGroups } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { CycleSelect } from "@plandy/blocks/property-select";
+import type { CycleOption } from "@plandy/blocks/property-select";
+import type { SelectVariant } from "@plandy/blocks/select";
+import { useTranslation } from "@plandy/i18n";
+import type { TCycleGroups } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // helpers
 import { READ_ONLY_SELECT_CLASSNAME, toSinglePage } from "@/helpers/select.helper";
 // hooks

@@ -1,12 +1,12 @@
 import { useMemo } from "react";
 import { isEmpty } from "lodash-es";
 import { observer } from "mobx-react";
-import { MenuSeparator } from "@makeplane/propel/components/menu";
-import { PreferencesOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-// plane imports
-import type { IIssueDisplayFilterOptions, ILayoutDisplayFiltersOptions, IIssueDisplayProperties } from "@plane/types";
-import { cn } from "@plane/utils";
+import { MenuSeparator } from "@makeplandy/propel/components/menu";
+import { PreferencesOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+// plandy imports
+import type { IIssueDisplayFilterOptions, ILayoutDisplayFiltersOptions, IIssueDisplayProperties } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // components
 import {
   FilterDisplayProperties,
@@ -33,7 +33,7 @@ export const SubIssueDisplayFilters = observer(function SubIssueDisplayFilters(p
     handleDisplayFiltersUpdate,
     displayFilters,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const isFilterApplied = useMemo(

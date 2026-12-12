@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
 
-// plane internal packages
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { WorkspaceAvatar } from "@makeplane/propel/components/workspace-avatar";
-import { NewTabOutline } from "@makeplane/propel/icons";
-import { WEB_BASE_URL } from "@plane/constants";
-import { getFileURL } from "@plane/utils";
+// plandy internal packages
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { WorkspaceAvatar } from "@makeplandy/propel/components/workspace-avatar";
+import { NewTabOutline } from "@makeplandy/propel/icons";
+import { WEB_BASE_URL } from "@plandy/constants";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useWorkspace } from "@/hooks/store";
 

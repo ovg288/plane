@@ -1,5 +1,5 @@
 {
-  "name": "@plane/tailwind-config",
+  "name": "@plandy/tailwind-config",
   "version": "1.5.1",
   "private": true,
   "description": "common tailwind configuration across monorepo",
@@ -13,7 +13,7 @@
     "./postcss.config.js": "./postcss.config.js"
   },
   "dependencies": {
-    "@makeplane/propel": "catalog:",
+    "@makeplandy/propel": "catalog:",
     "@tailwindcss/postcss": "catalog:",
     "postcss": "catalog:"
   },

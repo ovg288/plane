@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane package imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { Tabs, TabsList, TabsPanel } from "@makeplane/propel/components/tabs";
+// plandy package imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { Tabs, TabsList, TabsPanel } from "@makeplandy/propel/components/tabs";
 // components
 import AnalyticsFilterActions from "@/components/analytics/analytics-filter-actions";
 import { PageHead } from "@/components/core/page-title";
@@ -19,7 +19,7 @@ import type { Route } from "./+types/page";
 function AnalyticsPage({ params }: Route.ComponentProps) {
   const { tabId } = params;
 
-  // plane imports
+  // plandy imports
   const { t } = useTranslation();
 
   // store hooks

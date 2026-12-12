@@ -1,10 +1,10 @@
 import { useCallback, useMemo, useState } from "react";
 
-import { AddOutline } from "@makeplane/propel/icons";
-// plane imports
-import { setToast } from "@plane/blocks/toast";
-import type { TIssueLink } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import { AddOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssueLink } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // local imports

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -21,7 +21,7 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     FileAsset,
     Issue,
     IssueComment,
@@ -85,7 +85,7 @@ def project(db, workspace, create_user):
 def guest(db, workspace, project):
     """An active project GUEST (role 5)."""
     user = User.objects.create(
-        email=f"guest-{uuid4().hex[:8]}@plane.so",
+        email=f"guest-{uuid4().hex[:8]}@plandy.so",
         username=f"guest_{uuid4().hex[:8]}",
         first_name="Guest",
     )

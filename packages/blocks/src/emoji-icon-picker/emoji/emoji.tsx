@@ -1,10 +1,10 @@
 import { useEffect, useRef } from "react";
 import { EmojiPicker } from "frimousse";
-import { Icon } from "@makeplane/propel/components/icon";
-import { InputGroup } from "@makeplane/propel/components/input";
-import { Input } from "@makeplane/propel/elements/input";
-import { SearchOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { InputGroup } from "@makeplandy/propel/components/input";
+import { Input } from "@makeplandy/propel/elements/input";
+import { SearchOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 
 /** Emoji cells per row; rows are a fixed grid of 32px cells so every column fits the picker. */
 const EMOJI_COLUMNS = 9;

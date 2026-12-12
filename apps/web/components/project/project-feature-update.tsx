@@ -1,14 +1,14 @@
 import { observer } from "mobx-react";
 import Link from "next/link";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import { DialogActions, DialogBody, DialogInfo, DialogMain } from "@makeplane/propel/components/dialog";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
+import { Button } from "@makeplandy/propel/components/button";
+import { DialogActions, DialogBody, DialogInfo, DialogMain } from "@makeplandy/propel/components/dialog";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
 // components
 // hooks
 import { useProject } from "@/hooks/store/use-project";
-// plane web imports
+// plandy web imports
 import { ProjectFeaturesList } from "@/components/project/settings/features-list";
 
 type Props = {

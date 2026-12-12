@@ -1,17 +1,17 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 # Python imports
 import base64
 import nh3
-from plane.utils.exception_logger import log_exception
+from plandy.utils.exception_logger import log_exception
 from bs4 import BeautifulSoup
 from collections import defaultdict
 import logging
 import re
 
-logger = logging.getLogger("plane.api")
+logger = logging.getLogger("plandy.api")
 
 # Maximum allowed size for binary data (10MB)
 MAX_SIZE = 10 * 1024 * 1024

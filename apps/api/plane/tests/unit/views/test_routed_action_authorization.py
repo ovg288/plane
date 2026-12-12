@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -35,7 +35,7 @@ def _routed_actions():
     BaseViewSet subclass."""
     from django.urls import get_resolver
 
-    from plane.app.views.base import BaseViewSet
+    from plandy.app.views.base import BaseViewSet
 
     found = {}
 
@@ -80,7 +80,7 @@ def _guard_rejected():
 # stay a deliberate, reviewed statement rather than an accident.
 #
 # Every entry was checked against all clients (CE apps/web, space, admin,
-# packages; the full EE tree; the frozen plane-one snapshot) and has no caller.
+# packages; the full EE tree; the frozen plandy-one snapshot) and has no caller.
 # Notably every PUT here is dead product-wide: the only put() calls that touch
 # an app URL are updateModule (no callers anywhere) and updateState (no PUT
 # route exists). Every live mutation path uses PATCH.
@@ -172,12 +172,12 @@ def test_guard_rejected_routes_match_the_reviewed_manifest():
     assert not messages, "\n\n".join(messages)
 
 
-# The same fall-through shape on the other two surfaces. `plane.api` (external
-# v1) and `plane.space` (published boards) each define their OWN BaseViewSet,
+# The same fall-through shape on the other two surfaces. `plandy.api` (external
+# v1) and `plandy.space` (published boards) each define their OWN BaseViewSet,
 # duplicated from the app one, so the runtime guard does not reach them.
 #
-# `plane.api` is currently clean: both of its fall-throughs sit on viewsets with
-# real permission classes. Everything below is `plane.space`, all reads, all on
+# `plandy.api` is currently clean: both of its fall-throughs sit on viewsets with
+# real permission classes. Everything below is `plandy.space`, all reads, all on
 # the bare default permission class. They are listed rather than fixed here
 # because the published-board clients have not been checked against them and a
 # blanket refusal could break public boards.
@@ -187,11 +187,11 @@ def test_guard_rejected_routes_match_the_reviewed_manifest():
 # keeps arriving through.
 UNGUARDED_OTHER_SURFACE_ROUTES = frozenset(
     {
-        ("plane.space.views.issue", "CommentReactionPublicViewSet", "get", "list"),
-        ("plane.space.views.issue", "IssueCommentPublicViewSet", "get", "list"),
-        ("plane.space.views.issue", "IssueCommentPublicViewSet", "get", "retrieve"),
-        ("plane.space.views.issue", "IssueReactionPublicViewSet", "get", "list"),
-        ("plane.space.views.issue", "IssueVotePublicViewSet", "get", "list"),
+        ("plandy.space.views.issue", "CommentReactionPublicViewSet", "get", "list"),
+        ("plandy.space.views.issue", "IssueCommentPublicViewSet", "get", "list"),
+        ("plandy.space.views.issue", "IssueCommentPublicViewSet", "get", "retrieve"),
+        ("plandy.space.views.issue", "IssueReactionPublicViewSet", "get", "list"),
+        ("plandy.space.views.issue", "IssueVotePublicViewSet", "get", "list"),
     }
 )
 
@@ -213,9 +213,9 @@ def _other_surface_route_is_unguarded(viewset, action):
     # Imported rather than restated. An earlier version of this helper listed
     # only `(IsAuthenticated,)` and `()` as non-authorizing, which silently
     # treated `[AllowAny]` as a deliberate restrictive declaration — on
-    # plane.space, the one surface where AllowAny is routine. Sharing the guard's
+    # plandy.space, the one surface where AllowAny is routine. Sharing the guard's
     # own definition keeps the two from drifting apart again.
-    from plane.app.views.base import _NON_AUTHORIZING_PERMISSIONS
+    from plandy.app.views.base import _NON_AUTHORIZING_PERMISSIONS
 
     if action not in MIXIN_PROVIDED_ACTIONS:
         return False
@@ -247,7 +247,7 @@ def _other_surface_route_is_unguarded(viewset, action):
 
 
 def _other_surface_fall_throughs():
-    """Fall-throughs outside plane.app, found structurally.
+    """Fall-throughs outside plandy.app, found structurally.
 
     Cannot call the runtime guard here: these viewsets descend from a different,
     duplicated BaseViewSet that does not have it.
@@ -267,7 +267,7 @@ def _other_surface_fall_throughs():
             action_map = getattr(callback, "actions", None)
             if viewset is None or action_map is None:
                 continue
-            if viewset.__module__.startswith("plane.app"):
+            if viewset.__module__.startswith("plandy.app"):
                 continue
             for verb, action in action_map.items():
                 if verb == "head":  # DRF's runtime alias of "get"; see _routed_actions()
@@ -281,7 +281,7 @@ def _other_surface_fall_throughs():
 
 @pytest.mark.unit
 def test_other_surfaces_do_not_grow_new_fall_throughs():
-    """plane.api and plane.space must not accumulate more of this class.
+    """plandy.api and plandy.space must not accumulate more of this class.
 
     Asserted both ways, same reasoning as the app-surface manifest.
     """
@@ -298,7 +298,7 @@ def test_other_surfaces_do_not_grow_new_fall_throughs():
     messages = []
     if appeared:
         messages.append(
-            "New routed actions with no authorization outside plane.app. These surfaces "
+            "New routed actions with no authorization outside plandy.app. These surfaces "
             "have their own BaseViewSet and are NOT covered by the runtime guard, so "
             "each of these is served by a DRF mixin under the bare default permission "
             "class.\n" + render(appeared)
@@ -316,7 +316,7 @@ def test_other_surfaces_do_not_grow_new_fall_throughs():
 def test_other_surface_scan_treats_inherited_partial_update_as_authorized_via_update():
     """The other-surface scan must mirror the runtime guard's partial_update rule.
 
-    A secondary-surface viewset (`plane.api`/`plane.space`) that overrides
+    A secondary-surface viewset (`plandy.api`/`plandy.space`) that overrides
     update() but inherits DRF's partial_update() authorizes PATCH transitively,
     exactly like the app-surface guard already recognises in
     `_resolved_action_is_authorized()`. Without the matching exemption here, the
@@ -361,7 +361,7 @@ def test_guard_is_actually_wired_into_request_handling():
     """
     from rest_framework.test import APIRequestFactory, force_authenticate
 
-    from plane.app.views.base import BaseViewSet
+    from plandy.app.views.base import BaseViewSet
 
     class _User:
         is_authenticated = True
@@ -407,7 +407,7 @@ def test_guard_recognises_the_patterns_it_must_not_reject():
     Each of these is a shape that looks like a fall-through but is authorized,
     and rejecting any of them would break working endpoints.
     """
-    from plane.app.views.base import BaseViewSet
+    from plandy.app.views.base import BaseViewSet
 
     class OwnImplementation(BaseViewSet):
         def partial_update(self, request):  # pragma: no cover - never called
@@ -510,7 +510,7 @@ def test_guard_uses_effective_permissions_not_the_static_class_attribute():
     """
     from rest_framework.permissions import IsAuthenticated
 
-    from plane.app.views.base import BaseViewSet
+    from plandy.app.views.base import BaseViewSet
 
     class DenyAll:
         """A real, restrictive permission that is not in the non-authorizing set."""

@@ -1,8 +1,8 @@
 import type { Editor } from "@tiptap/core";
 import { useState } from "react";
-// plane imports
-import { Toolbar } from "@makeplane/propel/elements/toolbar";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Toolbar } from "@makeplandy/propel/elements/toolbar";
+import { cn } from "@plandy/utils";
 // local imports
 import type { TCustomImageAlignment } from "../../types";
 import { ImageAlignmentAction } from "./alignment";

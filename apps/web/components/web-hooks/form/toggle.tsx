@@ -1,8 +1,8 @@
 import type { Control } from "react-hook-form";
 import { Controller } from "react-hook-form";
 // constants
-import type { IWebhook } from "@plane/types";
-import { Switch } from "@makeplane/propel/components/switch";
+import type { IWebhook } from "@plandy/types";
+import { Switch } from "@makeplandy/propel/components/switch";
 
 interface IWebHookToggle {
   control: Control<IWebhook, any>;

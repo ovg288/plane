@@ -1,13 +1,13 @@
 import type { Editor } from "@tiptap/core";
 
 import { useCallback, useId, useRef, useState } from "react";
-import { DeleteOutline, LinkOutline, TickOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { PopoverPopup } from "@makeplane/propel/elements/popover";
-import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplane/propel/elements/toolbar";
+import { DeleteOutline, LinkOutline, TickOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { PopoverPopup } from "@makeplandy/propel/elements/popover";
+import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplandy/propel/elements/toolbar";
 // constants
 import { CORE_EXTENSIONS } from "@/constants/extension";
 // helpers

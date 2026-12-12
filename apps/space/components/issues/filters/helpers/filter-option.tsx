@@ -1,8 +1,8 @@
 import React from "react";
-// plane imports
-import { Checkbox, CheckboxIndicator } from "@makeplane/propel/elements/checkbox";
-import { Radio, RadioIndicator } from "@makeplane/propel/elements/radio";
-import { TickOutline } from "@makeplane/propel/icons";
+// plandy imports
+import { Checkbox, CheckboxIndicator } from "@makeplandy/propel/elements/checkbox";
+import { Radio, RadioIndicator } from "@makeplandy/propel/elements/radio";
+import { TickOutline } from "@makeplandy/propel/icons";
 
 type Props = {
   icon?: React.ReactNode;

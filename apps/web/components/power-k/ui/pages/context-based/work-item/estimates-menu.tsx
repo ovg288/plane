@@ -1,12 +1,12 @@
 import { Command } from "cmdk";
 import { observer } from "mobx-react";
-import { EstimateOutline } from "@makeplane/propel/icons";
-// plane types
-import { useTranslation } from "@plane/i18n";
-import { EEstimateSystem } from "@plane/types";
-import type { TIssue } from "@plane/types";
-import { Spinner } from "@plane/blocks/spinner";
-import { convertMinutesToHoursMinutesString } from "@plane/utils";
+import { EstimateOutline } from "@makeplandy/propel/icons";
+// plandy types
+import { useTranslation } from "@plandy/i18n";
+import { EEstimateSystem } from "@plandy/types";
+import type { TIssue } from "@plandy/types";
+import { Spinner } from "@plandy/blocks/spinner";
+import { convertMinutesToHoursMinutesString } from "@plandy/utils";
 // hooks
 import { useEstimate, useProjectEstimates } from "@/hooks/store/estimates";
 // local imports

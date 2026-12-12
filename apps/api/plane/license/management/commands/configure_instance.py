@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,15 +9,15 @@ import os
 from django.core.management.base import BaseCommand, CommandError
 
 # Module imports
-from plane.license.models import InstanceConfiguration
-from plane.utils.instance_config_variables import instance_config_variables
+from plandy.license.models import InstanceConfiguration
+from plandy.utils.instance_config_variables import instance_config_variables
 
 
 class Command(BaseCommand):
     help = "Configure instance variables"
 
     def handle(self, *args, **options):
-        from plane.license.utils.encryption import encrypt_data
+        from plandy.license.utils.encryption import encrypt_data
 
         mandatory_keys = ["SECRET_KEY"]
 

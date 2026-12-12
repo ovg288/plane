@@ -1,13 +1,13 @@
 import { useFormContext } from "react-hook-form";
-// plane imports
-import { ETabIndices } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { DialogActions } from "@makeplane/propel/components/dialog";
-import type { IProject } from "@plane/types";
+// plandy imports
+import { ETabIndices } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { DialogActions } from "@makeplandy/propel/components/dialog";
+import type { IProject } from "@plandy/types";
 // ui
 // helpers
-import { getTabIndex } from "@plane/utils";
+import { getTabIndex } from "@plandy/utils";
 
 type Props = {
   handleClose: () => void;

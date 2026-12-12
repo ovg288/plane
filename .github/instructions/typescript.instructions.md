@@ -10,7 +10,7 @@ When writing TypeScript code, prioritize using modern features and best practice
 ## Global Themes Across 5.x
 
 1. **This repo uses legacy decorators.**
-   `@plane/decorators`, `@plane/logger` and `apps/live` enable `experimentalDecorators` (with `emitDecoratorMetadata` and `reflect-metadata`), and the controllers read their routes through `reflect-metadata`. Keep using that style there; do not mix in TC39 standard decorators, which also do not support parameter decorators.
+   `@plandy/decorators`, `@plandy/logger` and `apps/live` enable `experimentalDecorators` (with `emitDecoratorMetadata` and `reflect-metadata`), and the controllers read their routes through `reflect-metadata`. Keep using that style there; do not mix in TC39 standard decorators, which also do not support parameter decorators.
 
 2. **Type system is more precise and less noisy.**
    Major work went into narrowing, control flow analysis, error messages, and new helpers like `NoInfer`, inferred predicates, and better `undefined`/`never`/uninitialized checks.
@@ -80,7 +80,7 @@ Only use these when the package's `lib` includes ES2024/ESNext; with the current
 
 ### Classes
 
-- **Decorators**: Use the legacy `experimentalDecorators` style already used by `@plane/decorators`.
+- **Decorators**: Use the legacy `experimentalDecorators` style already used by `@plandy/decorators`.
 - **`super` Property Access (5.3)**: Avoid accessing instance fields via `super`.
 
 ### Error Handling

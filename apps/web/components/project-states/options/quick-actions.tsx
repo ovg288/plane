@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import { DefaultTabOutline, DeleteOutline, EditOutline, MoreHorizontalOutline } from "@makeplane/propel/icons";
-// plane imports
-import { ConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { IState, TStateOperationsCallbacks } from "@plane/types";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { DefaultTabOutline, DeleteOutline, EditOutline, MoreHorizontalOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { ConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { IState, TStateOperationsCallbacks } from "@plandy/types";
 
 type TStateQuickActions = {
   totalStates: number;
@@ -20,7 +20,7 @@ type TStateQuickActions = {
 /** The state row's "…" menu: edit, mark as default, and delete behind a confirmation. */
 export const StateQuickActions = observer(function StateQuickActions(props: TStateQuickActions) {
   const { totalStates, state, onEdit, stateOperationsCallbacks } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);

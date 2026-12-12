@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { Button } from "@makeplane/propel/components/button";
-import { Collapsible } from "@makeplane/propel/components/collapsible";
+import { Button } from "@makeplandy/propel/components/button";
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
 
 type Props = {
   openDeleteModal: () => void;

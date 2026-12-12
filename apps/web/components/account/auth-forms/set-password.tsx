@@ -3,16 +3,16 @@ import { useEffect, useMemo, useState } from "react";
 import { observer } from "mobx-react";
 import { useSearchParams } from "next/navigation";
 // icons
-import { HideOutline, ShowOutline } from "@makeplane/propel/icons";
-// plane imports
-import { InputField } from "@makeplane/propel/components/input-field";
-import { E_PASSWORD_STRENGTH } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
-import { PasswordStrengthIndicator } from "@plane/blocks/auth";
+import { HideOutline, ShowOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { E_PASSWORD_STRENGTH } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
+import { PasswordStrengthIndicator } from "@plandy/blocks/auth";
 // components
-import { getPasswordStrength } from "@plane/utils";
+import { getPasswordStrength } from "@plandy/utils";
 // hooks
 import { useUser } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";
@@ -54,7 +54,7 @@ export const SetPasswordForm = observer(function SetPasswordForm() {
   const [csrfToken, setCsrfToken] = useState<string | undefined>(undefined);
   const [isPasswordInputFocused, setIsPasswordInputFocused] = useState(false);
   const [isRetryPasswordInputFocused, setIsRetryPasswordInputFocused] = useState(false);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // hooks
   const { data: user, handleSetPassword } = useUser();

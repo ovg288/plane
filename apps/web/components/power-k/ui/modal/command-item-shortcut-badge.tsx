@@ -1,6 +1,6 @@
 import React from "react";
-// plane imports
-import { ArrowBlockUpOutline, CommandOutline, DeleteArrowOutline } from "@makeplane/propel/icons";
+// plandy imports
+import { ArrowBlockUpOutline, CommandOutline, DeleteArrowOutline } from "@makeplandy/propel/icons";
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";
 

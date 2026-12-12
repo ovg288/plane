@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,23 +12,23 @@ from urllib.parse import parse_qs, urlparse
 from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.core.validators import validate_email
-from plane.utils.url_security import pinned_fetch_following_redirects
+from plandy.utils.url_security import pinned_fetch_following_redirects
 
 # Django imports
 from django.utils import timezone
 
-from plane.bgtasks.user_activation_email_task import user_activation_email
+from plandy.bgtasks.user_activation_email_task import user_activation_email
 
 # Module imports
-from plane.db.models import FileAsset, Profile, User, WorkspaceMemberInvite
-from plane.license.models import InstanceAdmin
-from plane.license.utils.instance_value import get_configuration_value
-from plane.settings.storage import S3Storage
-from plane.utils.exception_logger import log_exception
-from plane.utils.host import base_host
-from plane.utils.ip_address import get_client_ip
-from plane.authentication.utils.account_claim import end_unverified_access
-from plane.authentication.utils.password import is_password_strong
+from plandy.db.models import FileAsset, Profile, User, WorkspaceMemberInvite
+from plandy.license.models import InstanceAdmin
+from plandy.license.utils.instance_value import get_configuration_value
+from plandy.settings.storage import S3Storage
+from plandy.utils.exception_logger import log_exception
+from plandy.utils.host import base_host
+from plandy.utils.ip_address import get_client_ip
+from plandy.authentication.utils.account_claim import end_unverified_access
+from plandy.authentication.utils.password import is_password_strong
 
 from .error import AUTHENTICATION_ERROR_CODES, AuthenticationException
 
@@ -42,7 +42,7 @@ class Adapter:
         self.callback = callback
         self.token_data = None
         self.user_data = None
-        self.logger = logging.getLogger("plane.authentication")
+        self.logger = logging.getLogger("plandy.authentication")
 
     def get_user_token(self, data, headers=None):
         raise NotImplementedError

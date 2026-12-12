@@ -12,11 +12,11 @@ import {
   ProjectsOutline,
   SettingsOutline,
   WorkItemsOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { EUserPermissionsLevel } from "@plane/constants";
-import type { ICycle, IModule, IPartialProject, IProjectView, IWorkspace } from "@plane/types";
-import { EUserProjectRoles, EUserWorkspaceRoles } from "@plane/types";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { EUserPermissionsLevel } from "@plandy/constants";
+import type { ICycle, IModule, IPartialProject, IProjectView, IWorkspace } from "@plandy/types";
+import { EUserProjectRoles, EUserWorkspaceRoles } from "@plandy/types";
 // components
 import type { TPowerKCommandConfig, TPowerKContext } from "@/components/power-k/core/types";
 import { handlePowerKNavigate } from "@/components/power-k/utils/navigation";

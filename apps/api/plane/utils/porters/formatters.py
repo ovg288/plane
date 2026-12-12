@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,7 +19,7 @@ from openpyxl import Workbook, load_workbook
 
 
 # Module imports
-from plane.utils.csv_utils import sanitize_csv_row, sanitize_csv_value
+from plandy.utils.csv_utils import sanitize_csv_row, sanitize_csv_value
 
 
 class BaseFormatter(ABC):

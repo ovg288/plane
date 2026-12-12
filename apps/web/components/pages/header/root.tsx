@@ -1,11 +1,11 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
-import { FilterOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import type { TPageFilterProps, TPageNavigationTabs } from "@plane/types";
-import { Header, EHeaderVariant } from "@plane/blocks/layout";
-import { calculateTotalFilters } from "@plane/utils";
+import { FilterOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import type { TPageFilterProps, TPageNavigationTabs } from "@plandy/types";
+import { Header, EHeaderVariant } from "@plandy/blocks/layout";
+import { calculateTotalFilters } from "@plandy/utils";
 // components
 import { FiltersDropdown } from "@/components/issues/issue-layouts/filters";
 // hooks

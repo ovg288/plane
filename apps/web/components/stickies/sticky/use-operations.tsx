@@ -1,10 +1,10 @@
 import { useMemo } from "react";
-// plane types
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { InstructionType, TSticky } from "@plane/types";
-// plane utils
-import { isCommentEmpty } from "@plane/utils";
+// plandy types
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { InstructionType, TSticky } from "@plandy/types";
+// plandy utils
+import { isCommentEmpty } from "@plandy/utils";
 // components
 import { STICKY_COLORS_LIST } from "@/components/editor/sticky-editor/color-palette";
 // hooks

@@ -1,6 +1,6 @@
 // services
-import { API_BASE_URL } from "@plane/constants";
-import type { IIssueFiltersResponse } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { IIssueFiltersResponse } from "@plandy/types";
 import { APIService } from "@/services/api.service";
 // types
 

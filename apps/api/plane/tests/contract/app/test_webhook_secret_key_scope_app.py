@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,8 +14,8 @@ secret_key by default and only reveals it on create / secret regeneration.
 import pytest
 from rest_framework import status
 
-from plane.app.serializers import WebhookSerializer
-from plane.db.models import Webhook
+from plandy.app.serializers import WebhookSerializer
+from plandy.db.models import Webhook
 
 
 def _webhooks_url(slug, pk=None, regenerate=False):
@@ -83,7 +83,7 @@ class TestWebhookSecretKeyScope:
         # Bypass only the network boundary (DNS/IP SSRF resolution); the domain and
         # schema checks in _validate_webhook_url still run for example.com, and the
         # test survives a rename of the private method.
-        monkeypatch.setattr("plane.app.serializers.webhook.validate_url", lambda *a, **k: None)
+        monkeypatch.setattr("plandy.app.serializers.webhook.validate_url", lambda *a, **k: None)
 
         response = session_client.post(
             _webhooks_url(workspace.slug), {"url": "https://example.com/hook"}, format="json"

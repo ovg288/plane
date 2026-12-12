@@ -1,4 +1,4 @@
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { Skeleton } from "../skeleton/root";
 
 type VirtualListSkeletonProps = {

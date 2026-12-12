@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { Controller, useFormContext } from "react-hook-form";
-// plane imports
-import { ETabIndices } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EmojiPicker, Logo } from "@plane/blocks/emoji-icon-picker";
-import { CloseOutline } from "@makeplane/propel/icons";
-// plane types
-import type { IProject } from "@plane/types";
-// plane ui
-import { getTabIndex } from "@plane/utils";
+// plandy imports
+import { ETabIndices } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EmojiPicker, Logo } from "@plandy/blocks/emoji-icon-picker";
+import { CloseOutline } from "@makeplandy/propel/icons";
+// plandy types
+import type { IProject } from "@plandy/types";
+// plandy ui
+import { getTabIndex } from "@plandy/utils";
 // components
 import { CoverImage } from "@/components/common/cover-image";
 import { ImagePickerPopover } from "@/components/core/image-picker-popover";

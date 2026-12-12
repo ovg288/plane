@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,9 +16,9 @@ from django.test import RequestFactory
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
-from plane.api.middleware.api_authentication import APIKeyAuthentication
-from plane.db.models import APIToken
-from plane.middleware.logger import MAX_LOGGED_BODY_LENGTH, TRUNCATION_MARKER, APITokenLogMiddleware
+from plandy.api.middleware.api_authentication import APIKeyAuthentication
+from plandy.db.models import APIToken
+from plandy.middleware.logger import MAX_LOGGED_BODY_LENGTH, TRUNCATION_MARKER, APITokenLogMiddleware
 
 
 class EchoView(APIView):
@@ -37,7 +37,7 @@ def _post(api_key, text):
     request = RequestFactory().post(
         "/api/v1/echo/", {"text": text}, content_type="application/json", HTTP_X_API_KEY=api_key
     )
-    with patch("plane.middleware.logger.process_logs") as process_logs:
+    with patch("plandy.middleware.logger.process_logs") as process_logs:
         response = middleware(request)
     log_data = process_logs.delay.call_args.kwargs["log_data"] if process_logs.delay.called else None
     return response, log_data

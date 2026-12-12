@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import type { IconGlyph } from "@makeplane/propel/components/icon";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
 
 type Props = {
   icon: IconGlyph;

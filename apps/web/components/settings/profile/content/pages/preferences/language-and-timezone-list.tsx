@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { SelectField } from "@makeplane/propel/components/select-field";
-import { SUPPORTED_LANGUAGES, useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
+// plandy imports
+import { SelectField } from "@makeplandy/propel/components/select-field";
+import { SUPPORTED_LANGUAGES, useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
 // components
 import { TimezoneSelect } from "@/components/global/timezone-select";
 import { StartOfWeekPreference } from "@/components/profile/start-of-week-preference";

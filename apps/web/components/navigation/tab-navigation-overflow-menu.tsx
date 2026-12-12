@@ -1,8 +1,8 @@
 import React from "react";
 import { Link } from "react-router";
-import { DefaultTabOutline, MoreHorizontalOutline, PinOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
+import { DefaultTabOutline, MoreHorizontalOutline, PinOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
 import {
   Menu,
   MenuContent,
@@ -11,8 +11,8 @@ import {
   MenuSubmenuContent,
   MenuSubmenuTrigger,
   MenuTrigger,
-} from "@makeplane/propel/components/menu";
-import { Icon } from "@makeplane/propel/components/icon";
+} from "@makeplandy/propel/components/menu";
+import { Icon } from "@makeplandy/propel/components/icon";
 // local imports
 import type { TNavigationItem } from "./tab-navigation-root";
 import type { TTabPreferences } from "./tab-navigation-utils";

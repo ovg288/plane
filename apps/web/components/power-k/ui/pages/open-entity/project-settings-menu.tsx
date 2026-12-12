@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissionsLevel, PROJECT_SETTINGS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { EUserPermissionsLevel, PROJECT_SETTINGS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // components
 import type { TPowerKContext } from "@/components/power-k/core/types";
 import { PowerKSettingsMenu } from "@/components/power-k/menus/settings";
@@ -16,7 +16,7 @@ type Props = {
 
 export const PowerKOpenProjectSettingsMenu = observer(function PowerKOpenProjectSettingsMenu(props: Props) {
   const { context, handleSelect } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { allowPermissions } = useUserPermissions();

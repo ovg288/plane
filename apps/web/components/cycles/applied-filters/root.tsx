@@ -1,13 +1,13 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Pill } from "@makeplane/propel/components/pill";
-import { CloseOutline } from "@makeplane/propel/icons";
-import type { TCycleFilters } from "@plane/types";
-import { replaceUnderscoreIfSnakeCase } from "@plane/utils";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Pill } from "@makeplandy/propel/components/pill";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import type { TCycleFilters } from "@plandy/types";
+import { replaceUnderscoreIfSnakeCase } from "@plandy/utils";
 // hooks
 import { useUserPermissions } from "@/hooks/store/user";
 // local imports

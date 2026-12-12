@@ -1,8 +1,8 @@
 import React from "react";
 import { Treemap, ResponsiveContainer, Tooltip } from "recharts";
-// plane imports
-import type { TreeMapChartProps } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import type { TreeMapChartProps } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // local imports
 import { CustomTreeMapContent } from "./map-content";
 import { TreeMapTooltip } from "./tooltip";

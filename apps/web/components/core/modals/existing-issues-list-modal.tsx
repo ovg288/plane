@@ -1,18 +1,18 @@
 import { useEffect, useState, useRef } from "react";
-import { Combobox, ComboboxItem, ComboboxList } from "@makeplane/propel/components/combobox";
-import { Dialog, DialogContent, DialogTitle } from "@makeplane/propel/components/dialog";
-import { CloseOutline, NewTabOutline } from "@makeplane/propel/icons";
+import { Combobox, ComboboxItem, ComboboxList } from "@makeplandy/propel/components/combobox";
+import { Dialog, DialogContent, DialogTitle } from "@makeplandy/propel/components/dialog";
+import { CloseOutline, NewTabOutline } from "@makeplandy/propel/icons";
 // i18n
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { ISearchIssueResponse, TProjectIssuesSearchParams } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { ISearchIssueResponse, TProjectIssuesSearchParams } from "@plandy/types";
 // ui
-import { Switch } from "@makeplane/propel/components/switch";
-import { Loader } from "@plane/blocks/skeleton";
-import { generateWorkItemLink, getTabIndex } from "@plane/utils";
+import { Switch } from "@makeplandy/propel/components/switch";
+import { Loader } from "@plandy/blocks/skeleton";
+import { generateWorkItemLink, getTabIndex } from "@plandy/utils";
 // helpers
 // hooks
 import useDebounce from "@/hooks/use-debounce";

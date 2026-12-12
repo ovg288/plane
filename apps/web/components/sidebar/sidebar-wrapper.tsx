@@ -1,20 +1,20 @@
 import { useEffect, useRef, useState } from "react";
 import { observer } from "mobx-react";
-// plane helpers
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { PreferencesOutline } from "@makeplane/propel/icons";
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
+// plandy helpers
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { PreferencesOutline } from "@makeplandy/propel/icons";
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
 // components
 import { CustomizeNavigationDialog } from "@/components/navigation/customize-navigation-dialog";
 // hooks
 import { useAppTheme } from "@/hooks/store/use-app-theme";
 import useSize from "@/hooks/use-window-size";
-// plane web components
+// plandy web components
 import { WorkspaceEditionBadge } from "@/components/workspace/edition-badge";
 import { AppSidebarToggleButton } from "./sidebar-toggle-button";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 type TSidebarWrapperProps = {
   title: string;

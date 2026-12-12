@@ -1,13 +1,13 @@
 import { useId, useMemo, useState } from "react";
 import { useForm } from "react-hook-form";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplane/propel/components/select";
-import type { IFormattedInstanceConfiguration, TInstanceEmailConfigurationKeys } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplandy/propel/components/select";
+import type { IFormattedInstanceConfiguration, TInstanceEmailConfigurationKeys } from "@plandy/types";
 // components
 import type { TControllerInputFormField } from "@/components/common/controller-input";
 import { ControllerInput } from "@/components/common/controller-input";
-import { setToast } from "@plane/blocks/toast";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useInstance } from "@/hooks/store";
 // local components
@@ -77,7 +77,7 @@ export function InstanceEmailForm(props: IInstanceEmailForm) {
       label: "Sender's email address",
       description:
         "This is the email address your users will see when getting emails from this instance. You will need to verify this address.",
-      placeholder: "no-reply@projectplane.so",
+      placeholder: "no-reply@projectplandy.so",
       error: Boolean(errors.EMAIL_FROM),
       required: true,
     },
@@ -88,7 +88,7 @@ export function InstanceEmailForm(props: IInstanceEmailForm) {
       key: "EMAIL_HOST_USER",
       type: "text",
       label: "Username",
-      placeholder: "getitdone@projectplane.so",
+      placeholder: "getitdone@projectplandy.so",
       error: Boolean(errors.EMAIL_HOST_USER),
       required: false,
     },

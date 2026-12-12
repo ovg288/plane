@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
-import { FilterOutline, SelectedFilterOutline } from "@makeplane/propel/icons";
-// plane imports
-import type { TActivityFilters, TActivityFilterOption } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuCheckboxItem, MenuContent, MenuTrigger } from "@makeplane/propel/components/menu";
+import { FilterOutline, SelectedFilterOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import type { TActivityFilters, TActivityFilterOption } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuCheckboxItem, MenuContent, MenuTrigger } from "@makeplandy/propel/components/menu";
 
 type TActivityFilter = {
   selectedFilters: TActivityFilters[];

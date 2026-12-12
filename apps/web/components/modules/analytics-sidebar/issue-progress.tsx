@@ -1,17 +1,17 @@
 import { useMemo, useState } from "react";
 import { observer } from "mobx-react";
 import { useSearchParams } from "next/navigation";
-import { WarningCircleOutline } from "@makeplane/propel/icons";
-import { EEstimateSystem } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TModulePlotType, TStateGroups } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
-import { Select } from "@plane/blocks/select";
-import { Spinner } from "@plane/blocks/spinner";
+import { WarningCircleOutline } from "@makeplandy/propel/icons";
+import { EEstimateSystem } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TModulePlotType, TStateGroups } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
+import { Select } from "@plandy/blocks/select";
+import { Spinner } from "@plandy/blocks/spinner";
 // components
 // constants
 // helpers
-import { getDate, toFilterArray } from "@plane/utils";
+import { getDate, toFilterArray } from "@plandy/utils";
 import { createFilterUpdateHandler } from "@/components/core/sidebar/progress-stats/shared";
 import { ModuleProgressStats } from "@/components/modules";
 // hooks
@@ -41,7 +41,7 @@ export const ModuleAnalyticsProgress = observer(function ModuleAnalyticsProgress
   // router
   const searchParams = useSearchParams();
   const peekModule = searchParams.get("peekModule") || undefined;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // hooks
   const { areEstimateEnabledByProjectId, currentActiveEstimateId, estimateById } = useProjectEstimates();

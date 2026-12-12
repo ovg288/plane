@@ -1,15 +1,15 @@
 import { useRef } from "react";
 import { observer } from "mobx-react";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { PagesOutline } from "@makeplane/propel/icons";
-// plane imports
-import { getPageName } from "@plane/utils";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { PagesOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { getPageName } from "@plandy/utils";
 // components
 import { ListItem } from "@/components/core/list";
 import { BlockItemAction } from "@/components/pages/list/block-item-action";
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";
-// plane web hooks
+// plandy web hooks
 import type { EPageStoreType } from "@/hooks/store";
 import { usePage } from "@/hooks/store";
 

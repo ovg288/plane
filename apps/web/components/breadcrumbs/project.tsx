@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-import { ProjectsOutline } from "@makeplane/propel/icons";
-// plane imports
-import type { BreadcrumbNavigationItem, TCrumbLabelProps } from "@plane/blocks/breadcrumb";
-import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plane/blocks/breadcrumb";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { useTranslation } from "@plane/i18n";
+import { ProjectsOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import type { BreadcrumbNavigationItem, TCrumbLabelProps } from "@plandy/blocks/breadcrumb";
+import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plandy/blocks/breadcrumb";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { useTranslation } from "@plandy/i18n";
 import { SwitcherLabel } from "@/components/common/switcher-label";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
@@ -18,7 +18,7 @@ type TProjectBreadcrumbProps = {
 
 export const ProjectBreadcrumb = observer(function ProjectBreadcrumb(props: TProjectBreadcrumbProps) {
   const { workspaceSlug, projectId, handleOnClick, ...crumbProps } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // router
   const router = useAppRouter();

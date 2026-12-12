@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,10 +7,10 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.db.models import PageVersion
+from plandy.db.models import PageVersion
 from ..base import BaseAPIView
-from plane.app.serializers import PageVersionSerializer, PageVersionDetailSerializer
-from plane.app.permissions import ProjectPagePermission
+from plandy.app.serializers import PageVersionSerializer, PageVersionDetailSerializer
+from plandy.app.permissions import ProjectPagePermission
 
 
 class PageVersionEndpoint(BaseAPIView):

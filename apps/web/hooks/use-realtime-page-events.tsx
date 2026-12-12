@@ -1,9 +1,9 @@
 import { useCallback, useMemo } from "react";
-// plane imports
-import type { EventToPayloadMap } from "@plane/editor";
-import { setToast } from "@plane/blocks/toast";
+// plandy imports
+import type { EventToPayloadMap } from "@plandy/editor";
+import { setToast } from "@plandy/blocks/toast";
 // types
-import type { IUserLite } from "@plane/types";
+import type { IUserLite } from "@plandy/types";
 // components
 import type { TEditorBodyHandlers } from "@/components/pages/editor/editor-body";
 // hooks

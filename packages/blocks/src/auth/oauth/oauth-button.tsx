@@ -1,5 +1,5 @@
 import * as React from "react";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
 
 export interface OAuthButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "className" | "style"> {
   text: string;
@@ -33,6 +33,6 @@ const OAuthButton = React.forwardRef(function OAuthButton(
   );
 });
 
-OAuthButton.displayName = "plane-ui-oauth-button";
+OAuthButton.displayName = "plandy-ui-oauth-button";
 
 export { OAuthButton };

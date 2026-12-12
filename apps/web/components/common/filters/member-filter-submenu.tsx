@@ -1,10 +1,10 @@
 import { useMemo, useState } from "react";
 import { sortBy } from "lodash-es";
 import { observer } from "mobx-react";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { useTranslation } from "@plane/i18n";
-import { getFileURL } from "@plane/utils";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { useTranslation } from "@plandy/i18n";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useUser } from "@/hooks/store/user";
@@ -26,7 +26,7 @@ type Props = {
  */
 export const MemberFilterSubmenu = observer(function MemberFilterSubmenu(props: Props) {
   const { label, memberIds, appliedFilters, onToggle } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getUserDetails } = useMember();

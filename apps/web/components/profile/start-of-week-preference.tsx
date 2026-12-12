@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane imports
-import { SelectField } from "@makeplane/propel/components/select-field";
-import { START_OF_THE_WEEK_OPTIONS } from "@plane/constants";
-import { setToast } from "@plane/blocks/toast";
-import type { EStartOfTheWeek } from "@plane/types";
+// plandy imports
+import { SelectField } from "@makeplandy/propel/components/select-field";
+import { START_OF_THE_WEEK_OPTIONS } from "@plandy/constants";
+import { setToast } from "@plandy/blocks/toast";
+import type { EStartOfTheWeek } from "@plandy/types";
 // components
 import { SettingsControlItem } from "@/components/settings/control-item";
 // hooks

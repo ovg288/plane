@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,9 +17,9 @@ from django.dispatch import receiver
 from django.utils import timezone
 
 # Module imports
-from plane.db.models import FileAsset
+from plandy.db.models import FileAsset
 from ..mixins import TimeAuditModel
-from plane.utils.color import get_random_color
+from plandy.utils.color import get_random_color
 
 
 def get_default_onboarding():
@@ -300,7 +300,7 @@ def create_user_notification(sender, instance, created, **kwargs):
     # create preferences
     if created and not instance.is_bot:
         # Module imports
-        from plane.db.models import UserNotificationPreference
+        from plandy.db.models import UserNotificationPreference
 
         UserNotificationPreference.objects.create(
             user=instance,

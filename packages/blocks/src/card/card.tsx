@@ -1,5 +1,5 @@
 import * as React from "react";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { getCardStyle } from "./helper";
 import type { CardDirection, CardSpacing, CardVariant } from "./helper";
 

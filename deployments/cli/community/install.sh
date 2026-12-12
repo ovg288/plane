@@ -2,12 +2,12 @@
 
 BRANCH=${BRANCH:-master}
 SCRIPT_DIR=$PWD
-SERVICE_FOLDER=plane-app
+SERVICE_FOLDER=plandy-app
 PLANE_INSTALL_DIR=$PWD/$SERVICE_FOLDER
 export APP_RELEASE=stable
-export DOCKERHUB_USER=makeplane
+export DOCKERHUB_USER=makeplandy
 export PULL_POLICY=${PULL_POLICY:-if_not_present}
-export GH_REPO=makeplane/plane
+export GH_REPO=makeplandy/plandy
 export RELEASE_DOWNLOAD_URL="https://github.com/$GH_REPO/releases/download"
 export FALLBACK_DOWNLOAD_URL="https://raw.githubusercontent.com/$GH_REPO/$BRANCH/deployments/cli/community"
 
@@ -17,7 +17,7 @@ UPPER_CPU_ARCH=$(tr '[:lower:]' '[:upper:]' <<< "$CPU_ARCH")
 
 mkdir -p $PLANE_INSTALL_DIR/archive
 DOCKER_FILE_PATH=$PLANE_INSTALL_DIR/docker-compose.yaml
-DOCKER_ENV_PATH=$PLANE_INSTALL_DIR/plane.env
+DOCKER_ENV_PATH=$PLANE_INSTALL_DIR/plandy.env
 
 function print_header() {
 clear
@@ -77,7 +77,7 @@ function initialize(){
         return 1
     fi
 
-    local IMAGE_NAME=makeplane/plane-proxy
+    local IMAGE_NAME=makeplandy/plandy-proxy
     local IMAGE_TAG=${APP_RELEASE}
     docker manifest inspect "${IMAGE_NAME}:${IMAGE_TAG}" | grep -q "\"architecture\": \"${CPU_ARCH}\"" &
     local pid=$!
@@ -88,7 +88,7 @@ function initialize(){
     wait "$pid"
 
     if [ $? -eq 0 ]; then
-        echo "Plane supports ${CPU_ARCH}" >&2
+        echo "Plandy supports ${CPU_ARCH}" >&2
         echo "available"
         return 0
     else
@@ -162,10 +162,10 @@ function updateCustomVariables(){
 
 function syncEnvFile(){
     echo "Syncing environment variables..." >&2
-    if [ -f "$PLANE_INSTALL_DIR/plane.env.bak" ]; then
+    if [ -f "$PLANE_INSTALL_DIR/plandy.env.bak" ]; then
         updateCustomVariables
         
-        # READ keys of plane.env and update the values from plane.env.bak
+        # READ keys of plandy.env and update the values from plandy.env.bak
         while IFS= read -r line
         do
             # ignore is the line is empty or starts with #
@@ -173,7 +173,7 @@ function syncEnvFile(){
                 continue
             fi
             key=$(echo "$line" | cut -d'=' -f1)
-            value=$(getEnvValue "$key" "$PLANE_INSTALL_DIR/plane.env.bak")
+            value=$(getEnvValue "$key" "$PLANE_INSTALL_DIR/plandy.env.bak")
             if [ -n "$value" ]; then
                 updateEnvFile "$key" "$value" "$DOCKER_ENV_PATH"
             fi
@@ -183,10 +183,10 @@ function syncEnvFile(){
 }
 
 function generateStorageCredentials(){
-    # Only the bundled MinIO takes its root login from plane.env; external S3 settings stay untouched.
+    # Only the bundled MinIO takes its root login from plandy.env; external S3 settings stay untouched.
     local use_minio=$(getEnvValue "USE_MINIO" "$DOCKER_ENV_PATH")
     local endpoint=$(getEnvValue "AWS_S3_ENDPOINT_URL" "$DOCKER_ENV_PATH")
-    if [ "${use_minio:-1}" != "1" ] || [ "${endpoint:-http://plane-minio:9000}" != "http://plane-minio:9000" ]; then
+    if [ "${use_minio:-1}" != "1" ] || [ "${endpoint:-http://plandy-minio:9000}" != "http://plandy-minio:9000" ]; then
         return 0
     fi
 
@@ -204,22 +204,22 @@ function generateStorageCredentials(){
     updateEnvFile "AWS_ACCESS_KEY_ID" "$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom | head -c 20)" "$DOCKER_ENV_PATH"
     updateEnvFile "AWS_SECRET_ACCESS_KEY" "$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom | head -c 40)" "$DOCKER_ENV_PATH"
     if [ -n "$access_key$secret_key" ]; then
-        echo "NOTICE: Default object-storage credentials were rotated; the new AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY are in plane.env" >&2
+        echo "NOTICE: Default object-storage credentials were rotated; the new AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY are in plandy.env" >&2
     else
-        echo "Generated object-storage credentials (AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY) in plane.env" >&2
+        echo "Generated object-storage credentials (AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY) in plandy.env" >&2
     fi
 }
 
 function buildYourOwnImage(){
     echo "Building images locally..."
 
-    export DOCKERHUB_USER="myplane"
+    export DOCKERHUB_USER="myplandy"
     export APP_RELEASE="local"
     export PULL_POLICY="never"
     CUSTOM_BUILD="true"
 
-    # checkout the code to ~/tmp/plane folder and build the images
-    local PLANE_TEMP_CODE_DIR=~/tmp/plane
+    # checkout the code to ~/tmp/plandy folder and build the images
+    local PLANE_TEMP_CODE_DIR=~/tmp/plandy
     rm -rf $PLANE_TEMP_CODE_DIR
     mkdir -p $PLANE_TEMP_CODE_DIR
     REPO=https://github.com/$GH_REPO.git
@@ -241,7 +241,7 @@ function buildYourOwnImage(){
 }
 
 function install() {
-    echo "Begin Installing Plane"
+    echo "Begin Installing Plandy"
     echo ""
 
     if [ "$APP_RELEASE" == "stable" ]; then
@@ -325,7 +325,7 @@ function download() {
     if [ -f "$DOCKER_ENV_PATH" ];
     then
         cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/archive/$TS.env"
-        cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/plane.env.bak"
+        cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/plandy.env.bak"
     fi
 
     mv $PLANE_INSTALL_DIR/variables-upgrade.env $DOCKER_ENV_PATH
@@ -334,7 +334,7 @@ function download() {
     generateStorageCredentials
 
     if [ "$LOCAL_BUILD" == "true" ]; then
-        export DOCKERHUB_USER="myplane"
+        export DOCKERHUB_USER="myplandy"
         export APP_RELEASE="local"
         export PULL_POLICY="never"
         CUSTOM_BUILD="true"
@@ -360,9 +360,9 @@ function download() {
     fi
     
     echo ""
-    echo "Most recent version of Plane is now available for you to use"
+    echo "Most recent version of Plandy is now available for you to use"
     echo ""
-    echo "In case of 'Upgrade', please check the 'plane.env 'file for any new variables and update them accordingly"
+    echo "In case of 'Upgrade', please check the 'plandy.env 'file for any new variables and update them accordingly"
     echo ""
 }
 function startServices() {
@@ -387,7 +387,7 @@ function startServices() {
     if [ -n "$migrator_container_id" ]; then
         local migrator_exit_code=$(docker inspect --format='{{.State.ExitCode}}' $migrator_container_id)
         if [ $migrator_exit_code -ne 0 ]; then
-            echo "Plane Server failed to start ❌"
+            echo "Plandy Server failed to start ❌"
             # stopServices
             echo
             echo "Please check the logs for the 'migrator' service and resolve the issue(s)."
@@ -441,7 +441,7 @@ function startServices() {
         echo "   ⚠️  API Service did not respond to health-check – please verify manually."
     fi
     source "${DOCKER_ENV_PATH}"
-    echo "   Plane Server started successfully ✅"
+    echo "   Plandy Server started successfully ✅"
     echo ""
     echo "   You can access the application at $WEB_URL"
     echo ""
@@ -481,7 +481,7 @@ function upgrade() {
 
     export APP_RELEASE=$latest_release
 
-    echo "Upgrading Plane to the latest release..."
+    echo "Upgrading Plandy to the latest release..."
     echo ""
 
     echo "***** STOPPING SERVICES ****"
@@ -544,10 +544,10 @@ function viewLogs(){
                 5) viewSpecificLogs "beat-worker";;
                 6) viewSpecificLogs "migrator";;
                 7) viewSpecificLogs "proxy";;
-                8) viewSpecificLogs "plane-redis";;
-                9) viewSpecificLogs "plane-db";;
-                10) viewSpecificLogs "plane-minio";;
-                11) viewSpecificLogs "plane-mq";;
+                8) viewSpecificLogs "plandy-redis";;
+                9) viewSpecificLogs "plandy-db";;
+                10) viewSpecificLogs "plandy-minio";;
+                11) viewSpecificLogs "plandy-mq";;
                 0) askForAction;;
                 *) echo "INVALID SERVICE NAME SUPPLIED";;
             esac
@@ -563,10 +563,10 @@ function viewLogs(){
             beat-worker) viewSpecificLogs "beat-worker";;
             migrator) viewSpecificLogs "migrator";;
             proxy) viewSpecificLogs "proxy";;
-            redis) viewSpecificLogs "plane-redis";;
-            postgres) viewSpecificLogs "plane-db";;
-            minio) viewSpecificLogs "plane-minio";;
-            rabbitmq) viewSpecificLogs "plane-mq";;
+            redis) viewSpecificLogs "plandy-redis";;
+            postgres) viewSpecificLogs "plandy-db";;
+            minio) viewSpecificLogs "plandy-minio";;
+            rabbitmq) viewSpecificLogs "plandy-mq";;
             *) echo "INVALID SERVICE NAME SUPPLIED";;
         esac
     else
@@ -628,10 +628,10 @@ function backupData() {
         exit 1
     fi
 
-    backup_container_dir "$BACKUP_FOLDER" "plane-db" "/var/lib/postgresql/data" "pgdata" || exit 1
-    backup_container_dir "$BACKUP_FOLDER" "plane-minio" "/export" "uploads" || exit 1
-    backup_container_dir "$BACKUP_FOLDER" "plane-mq" "/var/lib/rabbitmq" "rabbitmq_data" || exit 1
-    backup_container_dir "$BACKUP_FOLDER" "plane-redis" "/data" "redisdata" || exit 1
+    backup_container_dir "$BACKUP_FOLDER" "plandy-db" "/var/lib/postgresql/data" "pgdata" || exit 1
+    backup_container_dir "$BACKUP_FOLDER" "plandy-minio" "/export" "uploads" || exit 1
+    backup_container_dir "$BACKUP_FOLDER" "plandy-mq" "/var/lib/rabbitmq" "rabbitmq_data" || exit 1
+    backup_container_dir "$BACKUP_FOLDER" "plandy-redis" "/data" "redisdata" || exit 1
 
     echo ""
     echo "Backup completed successfully. Backup files are stored in $BACKUP_FOLDER"
@@ -722,7 +722,7 @@ if [ -f "$DOCKER_ENV_PATH" ]; then
     CUSTOM_BUILD=$(getEnvValue "CUSTOM_BUILD" "$DOCKER_ENV_PATH")
 
     if [ -z "$DOCKERHUB_USER" ]; then
-        DOCKERHUB_USER=makeplane
+        DOCKERHUB_USER=makeplandy
         updateEnvFile "DOCKERHUB_USER" "$DOCKERHUB_USER" "$DOCKER_ENV_PATH"
     fi
 

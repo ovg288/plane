@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Menu, MenuContent, MenuGroup, MenuLabel, MenuTrigger } from "@makeplane/propel/components/menu";
-import { ChevronDownOutline, HistoryOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { TDescriptionVersion } from "@plane/types";
-import { calculateTimeAgo, cn } from "@plane/utils";
+// plandy imports
+import { Menu, MenuContent, MenuGroup, MenuLabel, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { ChevronDownOutline, HistoryOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { TDescriptionVersion } from "@plandy/types";
+import { calculateTimeAgo, cn } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 // local imports

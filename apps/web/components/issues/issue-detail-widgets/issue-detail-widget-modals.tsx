@@ -1,7 +1,7 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { setToast } from "@plane/blocks/toast";
-import type { ISearchIssueResponse, TIssue, TIssueServiceType, TWorkItemWidgets } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import type { ISearchIssueResponse, TIssue, TIssueServiceType, TWorkItemWidgets } from "@plandy/types";
 // components
 import { ExistingIssuesListModal } from "@/components/core/modals/existing-issues-list-modal";
 // hooks

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -24,7 +24,7 @@ from rest_framework.response import Response
 from drf_spectacular.utils import OpenApiRequest, OpenApiResponse
 
 # Module imports
-from plane.api.serializers import (
+from plandy.api.serializers import (
     CycleIssueSerializer,
     CycleSerializer,
     CycleLiteSerializer,
@@ -34,9 +34,9 @@ from plane.api.serializers import (
     CycleUpdateSerializer,
     IssueSerializer,
 )
-from plane.app.permissions import ProjectAdminPermission, ProjectEntityPermission
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.app.permissions import ProjectAdminPermission, ProjectEntityPermission
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Cycle,
     CycleIssue,
     Issue,
@@ -45,14 +45,14 @@ from plane.db.models import (
     IssueLink,
     UserFavorite,
 )
-from plane.utils.cycle_transfer_issues import transfer_cycle_issues
-from plane.utils.order_queryset import CYCLE_ORDER_BY_ALLOWLIST, ISSUE_ORDER_BY_ALLOWLIST, sanitize_order_by
-from plane.utils.host import base_host
+from plandy.utils.cycle_transfer_issues import transfer_cycle_issues
+from plandy.utils.order_queryset import CYCLE_ORDER_BY_ALLOWLIST, ISSUE_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.utils.host import base_host
 from .base import BaseAPIView
 from .issue import guest_cannot_view_issue, is_restricted_guest
-from plane.bgtasks.webhook_task import model_activity
-from plane.utils.openapi.decorators import cycle_docs
-from plane.utils.openapi import (
+from plandy.bgtasks.webhook_task import model_activity
+from plandy.utils.openapi.decorators import cycle_docs
+from plandy.utils.openapi import (
     CURSOR_PARAMETER,
     PER_PAGE_PARAMETER,
     CYCLE_VIEW_PARAMETER,

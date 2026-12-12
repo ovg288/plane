@@ -1,12 +1,12 @@
 import type React from "react";
 import { observer } from "mobx-react";
 // ui
-import type { ISvgIcons } from "@plane/blocks/icons";
-import { GridOutline, ListOutline, TimelineOutline } from "@makeplane/propel/icons";
-// plane package imports
-import type { TCycleLayoutOptions } from "@plane/types";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import { GridOutline, ListOutline, TimelineOutline } from "@makeplandy/propel/icons";
+// plandy package imports
+import type { TCycleLayoutOptions } from "@plandy/types";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
 // hooks
 import { useCycleFilter } from "@/hooks/store/use-cycle-filter";
 import { useProject } from "@/hooks/store/use-project";

@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { Tabs, TabsList, Tab, TabsPanel } from "@makeplane/propel/components/tabs";
-import type { TWorkItemFilterCondition } from "@plane/shared-state";
-import type { TModuleDistribution, TModuleEstimateDistribution, TModulePlotType } from "@plane/types";
-import { toFilterArray } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { Tabs, TabsList, Tab, TabsPanel } from "@makeplandy/propel/components/tabs";
+import type { TWorkItemFilterCondition } from "@plandy/shared-state";
+import type { TModuleDistribution, TModuleEstimateDistribution, TModulePlotType } from "@plandy/types";
+import { toFilterArray } from "@plandy/utils";
 // components
 import type { TAssigneeData } from "@/components/core/sidebar/progress-stats/assignee";
 import { AssigneeStatComponent } from "@/components/core/sidebar/progress-stats/assignee";
@@ -29,7 +29,7 @@ const DEFAULT_TAB = "stat-assignees";
 
 export const ModuleProgressStats = observer(function ModuleProgressStats(props: TModuleProgressStats) {
   const { distribution, handleFiltersUpdate, isEditable = false, moduleId, plotType, selectedFilters } = props;
-  // plane imports
+  // plandy imports
   const { t } = useTranslation();
   // hooks
   const { storedValue: currentTab, setValue: setModuleTab } = useLocalStorage(

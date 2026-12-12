@@ -1,17 +1,17 @@
 import React from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { CalendarOutline, LeadOutline } from "@makeplane/propel/icons";
-// Plane imports
-import { MODULE_STATUS, EUserPermissions, EUserPermissionsLevel, IS_FAVORITE_MENU_OPEN } from "@plane/constants";
-import { useLocalStorage } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { setPromiseToast, setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IModule } from "@plane/types";
-import { FavoriteStar } from "@plane/blocks/common";
-import { DateRangeSelect } from "@plane/blocks/property-select";
-import { renderFormattedPayloadDate, getDate } from "@plane/utils";
+import { CalendarOutline, LeadOutline } from "@makeplandy/propel/icons";
+// Plandy imports
+import { MODULE_STATUS, EUserPermissions, EUserPermissionsLevel, IS_FAVORITE_MENU_OPEN } from "@plandy/constants";
+import { useLocalStorage } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { setPromiseToast, setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IModule } from "@plandy/types";
+import { FavoriteStar } from "@plandy/blocks/common";
+import { DateRangeSelect } from "@plandy/blocks/property-select";
+import { renderFormattedPayloadDate, getDate } from "@plandy/utils";
 // components
 import { ModuleQuickActions } from "@/components/modules";
 import { ModuleStatusDropdown } from "@/components/modules/module-status-dropdown";

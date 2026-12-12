@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,8 +8,8 @@ from django.db.models import Max
 from django.db import connection, transaction
 
 # Module imports
-from plane.db.models import Project, Issue, IssueSequence
-from plane.utils.uuid import convert_uuid_to_integer
+from plandy.db.models import Project, Issue, IssueSequence
+from plandy.utils.uuid import convert_uuid_to_integer
 
 
 class Command(BaseCommand):

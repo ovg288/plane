@@ -4,13 +4,13 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import useSWR from "swr";
 // ui
-import { LogOutOutline } from "@makeplane/propel/icons";
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { PlaneLogo } from "@plane/blocks/icons";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { LogOutOutline } from "@makeplandy/propel/icons";
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { PlandyLogo } from "@plandy/blocks/icons";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 // components
 import { LogoSpinner } from "@/components/common/logo-spinner";
 // constants
@@ -23,7 +23,7 @@ import {
   WORKSPACE_STATES,
   WORKSPACE_SIDEBAR_PREFERENCES,
   WORKSPACE_PROJECT_NAVIGATION_PREFERENCES,
-} from "@plane/constants";
+} from "@plandy/constants";
 // hooks
 import { useFavorite } from "@/hooks/store/use-favorite";
 import { useMember } from "@/hooks/store/use-member";
@@ -147,7 +147,7 @@ export const WorkspaceAuthWrapper = observer(function WorkspaceAuthWrapper(props
         <div className="relative container mx-auto flex h-full w-full flex-col overflow-hidden overflow-y-auto px-5 py-14 md:px-0">
           <div className="relative flex flex-shrink-0 items-center justify-between gap-4">
             <div className="z-10 flex-shrink-0 bg-surface-2 py-4">
-              <PlaneLogo className="h-9 w-auto text-primary" />
+              <PlandyLogo className="h-9 w-auto text-primary" />
             </div>
             <div className="relative flex items-center gap-2">
               <div className="text-body-xs-medium">{currentUser?.email}</div>

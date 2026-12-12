@@ -4,14 +4,14 @@ import { useParams } from "next/navigation";
 import { Controller, useForm } from "react-hook-form";
 
 // types
-import { SPACE_BASE_PATH, SPACE_BASE_URL } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
-import { GlobeOutline, NewTabOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { TProjectPublishLayouts, TProjectPublishSettings } from "@plane/types";
+import { SPACE_BASE_PATH, SPACE_BASE_URL } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
+import { GlobeOutline, NewTabOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { TProjectPublishLayouts, TProjectPublishSettings } from "@plandy/types";
 // ui
-import { Switch } from "@makeplane/propel/components/switch";
-import { Select } from "@plane/blocks/select";
+import { Switch } from "@makeplandy/propel/components/switch";
+import { Select } from "@plandy/blocks/select";
 import {
   Dialog,
   DialogActions,
@@ -23,10 +23,10 @@ import {
   DialogInfoIcon,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { Loader } from "@plane/blocks/skeleton";
+} from "@makeplandy/propel/components/dialog";
+import { Loader } from "@plandy/blocks/skeleton";
 // helpers
-import { copyTextToClipboard } from "@plane/utils";
+import { copyTextToClipboard } from "@plandy/utils";
 // hooks
 import { useProjectPublish } from "@/hooks/store/use-project-publish";
 

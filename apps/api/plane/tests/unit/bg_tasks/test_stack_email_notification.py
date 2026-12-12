@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,8 +14,8 @@ from uuid import uuid4
 
 import pytest
 
-from plane.bgtasks.email_notification_task import stack_email_notification
-from plane.db.models import EmailNotificationLog
+from plandy.bgtasks.email_notification_task import stack_email_notification
+from plandy.db.models import EmailNotificationLog
 
 
 @pytest.mark.unit
@@ -37,7 +37,7 @@ def test_each_email_gets_only_its_issue_log_ids(create_user):
         for issue in (issue_a, issue_b)
     }
 
-    with mock.patch("plane.bgtasks.email_notification_task.send_email_notification.delay") as delay:
+    with mock.patch("plandy.bgtasks.email_notification_task.send_email_notification.delay") as delay:
         stack_email_notification()
 
     sent = {call.kwargs["issue_id"]: sorted(call.kwargs["email_notification_ids"]) for call in delay.call_args_list}

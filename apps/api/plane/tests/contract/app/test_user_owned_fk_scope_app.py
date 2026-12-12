@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,8 +14,8 @@ from unittest.mock import patch
 import pytest
 from rest_framework import status
 
-from plane.authentication.adapter.base import Adapter
-from plane.db.models import FileAsset, User, UserNotificationPreference
+from plandy.authentication.adapter.base import Adapter
+from plandy.db.models import FileAsset, User, UserNotificationPreference
 
 USER_URL = "/api/users/me/"
 NOTIFICATION_PREFERENCE_URL = "/api/users/me/notification-preferences/"
@@ -27,7 +27,7 @@ def _user_asset_url(asset_id):
 
 @pytest.fixture
 def other_user(db):
-    return User.objects.create(email="other@plane.so", username="other_user")
+    return User.objects.create(email="other@plandy.so", username="other_user")
 
 
 def _asset(user, entity_type):
@@ -116,7 +116,7 @@ class TestUserAssetOwner:
         User.objects.filter(pk=create_user.pk).update(avatar_asset=foreign)
         create_user.refresh_from_db()
 
-        with patch("plane.authentication.adapter.base.S3Storage") as storage:
+        with patch("plandy.authentication.adapter.base.S3Storage") as storage:
             Adapter(request=None, provider="github").delete_old_avatar(create_user)
 
         storage.return_value.delete_files.assert_not_called()

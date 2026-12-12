@@ -1,4 +1,4 @@
-import type { EUserPermissions, IJiraMetadata } from "@plane/types";
+import type { EUserPermissions, IJiraMetadata } from "@plandy/types";
 
 const paramsToKey = (params: any) => {
   const {

@@ -1,18 +1,18 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { HideOutline, ShowOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Field } from "@makeplane/propel/components/field";
-import { FieldLabel, FieldError } from "@makeplane/propel/elements/field";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { E_PASSWORD_STRENGTH } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
-import { PasswordStrengthIndicator } from "@plane/blocks/auth";
-import { getPasswordStrength } from "@plane/utils";
+import { HideOutline, ShowOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Field } from "@makeplandy/propel/components/field";
+import { FieldLabel, FieldError } from "@makeplandy/propel/elements/field";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { E_PASSWORD_STRENGTH } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
+import { PasswordStrengthIndicator } from "@plandy/blocks/auth";
+import { getPasswordStrength } from "@plandy/utils";
 // components
 import { ProfileSettingsHeading } from "@/components/settings/profile/heading";
 // helpers

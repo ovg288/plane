@@ -1,5 +1,5 @@
 import type { Editor } from "@tiptap/core";
-import { AlignCenterOutline, AlignLeftOutline, AlignRightOutline } from "@makeplane/propel/icons";
+import { AlignCenterOutline, AlignLeftOutline, AlignRightOutline } from "@makeplandy/propel/icons";
 import type { ComponentType, SVGProps } from "react";
 // local imports
 import { ECustomImageAttributeNames, ECustomImageStatus } from "./types";

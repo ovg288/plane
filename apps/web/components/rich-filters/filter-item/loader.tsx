@@ -1,4 +1,4 @@
-import { Loader } from "@plane/blocks/skeleton";
+import { Loader } from "@plandy/blocks/skeleton";
 
 export function FilterItemLoader() {
   return (

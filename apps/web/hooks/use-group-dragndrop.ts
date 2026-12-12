@@ -1,7 +1,7 @@
 import { useParams } from "next/navigation";
-import { setToast } from "@plane/blocks/toast";
-import type { SetToastProps } from "@plane/blocks/toast";
-import type { EIssuesStoreType, TIssue, TIssueGroupByOptions, TIssueOrderByOptions } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import type { SetToastProps } from "@plandy/blocks/toast";
+import type { EIssuesStoreType, TIssue, TIssueGroupByOptions, TIssueOrderByOptions } from "@plandy/types";
 import type { GroupDropLocation } from "@/components/issues/issue-layouts/utils";
 import { handleGroupDragDrop } from "@/components/issues/issue-layouts/utils";
 import { ISSUE_FILTER_DEFAULT_DATA } from "@/store/issue/helpers/base-issues.store";

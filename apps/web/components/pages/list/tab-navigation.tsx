@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { Tab, Tabs, TabsList } from "@makeplane/propel/components/tabs";
-import { useTranslation } from "@plane/i18n";
+import { Tab, Tabs, TabsList } from "@makeplandy/propel/components/tabs";
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { TPageNavigationTabs } from "@plane/types";
+import type { TPageNavigationTabs } from "@plandy/types";
 
 type TPageTabNavigation = {
   workspaceSlug: string;

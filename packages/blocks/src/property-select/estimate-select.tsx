@@ -1,7 +1,7 @@
 import { useMemo } from "react";
-// plane imports
-import { EstimateOutline } from "@makeplane/propel/icons";
-import type { TPaginatedResponse } from "@plane/types";
+// plandy imports
+import { EstimateOutline } from "@makeplandy/propel/icons";
+import type { TPaginatedResponse } from "@plandy/types";
 // local imports
 import type { SelectPaginationParams, SelectTooltip, SelectVariant } from "../select/types";
 import { Select } from "../select/select";

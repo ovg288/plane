@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { Pill, PillLabel } from "@makeplane/propel/elements/pill";
-import { useTranslation } from "@plane/i18n";
-import type { TIssue, TIssueServiceType, TIssueRelationTypes } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+// plandy imports
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { Pill, PillLabel } from "@makeplandy/propel/elements/pill";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssue, TIssueServiceType, TIssueRelationTypes } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // components
 import { CreateUpdateIssueModal } from "@/components/issues/issue-modal/modal";
 import { useTimeLineRelationOptions } from "@/components/relations";
@@ -36,7 +36,7 @@ export type TRelationObject = {
 
 export const RelationsCollapsibleContent = observer(function RelationsCollapsibleContent(props: Props) {
   const { workspaceSlug, issueId, disabled = false, issueServiceType = EIssueServiceType.ISSUES } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // state
   const [issueCrudState, setIssueCrudState] = useState<{

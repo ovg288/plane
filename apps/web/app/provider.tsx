@@ -1,9 +1,9 @@
 import { lazy, Suspense } from "react";
 import { SWRConfig } from "swr";
-// Plane Imports
-import { WEB_SWR_CONFIG } from "@plane/constants";
-import { TranslationProvider } from "@plane/i18n";
-import { PlaneToastProvider } from "@plane/blocks/toast";
+// Plandy Imports
+import { WEB_SWR_CONFIG } from "@plandy/constants";
+import { TranslationProvider } from "@plandy/i18n";
+import { PlandyToastProvider } from "@plandy/blocks/toast";
 // mobx store provider
 import { StoreProvider } from "@/lib/store-context";
 
@@ -34,7 +34,7 @@ export function AppProvider(props: IAppProvider) {
         <TranslationProvider>
           {/* The toast viewport is a provider that calls `useTranslation`, so it sits inside
               TranslationProvider and wraps everything that can raise a toast. */}
-          <PlaneToastProvider>
+          <PlandyToastProvider>
             <StoreWrapper>
               <InstanceWrapper>
                 <Suspense>
@@ -42,7 +42,7 @@ export function AppProvider(props: IAppProvider) {
                 </Suspense>
               </InstanceWrapper>
             </StoreWrapper>
-          </PlaneToastProvider>
+          </PlandyToastProvider>
         </TranslationProvider>
       </>
     </StoreProvider>

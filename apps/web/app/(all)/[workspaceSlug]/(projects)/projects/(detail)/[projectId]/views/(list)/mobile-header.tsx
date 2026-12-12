@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 // icons
-import { ChevronDownOutline, FilterOutline } from "@makeplane/propel/icons";
+import { ChevronDownOutline, FilterOutline } from "@makeplandy/propel/icons";
 // components
-import { Row } from "@plane/blocks/layout";
+import { Row } from "@plandy/blocks/layout";
 import { FiltersDropdown } from "@/components/issues/issue-layouts/filters";
 import { ViewFiltersSelection } from "@/components/views/filters/filter-selection";
 import { ViewOrderByDropdown } from "@/components/views/filters/order-by";

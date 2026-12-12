@@ -2,7 +2,7 @@ import * as React from "react";
 import { Row } from "../row/row";
 import type { TRowVariant } from "../row/helper";
 import { ERowVariant } from "../row/helper";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 export interface ContentWrapperProps extends React.HTMLAttributes<HTMLDivElement> {
   variant?: TRowVariant;
@@ -35,6 +35,6 @@ const ContentWrapper = React.forwardRef(function ContentWrapper(
   );
 });
 
-ContentWrapper.displayName = "plane-ui-wrapper";
+ContentWrapper.displayName = "plandy-ui-wrapper";
 
 export { ContentWrapper };

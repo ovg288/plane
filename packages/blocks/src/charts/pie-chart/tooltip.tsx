@@ -1,7 +1,7 @@
 import React from "react";
 import type { NameType, Payload, ValueType } from "recharts/types/component/DefaultTooltipContent";
-// plane imports
-import { TooltipPopup } from "@makeplane/propel/elements/tooltip";
+// plandy imports
+import { TooltipPopup } from "@makeplandy/propel/elements/tooltip";
 
 type Props = {
   dotColor?: string;

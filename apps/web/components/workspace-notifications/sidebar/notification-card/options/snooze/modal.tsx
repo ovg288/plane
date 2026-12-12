@@ -1,8 +1,8 @@
 import { useParams } from "next/navigation";
 import { useForm, Controller } from "react-hook-form";
-// plane imports
-import { allTimeIn30MinutesInterval12HoursFormat } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
+// plandy imports
+import { allTimeIn30MinutesInterval12HoursFormat } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   Dialog,
   DialogActions,
@@ -14,16 +14,16 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tab, Tabs, TabsList } from "@makeplane/propel/components/tabs";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { DateSelect } from "@plane/blocks/property-select";
-import { Select } from "@plane/blocks/select";
+} from "@makeplandy/propel/components/dialog";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tab, Tabs, TabsList } from "@makeplandy/propel/components/tabs";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { DateSelect } from "@plandy/blocks/property-select";
+import { Select } from "@plandy/blocks/select";
 // components
-import { getDate } from "@plane/utils";
+import { getDate } from "@plandy/utils";
 // hooks
 import { useUserProfile } from "@/hooks/store/user";
 
@@ -53,7 +53,7 @@ export function NotificationSnoozeModal(props: TNotificationSnoozeModal) {
   const { isOpen, onClose, onSubmit: handleSubmitSnooze } = props;
 
   const { workspaceSlug } = useParams();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { data: userProfile } = useUserProfile();

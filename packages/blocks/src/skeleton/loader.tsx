@@ -1,6 +1,6 @@
 import React from "react";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   children: React.ReactNode;
@@ -27,6 +27,6 @@ function Item({ height = "auto", width = "auto", className = "" }: ItemProps) {
 
 Loader.Item = Item;
 
-Loader.displayName = "plane-ui-loader";
+Loader.displayName = "plandy-ui-loader";
 
 export { Loader };

@@ -7,7 +7,7 @@ import type { LookupFunction } from "node:net";
 const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
 const DOWNLOAD_TIMEOUT_MS = 8000;
 
-// Ranges that are not the public internet, kept in step with apps/api/plane/utils/ip_address.py.
+// Ranges that are not the public internet, kept in step with apps/api/plandy/utils/ip_address.py.
 const NON_PUBLIC = new BlockList();
 for (const cidr of [
   "0.0.0.0/8",

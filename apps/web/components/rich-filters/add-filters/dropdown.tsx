@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { observer } from "mobx-react";
 import { Combobox as BaseCombobox } from "@base-ui/react/combobox";
-// plane imports
+// plandy imports
 import {
   Combobox,
   ComboboxContent,
@@ -9,12 +9,12 @@ import {
   ComboboxItem,
   ComboboxList,
   ComboboxSearch,
-} from "@makeplane/propel/components/combobox";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { IFilterInstance } from "@plane/shared-state";
-import type { TExternalFilter, TFilterProperty, TSupportedOperators } from "@plane/types";
-import { cn, getOperatorForPayload } from "@plane/utils";
+} from "@makeplandy/propel/components/combobox";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { IFilterInstance } from "@plandy/shared-state";
+import type { TExternalFilter, TFilterProperty, TSupportedOperators } from "@plandy/types";
+import { cn, getOperatorForPayload } from "@plandy/utils";
 
 export type TAddFilterDropdownProps<P extends TFilterProperty, E extends TExternalFilter> = {
   customButton?: React.ReactNode;
@@ -43,7 +43,7 @@ export const AddFilterDropdown = observer(function AddFilterDropdown<
   const { className, defaultOpen = false, isDisabled = false } = buttonConfig || {};
   // states
   const [searchQuery, setSearchQuery] = useState("");
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const availableConfigs = filter.configManager.allAvailableConfigs;

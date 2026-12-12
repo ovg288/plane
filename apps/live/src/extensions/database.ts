@@ -1,11 +1,11 @@
 import { Database as HocuspocusDatabase } from "@hocuspocus/extension-database";
-// plane imports
+// plandy imports
 import {
   getAllDocumentFormatsFromDocumentEditorBinaryData,
   getBinaryDataFromDocumentEditorHTMLString,
-} from "@plane/editor/server";
-import type { TDocumentPayload } from "@plane/types";
-import { logger } from "@plane/logger";
+} from "@plandy/editor/server";
+import type { TDocumentPayload } from "@plandy/types";
+import { logger } from "@plandy/logger";
 // lib
 import { AppError } from "@/lib/errors";
 // services

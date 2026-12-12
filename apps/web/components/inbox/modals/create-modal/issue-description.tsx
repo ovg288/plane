@@ -1,13 +1,13 @@
 import type { RefObject } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { ETabIndices } from "@plane/constants";
-import type { EditorRefApi } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import type { TIssue } from "@plane/types";
-import { EFileAssetType } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
-import { getDescriptionPlaceholderI18n, getTabIndex } from "@plane/utils";
+// plandy imports
+import { ETabIndices } from "@plandy/constants";
+import type { EditorRefApi } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssue } from "@plandy/types";
+import { EFileAssetType } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
+import { getDescriptionPlaceholderI18n, getTabIndex } from "@plandy/utils";
 // components
 import { RichTextEditor } from "@/components/editor/rich-text/editor";
 // hooks

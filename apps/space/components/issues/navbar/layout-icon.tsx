@@ -1,6 +1,6 @@
-import type { TIssueLayout } from "@plane/constants";
-import { BoardOutline, ListOutline } from "@makeplane/propel/icons";
-import type { ISvgIcons } from "@plane/blocks/icons";
+import type { TIssueLayout } from "@plandy/constants";
+import { BoardOutline, ListOutline } from "@makeplandy/propel/icons";
+import type { ISvgIcons } from "@plandy/blocks/icons";
 
 export function IssueLayoutIcon({
   layout,

@@ -2,22 +2,22 @@ import { useCallback, useId, useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { CloseOutline, DragDropOutline } from "@makeplane/propel/icons";
-// plane imports
-import { WORKSPACE_SIDEBAR_DYNAMIC_NAVIGATION_ITEMS_LINKS, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Checkbox } from "@makeplane/propel/components/checkbox";
-import { CheckboxField } from "@makeplane/propel/components/checkbox-field";
-import { Field, FieldItem, FieldItemContent } from "@makeplane/propel/components/field";
+import { CloseOutline, DragDropOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { WORKSPACE_SIDEBAR_DYNAMIC_NAVIGATION_ITEMS_LINKS, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Checkbox } from "@makeplandy/propel/components/checkbox";
+import { CheckboxField } from "@makeplandy/propel/components/checkbox-field";
+import { Field, FieldItem, FieldItemContent } from "@makeplandy/propel/components/field";
 import {
   Field as InputField,
   FieldError as InputFieldError,
   FieldLabel as InputFieldLabel,
-} from "@makeplane/propel/elements/field";
-import { RadioGroup } from "@makeplane/propel/components/radio";
-import { RadioGroupFieldOption } from "@makeplane/propel/components/radio-group-field";
-import { Separator } from "@makeplane/propel/components/separator";
-import { Input, InputGroup } from "@makeplane/propel/elements/input";
+} from "@makeplandy/propel/elements/field";
+import { RadioGroup } from "@makeplandy/propel/components/radio";
+import { RadioGroupFieldOption } from "@makeplandy/propel/components/radio-group-field";
+import { Separator } from "@makeplandy/propel/components/separator";
+import { Input, InputGroup } from "@makeplandy/propel/elements/input";
 import {
   Dialog,
   DialogBody,
@@ -29,10 +29,10 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Sortable } from "@plane/blocks/common";
+} from "@makeplandy/propel/components/dialog";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Sortable } from "@plandy/blocks/common";
 // hooks
 import { useUserPermissions } from "@/hooks/store/user";
 import {
@@ -41,7 +41,7 @@ import {
   useWorkspaceNavigationPreferences,
 } from "@/hooks/use-navigation-preferences";
 // types
-import type { TPersonalNavigationItemKey } from "@plane/types";
+import type { TPersonalNavigationItemKey } from "@plandy/types";
 
 type TCustomizeNavigationDialogProps = {
   isOpen: boolean;

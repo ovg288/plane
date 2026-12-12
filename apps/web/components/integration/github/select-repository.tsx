@@ -1,11 +1,11 @@
 import React from "react";
 import { useParams } from "next/navigation";
 import useSWRInfinite from "swr/infinite";
-import { Button } from "@makeplane/propel/components/button";
-import { Select } from "@plane/blocks/select";
-import type { IGithubRepository, IWorkspaceIntegration } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import { Select } from "@plandy/blocks/select";
+import type { IGithubRepository, IWorkspaceIntegration } from "@plandy/types";
 // helpers
-import { truncateText } from "@plane/utils";
+import { truncateText } from "@plandy/utils";
 import { ProjectService } from "@/services/project";
 // types
 

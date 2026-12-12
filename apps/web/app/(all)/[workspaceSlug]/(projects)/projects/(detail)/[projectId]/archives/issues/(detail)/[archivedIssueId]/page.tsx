@@ -2,12 +2,12 @@ import { observer } from "mobx-react";
 import { useRouter } from "next/navigation";
 import useSWR from "swr";
 // ui
-import { Banner } from "@makeplane/propel/components/banner";
-import { Icon } from "@makeplane/propel/components/icon";
-import { ArchiveOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Loader } from "@plane/blocks/skeleton";
+import { Banner } from "@makeplandy/propel/components/banner";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ArchiveOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Loader } from "@plandy/blocks/skeleton";
 // components
 import { PageHead } from "@/components/core/page-title";
 import { IssueDetailRoot } from "@/components/issues/issue-detail";

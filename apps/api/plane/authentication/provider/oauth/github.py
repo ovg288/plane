@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,14 +10,14 @@ from urllib.parse import urlencode
 import pytz
 import requests
 
-from plane.authentication.adapter.error import (
+from plandy.authentication.adapter.error import (
     AUTHENTICATION_ERROR_CODES,
     AuthenticationException,
 )
 
 # Module imports
-from plane.authentication.adapter.oauth import OauthAdapter
-from plane.license.utils.instance_value import get_configuration_value
+from plandy.authentication.adapter.oauth import OauthAdapter
+from plandy.license.utils.instance_value import get_configuration_value
 
 
 class GitHubOAuthProvider(OauthAdapter):

@@ -1,18 +1,18 @@
 // ui
 import { observer } from "mobx-react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
 import {
   ChevronDownOutline,
   EraserOutline,
   SortAscendingOutline,
   SortDescendingOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 // constants
-import type { IProjectMemberDisplayProperties, TMemberOrderByOptions } from "@plane/constants";
-import { MEMBER_PROPERTY_DETAILS } from "@plane/constants";
+import type { IProjectMemberDisplayProperties, TMemberOrderByOptions } from "@plandy/constants";
+import { MEMBER_PROPERTY_DETAILS } from "@plandy/constants";
 // i18n
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // types
 import type { IMemberFilters } from "@/store/member/utils";
 

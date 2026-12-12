@@ -1,7 +1,7 @@
 import { autoUpdate, computePosition, flip, shift } from "@floating-ui/dom";
 import { useCallback, useEffect, useRef, useState } from "react";
-// plane utils
-import { cn } from "@plane/utils";
+// plandy utils
+import { cn } from "@plandy/utils";
 // types
 import type { TAIHandler } from "@/types";
 

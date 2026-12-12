@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { EstimateOutline } from "@makeplane/propel/icons";
-import { EEstimateSystem } from "@plane/types";
-import { cn, convertMinutesToHoursMinutesString } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { EstimateOutline } from "@makeplandy/propel/icons";
+import { EEstimateSystem } from "@plandy/types";
+import { cn, convertMinutesToHoursMinutesString } from "@plandy/utils";
 // hooks
 import { useProjectEstimates } from "@/hooks/store/estimates";
 import { useEstimate } from "@/hooks/store/estimates/use-estimate";

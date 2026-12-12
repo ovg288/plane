@@ -1,7 +1,7 @@
 import Link from "next/link";
-// plane packages
-import type { TAdminAuthErrorInfo } from "@plane/constants";
-import { SUPPORT_EMAIL, EAdminAuthErrorCodes } from "@plane/constants";
+// plandy packages
+import type { TAdminAuthErrorInfo } from "@plandy/constants";
+import { SUPPORT_EMAIL, EAdminAuthErrorCodes } from "@plandy/constants";
 
 export enum EErrorAlertType {
   BANNER_ALERT = "BANNER_ALERT",

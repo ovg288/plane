@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,8 +12,8 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import WorkspaceMember, WorkspaceMemberInvite
-from plane.tests.factories import UserFactory
+from plandy.db.models import WorkspaceMember, WorkspaceMemberInvite
+from plandy.tests.factories import UserFactory
 
 
 def _url(slug, pk):
@@ -31,7 +31,7 @@ def member_client(workspace):
 
 @pytest.fixture
 def invite(workspace):
-    return WorkspaceMemberInvite.objects.create(workspace=workspace, email="invitee@plane.so", token="t", role=15)
+    return WorkspaceMemberInvite.objects.create(workspace=workspace, email="invitee@plandy.so", token="t", role=15)
 
 
 @pytest.mark.contract

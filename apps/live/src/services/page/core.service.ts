@@ -1,5 +1,5 @@
-import { logger } from "@plane/logger";
-import type { TDocumentPayload, TPage } from "@plane/types";
+import { logger } from "@plandy/logger";
+import type { TDocumentPayload, TPage } from "@plandy/types";
 // services
 import { AppError } from "@/lib/errors";
 import { APIService } from "../api.service";

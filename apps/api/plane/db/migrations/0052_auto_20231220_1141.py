@@ -3,11 +3,11 @@
 from django.conf import settings
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.cycle
-import plane.db.models.issue
-import plane.db.models.module
-import plane.db.models.view
-import plane.db.models.workspace
+import plandy.db.models.cycle
+import plandy.db.models.issue
+import plandy.db.models.module
+import plandy.db.models.view
+import plandy.db.models.workspace
 import uuid
 
 
@@ -31,35 +31,35 @@ class Migration(migrations.Migration):
             model_name="issueproperty",
             name="display_properties",
             field=models.JSONField(
-                default=plane.db.models.issue.get_default_display_properties
+                default=plandy.db.models.issue.get_default_display_properties
             ),
         ),
         migrations.AddField(
             model_name="issueproperty",
             name="display_filters",
             field=models.JSONField(
-                default=plane.db.models.issue.get_default_display_filters
+                default=plandy.db.models.issue.get_default_display_filters
             ),
         ),
         migrations.AddField(
             model_name="issueproperty",
             name="filters",
             field=models.JSONField(
-                default=plane.db.models.issue.get_default_filters
+                default=plandy.db.models.issue.get_default_filters
             ),
         ),
         migrations.AddField(
             model_name="issueview",
             name="display_filters",
             field=models.JSONField(
-                default=plane.db.models.view.get_default_display_filters
+                default=plandy.db.models.view.get_default_display_filters
             ),
         ),
         migrations.AddField(
             model_name="issueview",
             name="display_properties",
             field=models.JSONField(
-                default=plane.db.models.view.get_default_display_properties
+                default=plandy.db.models.view.get_default_display_properties
             ),
         ),
         migrations.AddField(
@@ -106,19 +106,19 @@ class Migration(migrations.Migration):
                 (
                     "filters",
                     models.JSONField(
-                        default=plane.db.models.workspace.get_default_filters
+                        default=plandy.db.models.workspace.get_default_filters
                     ),
                 ),
                 (
                     "display_filters",
                     models.JSONField(
-                        default=plane.db.models.workspace.get_default_display_filters
+                        default=plandy.db.models.workspace.get_default_display_filters
                     ),
                 ),
                 (
                     "display_properties",
                     models.JSONField(
-                        default=plane.db.models.workspace.get_default_display_properties
+                        default=plandy.db.models.workspace.get_default_display_properties
                     ),
                 ),
                 (
@@ -195,19 +195,19 @@ class Migration(migrations.Migration):
                 (
                     "filters",
                     models.JSONField(
-                        default=plane.db.models.module.get_default_filters
+                        default=plandy.db.models.module.get_default_filters
                     ),
                 ),
                 (
                     "display_filters",
                     models.JSONField(
-                        default=plane.db.models.module.get_default_display_filters
+                        default=plandy.db.models.module.get_default_display_filters
                     ),
                 ),
                 (
                     "display_properties",
                     models.JSONField(
-                        default=plane.db.models.module.get_default_display_properties
+                        default=plandy.db.models.module.get_default_display_properties
                     ),
                 ),
                 (
@@ -300,19 +300,19 @@ class Migration(migrations.Migration):
                 (
                     "filters",
                     models.JSONField(
-                        default=plane.db.models.cycle.get_default_filters
+                        default=plandy.db.models.cycle.get_default_filters
                     ),
                 ),
                 (
                     "display_filters",
                     models.JSONField(
-                        default=plane.db.models.cycle.get_default_display_filters
+                        default=plandy.db.models.cycle.get_default_display_filters
                     ),
                 ),
                 (
                     "display_properties",
                     models.JSONField(
-                        default=plane.db.models.cycle.get_default_display_properties
+                        default=plandy.db.models.cycle.get_default_display_properties
                     ),
                 ),
                 (

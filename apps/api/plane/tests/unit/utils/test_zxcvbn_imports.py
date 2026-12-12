@@ -1,17 +1,17 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
-"""Password strength is scored only through plane.authentication.utils.password."""
+"""Password strength is scored only through plandy.authentication.utils.password."""
 
 import re
 from pathlib import Path
 
 import pytest
 
-import plane
+import plandy
 
-PLANE_ROOT = Path(plane.__file__).resolve().parent
+PLANE_ROOT = Path(plandy.__file__).resolve().parent
 ZXCVBN_IMPORT = re.compile(r"^\s*(?:from|import)\s+zxcvbn\b", re.MULTILINE)
 
 

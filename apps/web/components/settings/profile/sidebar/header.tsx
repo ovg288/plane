@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { getFileURL } from "@plane/utils";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useUser } from "@/hooks/store/user";
 

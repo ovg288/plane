@@ -1,16 +1,16 @@
 import React, { useState } from "react";
 import { observer } from "mobx-react";
-import { HelpOutline, PagesOutline, UserAltOutline } from "@makeplane/propel/icons";
-import { TALK_TO_SALES_URL } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+import { HelpOutline, PagesOutline, UserAltOutline } from "@makeplandy/propel/icons";
+import { TALK_TO_SALES_URL } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuFooter, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { IconButton } from "@makeplane/propel/elements/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuFooter, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { IconButton } from "@makeplandy/propel/elements/icon-button";
 // components
 import { ProductUpdatesModal } from "@/components/global";
-import { PlaneVersionNumber } from "@/components/global/version-number";
+import { PlandyVersionNumber } from "@/components/global/version-number";
 // hooks
 import { usePowerK } from "@/hooks/store/use-power-k";
 
@@ -45,14 +45,14 @@ export const HelpMenuRoot = observer(function HelpMenuRoot() {
           align="end"
           footer={
             <MenuFooter>
-              <PlaneVersionNumber />
+              <PlandyVersionNumber />
             </MenuFooter>
           }
         >
           <MenuItem
             icon={<Icon icon={PagesOutline} tint="secondary" />}
             label={t("documentation")}
-            onClick={() => window.open("https://go.plane.so/p-docs", "_blank")}
+            onClick={() => window.open("https://go.plandy.so/p-docs", "_blank")}
           />
           <MenuItem
             icon={<Icon icon={UserAltOutline} tint="secondary" />}
@@ -64,7 +64,7 @@ export const HelpMenuRoot = observer(function HelpMenuRoot() {
           <MenuItem label={t("whats_new")} onClick={() => setProductUpdatesModalOpen(true)} />
           <MenuItem
             label="Forum"
-            onClick={() => window.open("https://forum.plane.so", "_blank", "noopener,noreferrer")}
+            onClick={() => window.open("https://forum.plandy.so", "_blank", "noopener,noreferrer")}
           />
         </MenuContent>
       </Menu>

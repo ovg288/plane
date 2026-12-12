@@ -3,7 +3,7 @@
 from django.conf import settings
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.workspace
+import plandy.db.models.workspace
 import uuid
 
 
@@ -127,7 +127,7 @@ class Migration(migrations.Migration):
             model_name="workspacemember",
             name="issue_props",
             field=models.JSONField(
-                default=plane.db.models.workspace.get_issue_props
+                default=plandy.db.models.workspace.get_issue_props
             ),
         ),
         migrations.AddField(

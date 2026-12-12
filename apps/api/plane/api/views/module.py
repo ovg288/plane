@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,7 +16,7 @@ from rest_framework.response import Response
 from drf_spectacular.utils import OpenApiResponse, OpenApiRequest
 
 # Module imports
-from plane.api.serializers import (
+from plandy.api.serializers import (
     IssueSerializer,
     ModuleIssueSerializer,
     ModuleSerializer,
@@ -25,9 +25,9 @@ from plane.api.serializers import (
     ModuleCreateSerializer,
     ModuleUpdateSerializer,
 )
-from plane.app.permissions import ProjectEntityPermission
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.app.permissions import ProjectEntityPermission
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Issue,
     FileAsset,
     IssueLink,
@@ -41,10 +41,10 @@ from plane.db.models import (
 
 from .base import BaseAPIView
 from .issue import guest_cannot_view_issue, is_restricted_guest
-from plane.bgtasks.webhook_task import model_activity
-from plane.utils.host import base_host
-from plane.utils.order_queryset import ISSUE_ORDER_BY_ALLOWLIST, MODULE_ORDER_BY_ALLOWLIST, sanitize_order_by
-from plane.utils.openapi import (
+from plandy.bgtasks.webhook_task import model_activity
+from plandy.utils.host import base_host
+from plandy.utils.order_queryset import ISSUE_ORDER_BY_ALLOWLIST, MODULE_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.utils.openapi import (
     module_docs,
     module_issue_docs,
     MODULE_ID_PARAMETER,

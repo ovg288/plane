@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { RightSidePaneOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { RightSidePaneOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // components
 import { PageToolbar } from "@/components/pages/editor/toolbar";
 // hooks

@@ -3,7 +3,7 @@ import { Fragment, useCallback, useMemo } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // icons
-import { Icon } from "@makeplane/propel/components/icon";
+import { Icon } from "@makeplandy/propel/components/icon";
 import {
   AssigneeOutline,
   CyclesOutline,
@@ -11,17 +11,17 @@ import {
   EstimateOutline,
   ModuleOutline,
   StartDateOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { LabelPropertyIcon, PriorityIcon, StateGroupIcon } from "@plane/blocks/icons";
-import { DateSelect } from "@plane/blocks/property-select";
-import type { WorkItemPropertyEntry } from "@plane/blocks/work-item-properties";
-import { getWorkItemPropertyHidePriority, PropertiesOverflowRow } from "@plane/blocks/work-item-properties";
-import { ISSUE_PRIORITIES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { LabelPropertyIcon, PriorityIcon, StateGroupIcon } from "@plandy/blocks/icons";
+import { DateSelect } from "@plandy/blocks/property-select";
+import type { WorkItemPropertyEntry } from "@plandy/blocks/work-item-properties";
+import { getWorkItemPropertyHidePriority, PropertiesOverflowRow } from "@plandy/blocks/work-item-properties";
+import { ISSUE_PRIORITIES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { TIssuePriorities, TWorkspaceDraftIssue } from "@plane/types";
-import { getDate, getIssueDueDateClassName, renderFormattedDate, renderFormattedPayloadDate } from "@plane/utils";
+import type { TIssuePriorities, TWorkspaceDraftIssue } from "@plandy/types";
+import { getDate, getIssueDueDateClassName, renderFormattedDate, renderFormattedPayloadDate } from "@plandy/utils";
 // components
 import { CycleSelect } from "@/components/dropdowns/cycle/cycle-select";
 import { EstimateSelect } from "@/components/dropdowns/estimate/estimate-select";

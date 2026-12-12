@@ -1,14 +1,14 @@
 import { useMemo } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { EEstimateSystem } from "@plane/constants";
-import { ProjectsOutline } from "@makeplane/propel/icons";
-import type { ChartYAxisMetric } from "@plane/types";
-// plane package imports
-import { Select } from "@plane/blocks/select";
+import { EEstimateSystem } from "@plandy/constants";
+import { ProjectsOutline } from "@makeplandy/propel/icons";
+import type { ChartYAxisMetric } from "@plandy/types";
+// plandy package imports
+import { Select } from "@plandy/blocks/select";
 // hooks
 import { useProjectEstimates } from "@/hooks/store/estimates";
-// plane web constants
+// plandy web constants
 type YAxisOption = { value: ChartYAxisMetric; label: string };
 
 type Props = {

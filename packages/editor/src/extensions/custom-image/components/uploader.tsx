@@ -1,9 +1,9 @@
-import { Button } from "@makeplane/propel/components/button";
-import { ImageOutline, RefreshOutline } from "@makeplane/propel/icons";
+import { Button } from "@makeplandy/propel/components/button";
+import { ImageOutline, RefreshOutline } from "@makeplandy/propel/icons";
 import type { ChangeEvent } from "react";
 import { useCallback, useEffect, useMemo, useRef } from "react";
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 // constants
 import { ACCEPTED_IMAGE_MIME_TYPES } from "@/constants/config";
 import { CORE_EXTENSIONS } from "@/constants/extension";

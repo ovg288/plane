@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,11 +12,11 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.authentication.provider.credentials.magic_code import MagicCodeProvider
-from plane.authentication.rate_limit import AuthenticationThrottle
-from plane.db.models import Session, User
+from plandy.authentication.provider.credentials.magic_code import MagicCodeProvider
+from plandy.authentication.rate_limit import AuthenticationThrottle
+from plandy.db.models import Session, User
 
-NEW_EMAIL = "changed@plane.so"
+NEW_EMAIL = "changed@plandy.so"
 CODES_PER_TARGET = 5
 
 
@@ -37,8 +37,8 @@ def _clear_throttle_state():
 @pytest.fixture
 def mock_email_tasks():
     with (
-        patch("plane.app.views.user.base.send_email_update_magic_code.delay") as send_code,
-        patch("plane.app.views.user.base.send_email_update_confirmation.delay"),
+        patch("plandy.app.views.user.base.send_email_update_magic_code.delay") as send_code,
+        patch("plandy.app.views.user.base.send_email_update_confirmation.delay"),
     ):
         yield send_code
 
@@ -157,7 +157,7 @@ class TestUserEmailChangeVerification:
         def request_from_new_account(index):
             _clear_request_throttles()
             client = APIClient()
-            user = User.objects.create(username=f"requester{index}", email=f"requester{index}@plane.so")
+            user = User.objects.create(username=f"requester{index}", email=f"requester{index}@plandy.so")
             client.force_authenticate(user=user)
             return client.post(url, {"email": NEW_EMAIL}, format="json")
 
@@ -176,7 +176,7 @@ class TestUserEmailChangeEndsSessions:
     @pytest.mark.django_db
     def test_email_change_deletes_all_user_sessions(self, session_client, create_user, mock_email_tasks):
         expires = timezone.now() + timedelta(days=1)
-        other_user = User.objects.create(email="bystander@plane.so", username="bystander")
+        other_user = User.objects.create(email="bystander@plandy.so", username="bystander")
         Session.objects.create(
             session_key="own-other-device", session_data="", expire_date=expires, user_id=str(create_user.id)
         )

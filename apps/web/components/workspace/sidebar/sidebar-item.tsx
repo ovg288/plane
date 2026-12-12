@@ -2,19 +2,19 @@ import type { ReactNode } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 import { useParams, usePathname } from "next/navigation";
-// plane imports
-import type { IWorkspaceSidebarNavigationItem } from "@plane/constants";
-import { EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { joinUrlPath } from "@plane/utils";
+// plandy imports
+import type { IWorkspaceSidebarNavigationItem } from "@plandy/constants";
+import { EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { joinUrlPath } from "@plandy/utils";
 // components
-import { ListItem, ListItemLabel } from "@makeplane/propel/components/list";
-import { ListItemLink } from "@makeplane/propel/elements/list";
+import { ListItem, ListItemLabel } from "@makeplandy/propel/components/list";
+import { ListItemLink } from "@makeplandy/propel/elements/list";
 // hooks
 import { useAppTheme } from "@/hooks/store/use-app-theme";
 import { useUser, useUserPermissions } from "@/hooks/store/user";
 import { useWorkspaceNavigationPreferences } from "@/hooks/use-navigation-preferences";
-// plane web imports
+// plandy web imports
 import { getSidebarNavigationItemIcon } from "@/components/workspace/sidebar/helper";
 
 type Props = {

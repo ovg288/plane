@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,12 +8,12 @@ from rest_framework import status
 from drf_spectacular.utils import OpenApiRequest, OpenApiResponse
 
 # Module imports
-from plane.app.permissions.project import ProjectEntityPermission
-from plane.api.views.base import BaseAPIView
-from plane.db.models import Estimate, EstimatePoint, Project, Workspace
-from plane.api.serializers import EstimateSerializer, EstimatePointSerializer
-from plane.utils.openapi.decorators import estimate_docs, estimate_point_docs
-from plane.utils.openapi import (
+from plandy.app.permissions.project import ProjectEntityPermission
+from plandy.api.views.base import BaseAPIView
+from plandy.db.models import Estimate, EstimatePoint, Project, Workspace
+from plandy.api.serializers import EstimateSerializer, EstimatePointSerializer
+from plandy.utils.openapi.decorators import estimate_docs, estimate_point_docs
+from plandy.utils.openapi import (
     ESTIMATE_CREATE_EXAMPLE,
     ESTIMATE_UPDATE_EXAMPLE,
     ESTIMATE_POINT_CREATE_EXAMPLE,

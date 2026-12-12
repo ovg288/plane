@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,10 +16,10 @@ from rest_framework import status
 from rest_framework.permissions import AllowAny, IsAuthenticated
 from rest_framework.response import Response
 
-from plane.bgtasks.storage_metadata_task import get_asset_object_metadata
-from plane.db.models import DeployBoard, FileAsset, Issue, IssueComment
-from plane.settings.storage import S3Storage
-from plane.utils.path_validator import sanitize_filename
+from plandy.bgtasks.storage_metadata_task import get_asset_object_metadata
+from plandy.db.models import DeployBoard, FileAsset, Issue, IssueComment
+from plandy.settings.storage import S3Storage
+from plandy.utils.path_validator import sanitize_filename
 
 # Module imports
 from .base import BaseAPIView

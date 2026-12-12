@@ -2,18 +2,18 @@ import { useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
 // constants
-import { Field } from "@makeplane/propel/components/field";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plane/constants";
+import { Field } from "@makeplandy/propel/components/field";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plandy/constants";
 // types
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/elements/button";
-import { setToast } from "@plane/blocks/toast";
-import type { IUser, IWorkspace, TOnboardingSteps } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/elements/button";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUser, IWorkspace, TOnboardingSteps } from "@plandy/types";
 // ui
-import { Select } from "@plane/blocks/select";
-import { Spinner } from "@plane/blocks/spinner";
-import { validateWorkspaceName, validateSlug } from "@plane/utils";
+import { Select } from "@plandy/blocks/select";
+import { Spinner } from "@plandy/blocks/spinner";
+import { validateWorkspaceName, validateSlug } from "@plandy/utils";
 // hooks
 import { useWorkspace } from "@/hooks/store/use-workspace";
 import { useUserProfile, useUserSettings } from "@/hooks/store/user";
@@ -35,7 +35,7 @@ export const CreateWorkspace = observer(function CreateWorkspace(props: Props) {
   // states
   const [slugError, setSlugError] = useState(false);
   const [invalidSlug, setInvalidSlug] = useState(false);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { updateUserProfile } = useUserProfile();

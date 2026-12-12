@@ -1,5 +1,5 @@
-import { API_BASE_URL } from "@plane/constants";
-import type { IWorkspaceView, TIssuesResponse } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { IWorkspaceView, TIssuesResponse } from "@plandy/types";
 import { APIService } from "../api.service";
 
 export class WorkspaceViewService extends APIService {

@@ -1,9 +1,9 @@
 import React, { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { ISSUE_PRIORITY_FILTERS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { PriorityIcon } from "@plane/blocks/icons";
+// plandy imports
+import { ISSUE_PRIORITY_FILTERS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { PriorityIcon } from "@plandy/blocks/icons";
 // local imports
 import { FilterHeader } from "./helpers/filter-header";
 import { FilterOption } from "./helpers/filter-option";

@@ -2,13 +2,13 @@ import type { MouseEvent } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { useTranslation } from "@plane/i18n";
-import { PriorityIcon } from "@plane/blocks/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { Row } from "@plane/blocks/layout";
-import { cn, renderFormattedDate } from "@plane/utils";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { useTranslation } from "@plandy/i18n";
+import { PriorityIcon } from "@plandy/blocks/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { Row } from "@plandy/blocks/layout";
+import { cn, renderFormattedDate } from "@plandy/utils";
 // components
 import { ButtonAvatars } from "@/components/dropdowns/member/avatar";
 // hooks
@@ -29,7 +29,7 @@ type InboxIssueListItemProps = {
 
 export const InboxIssueListItem = observer(function InboxIssueListItem(props: InboxIssueListItemProps) {
   const { workspaceSlug, projectId, inboxIssueId, projectIdentifier, setIsMobileSidebar } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // router
   const searchParams = useSearchParams();
@@ -125,8 +125,8 @@ export const InboxIssueListItem = observer(function InboxIssueListItem(props: In
               )}
             </div>
             {/* created by */}
-            {createdByDetails && createdByDetails.email?.includes("intake@plane.so") ? (
-              <Avatar alt="Plane" fallback="P" size="xs" />
+            {createdByDetails && createdByDetails.email?.includes("intake@plandy.so") ? (
+              <Avatar alt="Plandy" fallback="P" size="xs" />
             ) : createdByDetails ? (
               <ButtonAvatars showTooltip={false} userIds={createdByDetails?.id} />
             ) : null}

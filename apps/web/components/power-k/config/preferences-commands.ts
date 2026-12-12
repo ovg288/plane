@@ -1,10 +1,10 @@
 import { useCallback } from "react";
 import { useTheme } from "next-themes";
-import { CalendarOutline, GlobeOutline, PaletteOutline, TranslateOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { EStartOfTheWeek, TUserProfile } from "@plane/types";
+import { CalendarOutline, GlobeOutline, PaletteOutline, TranslateOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { EStartOfTheWeek, TUserProfile } from "@plandy/types";
 // components
 import type { TPowerKCommandConfig } from "@/components/power-k/core/types";
 // hooks

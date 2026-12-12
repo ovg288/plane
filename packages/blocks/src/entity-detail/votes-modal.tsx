@@ -1,5 +1,5 @@
-import { ArrowDownOutline, CloseOutline, TopArrowOutline } from "@makeplane/propel/icons";
-import { Avatar } from "@makeplane/propel/components/avatar";
+import { ArrowDownOutline, CloseOutline, TopArrowOutline } from "@makeplandy/propel/icons";
+import { Avatar } from "@makeplandy/propel/components/avatar";
 import {
   Dialog,
   DialogClose,
@@ -9,10 +9,10 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tab, Tabs, TabsList, TabsPanel } from "@makeplane/propel/components/tabs";
+} from "@makeplandy/propel/components/dialog";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tab, Tabs, TabsList, TabsPanel } from "@makeplandy/propel/components/tabs";
 import type { TEntityDetailVoteType } from "./votes";
 
 export type TEntityDetailVoter = {

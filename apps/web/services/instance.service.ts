@@ -1,6 +1,6 @@
 // types
-import { API_BASE_URL } from "@plane/constants";
-import type { IInstanceInfo } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { IInstanceInfo } from "@plandy/types";
 // helpers
 // services
 import { APIService } from "@/services/api.service";

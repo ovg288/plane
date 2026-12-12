@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane types
-import type { IIssueLabel, TIssue } from "@plane/types";
-import { Spinner } from "@plane/blocks/spinner";
+// plandy types
+import type { IIssueLabel, TIssue } from "@plandy/types";
+import { Spinner } from "@plandy/blocks/spinner";
 // components
 import { PowerKLabelsMenu } from "@/components/power-k/menus/labels";
 // hooks

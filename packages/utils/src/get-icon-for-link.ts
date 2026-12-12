@@ -18,7 +18,7 @@ import {
   VideoOutline,
   X,
   Youtube,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 
 type IconMatcher = {
   pattern: RegExp;

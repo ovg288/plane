@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,7 +11,7 @@ from .user import UserLiteSerializer
 from .state import StateLiteSerializer
 from .project import ProjectLiteSerializer
 from .issue import IssueFlatSerializer, LabelLiteSerializer
-from plane.db.models import Issue, IntakeIssue
+from plandy.db.models import Issue, IntakeIssue
 
 
 class IntakeIssueSerializer(BaseSerializer):

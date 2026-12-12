@@ -11,9 +11,9 @@ import {
   SuggestionMenuItemIcon,
   SuggestionMenuItemTitle,
   SuggestionMenuLabel,
-} from "@makeplane/propel/elements/suggestion-menu";
-// plane utils
-import { useOutsideClickDetector } from "@plane/hooks";
+} from "@makeplandy/propel/elements/suggestion-menu";
+// plandy utils
+import { useOutsideClickDetector } from "@plandy/hooks";
 // helpers
 import { DROPDOWN_NAVIGATION_KEYS, getNextValidIndex } from "@/helpers/tippy";
 // types

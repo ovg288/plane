@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 // ui
-import { MenuLinkItem } from "@makeplane/propel/components/menu";
+import { MenuLinkItem } from "@makeplandy/propel/components/menu";
 // helpers
-import { generateWorkItemLink } from "@plane/utils";
+import { generateWorkItemLink } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useProject } from "@/hooks/store/use-project";

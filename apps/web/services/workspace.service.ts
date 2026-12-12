@@ -1,4 +1,4 @@
-import { API_BASE_URL } from "@plane/constants";
+import { API_BASE_URL } from "@plandy/constants";
 import type {
   IWorkspace,
   IWorkspaceMemberMe,
@@ -20,7 +20,7 @@ import type {
   IWorkspaceSidebarNavigationItem,
   IWorkspaceSidebarNavigation,
   IWorkspaceUserPropertiesResponse,
-} from "@plane/types";
+} from "@plandy/types";
 // services
 import { APIService } from "@/services/api.service";
 

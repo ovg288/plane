@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-import type { IBaseLayoutsListItem, IBaseLayoutsListProps } from "@plane/types";
-import { cn } from "@plane/utils";
+import type { IBaseLayoutsListItem, IBaseLayoutsListProps } from "@plandy/types";
+import { cn } from "@plandy/utils";
 import { useLayoutState } from "../hooks/use-layout-state";
 import { BaseListGroup } from "./group";
 

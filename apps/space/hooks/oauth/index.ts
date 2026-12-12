@@ -1,5 +1,5 @@
-// plane imports
-import type { TOAuthConfigs } from "@plane/types";
+// plandy imports
+import type { TOAuthConfigs } from "@plandy/types";
 // local imports
 import { useCoreOAuthConfig } from "./core";
 import { useExtendedOAuthConfig } from "./extended";

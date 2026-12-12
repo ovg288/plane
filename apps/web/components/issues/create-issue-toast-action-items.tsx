@@ -1,7 +1,7 @@
 import { useCallback } from "react";
-import { useTranslation } from "@plane/i18n";
-import type { ToastActionItem } from "@plane/blocks/toast";
-import { copyTextToClipboard, copyUrlToClipboard, generateWorkItemLink } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import type { ToastActionItem } from "@plandy/blocks/toast";
+import { copyTextToClipboard, copyUrlToClipboard, generateWorkItemLink } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useProject } from "@/hooks/store/use-project";

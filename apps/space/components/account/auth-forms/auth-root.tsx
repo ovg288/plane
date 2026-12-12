@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import { useSearchParams } from "next/navigation";
-// plane imports
-import { SitesAuthService } from "@plane/services";
-import type { IEmailCheckData } from "@plane/types";
-import { OAuthOptions } from "@plane/blocks/auth";
+// plandy imports
+import { SitesAuthService } from "@plandy/services";
+import type { IEmailCheckData } from "@plandy/types";
+import { OAuthOptions } from "@plandy/blocks/auth";
 // helpers
 import type { TAuthErrorInfo } from "@/helpers/authentication.helper";
 import { EErrorAlertType, authErrorHandler, EAuthenticationErrorCodes } from "@/helpers/authentication.helper";

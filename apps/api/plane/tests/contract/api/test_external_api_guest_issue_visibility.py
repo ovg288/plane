@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -24,7 +24,7 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import (
+from plandy.db.models import (
     APIToken,
     Cycle,
     CycleIssue,
@@ -75,7 +75,7 @@ def guest_user(db, workspace, project):
     """An active restricted project GUEST (role=5)."""
     unique_id = uuid4().hex[:8]
     user = User.objects.create(
-        email=f"guest-{unique_id}@plane.so",
+        email=f"guest-{unique_id}@plandy.so",
         username=f"guest_{unique_id}",
         first_name="Guest",
         last_name="User",
@@ -329,7 +329,7 @@ class TestWorkItemSearchGuestScope:
         Workspace-wide search must return every issue in A, only their own
         issue in B, and nothing from project C, where they aren't a member."""
         unique_id = uuid4().hex[:8]
-        mixed_user = User.objects.create(email=f"mixed-{unique_id}@plane.so", username=f"mixed_{unique_id}")
+        mixed_user = User.objects.create(email=f"mixed-{unique_id}@plandy.so", username=f"mixed_{unique_id}")
         mixed_user.set_password("test-password")
         mixed_user.save()
         WorkspaceMember.objects.create(workspace=workspace, member=mixed_user, role=15)
@@ -777,7 +777,7 @@ class TestWorkItemAttachmentsGuestScope:
     def test_non_project_member_denied_attachments_list(self, api_client, db, workspace, project, foreign_issue):
         """Listing attachments requires project membership."""
         unique_id = uuid4().hex[:8]
-        stranger = User.objects.create(email=f"stranger-{unique_id}@plane.so", username=f"stranger_{unique_id}")
+        stranger = User.objects.create(email=f"stranger-{unique_id}@plandy.so", username=f"stranger_{unique_id}")
         stranger.set_password("test-password")
         stranger.save()
         token = APIToken.objects.create(user=stranger, label="Stranger Token")
@@ -1039,7 +1039,7 @@ class TestWorkItemAttachmentCreateGuestScope:
         assert not FileAsset.objects.filter(issue_id=foreign_issue.id).exists()
 
     @pytest.mark.django_db
-    @mock.patch("plane.api.views.issue.S3Storage")
+    @mock.patch("plandy.api.views.issue.S3Storage")
     def test_guest_allowed_create_on_own_issue(self, s3, guest_client, workspace, project, own_issue):
         s3.return_value.generate_presigned_post.return_value = {}
         response = guest_client.post(
@@ -1055,7 +1055,7 @@ class TestWorkItemAttachmentCreateGuestScope:
         ).exists()
 
     @pytest.mark.django_db
-    @mock.patch("plane.api.views.issue.S3Storage")
+    @mock.patch("plandy.api.views.issue.S3Storage")
     def test_guest_with_view_all_allowed_create_on_foreign_issue(
         self, s3, guest_client, workspace, project, foreign_issue
     ):
@@ -1071,7 +1071,7 @@ class TestWorkItemAttachmentCreateGuestScope:
         )
 
     @pytest.mark.django_db
-    @mock.patch("plane.api.views.issue.S3Storage")
+    @mock.patch("plandy.api.views.issue.S3Storage")
     def test_admin_allowed_create_on_foreign_issue(self, s3, api_key_client, workspace, project, foreign_issue):
         s3.return_value.generate_presigned_post.return_value = {}
         response = api_key_client.post(
@@ -1548,7 +1548,7 @@ class TestIntakeIssueGuestScope:
 
 def _project_member_client(api_client, workspace, project, workspace_role, project_role):
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"member-{unique_id}@plane.so", username=f"member_{unique_id}")
+    user = User.objects.create(email=f"member-{unique_id}@plandy.so", username=f"member_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=workspace_role)
     ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=project_role, is_active=True)
     token = APIToken.objects.create(user=user, label="Member Token")

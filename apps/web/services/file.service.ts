@@ -1,9 +1,9 @@
 import type { AxiosRequestConfig } from "axios";
-// plane types
-import { API_BASE_URL } from "@plane/constants";
-import { getFileMetaDataForUpload, generateFileUploadPayload } from "@plane/services";
-import type { EFileAssetType, TFileEntityInfo, TFileSignedURLResponse } from "@plane/types";
-import { getAssetIdFromUrl } from "@plane/utils";
+// plandy types
+import { API_BASE_URL } from "@plandy/constants";
+import { getFileMetaDataForUpload, generateFileUploadPayload } from "@plandy/services";
+import type { EFileAssetType, TFileEntityInfo, TFileSignedURLResponse } from "@plandy/types";
+import { getAssetIdFromUrl } from "@plandy/utils";
 // helpers
 // services
 import { APIService } from "@/services/api.service";

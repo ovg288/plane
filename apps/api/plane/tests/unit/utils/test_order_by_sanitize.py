@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,7 +20,7 @@ legitimate ordering value.
 
 import pytest
 
-from plane.utils.order_queryset import (
+from plandy.utils.order_queryset import (
     ISSUE_ORDER_BY_ALLOWLIST,
     PROJECT_ORDER_BY_ALLOWLIST,
     sanitize_order_by,

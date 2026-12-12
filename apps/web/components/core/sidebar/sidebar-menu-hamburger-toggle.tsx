@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-import { RightSidePaneOutline } from "@makeplane/propel/icons";
+import { RightSidePaneOutline } from "@makeplandy/propel/icons";
 import { useAppTheme } from "@/hooks/store/use-app-theme";
 
 export const SidebarHamburgerToggle = observer(function SidebarHamburgerToggle() {

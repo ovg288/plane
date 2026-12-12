@@ -1,9 +1,9 @@
 import { Fragment, forwardRef } from "react";
 import { range } from "lodash-es";
-// plane ui
-import { Row } from "@plane/blocks/layout";
-// plane utils
-import { cn } from "@plane/utils";
+// plandy ui
+import { Row } from "@plandy/blocks/layout";
+// plandy utils
+import { cn } from "@plandy/utils";
 import { getRandomInt, getRandomLength } from "../utils";
 
 export const ListLoaderItemRow = forwardRef(function ListLoaderItemRow(

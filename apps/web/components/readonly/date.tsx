@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { CalendarOutline } from "@makeplane/propel/icons";
-import { cn, renderFormattedDate, getDate } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { CalendarOutline } from "@makeplandy/propel/icons";
+import { cn, renderFormattedDate, getDate } from "@plandy/utils";
 
 export type TReadonlyDateProps = {
   className?: string;

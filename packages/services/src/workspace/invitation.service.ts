@@ -1,5 +1,5 @@
-import { API_BASE_URL } from "@plane/constants";
-import type { IWorkspaceMemberInvitation, IWorkspaceBulkInviteFormData, IWorkspaceMember } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { IWorkspaceMemberInvitation, IWorkspaceBulkInviteFormData, IWorkspaceMember } from "@plandy/types";
 import { APIService } from "../api.service";
 
 /**

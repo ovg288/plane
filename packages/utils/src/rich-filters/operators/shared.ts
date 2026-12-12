@@ -1,4 +1,4 @@
-import type { TAllAvailableOperatorsForDisplay, TSupportedOperators } from "@plane/types";
+import type { TAllAvailableOperatorsForDisplay, TSupportedOperators } from "@plandy/types";
 
 /**
  * Result type for operator conversion

@@ -1,4 +1,4 @@
-import { Checkbox } from "@makeplane/propel/components/checkbox";
+import { Checkbox } from "@makeplandy/propel/components/checkbox";
 
 type Props = {
   isChecked: boolean;
@@ -9,7 +9,7 @@ export function MarketingConsent({ isChecked, handleChange }: Props) {
   return (
     <div className="flex w-full justify-center">
       <Checkbox
-        label="I agree to Plane marketing communications"
+        label="I agree to Plandy marketing communications"
         checked={isChecked}
         onCheckedChange={(checked) => handleChange(checked)}
         onKeyDown={(event) => {

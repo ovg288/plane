@@ -8,9 +8,9 @@ import {
   EUserPermissionsLevel,
   EXPORTERS_LIST,
   // ISSUE_DISPLAY_FILTERS_BY_PAGE,
-} from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
+} from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   Dialog,
   DialogActions,
@@ -20,12 +20,12 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { setToast } from "@plane/blocks/toast";
-// import { Tooltip } from "@makeplane/propel/components/tooltip";
-// import { EIssuesStoreType } from "@plane/types";
-import type { TWorkItemFilterExpression } from "@plane/types";
-import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplane/propel/components/select";
+} from "@makeplandy/propel/components/dialog";
+import { setToast } from "@plandy/blocks/toast";
+// import { Tooltip } from "@makeplandy/propel/components/tooltip";
+// import { EIssuesStoreType } from "@plandy/types";
+import type { TWorkItemFilterExpression } from "@plandy/types";
+import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplandy/propel/components/select";
 // import { WorkspaceLevelWorkItemFiltersHOC } from "@/components/work-item-filters/filters-hoc/workspace-level";
 // import { WorkItemFiltersRow } from "@/components/work-item-filters/filters-row";
 // components

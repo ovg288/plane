@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,8 +13,8 @@ from .project import ProjectLiteSerializer
 from django.core.validators import URLValidator
 from django.core.exceptions import ValidationError
 
-from plane.utils.content_validator import validate_html_content
-from plane.db.models import (
+from plandy.utils.content_validator import validate_html_content
+from plandy.db.models import (
     User,
     Module,
     ModuleMember,

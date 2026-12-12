@@ -1,12 +1,12 @@
-import { Icon as PropelIcon } from "@makeplane/propel/components/icon";
+import { Icon as PropelIcon } from "@makeplandy/propel/components/icon";
 import type { ReactNode } from "react";
 import { useLayoutEffect } from "react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 import { Combobox as BaseCombobox } from "@base-ui/react/combobox";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 import { useSelectContext } from "./context";
 import { useSelectEngine } from "./engine-context";
 import { SelectTriggerChrome } from "./trigger-chrome";
@@ -14,7 +14,7 @@ import type { SelectTriggerProps } from "./types";
 import { splitSelectVariant } from "./utils";
 
 /**
- * `search-input`'s chips frame. Plane-owned rather than propel's `ComboboxChips`, which hard-codes
+ * `search-input`'s chips frame. Plandy-owned rather than propel's `ComboboxChips`, which hard-codes
  * `min-w-72` (288px) with no width axis — see the Ruling 28 note in `trigger-chrome.tsx`.
  */
 const CHIPS_FRAME_CLASSNAME =

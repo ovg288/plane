@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from unittest import mock
 import pytest
 from rest_framework import status
 
-from plane.db.models import Issue, Module, ModuleIssue, ModuleLink, Project, ProjectMember
+from plandy.db.models import Issue, Module, ModuleIssue, ModuleLink, Project, ProjectMember
 
 
 @pytest.fixture
@@ -37,7 +37,7 @@ def base(workspace, project):
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.app.views.module.issue.issue_activity")
+@mock.patch("plandy.app.views.module.issue.issue_activity")
 def test_module_issues_require_module_in_url_project(activity, session_client, workspace, setup):
     s = setup
     url = f"{base(workspace, s['project'])}/modules/{{}}/issues/"
@@ -53,7 +53,7 @@ def test_module_issues_require_module_in_url_project(activity, session_client, w
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.app.views.module.issue.issue_activity")
+@mock.patch("plandy.app.views.module.issue.issue_activity")
 def test_issue_modules_require_issue_in_url_project(activity, session_client, workspace, setup):
     s = setup
     url = f"{base(workspace, s['project'])}/issues/{{}}/modules/"
@@ -69,7 +69,7 @@ def test_issue_modules_require_issue_in_url_project(activity, session_client, wo
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.app.views.module.issue.issue_activity")
+@mock.patch("plandy.app.views.module.issue.issue_activity")
 def test_issue_modules_only_link_modules_in_url_project(activity, session_client, workspace, setup):
     s = setup
     url = f"{base(workspace, s['project'])}/issues/{s['issue'].id}/modules/"

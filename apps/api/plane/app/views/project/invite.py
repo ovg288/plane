@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,12 +19,12 @@ from rest_framework.permissions import AllowAny
 
 # Module imports
 from .base import BaseViewSet, BaseAPIView
-from plane.app.serializers import (
+from plandy.app.serializers import (
     ProjectMemberInviteSerializer,
     ProjectMemberInvitePublicSerializer,
 )
-from plane.app.permissions import allow_permission, ROLE
-from plane.db.models import (
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.db.models import (
     ProjectMember,
     Workspace,
     ProjectMemberInvite,
@@ -32,8 +32,8 @@ from plane.db.models import (
     Project,
     ProjectUserProperty,
 )
-from plane.db.models.project import ProjectNetwork
-from plane.utils.host import base_host
+from plandy.db.models.project import ProjectNetwork
+from plandy.utils.host import base_host
 
 
 class ProjectInvitationsViewset(BaseViewSet):

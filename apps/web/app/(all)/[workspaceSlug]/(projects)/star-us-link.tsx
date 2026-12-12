@@ -1,14 +1,14 @@
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Github } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Github } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 
-const GITHUB_REPO_URL = "https://github.com/makeplane/plane";
+const GITHUB_REPO_URL = "https://github.com/makeplandy/plandy";
 
 export function StarUsOnGitHubLink() {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   const label = t("home.star_us_on_github");
 

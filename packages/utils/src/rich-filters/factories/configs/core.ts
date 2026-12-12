@@ -1,6 +1,6 @@
-// plane imports
-import type { TFilterValue, TSupportedOperators, TBaseFilterFieldConfig } from "@plane/types";
-import { FILTER_FIELD_TYPE } from "@plane/types";
+// plandy imports
+import type { TFilterValue, TSupportedOperators, TBaseFilterFieldConfig } from "@plandy/types";
+import { FILTER_FIELD_TYPE } from "@plandy/types";
 // local imports
 import type { IFilterIconConfig } from "./shared";
 import { createFilterFieldConfig } from "./shared";

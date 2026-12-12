@@ -1,9 +1,9 @@
 import type { AxiosRequestConfig } from "axios";
-import { API_BASE_URL } from "@plane/constants";
-// plane types
-import { getFileMetaDataForUpload, generateFileUploadPayload } from "@plane/services";
-import type { TIssueAttachment, TIssueAttachmentUploadResponse, TIssueServiceType } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+// plandy types
+import { getFileMetaDataForUpload, generateFileUploadPayload } from "@plandy/services";
+import type { TIssueAttachment, TIssueAttachmentUploadResponse, TIssueServiceType } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // services
 import { APIService } from "@/services/api.service";
 import { FileUploadService } from "@/services/file-upload.service";

@@ -1,11 +1,11 @@
 // helpers
-import { API_BASE_URL } from "@plane/constants";
-import type { AI_EDITOR_TASKS } from "@plane/constants";
+import { API_BASE_URL } from "@plandy/constants";
+import type { AI_EDITOR_TASKS } from "@plandy/constants";
 // services
 import { APIService } from "@/services/api.service";
 // types
 // FIXME:
-// import { IGptResponse } from "@plane/types";
+// import { IGptResponse } from "@plandy/types";
 // helpers
 
 export type TTaskPayload = {

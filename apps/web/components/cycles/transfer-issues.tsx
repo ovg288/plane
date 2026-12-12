@@ -1,8 +1,8 @@
 import React from "react";
-import { Banner } from "@makeplane/propel/components/banner";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { TransferWorkItemOutline } from "@makeplane/propel/icons";
+import { Banner } from "@makeplandy/propel/components/banner";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { TransferWorkItemOutline } from "@makeplandy/propel/icons";
 
 type Props = {
   handleClick: () => void;

@@ -1,8 +1,8 @@
 import type { Node } from "@tiptap/pm/model";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Button } from "@makeplane/propel/elements/button";
-import { UnlinkOutline } from "@makeplane/propel/icons";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Button } from "@makeplandy/propel/elements/button";
+import { UnlinkOutline } from "@makeplandy/propel/icons";
 import { useCallback, useEffect, useRef, useState } from "react";
 // components
 import type { LinkViewProps, LinkViews } from "@/components/links";

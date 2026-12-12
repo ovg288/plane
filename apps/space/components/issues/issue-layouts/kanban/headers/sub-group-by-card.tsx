@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-import { ChevronDownOutline, ChevronUpOutline, CircleOutline } from "@makeplane/propel/icons";
+import { ChevronDownOutline, ChevronUpOutline, CircleOutline } from "@makeplandy/propel/icons";
 // mobx
 
 interface IHeaderSubGroupByCard {

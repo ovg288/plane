@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-import { StarFilled, StarOutline } from "@makeplane/propel/icons";
+import { StarFilled, StarOutline } from "@makeplandy/propel/icons";
 // ui
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 // hooks
 import { usePageOperations } from "@/hooks/use-page-operations";
 // store

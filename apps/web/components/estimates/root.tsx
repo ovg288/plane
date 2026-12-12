@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-// plane imports
-import { AnchorButton } from "@makeplane/propel/components/anchor-button";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { AnchorButton } from "@makeplandy/propel/components/anchor-button";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { SettingsBoxedControlItem } from "@/components/settings/boxed-control-item";
-import { SETTINGS_DOCS_URLS } from "@plane/constants";
+import { SETTINGS_DOCS_URLS } from "@plandy/constants";
 import { SettingsHeading } from "@/components/settings/heading";
 // hooks
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
 import { useProjectEstimates } from "@/hooks/store/estimates";
 import { useProject } from "@/hooks/store/use-project";
 // local imports
@@ -109,7 +109,7 @@ export const EstimateRoot = observer(function EstimateRoot(props: TEstimateRoot)
                     <AnchorButton
                       variant="primary"
                       size="sm"
-                      href="https://docs.plane.so/core-concepts/projects/run-project#estimate"
+                      href="https://docs.plandy.so/core-concepts/projects/run-project#estimate"
                       target="_blank"
                       rel="noreferrer"
                       label="here."

@@ -1,6 +1,6 @@
-// plane imports
-import type { TEstimateSystemKeys } from "@plane/types";
-import { EEstimateSystem } from "@plane/types";
+// plandy imports
+import type { TEstimateSystemKeys } from "@plandy/types";
+import { EEstimateSystem } from "@plandy/types";
 // local imports
 import { EstimateNumberInput } from "./number-input";
 import { EstimateTextInput } from "./text-input";

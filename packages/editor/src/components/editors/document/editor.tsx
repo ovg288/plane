@@ -1,8 +1,8 @@
 import type { Extensions } from "@tiptap/core";
 import type { MutableRefObject } from "react";
 import { forwardRef, useMemo } from "react";
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 // components
 import { PageRenderer } from "@/components/editors";
 // constants
@@ -13,7 +13,7 @@ import { HeadingListExtension, SideMenuExtension } from "@/extensions";
 import { getEditorClassNames } from "@/helpers/common";
 // hooks
 import { useEditor } from "@/hooks/use-editor";
-// plane editor extensions
+// plandy editor extensions
 import { DocumentEditorAdditionalExtensions } from "@/extensions/document-extensions";
 // types
 import type { EditorRefApi, IDocumentEditorProps } from "@/types";

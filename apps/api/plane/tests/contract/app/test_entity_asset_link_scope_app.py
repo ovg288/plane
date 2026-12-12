@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import FileAsset, Project, ProjectMember, User, Workspace
+from plandy.db.models import FileAsset, Project, ProjectMember, User, Workspace
 
 
 def make_asset(workspace, entity_type, project=None):
@@ -39,7 +39,7 @@ def project(db, workspace, create_user):
 
 @pytest.fixture
 def foreign_workspace(db):
-    owner = User.objects.create(email=f"victim-{uuid4().hex[:8]}@plane.so", username=uuid4().hex[:12])
+    owner = User.objects.create(email=f"victim-{uuid4().hex[:8]}@plandy.so", username=uuid4().hex[:12])
     return Workspace.objects.create(name="Victim", owner=owner, slug=f"victim-{uuid4().hex[:8]}")
 
 

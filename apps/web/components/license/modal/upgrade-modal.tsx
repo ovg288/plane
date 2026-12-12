@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import {
   BUSINESS_PLAN_FEATURES,
   ENTERPRISE_PLAN_FEATURES,
@@ -8,10 +8,10 @@ import {
   SUBSCRIPTION_REDIRECTION_URLS,
   SUBSCRIPTION_WEBPAGE_URLS,
   TALK_TO_SALES_URL,
-} from "@plane/constants";
-import { EProductSubscriptionEnum } from "@plane/types";
-import { Dialog, DialogBody, DialogContent, DialogMain } from "@makeplane/propel/components/dialog";
-import { cn } from "@plane/utils";
+} from "@plandy/constants";
+import { EProductSubscriptionEnum } from "@plandy/types";
+import { Dialog, DialogBody, DialogContent, DialogMain } from "@makeplandy/propel/components/dialog";
+import { cn } from "@plandy/utils";
 // components
 import { FreePlanCard, PlanUpgradeCard } from "@/components/license";
 import type { TCheckoutParams } from "@/components/license/modal/card/checkout-button";
@@ -32,7 +32,7 @@ export const PaidPlanUpgradeModal = observer(function PaidPlanUpgradeModal(props
   const isTrialAllowed = false;
 
   const handleRedirection = ({ planVariant, priceId }: TCheckoutParams) => {
-    // Get the product and price using plane community constants
+    // Get the product and price using plandy community constants
     const product = PLANE_COMMUNITY_PRODUCTS[planVariant];
     // oxlint-disable-next-line no-shadow
     const price = product.prices.find((price) => price.id === priceId);

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,7 +20,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import DeployBoard, Project, ProjectMember, User, Workspace, WorkspaceMember
+from plandy.db.models import DeployBoard, Project, ProjectMember, User, Workspace, WorkspaceMember
 
 
 def deploy_board_url(slug, project_id):
@@ -53,7 +53,7 @@ def outsider_client(db, workspace, create_user):
     """
     unique_id = uuid4().hex[:8]
     outsider = User.objects.create(
-        email=f"outsider-{unique_id}@plane.so",
+        email=f"outsider-{unique_id}@plandy.so",
         username=f"outsider_{unique_id}",
     )
     outsider.set_password("test-password")
@@ -112,7 +112,7 @@ def foreign_project(db, create_user):
     """A project in a DIFFERENT workspace that nobody here belongs to."""
     unique_id = uuid4().hex[:8]
     owner = User.objects.create(
-        email=f"victim-{unique_id}@plane.so", username=f"victim_{unique_id}"
+        email=f"victim-{unique_id}@plandy.so", username=f"victim_{unique_id}"
     )
     other_ws = Workspace.objects.create(
         name="Victim Workspace", slug=f"victim-{unique_id}", owner=owner

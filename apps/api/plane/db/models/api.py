@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,7 +17,7 @@ def generate_label_token():
 
 
 def generate_token():
-    return "plane_api_" + uuid4().hex
+    return "plandy_api_" + uuid4().hex
 
 
 class APIToken(BaseModel):

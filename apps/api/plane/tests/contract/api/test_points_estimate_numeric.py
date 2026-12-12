@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,10 +14,10 @@ import pytest
 from django.urls import include, path
 from rest_framework import status
 
-from plane.db.models import Estimate, EstimatePoint, Project, ProjectMember
+from plandy.db.models import Estimate, EstimatePoint, Project, ProjectMember
 
-# plane.api.urls does not include the estimate routes, so mount them for these tests only
-urlpatterns = [path("api/v1/", include("plane.api.urls.estimate"))]
+# plandy.api.urls does not include the estimate routes, so mount them for these tests only
+urlpatterns = [path("api/v1/", include("plandy.api.urls.estimate"))]
 pytestmark = pytest.mark.urls(__name__)
 
 

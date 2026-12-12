@@ -1,12 +1,12 @@
 import { useCallback, useState } from "react";
 import { debounce } from "lodash-es";
 import { observer } from "mobx-react";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-// plane types
-import type { TSticky } from "@plane/types";
-// plane utils
-import { cn } from "@plane/utils";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+// plandy types
+import type { TSticky } from "@plandy/types";
+// plandy utils
+import { cn } from "@plandy/utils";
 // hooks
 import { useSticky } from "@/hooks/use-stickies";
 // components
@@ -31,7 +31,7 @@ export const StickyNote = observer(function StickyNote(props: TProps) {
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
   // store hooks
   const { stickies } = useSticky();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // sticky operations
   const { stickyOperations } = useStickyOperations({ workspaceSlug });

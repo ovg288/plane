@@ -1,11 +1,11 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 
-from plane.api.serializers.issue import IssueSerializer
-from plane.db.models import Project, ProjectMember, Label, User
+from plandy.api.serializers.issue import IssueSerializer
+from plandy.db.models import Project, ProjectMember, Label, User
 
 
 @pytest.mark.unit

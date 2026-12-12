@@ -1,9 +1,9 @@
 import type { Hocuspocus } from "@hocuspocus/server";
 import type { Request } from "express";
 import type WebSocket from "ws";
-// plane imports
-import { Controller, WebSocket as WSDecorator } from "@plane/decorators";
-import { logger } from "@plane/logger";
+// plandy imports
+import { Controller, WebSocket as WSDecorator } from "@plandy/decorators";
+import { logger } from "@plandy/logger";
 
 @Controller("/collaboration")
 export class CollaborationController {

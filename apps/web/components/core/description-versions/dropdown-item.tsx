@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { MenuItem } from "@makeplane/propel/components/menu";
-import { useTranslation } from "@plane/i18n";
-import type { TDescriptionVersion } from "@plane/types";
-import { calculateTimeAgo, getFileURL } from "@plane/utils";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { MenuItem } from "@makeplandy/propel/components/menu";
+import { useTranslation } from "@plandy/i18n";
+import type { TDescriptionVersion } from "@plandy/types";
+import { calculateTimeAgo, getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 

@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EEstimateSystem } from "@plane/constants";
-import { convertMinutesToHoursMinutesString } from "@plane/utils";
+// plandy imports
+import { EEstimateSystem } from "@plandy/constants";
+import { convertMinutesToHoursMinutesString } from "@plandy/utils";
 // components
 import { EstimateListItemButtons } from "./estimate-list-item-buttons";
 import { SettingsBoxedControlItem } from "@/components/settings/boxed-control-item";

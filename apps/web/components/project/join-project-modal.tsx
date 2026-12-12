@@ -1,7 +1,7 @@
 import { useState } from "react";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import type { IProject } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import type { IProject } from "@plandy/types";
 // ui
 import {
   Dialog,
@@ -12,7 +12,7 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 // hooks
 import { useUserPermissions } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";

@@ -1,9 +1,9 @@
-// plane imports
+// plandy imports
 import { isRouteErrorResponse } from "react-router";
-import { Banner } from "@makeplane/propel/components/banner";
-import { InfoFilled } from "@makeplane/propel/icons";
-import { Button } from "@makeplane/propel/components/button";
-import { Card } from "@plane/blocks/card";
+import { Banner } from "@makeplandy/propel/components/banner";
+import { InfoFilled } from "@makeplandy/propel/icons";
+import { Button } from "@makeplandy/propel/components/button";
+import { Card } from "@plandy/blocks/card";
 
 interface ErrorActionsProps {
   onGoHome: () => void;

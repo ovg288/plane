@@ -1,12 +1,12 @@
 import type { ReactNode } from "react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ComboboxChip } from "@makeplane/propel/elements/combobox";
-import type { ComboboxChipSize } from "@makeplane/propel/elements/combobox";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ComboboxChip } from "@makeplandy/propel/elements/combobox";
+import type { ComboboxChipSize } from "@makeplandy/propel/elements/combobox";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 
 export type TRemovableChipVariant = "outline" | "soft";
 
@@ -38,7 +38,7 @@ type Props = {
  */
 export function RemovableChip(props: Props) {
   const { icon, label, ariaLabel, variant = "outline", size = "xs", onRemove, className } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   return (

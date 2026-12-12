@@ -1,12 +1,12 @@
-import { Icon as PropelIcon } from "@makeplane/propel/components/icon";
+import { Icon as PropelIcon } from "@makeplandy/propel/components/icon";
 import * as React from "react";
 import { AnimatedCounter } from "./animated-counter";
 import { stringToEmoji } from "../emoji-icon-picker/helper";
-import { ReactionOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
-import { IconButton } from "@makeplane/propel/components/icon-button";
+import { ReactionOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
 
 export type EmojiReactionType = {
   emoji: string;
@@ -109,7 +109,7 @@ const EmojiReactionButton = React.forwardRef(function EmojiReactionButton(
   { onAddReaction, className, ...props }: EmojiReactionButtonProps,
   ref: React.ForwardedRef<HTMLButtonElement>
 ) {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   return (

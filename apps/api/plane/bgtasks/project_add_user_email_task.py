@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,11 +14,11 @@ from django.template.loader import render_to_string
 
 
 # Module imports
-from plane.license.utils.instance_value import get_email_configuration
-from plane.utils.email import generate_plain_text_from_html
-from plane.utils.exception_logger import log_exception
-from plane.db.models import ProjectMember
-from plane.db.models import User
+from plandy.license.utils.instance_value import get_email_configuration
+from plandy.utils.email import generate_plain_text_from_html
+from plandy.utils.exception_logger import log_exception
+from plandy.db.models import ProjectMember
+from plandy.db.models import User
 
 
 @shared_task
@@ -55,7 +55,7 @@ def project_add_user_email(current_site, project_member_id, invitor_id):
         ) = get_email_configuration()
 
         # Set the subject
-        subject = "You have been invited to a Plane project"
+        subject = "You have been invited to a Plandy project"
 
         # Render the email template
         html_content = render_to_string("emails/notifications/project_addition.html", context)
@@ -82,7 +82,7 @@ def project_add_user_email(current_site, project_member_id, invitor_id):
         # Send the email
         msg.send()
         # Log the success
-        logging.getLogger("plane.worker").info("Email sent successfully.")
+        logging.getLogger("plandy.worker").info("Email sent successfully.")
         return
     except Exception as e:
         log_exception(e)

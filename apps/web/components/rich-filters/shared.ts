@@ -4,7 +4,7 @@ import type {
   TFilterProperty,
   TFilterValue,
   TSupportedFilterFieldConfigs,
-} from "@plane/types";
+} from "@plandy/types";
 
 export const EMPTY_FILTER_PLACEHOLDER_TEXT = "--";
 

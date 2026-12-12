@@ -7,7 +7,7 @@ import type {
   TIssuesResponse,
   TLoader,
   ViewFlags,
-} from "@plane/types";
+} from "@plandy/types";
 // services
 import { WorkspaceService } from "@/services/workspace.service";
 // types

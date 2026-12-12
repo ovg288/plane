@@ -1,6 +1,6 @@
 // Types and utilities for member filtering
-import type { EUserPermissions, TMemberOrderByOptions } from "@plane/constants";
-import type { IUserLite, TProjectMembership } from "@plane/types";
+import type { EUserPermissions, TMemberOrderByOptions } from "@plandy/constants";
+import type { IUserLite, TProjectMembership } from "@plandy/types";
 
 export interface IMemberFilters {
   order_by?: TMemberOrderByOptions;

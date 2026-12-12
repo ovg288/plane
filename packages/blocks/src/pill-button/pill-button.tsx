@@ -1,10 +1,10 @@
 import * as React from "react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Pill, PillLabel } from "@makeplane/propel/elements/pill";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Pill, PillLabel } from "@makeplandy/propel/elements/pill";
 import type { PillButtonSize } from "./helper";
 import { PROPEL_PILL_SIZE } from "./helper";
 import type { IconElement } from "../types/icon";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 export type PillButtonContentProps = {
   size?: PillButtonSize;

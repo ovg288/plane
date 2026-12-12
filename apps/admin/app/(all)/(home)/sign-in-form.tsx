@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { HideOutline, ShowOutline } from "@makeplane/propel/icons";
-// plane internal packages
-import type { EAdminAuthErrorCodes, TAdminAuthErrorInfo } from "@plane/constants";
-import { API_BASE_URL } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Banner } from "@makeplane/propel/components/banner";
+import { HideOutline, ShowOutline } from "@makeplandy/propel/icons";
+// plandy internal packages
+import type { EAdminAuthErrorCodes, TAdminAuthErrorInfo } from "@plandy/constants";
+import { API_BASE_URL } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Banner } from "@makeplandy/propel/components/banner";
 // local components
 import { FormHeader } from "@/components/instance/form-header";
 // hooks
@@ -102,7 +102,7 @@ export function InstanceSignInForm() {
       <div className="mt-10 flex w-full flex-grow flex-col items-center justify-center py-6">
         <div className="relative flex w-full max-w-[22.5rem] flex-col gap-6">
           <FormHeader
-            heading="Manage your Plane instance"
+            heading="Manage your Plandy instance"
             subHeading="Configure instance-wide settings to secure your instance"
           />
           <form

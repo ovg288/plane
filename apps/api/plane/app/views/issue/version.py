@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.db.models import (
+from plandy.db.models import (
     IssueVersion,
     IssueDescriptionVersion,
     Project,
@@ -15,13 +15,13 @@ from plane.db.models import (
     Issue,
 )
 from ..base import BaseAPIView
-from plane.app.serializers import (
+from plandy.app.serializers import (
     IssueVersionDetailSerializer,
     IssueDescriptionVersionDetailSerializer,
 )
-from plane.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
-from plane.utils.global_paginator import paginate
-from plane.utils.timezone_converter import user_timezone_converter
+from plandy.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
+from plandy.utils.global_paginator import paginate
+from plandy.utils.timezone_converter import user_timezone_converter
 
 
 class IssueVersionEndpoint(BaseAPIView):

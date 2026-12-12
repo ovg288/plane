@@ -1,11 +1,11 @@
 import { cloneDeep, set } from "lodash-es";
 import { action, makeObservable, observable, runInAction } from "mobx";
-// plane imports
-import { setLanguage } from "@plane/i18n";
-import type { TLanguage } from "@plane/i18n";
+// plandy imports
+import { setLanguage } from "@plandy/i18n";
+import type { TLanguage } from "@plandy/i18n";
 // types
-import type { IUserTheme, TUserProfile } from "@plane/types";
-import { EStartOfTheWeek } from "@plane/types";
+import type { IUserTheme, TUserProfile } from "@plandy/types";
+import { EStartOfTheWeek } from "@plandy/types";
 // services
 import { UserService } from "@/services/user.service";
 // store

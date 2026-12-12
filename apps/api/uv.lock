@@ -1054,7 +1054,7 @@ wheels = [
 ]
 
 [[package]]
-name = "plane"
+name = "plandy"
 version = "1.5.1"
 source = { virtual = "." }
 dependencies = [

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,8 +11,8 @@ from uuid import uuid4
 
 import pytest
 
-from plane.bgtasks.export_task import issue_export_task
-from plane.db.models import ExporterHistory, Issue, IssueRelation, Project, ProjectMember, User, WorkspaceMember
+from plandy.bgtasks.export_task import issue_export_task
+from plandy.db.models import ExporterHistory, Issue, IssueRelation, Project, ProjectMember, User, WorkspaceMember
 
 pytestmark = pytest.mark.unit
 
@@ -28,7 +28,7 @@ def project(db, workspace, create_user):
 def make_member(db, workspace, project):
     def make(project_role):
         unique_id = uuid4().hex[:8]
-        user = User.objects.create(email=f"user-{unique_id}@plane.so", username=f"user_{unique_id}")
+        user = User.objects.create(email=f"user-{unique_id}@plandy.so", username=f"user_{unique_id}")
         WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
         ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=project_role)
         return user
@@ -46,7 +46,7 @@ def _exported_rows(workspace, project, user):
     exporter = ExporterHistory.objects.create(
         workspace=workspace, project=[project.id], initiated_by=user, provider="json", type="issue_exports"
     )
-    with patch("plane.bgtasks.export_task.upload_to_s3") as upload:
+    with patch("plandy.bgtasks.export_task.upload_to_s3") as upload:
         issue_export_task(
             provider="json",
             workspace_id=workspace.id,

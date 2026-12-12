@@ -3,14 +3,14 @@ import React from "react";
 // react hook form
 import type { FieldError, Control } from "react-hook-form";
 import { Controller } from "react-hook-form";
-import { StateOutline } from "@makeplane/propel/icons";
-import { ModuleStatusIcon } from "@plane/blocks/icons";
-import type { TModuleStatus } from "@plane/blocks/icons";
-import { Select } from "@plane/blocks/select";
-import { MODULE_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { IModule } from "@plane/types";
-import { cn } from "@plane/utils";
+import { StateOutline } from "@makeplandy/propel/icons";
+import { ModuleStatusIcon } from "@plandy/blocks/icons";
+import type { TModuleStatus } from "@plandy/blocks/icons";
+import { Select } from "@plandy/blocks/select";
+import { MODULE_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { IModule } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 type ModuleStatusOption = (typeof MODULE_STATUS)[number];
 

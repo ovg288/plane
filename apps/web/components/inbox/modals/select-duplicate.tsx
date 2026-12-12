@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import { useTheme } from "next-themes";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Combobox, ComboboxItem, ComboboxList, ComboboxSearch } from "@makeplane/propel/components/combobox";
-import { Dialog, DialogContent, DialogMain } from "@makeplane/propel/components/dialog";
-import { setToast } from "@plane/blocks/toast";
-import type { ISearchIssueResponse } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Combobox, ComboboxItem, ComboboxList, ComboboxSearch } from "@makeplandy/propel/components/combobox";
+import { Dialog, DialogContent, DialogMain } from "@makeplandy/propel/components/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import type { ISearchIssueResponse } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
 // assets
 import darkIssuesAsset from "@/app/assets/empty-state/search/issues-dark.webp?url";
 import lightIssuesAsset from "@/app/assets/empty-state/search/issues-light.webp?url";

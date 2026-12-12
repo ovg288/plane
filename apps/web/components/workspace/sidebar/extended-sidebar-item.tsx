@@ -5,18 +5,18 @@ import { attachInstruction, extractInstruction } from "@atlaskit/pragmatic-drag-
 import { observer } from "mobx-react";
 import Link from "next/link";
 import { useParams, usePathname } from "next/navigation";
-import { DragDropOutline, PinOutline, UnpinOutline } from "@makeplane/propel/icons";
-// plane imports
-import type { IWorkspaceSidebarNavigationItem } from "@plane/constants";
-import { EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ListItem, ListItemLabel } from "@makeplane/propel/components/list";
-import { ListItemLink } from "@makeplane/propel/elements/list";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { DropIndicator } from "@plane/blocks/common";
-import { cn } from "@plane/utils";
+import { DragDropOutline, PinOutline, UnpinOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import type { IWorkspaceSidebarNavigationItem } from "@plandy/constants";
+import { EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ListItem, ListItemLabel } from "@makeplandy/propel/components/list";
+import { ListItemLink } from "@makeplandy/propel/elements/list";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { DropIndicator } from "@plandy/blocks/common";
+import { cn } from "@plandy/utils";
 // components
 import { UpgradeBadge } from "@/components/workspace/upgrade-badge";
 // hooks

@@ -6,13 +6,13 @@ import {
   MembersOutline,
   PriorityOutline,
   StateOutline,
-} from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { DateSelect } from "@plane/blocks/property-select";
-import { useTranslation } from "@plane/i18n";
-import type { TInboxDuplicateIssueDetails, TIssue } from "@plane/types";
-import { ControlLink } from "@plane/blocks/layout";
-import { getDate, renderFormattedPayloadDate, generateWorkItemLink } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { DateSelect } from "@plandy/blocks/property-select";
+import { useTranslation } from "@plandy/i18n";
+import type { TInboxDuplicateIssueDetails, TIssue } from "@plandy/types";
+import { ControlLink } from "@plandy/blocks/layout";
+import { getDate, renderFormattedPayloadDate, generateWorkItemLink } from "@plandy/utils";
 // components
 import { SidebarPropertyListItem } from "@/components/common/layout/sidebar/property-list-item";
 import { IntakeStateSelect } from "@/components/dropdowns/intake-state/intake-state-select";

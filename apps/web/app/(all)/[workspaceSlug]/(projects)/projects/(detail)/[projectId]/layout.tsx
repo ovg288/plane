@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 import { Outlet } from "react-router";
-// plane imports
-import { Header, Row } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Header, Row } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 // components
 import { TabNavigationRoot } from "@/components/navigation/tab-navigation-root";
 import { AppSidebarToggleButton } from "@/components/sidebar/sidebar-toggle-button";

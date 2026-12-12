@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
 import {
   Dialog,
   DialogActions,
@@ -12,7 +12,7 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 // hooks
 import { useProjectEstimates } from "@/hooks/store/estimates";
 import { useEstimate } from "@/hooks/store/estimates/use-estimate";

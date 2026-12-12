@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
-import { ComboboxSearch, ComboboxSearchInput } from "@makeplane/propel/elements/combobox";
-import { SearchOutline } from "@makeplane/propel/icons";
+import { ComboboxSearch, ComboboxSearchInput } from "@makeplandy/propel/elements/combobox";
+import { SearchOutline } from "@makeplandy/propel/icons";
 
 type MenuSearchInputProps = {
   value: string;

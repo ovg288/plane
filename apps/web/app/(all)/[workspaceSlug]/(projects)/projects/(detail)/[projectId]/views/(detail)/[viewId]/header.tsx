@@ -2,27 +2,27 @@ import { useCallback, useRef } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 
-// plane imports
+// plandy imports
 import {
   EIssueFilterType,
   ISSUE_DISPLAY_FILTERS_BY_PAGE,
   EUserPermissions,
   EUserPermissionsLevel,
-} from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { IconButton as IconButtonElement } from "@makeplane/propel/elements/icon-button";
-import { AddOutline, LockOutline, PreferencesOutline, ViewsOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plane/types";
-import { EIssuesStoreType, EViewAccess, EIssueLayoutTypes } from "@plane/types";
-import type { BreadcrumbNavigationItem } from "@plane/blocks/breadcrumb";
-import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plane/blocks/breadcrumb";
-import { Header } from "@plane/blocks/layout";
-import { getPublishViewLink } from "@plane/utils";
+} from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { IconButton as IconButtonElement } from "@makeplandy/propel/elements/icon-button";
+import { AddOutline, LockOutline, PreferencesOutline, ViewsOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plandy/types";
+import { EIssuesStoreType, EViewAccess, EIssueLayoutTypes } from "@plandy/types";
+import type { BreadcrumbNavigationItem } from "@plandy/blocks/breadcrumb";
+import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plandy/blocks/breadcrumb";
+import { Header } from "@plandy/blocks/layout";
+import { getPublishViewLink } from "@plandy/utils";
 // components
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
 import { SwitcherIcon, SwitcherLabel } from "@/components/common/switcher-label";
@@ -41,7 +41,7 @@ import { useProject } from "@/hooks/store/use-project";
 import { useProjectView } from "@/hooks/store/use-project-view";
 import { useUserPermissions } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";
-// plane web imports
+// plandy web imports
 import { CommonProjectBreadcrumbs } from "@/components/breadcrumbs/common";
 import { useProjectCrumbProps } from "@/components/breadcrumbs/use-project-crumb-props";
 
@@ -53,7 +53,7 @@ export const ProjectViewIssuesHeader = observer(function ProjectViewIssuesHeader
   const { workspaceSlug, projectId, viewId: routerViewId } = useParams();
   const projectCrumb = useProjectCrumbProps(workspaceSlug?.toString(), projectId?.toString());
   const viewId = routerViewId ? routerViewId.toString() : undefined;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const {

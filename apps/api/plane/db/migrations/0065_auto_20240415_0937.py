@@ -7,7 +7,7 @@ import django.utils.timezone
 from django.conf import settings
 from django.db import migrations, models
 
-import plane.db.models.user
+import plandy.db.models.user
 
 
 def migrate_user_profile(apps, schema_editor):
@@ -165,7 +165,7 @@ class Migration(migrations.Migration):
                 (
                     "onboarding_step",
                     models.JSONField(
-                        default=plane.db.models.user.get_default_onboarding
+                        default=plandy.db.models.user.get_default_onboarding
                     ),
                 ),
                 ("use_case", models.TextField(blank=True, null=True)),

@@ -1,11 +1,11 @@
 import { Controller, useFormContext } from "react-hook-form";
-// plane imports
-import { Select } from "@plane/blocks/select";
-import type { TNetworkChoice } from "@plane/constants";
-import { NETWORK_CHOICES, ETabIndices } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { IProject } from "@plane/types";
-import { getTabIndex } from "@plane/utils";
+// plandy imports
+import { Select } from "@plandy/blocks/select";
+import type { TNetworkChoice } from "@plandy/constants";
+import { NETWORK_CHOICES, ETabIndices } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { IProject } from "@plandy/types";
+import { getTabIndex } from "@plandy/utils";
 // components
 import { MemberSelect } from "@/components/dropdowns/member/member-select";
 import { ProjectNetworkIcon } from "@/components/project/project-network-icon";

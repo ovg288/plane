@@ -1,18 +1,18 @@
 import type { ChangeEvent } from "react";
 import type { UseFormSetValue } from "react-hook-form";
 import { Controller, useFormContext } from "react-hook-form";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { TextAreaField } from "@makeplane/propel/components/text-area-field";
-import { InfoOutline } from "@makeplane/propel/icons";
-// plane imports
-import { ETabIndices } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TProject } from "@plane/types";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { TextAreaField } from "@makeplandy/propel/components/text-area-field";
+import { InfoOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { ETabIndices } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TProject } from "@plandy/types";
 // ui
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { projectIdentifierSanitizer, getTabIndex } from "@plane/utils";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { projectIdentifierSanitizer, getTabIndex } from "@plandy/utils";
 
 type Props = {
   setValue: UseFormSetValue<TProject>;

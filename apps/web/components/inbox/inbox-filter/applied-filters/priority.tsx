@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
-import { ISSUE_PRIORITIES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { PriorityIcon } from "@plane/blocks/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { CloseOutline } from "@makeplane/propel/icons";
-import type { TIssuePriorities } from "@plane/types";
+import { ISSUE_PRIORITIES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { PriorityIcon } from "@plandy/blocks/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import type { TIssuePriorities } from "@plandy/types";
 // hooks
 import { useProjectInbox } from "@/hooks/store/use-project-inbox";
 import { APPLIED_FILTER_GROUP_CLASSNAME, RemovableChip } from "@/components/common/removable-chip";

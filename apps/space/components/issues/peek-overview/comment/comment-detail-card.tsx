@@ -1,17 +1,17 @@
 import { useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { CloseOutline, MoreVerticalOutline, TickOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { ActivityCommentCard, ActivityCommentHeader, ActivityTimelineTimestamp } from "@plane/blocks/activity";
-import type { EditorRefApi } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import type { TIssuePublicComment } from "@plane/types";
-import { calculateTimeAgo, getFileURL, renderFormattedDate, renderFormattedTime } from "@plane/utils";
+import { CloseOutline, MoreVerticalOutline, TickOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { ActivityCommentCard, ActivityCommentHeader, ActivityTimelineTimestamp } from "@plandy/blocks/activity";
+import type { EditorRefApi } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssuePublicComment } from "@plandy/types";
+import { calculateTimeAgo, getFileURL, renderFormattedDate, renderFormattedTime } from "@plandy/utils";
 // components
 import { LiteTextEditor } from "@/components/editor/lite-text-editor";
 import { CommentReactions } from "@/components/issues/peek-overview/comment/comment-reactions";

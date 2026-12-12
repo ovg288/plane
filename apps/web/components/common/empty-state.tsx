@@ -1,7 +1,7 @@
 import React from "react";
 
 // ui
-import { Button } from "@makeplane/propel/components/button";
+import { Button } from "@makeplandy/propel/components/button";
 
 type Props = {
   title: string;

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,7 +15,7 @@ from typing import Any, Dict, Tuple
 from .converters import LegacyToRichFiltersConverter
 
 
-logger = logging.getLogger("plane.api.filters.migration")
+logger = logging.getLogger("plandy.api.filters.migration")
 
 
 def migrate_single_model_filters(

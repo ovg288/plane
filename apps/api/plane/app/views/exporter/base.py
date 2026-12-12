@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -6,11 +6,11 @@
 from rest_framework import status
 from rest_framework.response import Response
 
-from plane.app.permissions import allow_permission, ROLE
-from plane.app.serializers import ExporterHistorySerializer
-from plane.bgtasks.export_task import issue_export_task
-from plane.db.models import ExporterHistory, Project, Workspace
-from plane.utils.order_queryset import EXPORTER_HISTORY_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.app.serializers import ExporterHistorySerializer
+from plandy.bgtasks.export_task import issue_export_task
+from plandy.db.models import ExporterHistory, Project, Workspace
+from plandy.utils.order_queryset import EXPORTER_HISTORY_ORDER_BY_ALLOWLIST, sanitize_order_by
 
 # Module imports
 from .. import BaseAPIView

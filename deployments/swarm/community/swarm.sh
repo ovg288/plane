@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 
 BRANCH=${BRANCH:-master}
-SERVICE_FOLDER=plane-app
+SERVICE_FOLDER=plandy-app
 SCRIPT_DIR=$PWD
 PLANE_INSTALL_DIR=$PWD/$SERVICE_FOLDER
 export APP_RELEASE="stable"
-export DOCKERHUB_USER=makeplane
+export DOCKERHUB_USER=makeplandy
 
-export GH_REPO=makeplane/plane
+export GH_REPO=makeplandy/plandy
 export RELEASE_DOWNLOAD_URL="https://github.com/$GH_REPO/releases/download"
 export FALLBACK_DOWNLOAD_URL="https://raw.githubusercontent.com/$GH_REPO/$BRANCH/deployments/cli/community"
 
@@ -17,7 +17,7 @@ OS_NAME=$(uname)
 mkdir -p $PLANE_INSTALL_DIR/archive
 
 DOCKER_FILE_PATH=$PLANE_INSTALL_DIR/docker-compose.yml
-DOCKER_ENV_PATH=$PLANE_INSTALL_DIR/plane.env
+DOCKER_ENV_PATH=$PLANE_INSTALL_DIR/plandy.env
 
 function print_header() {
 clear
@@ -61,9 +61,9 @@ function readStackName() {
 
 # Function to get stack name (either from env or user input)
 function getStackName() {
-    read -p "Enter stack name [plane]: " input_stack_name
+    read -p "Enter stack name [plandy]: " input_stack_name
     if [ -z "$input_stack_name" ]; then
-        input_stack_name="plane"
+        input_stack_name="plandy"
     fi
     stack_name=$input_stack_name
     updateEnvFile "STACK_NAME" "$stack_name" "$DOCKER_ENV_PATH"
@@ -72,8 +72,8 @@ function getStackName() {
 
 function syncEnvFile(){
     echo "Syncing environment variables..." >&2
-    if [ -f "$PLANE_INSTALL_DIR/plane.env.bak" ]; then        
-        # READ keys of plane.env and update the values from plane.env.bak
+    if [ -f "$PLANE_INSTALL_DIR/plandy.env.bak" ]; then        
+        # READ keys of plandy.env and update the values from plandy.env.bak
         while IFS= read -r line
         do
             # ignore if the line is empty or starts with #
@@ -81,26 +81,26 @@ function syncEnvFile(){
                 continue
             fi
             key=$(echo "$line" | cut -d'=' -f1)
-            value=$(getEnvValue "$key" "$PLANE_INSTALL_DIR/plane.env.bak")
+            value=$(getEnvValue "$key" "$PLANE_INSTALL_DIR/plandy.env.bak")
             if [ -n "$value" ]; then
                 updateEnvFile "$key" "$value" "$DOCKER_ENV_PATH"
             fi
         done < "$DOCKER_ENV_PATH"
 
-        value=$(getEnvValue "STACK_NAME" "$PLANE_INSTALL_DIR/plane.env.bak")
+        value=$(getEnvValue "STACK_NAME" "$PLANE_INSTALL_DIR/plandy.env.bak")
         if [ -n "$value" ]; then
             updateEnvFile "STACK_NAME" "$value" "$DOCKER_ENV_PATH"
         fi
     fi
     echo "Environment variables synced successfully" >&2
-    rm -f $PLANE_INSTALL_DIR/plane.env.bak
+    rm -f $PLANE_INSTALL_DIR/plandy.env.bak
 }
 
 function generateStorageCredentials(){
-    # Only the bundled MinIO takes its root login from plane.env; external S3 settings stay untouched.
+    # Only the bundled MinIO takes its root login from plandy.env; external S3 settings stay untouched.
     local use_minio=$(getEnvValue "USE_MINIO" "$DOCKER_ENV_PATH")
     local endpoint=$(getEnvValue "AWS_S3_ENDPOINT_URL" "$DOCKER_ENV_PATH")
-    if [ "${use_minio:-1}" != "1" ] || [ "${endpoint:-http://plane-minio:9000}" != "http://plane-minio:9000" ]; then
+    if [ "${use_minio:-1}" != "1" ] || [ "${endpoint:-http://plandy-minio:9000}" != "http://plandy-minio:9000" ]; then
         return 0
     fi
 
@@ -118,9 +118,9 @@ function generateStorageCredentials(){
     updateEnvFile "AWS_ACCESS_KEY_ID" "$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom | head -c 20)" "$DOCKER_ENV_PATH"
     updateEnvFile "AWS_SECRET_ACCESS_KEY" "$(LC_ALL=C tr -dc 'A-Za-z0-9' < /dev/urandom | head -c 40)" "$DOCKER_ENV_PATH"
     if [ -n "$access_key$secret_key" ]; then
-        echo "NOTICE: Default object-storage credentials were rotated; the new AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY are in plane.env" >&2
+        echo "NOTICE: Default object-storage credentials were rotated; the new AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY are in plandy.env" >&2
     else
-        echo "Generated object-storage credentials (AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY) in plane.env" >&2
+        echo "Generated object-storage credentials (AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY) in plandy.env" >&2
     fi
 }
 
@@ -234,7 +234,7 @@ function download() {
     if [ -f "$DOCKER_ENV_PATH" ];
     then
         cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/archive/$TS.env"
-        cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/plane.env.bak"
+        cp "$DOCKER_ENV_PATH" "$PLANE_INSTALL_DIR/plandy.env.bak"
     fi
 
     mv $PLANE_INSTALL_DIR/variables-upgrade.env $DOCKER_ENV_PATH
@@ -316,12 +316,12 @@ function deployStack() {
     done
 
     if [ -z "$api_service" ]; then
-        echo "Plane Server failed to start ❌"
+        echo "Plandy Server failed to start ❌"
         echo "Please check the logs for the 'api' service and resolve the issue(s)."
         echo "Stop the services by running the command: ./swarm.sh stop"
         exit 1
     fi
-    echo "   Plane Server started successfully ✅"
+    echo "   Plandy Server started successfully ✅"
     echo ""
     echo "   You can access the application at $WEB_URL"
     echo ""
@@ -536,10 +536,10 @@ function viewLogs(){
                 5) viewSpecificLogs "beat-worker";;
                 6) viewSpecificLogs "migrator";;
                 7) viewSpecificLogs "proxy";;
-                8) viewSpecificLogs "plane-redis";;
-                9) viewSpecificLogs "plane-db";;
-                10) viewSpecificLogs "plane-minio";;
-                11) viewSpecificLogs "plane-mq";;
+                8) viewSpecificLogs "plandy-redis";;
+                9) viewSpecificLogs "plandy-db";;
+                10) viewSpecificLogs "plandy-minio";;
+                11) viewSpecificLogs "plandy-mq";;
                 0) askForAction;;
                 *) echo "INVALID SERVICE NAME SUPPLIED";;
             esac
@@ -555,10 +555,10 @@ function viewLogs(){
             beat-worker) viewSpecificLogs "beat-worker";;
             migrator) viewSpecificLogs "migrator";;
             proxy) viewSpecificLogs "proxy";;
-            redis) viewSpecificLogs "plane-redis";;
-            postgres) viewSpecificLogs "plane-db";;
-            minio) viewSpecificLogs "plane-minio";;
-            rabbitmq) viewSpecificLogs "plane-mq";;
+            redis) viewSpecificLogs "plandy-redis";;
+            postgres) viewSpecificLogs "plandy-db";;
+            minio) viewSpecificLogs "plandy-minio";;
+            rabbitmq) viewSpecificLogs "plandy-mq";;
             *) echo "INVALID SERVICE NAME SUPPLIED";;
         esac
     else
@@ -626,7 +626,7 @@ if [ -f "$DOCKER_ENV_PATH" ]; then
     APP_RELEASE=$(getEnvValue "APP_RELEASE" "$DOCKER_ENV_PATH")
 
     if [ -z "$DOCKERHUB_USER" ]; then
-        DOCKERHUB_USER=makeplane
+        DOCKERHUB_USER=makeplandy
         updateEnvFile "DOCKERHUB_USER" "$DOCKERHUB_USER" "$DOCKER_ENV_PATH"
     fi
 

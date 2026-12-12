@@ -1,6 +1,6 @@
 import { Command } from "cmdk";
-import { useTranslation } from "@plane/i18n";
-import { SearchOutline } from "@makeplane/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { SearchOutline } from "@makeplandy/propel/icons";
 // components
 import type { TPowerKContext } from "@/components/power-k/core/types";
 import { PowerKModalCommandItem } from "@/components/power-k/ui/modal/command-item";

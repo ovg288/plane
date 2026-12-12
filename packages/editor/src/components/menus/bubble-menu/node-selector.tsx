@@ -1,9 +1,9 @@
 import type { Editor } from "@tiptap/react";
 
-import { ChevronDownOutline, TickOutline } from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { MenuItemContent, MenuItemIndicator, MenuItemTitle, MenuPopup } from "@makeplane/propel/elements/menu";
-import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplane/propel/elements/toolbar";
+import { ChevronDownOutline, TickOutline } from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { MenuItemContent, MenuItemIndicator, MenuItemTitle, MenuPopup } from "@makeplandy/propel/elements/menu";
+import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplandy/propel/elements/toolbar";
 // components
 import type { EditorMenuItem } from "@/components/menus";
 import {

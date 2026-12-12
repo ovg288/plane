@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Project, ProjectMember, ProjectMemberInvite, User, WorkspaceMember
+from plandy.db.models import Project, ProjectMember, ProjectMemberInvite, User, WorkspaceMember
 
 
 def _invites_url(slug, project_id, pk=None):
@@ -40,7 +40,7 @@ def invite(db, workspace, project):
     return ProjectMemberInvite.objects.create(
         project=project,
         workspace=workspace,
-        email="invitee@plane.so",
+        email="invitee@plandy.so",
         token="super-secret-token",
         role=15,
     )
@@ -50,7 +50,7 @@ def invite(db, workspace, project):
 def outsider_client(db, workspace):
     """A workspace member who belongs to a *different* project, not ``project``."""
     uid = uuid4().hex[:8]
-    outsider = User.objects.create(email=f"outsider-{uid}@plane.so", username=f"outsider_{uid}")
+    outsider = User.objects.create(email=f"outsider-{uid}@plandy.so", username=f"outsider_{uid}")
     outsider.set_password("test-password")
     outsider.save()
     WorkspaceMember.objects.create(workspace=workspace, member=outsider, role=15)
@@ -69,7 +69,7 @@ def outsider_client(db, workspace):
 def member_client(db, workspace, project):
     """An active, non-admin member of ``project``."""
     uid = uuid4().hex[:8]
-    member = User.objects.create(email=f"member-{uid}@plane.so", username=f"member_{uid}")
+    member = User.objects.create(email=f"member-{uid}@plandy.so", username=f"member_{uid}")
     WorkspaceMember.objects.create(workspace=workspace, member=member, role=15)
     ProjectMember.objects.create(project=project, member=member, workspace=workspace, role=15, is_active=True)
     client = APIClient()

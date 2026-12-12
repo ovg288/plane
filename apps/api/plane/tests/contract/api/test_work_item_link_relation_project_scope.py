@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,15 +12,15 @@ import pytest
 from django.db.models import Q
 from rest_framework import status
 
-from plane.db.models import Issue, IssueLink, IssueRelation, Project, ProjectMember, User, Workspace, WorkspaceMember
+from plandy.db.models import Issue, IssueLink, IssueRelation, Project, ProjectMember, User, Workspace, WorkspaceMember
 
 
 @pytest.fixture(autouse=True)
 def _no_side_effects(db):
     with (
-        mock.patch("plane.api.views.issue.issue_activity"),
-        mock.patch("plane.api.views.issue.crawl_work_item_link_title"),
-        mock.patch("plane.api.views.issue.base_host", return_value="http://testserver"),
+        mock.patch("plandy.api.views.issue.issue_activity"),
+        mock.patch("plandy.api.views.issue.crawl_work_item_link_title"),
+        mock.patch("plandy.api.views.issue.base_host", return_value="http://testserver"),
     ):
         yield
 
@@ -49,7 +49,7 @@ def related_issue(own_project):
 @pytest.fixture
 def sibling_issue(workspace):
     """Same workspace, a project the caller is not a member of."""
-    colleague = User.objects.create(email=f"c-{uuid4().hex[:8]}@plane.so", username=uuid4().hex[:8])
+    colleague = User.objects.create(email=f"c-{uuid4().hex[:8]}@plandy.so", username=uuid4().hex[:8])
     WorkspaceMember.objects.create(workspace=workspace, member=colleague, role=20)
     project = _project(workspace, colleague, "SIB")
     return Issue.objects.create(name="Sibling", project=project, workspace=workspace)
@@ -57,7 +57,7 @@ def sibling_issue(workspace):
 
 @pytest.fixture
 def other_tenant_issue(db):
-    owner = User.objects.create(email=f"o-{uuid4().hex[:8]}@plane.so", username=uuid4().hex[:8])
+    owner = User.objects.create(email=f"o-{uuid4().hex[:8]}@plandy.so", username=uuid4().hex[:8])
     workspace = Workspace.objects.create(name="Other", owner=owner, slug=f"other-{uuid4().hex[:8]}")
     project = _project(workspace, owner, "OTH")
     return Issue.objects.create(name="Other", project=project, workspace=workspace)

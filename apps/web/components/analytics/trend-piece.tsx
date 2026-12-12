@@ -1,8 +1,8 @@
-// plane package imports
+// plandy package imports
 import React from "react";
-import { TrendDownOutline, TrendUpOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
-// plane web components
+import { TrendDownOutline, TrendUpOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
+// plandy web components
 
 type Props = {
   percentage: number;

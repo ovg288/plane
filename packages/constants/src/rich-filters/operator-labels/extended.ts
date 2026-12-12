@@ -1,4 +1,4 @@
-import type { TExtendedSupportedOperators } from "@plane/types";
+import type { TExtendedSupportedOperators } from "@plandy/types";
 
 /**
  * Extended operator labels

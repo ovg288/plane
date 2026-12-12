@@ -1,10 +1,10 @@
 /**
- * Copyright (c) 2023-present Plane Software, Inc. and contributors
+ * Copyright (c) 2023-present Plandy Software, Inc. and contributors
  * SPDX-License-Identifier: AGPL-3.0-only
  * See the LICENSE file for details.
  */
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
-import { useTranslation } from "@plane/i18n";
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
+import { useTranslation } from "@plandy/i18n";
 import { Stickies } from "./stickies";
 
 type TProps = {
@@ -13,7 +13,7 @@ type TProps = {
 };
 export function AllStickiesModal(props: TProps) {
   const { isOpen, handleClose } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   return (
     <Dialog

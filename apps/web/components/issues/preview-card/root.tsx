@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { PriorityIcon, StateGroupIcon } from "@plane/blocks/icons";
-import type { TIssue, TStateGroups } from "@plane/types";
+// plandy imports
+import { PriorityIcon, StateGroupIcon } from "@plandy/blocks/icons";
+import type { TIssue, TStateGroups } from "@plandy/types";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 import { useProjectState } from "@/hooks/store/use-project-state";

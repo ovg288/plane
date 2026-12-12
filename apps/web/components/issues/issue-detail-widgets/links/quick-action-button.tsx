@@ -1,12 +1,12 @@
 import React, { cloneElement } from "react";
 import { observer } from "mobx-react";
-import { AddOutline } from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { useTranslation } from "@plane/i18n";
-// plane imports
-import type { TIssueServiceType } from "@plane/types";
+import { AddOutline } from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { useTranslation } from "@plandy/i18n";
+// plandy imports
+import type { TIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 

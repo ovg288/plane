@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import type { LinkProps } from "react-router";
-import { Tab } from "@makeplane/propel/components/tabs";
-import type { TabProps } from "@makeplane/propel/components/tabs";
+import { Tab } from "@makeplandy/propel/components/tabs";
+import type { TabProps } from "@makeplandy/propel/components/tabs";
 
 type TUnderlineTabLinkProps = Omit<TabProps, "nativeButton" | "render"> & {
   to: LinkProps["to"];

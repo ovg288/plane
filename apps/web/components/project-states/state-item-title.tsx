@@ -1,12 +1,12 @@
 import type { SetStateAction } from "react";
 import { observer } from "mobx-react";
-import { Badge } from "@makeplane/propel/components/badge";
-import { DragDropOutline } from "@makeplane/propel/icons";
-// plane imports
-import { StateGroupIcon } from "@plane/blocks/icons";
-import { useTranslation } from "@plane/i18n";
-import type { IState, TStateOperationsCallbacks } from "@plane/types";
-import { cn } from "@plane/utils";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { DragDropOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { IState, TStateOperationsCallbacks } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // local imports
 import { useProjectState } from "@/hooks/store/use-project-state";
 import { StateQuickActions } from "./options";
@@ -31,7 +31,7 @@ export type TStateItemTitleProps = TEnabledStateItemTitleProps | TDisabledStateI
 
 export const StateItemTitle = observer(function StateItemTitle(props: TStateItemTitleProps) {
   const { stateCount, setUpdateStateModal, disabled, state, shouldShowDescription = true } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getStatePercentageInGroup } = useProjectState();

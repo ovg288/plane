@@ -1,18 +1,18 @@
 import { useCallback, useState } from "react";
 import { observer } from "mobx-react";
-import { AnalyticsOutline, PreferencesOutline } from "@makeplane/propel/icons";
-// plane imports
-import { EIssueFilterType, ISSUE_STORE_TO_FILTERS_MAP } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plane/types";
-import { EIssueLayoutTypes, EIssuesStoreType } from "@plane/types";
+import { AnalyticsOutline, PreferencesOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { EIssueFilterType, ISSUE_STORE_TO_FILTERS_MAP } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plandy/types";
+import { EIssueLayoutTypes, EIssuesStoreType } from "@plandy/types";
 // hooks
 import { useIssues } from "@/hooks/store/use-issues";
-// plane web imports
-import type { TProject } from "@plane/types";
+// plandy web imports
+import type { TProject } from "@plandy/types";
 // local imports
 import { WorkItemsModal } from "../analytics/work-items/modal";
 import { WorkItemFiltersToggle } from "../work-item-filters/filters-toggle";

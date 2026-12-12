@@ -1,16 +1,16 @@
 import { useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { createPortal } from "react-dom";
-// plane imports
-import { Banner } from "@makeplane/propel/components/banner";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { ArchiveOutline } from "@makeplane/propel/icons";
-import type { EditorRefApi } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import type { TNameDescriptionLoader } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Banner } from "@makeplandy/propel/components/banner";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ArchiveOutline } from "@makeplandy/propel/icons";
+import type { EditorRefApi } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import type { TNameDescriptionLoader } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import useKeypress from "@/hooks/use-keypress";

@@ -16,7 +16,7 @@ import {
   TableEditorOutline,
   TextOutline,
   ToDoOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 // constants
 import { COLORS_LIST } from "@/constants/common";
 // helpers
@@ -34,7 +34,7 @@ import {
   setText,
   openEmojiPicker,
 } from "@/helpers/editor-commands";
-// plane editor extensions
+// plandy editor extensions
 import { coreEditorAdditionalSlashCommandOptions } from "@/extensions/additional-slash-command-options";
 // types
 import type { CommandProps, ISlashCommandItem, TSlashCommandSectionKeys } from "@/types";

@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
 // types
-import type { TPageNavigationTabs } from "@plane/types";
+import type { TPageNavigationTabs } from "@plandy/types";
 // components
 import { ListLayout } from "@/components/core/list";
-// plane web hooks
+// plandy web hooks
 import type { EPageStoreType } from "@/hooks/store";
 import { usePageStore } from "@/hooks/store";
 // local imports

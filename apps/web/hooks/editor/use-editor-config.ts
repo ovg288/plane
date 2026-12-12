@@ -1,10 +1,10 @@
 import { useCallback } from "react";
-// plane imports
-import type { TFileHandler } from "@plane/editor";
-import { getEditorAssetDownloadSrc, getEditorAssetSrc, isValidAssetId } from "@plane/utils";
+// plandy imports
+import type { TFileHandler } from "@plandy/editor";
+import { getEditorAssetDownloadSrc, getEditorAssetSrc, isValidAssetId } from "@plandy/utils";
 // hooks
 import { useEditorAsset } from "@/hooks/store/use-editor-asset";
-// plane web hooks
+// plandy web hooks
 import { useExtendedEditorConfig } from "@/hooks/editor/use-extended-editor-config";
 import { useFileSize } from "@/hooks/use-file-size";
 // services

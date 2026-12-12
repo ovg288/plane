@@ -1,5 +1,5 @@
-// plane web components
-import { EIssuesStoreType } from "@plane/types";
+// plandy web components
+import { EIssuesStoreType } from "@plandy/types";
 // components
 import { ProjectArchivedEmptyState } from "./archived-issues";
 import { CycleEmptyState } from "./cycle";

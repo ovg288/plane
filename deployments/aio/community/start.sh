@@ -3,7 +3,7 @@
 print_header(){
     clear
     echo "------------------------------------------------"
-    echo "Plane Community (All-In-One)"
+    echo "Plandy Community (All-In-One)"
     echo "------------------------------------------------"
     echo ""
     echo "You are required to pass below environment variables to the script"
@@ -50,14 +50,14 @@ update_env_value(){
     local value="$2"
 
     # check if the file exists
-    if [ ! -f "plane.env" ]; then
-        echo "plane.env file not found"
+    if [ ! -f "plandy.env" ]; then
+        echo "plandy.env file not found"
         exit 1
     fi
 
     # check if the key exists and add it if it doesn't
-    if ! grep -q "^$key=.*" plane.env; then
-        echo "${key}=${value}" >> plane.env
+    if ! grep -q "^$key=.*" plandy.env; then
+        echo "${key}=${value}" >> plandy.env
         return 0
     fi
 
@@ -67,19 +67,19 @@ update_env_value(){
         UEV_KEY="$key" UEV_VAL="$value" awk '
             index($0, ENVIRON["UEV_KEY"] "=") == 1 { print ENVIRON["UEV_KEY"] "=" ENVIRON["UEV_VAL"]; next }
             { print }
-        ' plane.env > plane.env.tmp && mv plane.env.tmp plane.env
+        ' plandy.env > plandy.env.tmp && mv plandy.env.tmp plandy.env
         return 0
     fi
 
 }
 
-# Value from the environment, else from plane.env (variables.env), else empty.
+# Value from the environment, else from plandy.env (variables.env), else empty.
 resolved_value(){
     local key="$1"
     if [ -n "${!key}" ]; then
         printf '%s' "${!key}"
     else
-        { grep -m1 "^$key=" plane.env || true; } | cut -d'=' -f2-
+        { grep -m1 "^$key=" plandy.env || true; } | cut -d'=' -f2-
     fi
 }
 
@@ -109,7 +109,7 @@ check_secrets(){
     if [ ${#invalid_keys[@]} -gt 0 ]; then
         echo ""
         echo "SECRET_KEY and LIVE_SERVER_SECRET_KEY must be set to unique, private values."
-        echo "Set them in plane.env (variables.env) or pass them as environment variables,"
+        echo "Set them in plandy.env (variables.env) or pass them as environment variables,"
         echo "then start the container again."
         exit 1
     fi
@@ -121,14 +121,14 @@ check_pre_requisites(){
     check_required_env
 
     # check if the file exists
-    if [ ! -f "plane.env" ]; then
-        echo "plane.env file not found"
+    if [ ! -f "plandy.env" ]; then
+        echo "plandy.env file not found"
         exit 1
     fi
     check_secrets
     # add a new line to the end of the file
-    echo "" >> plane.env
-    echo "" >> plane.env
+    echo "" >> plandy.env
+    echo "" >> plandy.env
     echo "✅ Pre-requisites checked"
     echo ""
     
@@ -212,14 +212,14 @@ main(){
     check_pre_requisites
     update_env_file
 
-    # load plane.env as exported variables
+    # load plandy.env as exported variables
     # read line by line so values are exported verbatim (no word-splitting or quote stripping)
     while IFS= read -r line || [ -n "$line" ]; do
         case "$line" in
             ""|\#*|"="*) continue ;;
             *=*) export "${line%%=*}=${line#*=}" ;;
         esac
-    done < plane.env
+    done < plandy.env
 
     # Recreate log dirs at boot. A host bind of /app/logs replaces the
     # directories baked into the image, and supervisord refuses to start

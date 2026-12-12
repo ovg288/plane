@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ crashed with ``ValueError: could not convert string to float: 'M = 2'``."""
 
 import pytest
 
-from plane.utils.analytics_plot import _estimate_to_float
+from plandy.utils.analytics_plot import _estimate_to_float
 
 
 @pytest.mark.unit

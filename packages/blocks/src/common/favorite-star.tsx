@@ -1,10 +1,10 @@
 import React from "react";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import type { IconButtonSize, IconButtonVariant } from "@makeplane/propel/components/icon-button";
-import { StarFilled, StarOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import type { IconButtonSize, IconButtonVariant } from "@makeplandy/propel/components/icon-button";
+import { StarFilled, StarOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   /** Accessible name for the icon-only toggle; defaults to the translated "Add to favorites". */

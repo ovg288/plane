@@ -8,13 +8,13 @@ import {
   LinkOutline,
   NewTabOutline,
   RestoreOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { EIssuesStoreType, TIssue } from "@plane/types";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
-import { copyUrlToClipboard, generateWorkItemLink } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { EIssuesStoreType, TIssue } from "@plandy/types";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
+import { copyUrlToClipboard, generateWorkItemLink } from "@plandy/utils";
 import { createCopyMenuWithDuplication } from "./copy-menu-helper";
 
 /**

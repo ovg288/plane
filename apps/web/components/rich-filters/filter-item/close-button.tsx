@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconPill } from "@makeplane/propel/components/pill";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { IFilterInstance } from "@plane/shared-state";
-import type { TExternalFilter, TFilterProperty } from "@plane/types";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconPill } from "@makeplandy/propel/components/pill";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { IFilterInstance } from "@plandy/shared-state";
+import type { TExternalFilter, TFilterProperty } from "@plandy/types";
 
 interface FilterItemCloseButtonProps<P extends TFilterProperty, E extends TExternalFilter> {
   conditionId: string;
@@ -17,7 +17,7 @@ export const FilterItemCloseButton = observer(function FilterItemCloseButton<
   E extends TExternalFilter,
 >(props: FilterItemCloseButtonProps<P, E>) {
   const { conditionId, filter } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const handleRemoveFilter = () => {

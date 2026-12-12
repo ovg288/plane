@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,7 +20,7 @@ from urllib.parse import parse_qs, urlparse
 
 import pytest
 
-from plane.utils.path_validator import get_safe_redirect_url, validate_next_path
+from plandy.utils.path_validator import get_safe_redirect_url, validate_next_path
 
 pytestmark = pytest.mark.unit
 

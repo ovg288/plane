@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 
 type Props = {
   description: string;

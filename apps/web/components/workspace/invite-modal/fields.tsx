@@ -1,14 +1,14 @@
 import { observer } from "mobx-react";
 import type { Control, FieldArrayWithId, FormState } from "react-hook-form";
 import { Controller } from "react-hook-form";
-// plane imports
-import { Field } from "@makeplane/propel/components/field";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { ROLE } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { Select } from "@plane/blocks/select";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Field } from "@makeplandy/propel/components/field";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { ROLE } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { Select } from "@plandy/blocks/select";
+import { cn } from "@plandy/utils";
 // hooks
 import { useUserPermissions } from "@/hooks/store/user";
 import type { InvitationFormValues } from "@/hooks/use-workspace-invitation";
@@ -33,7 +33,7 @@ export const InvitationFields = observer(function InvitationFields(props: TInvit
     remove,
     className,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { workspaceInfoBySlug } = useUserPermissions();

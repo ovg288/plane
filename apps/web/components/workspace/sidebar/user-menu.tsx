@@ -1,10 +1,10 @@
 import React from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { PiChatLogo } from "@plane/blocks/icons";
-import { DashboardsOutline, DraftsOutline, HomeOutline, YourWorkOutline } from "@makeplane/propel/icons";
-import { EUserWorkspaceRoles } from "@plane/types";
+// plandy imports
+import { PiChatLogo } from "@plandy/blocks/icons";
+import { DashboardsOutline, DraftsOutline, HomeOutline, YourWorkOutline } from "@makeplandy/propel/icons";
+import { EUserWorkspaceRoles } from "@plandy/types";
 // hooks
 import { useUserPermissions, useUser } from "@/hooks/store/user";
 // local imports

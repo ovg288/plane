@@ -1,7 +1,7 @@
 import React, { useState, useCallback, useMemo } from "react";
-import { ChevronDownOutline, LockOutline } from "@makeplane/propel/icons";
-import { PasswordInput, PasswordStrengthIndicator } from "@plane/blocks/auth";
-import { cn } from "@plane/utils";
+import { ChevronDownOutline, LockOutline } from "@makeplandy/propel/icons";
+import { PasswordInput, PasswordStrengthIndicator } from "@plandy/blocks/auth";
+import { cn } from "@plandy/utils";
 
 interface PasswordState {
   password: string;

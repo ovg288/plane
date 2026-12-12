@@ -1,9 +1,9 @@
 import { useState } from "react";
-import { AiStar1Outline, CornerRightDownOutline, RefreshOutline, UpgradeOutline } from "@makeplane/propel/icons";
+import { AiStar1Outline, CornerRightDownOutline, RefreshOutline, UpgradeOutline } from "@makeplandy/propel/icons";
 // ui
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 // components
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { RichTextEditor } from "@/components/editor/rich-text";
 // helpers
 // hooks

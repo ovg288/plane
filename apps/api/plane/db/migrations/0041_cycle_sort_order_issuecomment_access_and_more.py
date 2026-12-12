@@ -4,8 +4,8 @@ from django.conf import settings
 import django.contrib.postgres.fields
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.exporter
-import plane.db.models.project
+import plandy.db.models.exporter
+import plandy.db.models.project
 import uuid
 import random
 import string
@@ -242,7 +242,7 @@ class Migration(migrations.Migration):
                 (
                     "token",
                     models.CharField(
-                        default=plane.db.models.exporter.generate_token,
+                        default=plandy.db.models.exporter.generate_token,
                         max_length=255,
                         unique=True,
                     ),
@@ -321,7 +321,7 @@ class Migration(migrations.Migration):
                     "anchor",
                     models.CharField(
                         db_index=True,
-                        default=plane.db.models.project.get_anchor,
+                        default=plandy.db.models.project.get_anchor,
                         max_length=255,
                         unique=True,
                     ),
@@ -332,7 +332,7 @@ class Migration(migrations.Migration):
                 (
                     "views",
                     models.JSONField(
-                        default=plane.db.models.project.get_default_views
+                        default=plandy.db.models.project.get_default_views
                     ),
                 ),
                 (

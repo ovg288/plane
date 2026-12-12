@@ -1,13 +1,13 @@
 import { FloatingFocusManager, FloatingOverlay, useFloating } from "@floating-ui/react";
 import type { KeyboardEvent as ReactKeyboardEvent, RefObject } from "react";
-import { AddOutline, CloseOutline, DownloadOutline, MinusOutline, NewTabOutline } from "@makeplane/propel/icons";
+import { AddOutline, CloseOutline, DownloadOutline, MinusOutline, NewTabOutline } from "@makeplandy/propel/icons";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import ReactDOM from "react-dom";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarSeparator } from "@makeplane/propel/elements/toolbar";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarSeparator } from "@makeplandy/propel/elements/toolbar";
+import { cn } from "@plandy/utils";
 // local imports
 import { openImageInNewTab } from "../../../utils";
 

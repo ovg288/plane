@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
 
 // icons
-import type { IIssueLabel } from "@plane/types";
+import type { IIssueLabel } from "@plandy/types";
 import { RemovableChip } from "@/components/common/removable-chip";
 // types
 

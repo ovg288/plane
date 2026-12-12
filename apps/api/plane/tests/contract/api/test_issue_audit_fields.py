@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,7 +17,7 @@ import pytest
 from django.utils import timezone
 from rest_framework import status
 
-from plane.db.models import APIToken, Issue, IssueComment, IssueLink, Project, ProjectMember, State
+from plandy.db.models import APIToken, Issue, IssueComment, IssueLink, Project, ProjectMember, State
 
 BODY_CREATED_AT = timezone.now() - timedelta(days=3650)
 
@@ -48,10 +48,10 @@ def admin_user(db, create_user):
 @pytest.fixture
 def member_user(db):
     """A project member who makes the requests in these tests."""
-    from plane.db.models import User
+    from plandy.db.models import User
 
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"member-{unique}@plane.so", username=f"member_{unique}")
+    user = User.objects.create(email=f"member-{unique}@plandy.so", username=f"member_{unique}")
     user.set_password("member-password")
     user.save()
     return user
@@ -140,8 +140,8 @@ class TestIssuePatchAuditFields:
     def test_patch_keeps_created_by(self, member_api_client, workspace, project, issue, admin_user, member_user):
         url = _issue_detail_url(workspace.slug, project.id, issue.id)
         with (
-            mock.patch("plane.api.views.issue.issue_activity") as issue_activity,
-            mock.patch("plane.api.views.issue.model_activity") as model_activity,
+            mock.patch("plandy.api.views.issue.issue_activity") as issue_activity,
+            mock.patch("plandy.api.views.issue.model_activity") as model_activity,
         ):
             response = member_api_client.patch(
                 url, {"name": "Edited by member", "created_by": str(member_user.id)}, format="json"

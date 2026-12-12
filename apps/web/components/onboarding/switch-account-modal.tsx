@@ -2,8 +2,8 @@ import { useState } from "react";
 
 import { useTheme } from "next-themes";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useUser } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";

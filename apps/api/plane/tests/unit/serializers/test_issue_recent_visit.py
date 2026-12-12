@@ -1,10 +1,10 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 
-from plane.db.models import (
+from plandy.db.models import (
     Workspace,
     Project,
     Issue,
@@ -13,7 +13,7 @@ from plane.db.models import (
     WorkspaceMember,
     ProjectMember,
 )
-from plane.app.serializers.workspace import IssueRecentVisitSerializer
+from plandy.app.serializers.workspace import IssueRecentVisitSerializer
 from django.utils import timezone
 
 

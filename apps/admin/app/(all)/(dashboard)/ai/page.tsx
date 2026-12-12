@@ -2,7 +2,7 @@ import { observer } from "mobx-react";
 import useSWR from "swr";
 // components
 import { PageWrapper } from "@/components/common/page-wrapper";
-import { Skeleton } from "@plane/blocks/skeleton";
+import { Skeleton } from "@plandy/blocks/skeleton";
 // hooks
 import { useInstance } from "@/hooks/store";
 // types
@@ -20,7 +20,7 @@ const InstanceAIPage = observer(function InstanceAIPage(_props: Route.ComponentP
     <PageWrapper
       header={{
         title: "AI features for all your workspaces",
-        description: "Configure your AI API credentials so Plane AI features are turned on for all your workspaces.",
+        description: "Configure your AI API credentials so Plandy AI features are turned on for all your workspaces.",
       }}
     >
       {formattedConfig ? (

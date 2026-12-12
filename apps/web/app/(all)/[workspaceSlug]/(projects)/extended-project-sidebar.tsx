@@ -1,18 +1,18 @@
 import { useCallback, useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { AddOutline, SearchOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { List } from "@makeplane/propel/components/list";
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { copyUrlToClipboard, orderJoinedProjects } from "@plane/utils";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { AddOutline, SearchOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { List } from "@makeplandy/propel/components/list";
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { copyUrlToClipboard, orderJoinedProjects } from "@plandy/utils";
 // components
 import { CreateProjectModal } from "@/components/project/create-project-modal";
 import { SidebarProjectsListItem } from "@/components/workspace/sidebar/projects-list-item";
@@ -20,7 +20,7 @@ import { SidebarProjectsListItem } from "@/components/workspace/sidebar/projects
 import { useAppTheme } from "@/hooks/store/use-app-theme";
 import { useProject } from "@/hooks/store/use-project";
 import { useUserPermissions } from "@/hooks/store/user";
-import type { TProject } from "@plane/types";
+import type { TProject } from "@plandy/types";
 import { ExtendedSidebarWrapper } from "./extended-sidebar-wrapper";
 
 export const ExtendedProjectSidebar = observer(function ExtendedProjectSidebar() {

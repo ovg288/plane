@@ -1,8 +1,8 @@
 import { NodeViewWrapper } from "@tiptap/react";
 import type { NodeViewProps } from "@tiptap/react";
 import { useEffect, useRef, useState } from "react";
-// plane imports
-import { isValidAssetId } from "@plane/utils";
+// plandy imports
+import { isValidAssetId } from "@plandy/utils";
 // local imports
 import type { CustomImageExtensionType, TCustomImageAttributes } from "../types";
 import { ECustomImageAttributeNames, ECustomImageStatus } from "../types";

@@ -1,8 +1,8 @@
 import React from "react";
-// plane imports
-import { WorkspaceAvatar } from "@makeplane/propel/components/workspace-avatar";
-import type { IWorkspace } from "@plane/types";
-import { getFileURL } from "@plane/utils";
+// plandy imports
+import { WorkspaceAvatar } from "@makeplandy/propel/components/workspace-avatar";
+import type { IWorkspace } from "@plandy/types";
+import { getFileURL } from "@plandy/utils";
 // local imports
 import { PowerKMenuBuilder } from "./builder";
 

@@ -1,9 +1,9 @@
 import { differenceInCalendarDays } from "date-fns/differenceInCalendarDays";
 import { isEmpty } from "lodash-es";
 import { v4 as uuidv4 } from "uuid";
-// plane imports
-import type { TIssueFilterPriorityObject, TIssuePriorities } from "@plane/constants";
-import { ISSUE_DISPLAY_FILTERS_BY_PAGE, ISSUE_PRIORITY_FILTERS, STATE_GROUPS } from "@plane/constants";
+// plandy imports
+import type { TIssueFilterPriorityObject, TIssuePriorities } from "@plandy/constants";
+import { ISSUE_DISPLAY_FILTERS_BY_PAGE, ISSUE_PRIORITY_FILTERS, STATE_GROUPS } from "@plandy/constants";
 import type {
   IGanttBlock,
   IIssueDisplayFilterOptions,
@@ -16,8 +16,8 @@ import type {
   TStateGroups,
   TSubGroupedIssues,
   TUnGroupedIssues,
-} from "@plane/types";
-import { EIssueLayoutTypes } from "@plane/types";
+} from "@plandy/types";
+import { EIssueLayoutTypes } from "@plandy/types";
 // local imports
 import { orderArrayBy } from "../array";
 import { getDate } from "../datetime";

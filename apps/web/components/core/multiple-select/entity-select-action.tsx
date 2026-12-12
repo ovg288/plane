@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-import { Checkbox } from "@makeplane/propel/components/checkbox";
-import { cn } from "@plane/utils";
+import { Checkbox } from "@makeplandy/propel/components/checkbox";
+import { cn } from "@plandy/utils";
 // hooks
 import type { TSelectionHelper } from "@/hooks/use-multiple-select";
 

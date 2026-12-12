@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import type { TInboxIssueCurrentTab } from "@plane/types";
-import { EInboxIssueCurrentTab } from "@plane/types";
-// plane imports
-import { Tab, Tabs, TabsList } from "@makeplane/propel/components/tabs";
-import { Header, EHeaderVariant } from "@plane/blocks/layout";
-import { Loader } from "@plane/blocks/skeleton";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import type { TInboxIssueCurrentTab } from "@plandy/types";
+import { EInboxIssueCurrentTab } from "@plandy/types";
+// plandy imports
+import { Tab, Tabs, TabsList } from "@makeplandy/propel/components/tabs";
+import { Header, EHeaderVariant } from "@plandy/blocks/layout";
+import { Loader } from "@plandy/blocks/skeleton";
 // components
 import { InboxSidebarLoader } from "@/components/ui/loader/layouts/project-inbox/inbox-sidebar-loader";
 // hooks
@@ -45,7 +45,7 @@ export const InboxSidebar = observer(function InboxSidebar(props: IInboxSidebarP
   // ref
   const containerRef = useRef<HTMLDivElement>(null);
   const [elementRef, setElementRef] = useState<HTMLDivElement | null>(null);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store
   const { currentProjectDetails } = useProject();

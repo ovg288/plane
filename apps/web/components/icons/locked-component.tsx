@@ -1,5 +1,5 @@
-import { LockOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { LockOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 
 export function LockedComponent(props: { toolTipContent?: string }) {
   const { toolTipContent } = props;

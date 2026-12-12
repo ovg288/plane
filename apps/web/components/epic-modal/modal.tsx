@@ -1,5 +1,5 @@
 import React from "react";
-import type { TIssue } from "@plane/types";
+import type { TIssue } from "@plandy/types";
 
 export interface EpicModalProps {
   data?: Partial<TIssue>;

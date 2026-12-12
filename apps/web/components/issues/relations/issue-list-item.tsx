@@ -1,17 +1,17 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { CloseOutline, DeleteOutline, EditOutline, LinkOutline, MoreHorizontalOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TIssueRelationTypes } from "@plane/types";
-import type { TIssue, TIssueServiceType } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
-import { ControlLink } from "@plane/blocks/layout";
-import { generateWorkItemLink } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { CloseOutline, DeleteOutline, EditOutline, LinkOutline, MoreHorizontalOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TIssueRelationTypes } from "@plandy/types";
+import type { TIssue, TIssueServiceType } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
+import { ControlLink } from "@plandy/blocks/layout";
+import { generateWorkItemLink } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useProject } from "@/hooks/store/use-project";

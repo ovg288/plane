@@ -1,7 +1,7 @@
 import { differenceInCalendarDays } from "date-fns/differenceInCalendarDays";
-// plane internal
-import { STATE_GROUPS } from "@plane/constants";
-import type { TStateGroups } from "@plane/types";
+// plandy internal
+import { STATE_GROUPS } from "@plandy/constants";
+import type { TStateGroups } from "@plandy/types";
 // helpers
 import { getDate } from "@/helpers/date-time.helper";
 

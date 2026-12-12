@@ -2,9 +2,9 @@ import { observer } from "mobx-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import useSWR from "swr";
-// plane utils
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy utils
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // hooks
 import { useSticky } from "@/hooks/use-stickies";
 // components

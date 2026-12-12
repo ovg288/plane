@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,8 +7,8 @@ import time
 
 import pytest
 
-from plane.utils import email as email_utils
-from plane.utils.email import generate_plain_text_from_html
+from plandy.utils import email as email_utils
+from plandy.utils.email import generate_plain_text_from_html
 
 
 @pytest.mark.unit

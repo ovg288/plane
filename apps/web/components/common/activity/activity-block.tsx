@@ -1,11 +1,11 @@
 import type { FC, ReactNode } from "react";
-import { HierarchyOutline } from "@makeplane/propel/icons";
+import { HierarchyOutline } from "@makeplandy/propel/icons";
 // types
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TWorkspaceBaseActivity } from "@plane/types";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TWorkspaceBaseActivity } from "@plandy/types";
 // ui
 // helpers
-import { cn, renderFormattedTime, renderFormattedDate, calculateTimeAgo } from "@plane/utils";
+import { cn, renderFormattedTime, renderFormattedDate, calculateTimeAgo } from "@plandy/utils";
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";
 // local components

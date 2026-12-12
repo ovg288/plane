@@ -1,4 +1,4 @@
-import type { TSticky } from "@plane/types";
+import type { TSticky } from "@plandy/types";
 
 export const STICKY_COLORS_LIST: {
   key: string;

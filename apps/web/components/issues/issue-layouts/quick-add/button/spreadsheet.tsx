@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
 
-import { useTranslation } from "@plane/i18n";
-import { AddOutline } from "@makeplane/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { AddOutline } from "@makeplandy/propel/icons";
 import type { TQuickAddIssueButton } from "../root";
 
 export const SpreadsheetAddIssueButton = observer(function SpreadsheetAddIssueButton(props: TQuickAddIssueButton) {

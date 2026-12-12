@@ -1,13 +1,13 @@
 import { useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useForm, Controller } from "react-hook-form";
-// plane imports
-import { CommentBox } from "@plane/blocks/comment-box";
-import { EIssueCommentAccessSpecifier } from "@plane/constants";
-import type { EditorRefApi } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import type { TIssueComment, TCommentsOperations } from "@plane/types";
-import { isCommentEmpty } from "@plane/utils";
+// plandy imports
+import { CommentBox } from "@plandy/blocks/comment-box";
+import { EIssueCommentAccessSpecifier } from "@plandy/constants";
+import type { EditorRefApi } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssueComment, TCommentsOperations } from "@plandy/types";
+import { isCommentEmpty } from "@plandy/utils";
 // components
 import { LiteTextEditor } from "@/components/editor/lite-text";
 import { IssueCommentToolbar } from "@/components/editor/lite-text/toolbar";

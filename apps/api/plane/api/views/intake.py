@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,22 +19,22 @@ from rest_framework.response import Response
 from drf_spectacular.utils import OpenApiResponse, OpenApiRequest
 
 # Module imports
-from plane.api.serializers import (
+from plandy.api.serializers import (
     IntakeIssueSerializer,
     IssueSerializer,
     IntakeIssueCreateSerializer,
     IntakeIssueUpdateSerializer,
 )
-from plane.app.permissions import ProjectLitePermission
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import Intake, IntakeIssue, Issue, Project, ProjectMember, State, StateGroup, WorkspaceMember
-from plane.utils.host import base_host
-from plane.utils.serializers import writable_data
-from plane.utils.content_validator import validate_html_content
+from plandy.app.permissions import ProjectLitePermission
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import Intake, IntakeIssue, Issue, Project, ProjectMember, State, StateGroup, WorkspaceMember
+from plandy.utils.host import base_host
+from plandy.utils.serializers import writable_data
+from plandy.utils.content_validator import validate_html_content
 from .base import BaseAPIView
 from .issue import is_restricted_guest
-from plane.db.models.intake import SourceType
-from plane.utils.openapi import (
+from plandy.db.models.intake import SourceType
+from plandy.utils.openapi import (
     intake_docs,
     WORKSPACE_SLUG_PARAMETER,
     PROJECT_ID_PARAMETER,

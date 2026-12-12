@@ -1,11 +1,11 @@
 import React from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-// plane imports
-import { AnalyticsOutline, CyclesOutline, ProjectsOutline, ViewsOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { EUserWorkspaceRoles } from "@plane/types";
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+// plandy imports
+import { AnalyticsOutline, CyclesOutline, ProjectsOutline, ViewsOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { EUserWorkspaceRoles } from "@plandy/types";
 // hooks
 import useLocalStorage from "@/hooks/use-local-storage";
 // local imports

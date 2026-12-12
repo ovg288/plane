@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,7 +13,7 @@ from unittest.mock import patch
 import pytest
 from rest_framework import status
 
-from plane.db.models import WorkspaceMemberInvite
+from plandy.db.models import WorkspaceMemberInvite
 
 
 def _url(slug):
@@ -26,12 +26,12 @@ class TestWorkspaceInvitationCreatePayload:
     @pytest.mark.parametrize(
         "emails",
         [
-            ["invitee@plane.so"],
-            "invitee@plane.so",
-            {"email": "invitee@plane.so", "role": 5},
-            [{"email": "invitee@plane.so", "role": "admin"}],
+            ["invitee@plandy.so"],
+            "invitee@plandy.so",
+            {"email": "invitee@plandy.so", "role": 5},
+            [{"email": "invitee@plandy.so", "role": "admin"}],
             # isdigit() accepts a superscript digit that int() cannot parse
-            [{"email": "invitee@plane.so", "role": "²"}],
+            [{"email": "invitee@plandy.so", "role": "²"}],
             [{"email": 5, "role": 5}],
             [{"role": 5}],
         ],
@@ -43,11 +43,11 @@ class TestWorkspaceInvitationCreatePayload:
         assert not WorkspaceMemberInvite.objects.filter(workspace=workspace).exists()
 
     def test_list_of_objects_is_accepted(self, session_client, workspace):
-        with patch("plane.app.views.workspace.invite.workspace_invitation.delay") as send:
+        with patch("plandy.app.views.workspace.invite.workspace_invitation.delay") as send:
             response = session_client.post(
-                _url(workspace.slug), {"emails": [{"email": "Invitee@plane.so", "role": 15}]}, format="json"
+                _url(workspace.slug), {"emails": [{"email": "Invitee@plandy.so", "role": 15}]}, format="json"
             )
 
         assert response.status_code == status.HTTP_200_OK
-        assert WorkspaceMemberInvite.objects.filter(workspace=workspace, email="invitee@plane.so", role=15).exists()
+        assert WorkspaceMemberInvite.objects.filter(workspace=workspace, email="invitee@plandy.so", role=15).exists()
         send.assert_called_once()

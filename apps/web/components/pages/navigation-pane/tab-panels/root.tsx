@@ -1,5 +1,5 @@
-// plane imports
-import { TabsPanel } from "@makeplane/propel/components/tabs";
+// plandy imports
+import { TabsPanel } from "@makeplandy/propel/components/tabs";
 // store
 import type { TPageInstance } from "@/store/pages/base-page";
 // local imports

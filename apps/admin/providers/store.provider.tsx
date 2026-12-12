@@ -1,4 +1,4 @@
-// plane admin store
+// plandy admin store
 import { StoreContext, rootStore } from "./store-context";
 
 function initializeStore(initialData = {}) {

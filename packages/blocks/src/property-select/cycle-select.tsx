@@ -1,9 +1,9 @@
 import { useMemo } from "react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { CyclesOutline } from "@makeplane/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { CyclesOutline } from "@makeplandy/propel/icons";
 import { CycleGroupIcon } from "../icons/cycle/cycle-group-icon";
-import type { TCycleGroups, TPaginatedResponse } from "@plane/types";
+import type { TCycleGroups, TPaginatedResponse } from "@plandy/types";
 // local imports
 import type { SelectPaginationParams, SelectTooltip, SelectVariant } from "../select/types";
 import { Select } from "../select/select";

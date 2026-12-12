@@ -1,6 +1,6 @@
-import { API_BASE_URL } from "@plane/constants";
-import { EIssueServiceType } from "@plane/types";
-import type { TIssueCommentReaction, TIssueReaction, TIssueServiceType } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import { EIssueServiceType } from "@plandy/types";
+import type { TIssueCommentReaction, TIssueReaction, TIssueServiceType } from "@plandy/types";
 // services
 import { APIService } from "@/services/api.service";
 // types

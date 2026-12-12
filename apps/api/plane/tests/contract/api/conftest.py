@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -25,7 +25,7 @@ def _reset_api_key_throttle_cache():
     cache the whole session shares. Without this the count leaks across tests
     until the suite trips its own rate limit and later tests fail with 429
     regardless of the code under test. Mirrors ``_reset_auth_throttle_cache``
-    in ``plane/tests/contract/app/test_authentication.py``.
+    in ``plandy/tests/contract/app/test_authentication.py``.
     """
     _clear_api_key_throttle_keys()
     yield

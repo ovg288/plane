@@ -1,7 +1,7 @@
 import * as React from "react";
-import { GridOutline, ListOutline, TimelineOutline } from "@makeplane/propel/icons";
-import type { TModuleLayoutOptions } from "@plane/types";
-import { cn } from "@plane/utils";
+import { GridOutline, ListOutline, TimelineOutline } from "@makeplandy/propel/icons";
+import type { TModuleLayoutOptions } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 interface ILayoutIcon {
   className?: string;

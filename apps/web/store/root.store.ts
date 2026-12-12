@@ -1,9 +1,9 @@
 import { enableStaticRendering } from "mobx-react";
-// plane imports
-import { FALLBACK_LANGUAGE, setLanguage } from "@plane/i18n";
-import type { IWorkItemFilterStore } from "@plane/shared-state";
-import { WorkItemFilterStore } from "@plane/shared-state";
-// plane web store
+// plandy imports
+import { FALLBACK_LANGUAGE, setLanguage } from "@plandy/i18n";
+import type { IWorkItemFilterStore } from "@plandy/shared-state";
+import { WorkItemFilterStore } from "@plandy/shared-state";
+// plandy web store
 import type { IBaseAnalyticsStore as IAnalyticsStore } from "@/store/analytics.store";
 import { BaseAnalyticsStore as AnalyticsStore } from "@/store/analytics.store";
 import type { IBasePowerKStore as IPowerKStore } from "@/store/base-power-k.store";

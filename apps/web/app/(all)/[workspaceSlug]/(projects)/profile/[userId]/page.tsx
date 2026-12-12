@@ -1,9 +1,9 @@
 import useSWR from "swr";
-// plane imports
-import { GROUP_CHOICES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { IUserStateDistribution, TStateGroups } from "@plane/types";
-import { ContentWrapper } from "@plane/blocks/layout";
+// plandy imports
+import { GROUP_CHOICES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { IUserStateDistribution, TStateGroups } from "@plandy/types";
+import { ContentWrapper } from "@plandy/blocks/layout";
 // components
 import { PageHead } from "@/components/core/page-title";
 import { ProfileActivity } from "@/components/profile/overview/activity";
@@ -12,7 +12,7 @@ import { ProfileStateDistribution } from "@/components/profile/overview/state-di
 import { ProfileStats } from "@/components/profile/overview/stats";
 import { ProfileWorkload } from "@/components/profile/overview/workload";
 // constants
-import { USER_PROFILE_DATA } from "@plane/constants";
+import { USER_PROFILE_DATA } from "@plandy/constants";
 // services
 import { UserService } from "@/services/user.service";
 import type { Route } from "./+types/page";

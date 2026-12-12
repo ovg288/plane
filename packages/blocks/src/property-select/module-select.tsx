@@ -1,6 +1,6 @@
-import { Badge, BadgeLabel } from "@makeplane/propel/elements/badge";
-import { ModuleOutline } from "@makeplane/propel/icons";
-import type { TPaginatedResponse } from "@plane/types";
+import { Badge, BadgeLabel } from "@makeplandy/propel/elements/badge";
+import { ModuleOutline } from "@makeplandy/propel/icons";
+import type { TPaginatedResponse } from "@plandy/types";
 import { Select } from "../select/select";
 import type { SelectPaginationParams, SelectTooltip, SelectVariant } from "../select/types";
 import { ProjectIdentifierElement } from "./shared/project-identifier-element";

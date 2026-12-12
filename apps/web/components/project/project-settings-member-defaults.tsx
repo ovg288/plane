@@ -3,15 +3,15 @@ import { useEffect } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
 import useSWR from "swr";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { IProject, IUserLite, IWorkspace } from "@plane/types";
-import { Switch } from "@makeplane/propel/components/switch";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { IProject, IUserLite, IWorkspace } from "@plandy/types";
+import { Switch } from "@makeplandy/propel/components/switch";
+import { Loader } from "@plandy/blocks/skeleton";
 // constants
-import { PROJECT_DETAILS } from "@plane/constants";
+import { PROJECT_DETAILS } from "@plandy/constants";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 import { useUserPermissions } from "@/hooks/store/user";
@@ -50,7 +50,7 @@ export const ProjectSettingsMemberDefaults = observer(function ProjectSettingsMe
   props: TProjectSettingsMemberDefaultsProps
 ) {
   const { workspaceSlug, projectId } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { allowPermissions } = useUserPermissions();

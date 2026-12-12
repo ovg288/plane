@@ -1,11 +1,11 @@
 import { isEmpty } from "lodash-es";
-// plane constants
-import type { EIssueFilterType } from "@plane/constants";
+// plandy constants
+import type { EIssueFilterType } from "@plandy/constants";
 import {
   EIssueGroupByToServerOptions,
   EServerGroupByToFilterOptions,
   ENABLE_ISSUE_DEPENDENCIES,
-} from "@plane/constants";
+} from "@plandy/constants";
 import type {
   EIssuesStoreType,
   IIssueDisplayFilterOptions,
@@ -18,10 +18,10 @@ import type {
   TIssueParams,
   TStaticViewTypes,
   TWorkItemFilterExpression,
-} from "@plane/types";
-import { EIssueLayoutTypes } from "@plane/types";
+} from "@plandy/types";
+import { EIssueLayoutTypes } from "@plandy/types";
 // helpers
-import { getComputedDisplayFilters, getComputedDisplayProperties } from "@plane/utils";
+import { getComputedDisplayFilters, getComputedDisplayProperties } from "@plandy/utils";
 // lib
 import { storage } from "@/lib/local-storage";
 

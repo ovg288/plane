@@ -1,5 +1,5 @@
-// plane imports
-import type { TProjectAppliedDisplayFilterKeys, TProjectOrderByOptions } from "@plane/types";
+// plandy imports
+import type { TProjectAppliedDisplayFilterKeys, TProjectOrderByOptions } from "@plandy/types";
 // local imports
 
 export type TNetworkChoiceIconKey = "Lock" | "Globe2";

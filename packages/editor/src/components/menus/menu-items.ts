@@ -22,7 +22,7 @@ import {
   TableOutline,
   TextOutline,
   UnderlineOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 import type { ComponentType, SVGProps } from "react";
 // constants
 import { CORE_EXTENSIONS } from "@/constants/extension";

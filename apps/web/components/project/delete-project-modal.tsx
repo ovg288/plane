@@ -1,9 +1,9 @@
 import { useParams } from "next/navigation";
-// Plane imports
-import { TypeToConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { IProject } from "@plane/types";
+// Plandy imports
+import { TypeToConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { IProject } from "@plandy/types";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 import { useAppRouter } from "@/hooks/use-app-router";
@@ -18,7 +18,7 @@ export function DeleteProjectModal(props: DeleteProjectModal) {
   const { isOpen, project, onClose } = props;
   // store hooks
   const { deleteProject } = useProject();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // router
   const router = useAppRouter();

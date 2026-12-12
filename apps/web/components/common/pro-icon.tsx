@@ -1,6 +1,6 @@
-import { UpgradeOutline } from "@makeplane/propel/icons";
+import { UpgradeOutline } from "@makeplandy/propel/icons";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type TProIcon = {
   className?: string;

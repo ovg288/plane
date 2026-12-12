@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -32,7 +32,7 @@ def get_expansion_mapper():
 
     Shared by ``_filter_fields`` and ``to_representation`` so the two cannot drift
     apart -- keeping two copies is how ``updated_by`` came to be added to the
-    ``/api/v1/`` mapper and to neither of these (makeplane/plane#4639).
+    ``/api/v1/`` mapper and to neither of these (makeplandy/plandy#4639).
 
     ``issue_attachment`` is deliberately absent: ``Issue.issue_attachment`` is the
     reverse manager of the legacy ``IssueAttachment`` model, which
@@ -171,7 +171,7 @@ class DynamicBaseSerializer(BaseSerializer):
             # Check if issue_attachments is in fields or expand
             if "issue_attachments" in self.fields or "issue_attachments" in self.expand:
                 # Import the model here to avoid circular imports
-                from plane.db.models import FileAsset
+                from plandy.db.models import FileAsset
                 from . import IssueAttachmentLiteSerializer
 
                 issue_id = getattr(instance, "id", None)

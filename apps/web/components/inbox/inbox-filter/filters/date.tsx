@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { PAST_DURATION_FILTER_OPTIONS } from "@plane/constants";
-import type { TInboxIssueFilterDateKeys } from "@plane/types";
+// plandy imports
+import { PAST_DURATION_FILTER_OPTIONS } from "@plandy/constants";
+import type { TInboxIssueFilterDateKeys } from "@plandy/types";
 // components
 import { DateFilterSubmenu, isCustomDateFilterValue } from "@/components/common/filters/date-filter-submenu";
 // hooks

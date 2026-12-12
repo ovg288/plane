@@ -1,5 +1,5 @@
-// plane imports
-import type { SingleOrArray, TFilterExpression, TFilterProperty, TFilterValue } from "@plane/types";
+// plandy imports
+import type { SingleOrArray, TFilterExpression, TFilterProperty, TFilterValue } from "@plandy/types";
 // local imports
 import { getGroupChildren } from "../types";
 import { isConditionNode, isGroupNode } from "../types/core";

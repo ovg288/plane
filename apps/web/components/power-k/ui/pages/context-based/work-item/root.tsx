@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { EIssueServiceType } from "@plane/types";
+// plandy imports
+import { EIssueServiceType } from "@plandy/types";
 // components
 import type { TPowerKPageType } from "@/components/power-k/core/types";
 // hooks

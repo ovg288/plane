@@ -1,10 +1,10 @@
 import { Command } from "cmdk";
 import { observer } from "mobx-react";
-// plane imports
-import { MODULE_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { ModuleStatusIcon } from "@plane/blocks/icons";
-import type { TModuleStatus } from "@plane/types";
+// plandy imports
+import { MODULE_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { ModuleStatusIcon } from "@plandy/blocks/icons";
+import type { TModuleStatus } from "@plandy/types";
 // local imports
 import { PowerKModalCommandItem } from "../../../modal/command-item";
 

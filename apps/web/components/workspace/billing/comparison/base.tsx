@@ -1,39 +1,39 @@
 import { observer } from "mobx-react";
-import { ArrowDownOutline, TopArrowOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { cn } from "@plane/utils";
+import { ArrowDownOutline, TopArrowOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { cn } from "@plandy/utils";
 // constants
-import type { TPlanePlans } from "@/components/workspace/billing/comparison/plans";
+import type { TPlandyPlans } from "@/components/workspace/billing/comparison/plans";
 import { ComingSoonBadge, PLANE_PLANS, PLANS_LIST } from "@/components/workspace/billing/comparison/plans";
 // local imports
 import { PlanFeatureDetail } from "./feature-detail";
 
 type TPlansComparisonBaseProps = {
-  planeDetails: React.ReactNode;
+  plandyDetails: React.ReactNode;
   isSelfManaged: boolean;
   isCompareAllFeaturesSectionOpen: boolean;
   setIsCompareAllFeaturesSectionOpen: React.Dispatch<React.SetStateAction<boolean>>;
 };
 
-export const shouldRenderPlanDetail = (planKey: TPlanePlans) => {
+export const shouldRenderPlanDetail = (planKey: TPlandyPlans) => {
   // Free plan is not required to be shown in the comparison
   if (planKey === "free") return false;
-  // Plane one plan is not longer available
+  // Plandy one plan is not longer available
   if (planKey === "one") return false;
   return true;
 };
 
 export const PlansComparisonBase = observer(function PlansComparisonBase(props: TPlansComparisonBaseProps) {
-  const { planeDetails, isSelfManaged, isCompareAllFeaturesSectionOpen, setIsCompareAllFeaturesSectionOpen } = props;
+  const { plandyDetails, isSelfManaged, isCompareAllFeaturesSectionOpen, setIsCompareAllFeaturesSectionOpen } = props;
   // plan details
   const { planDetails, planHighlights, planComparison } = PLANE_PLANS;
   const numberOfPlansToRender = Object.keys(planDetails).filter((planKey) =>
-    shouldRenderPlanDetail(planKey as TPlanePlans)
+    shouldRenderPlanDetail(planKey as TPlandyPlans)
   ).length;
 
-  const getSubscriptionType = (planKey: TPlanePlans) => planDetails[planKey].id;
+  const getSubscriptionType = (planKey: TPlandyPlans) => planDetails[planKey].id;
 
   return (
     <div className="horizontal-scrollbar scrollbar-sm size-full overflow-x-auto">
@@ -46,7 +46,7 @@ export const PlansComparisonBase = observer(function PlansComparisonBase(props: 
             }}
           >
             <div className="col-span-1 space-y-0.5 p-3 text-body-sm-medium" />
-            {planeDetails}
+            {plandyDetails}
           </div>
           {/* Plan Headers */}
           <section className="flex-shrink-0">
@@ -58,7 +58,7 @@ export const PlansComparisonBase = observer(function PlansComparisonBase(props: 
               <div className="col-span-1 p-3 text-body-sm-medium">Highlights</div>
               {Object.entries(planHighlights).map(
                 ([planKey, highlights]) =>
-                  shouldRenderPlanDetail(planKey as TPlanePlans) && (
+                  shouldRenderPlanDetail(planKey as TPlandyPlans) && (
                     <div key={planKey} className="col-span-1 p-3">
                       <ul className="list-disc space-y-1 text-body-xs-regular">
                         {highlights.map((highlight, index) => (

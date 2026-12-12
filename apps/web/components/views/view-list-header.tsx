@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
 // icons
-import { FilterOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+import { FilterOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useProjectView } from "@/hooks/store/use-project-view";

@@ -1,15 +1,15 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { FilterOutline } from "@makeplane/propel/icons";
-// plane imports
-import type { ButtonSize, ButtonVariant } from "@makeplane/propel/components/button";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import { IconButton as IconButtonElement } from "@makeplane/propel/elements/icon-button";
-import { useTranslation } from "@plane/i18n";
-import type { IFilterInstance } from "@plane/shared-state";
-import type { TExternalFilter, TFilterProperty, TSupportedOperators } from "@plane/types";
-import { LOGICAL_OPERATOR } from "@plane/types";
-import { cn } from "@plane/utils";
+import { FilterOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import type { ButtonSize, ButtonVariant } from "@makeplandy/propel/components/button";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import { IconButton as IconButtonElement } from "@makeplandy/propel/elements/icon-button";
+import { useTranslation } from "@plandy/i18n";
+import type { IFilterInstance } from "@plandy/shared-state";
+import type { TExternalFilter, TFilterProperty, TSupportedOperators } from "@plandy/types";
+import { LOGICAL_OPERATOR } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // local imports
 import { AddFilterDropdown } from "./dropdown";
 
@@ -41,7 +41,7 @@ export const AddFilterButton = observer(function AddFilterButton<P extends TFilt
     iconConfig = { shouldShowIcon: true },
     isDisabled = false,
   } = buttonConfig || {};
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const FilterIcon = iconConfig.iconComponent || FilterOutline;

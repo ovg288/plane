@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,8 +9,8 @@ from django.urls import reverse
 from django.utils import timezone
 from rest_framework import status
 
-from plane.db.models import User, WorkspaceMember
-from plane.db.models.workspace import WorkspaceUserPreference
+from plandy.db.models import User, WorkspaceMember
+from plandy.db.models.workspace import WorkspaceUserPreference
 
 
 @pytest.mark.contract
@@ -30,7 +30,7 @@ class TestWorkspaceUserPreferencePatch:
         """A member's PATCH must update only their own preference, never another member's."""
         # A second, more-recently-active member of the same workspace.
         other_user = User.objects.create(
-            email="other@plane.so", username="other_user", first_name="Other", last_name="User"
+            email="other@plandy.so", username="other_user", first_name="Other", last_name="User"
         )
         WorkspaceMember.objects.create(workspace=workspace, member=other_user, role=15)
 

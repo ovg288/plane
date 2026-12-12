@@ -4,7 +4,7 @@
 
 This guide explains the semantic design system philosophy for building consistent, maintainable UIs. The system is built on three core concepts: **Canvas**, **Surface**, and **Layer**.
 
-The tokens behind these classes come from the published `@makeplane/propel` package: `packages/tailwind-config/index.css` imports `@makeplane/propel/styles`, which defines the colors. This package only wires them into Tailwind.
+The tokens behind these classes come from the published `@makeplandy/propel` package: `packages/tailwind-config/index.css` imports `@makeplandy/propel/styles`, which defines the colors. This package only wires them into Tailwind.
 
 ## Core Concepts
 
@@ -31,7 +31,7 @@ The tokens behind these classes come from the published `@makeplane/propel` pack
 **Example**:
 
 ```tsx
-// ✅ Correct: Canvas is already applied once, to <body>, by @plane/tailwind-config/index.css:
+// ✅ Correct: Canvas is already applied once, to <body>, by @plandy/tailwind-config/index.css:
 //   body { @apply font-body bg-canvas text-primary; }
 // Don't add bg-canvas anywhere else (root.tsx, layouts, pages).
 
@@ -67,13 +67,13 @@ function Page() {
 
 **Rules**:
 
-- Surfaces are **siblings**, not nested (in the same plane)
+- Surfaces are **siblings**, not nested (in the same plandy)
 - Each surface should use its corresponding layer for nested elements
 - Surfaces provide the base for stacking layers
 
-**Exception - Different Planes**:
+**Exception - Different Plandys**:
 
-- Modals, overlays, and popovers exist on a **different plane** (different z-index/stacking context)
+- Modals, overlays, and popovers exist on a **different plandy** (different z-index/stacking context)
 - In these cases, it's acceptable to use a surface even when there's a surface below
 - This is because they are visually and functionally separate from the underlying content
 
@@ -100,21 +100,21 @@ function Page() {
   </main>
 </div>
 
-// ❌ Wrong: Surface nested in surface (same plane)
+// ❌ Wrong: Surface nested in surface (same plandy)
 <div className="bg-surface-1">
   <div className="bg-surface-2">
     {/* This breaks the philosophy */}
   </div>
 </div>
 
-// ✅ Correct: Modal on different plane
+// ✅ Correct: Modal on different plandy
 <div className="bg-canvas">
   {/* Main page content */}
   <div className="bg-surface-1">
     Page content
   </div>
 
-  {/* Modal overlay - different plane */}
+  {/* Modal overlay - different plandy */}
   <div className="fixed inset-0 z-50">
     <div className="bg-backdrop fixed inset-0" />
     <div className="bg-surface-1 rounded-lg shadow-lg p-6">
@@ -338,14 +338,14 @@ function HomePage() {
 ### Pattern 3: Dropdown/Modal
 
 ```tsx
-// ✅ Correct: Modal structure (different plane exception)
+// ✅ Correct: Modal structure (different plandy exception)
 function PageWithModal() {
   return (
     <div className="bg-surface-1">
       {/* Main page content */}
       <div>Page content</div>
 
-      {/* Modal - different plane, can use surface even with surface below */}
+      {/* Modal - different plandy, can use surface even with surface below */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50">
           <div className="bg-backdrop fixed inset-0" />
@@ -437,7 +437,7 @@ Is this a top-level container that sits on canvas?
 AND
 Is it a sibling to other containers (not nested)?
 OR
-Is this a modal/overlay on a different plane (z-index)?
+Is this a modal/overlay on a different plandy (z-index)?
 ├─ YES → Use bg-surface-1 (or surface-2 for variation)
 └─ NO → Continue to Layer decision
 ```
@@ -511,10 +511,10 @@ function Page() {
 }
 ```
 
-### ❌ Mistake 2: Nested Surfaces (Same Plane)
+### ❌ Mistake 2: Nested Surfaces (Same Plandy)
 
 ```tsx
-// ❌ Wrong: Nested surfaces in same plane
+// ❌ Wrong: Nested surfaces in same plandy
 <div className="bg-surface-1">
   <div className="bg-surface-2">
     Nested surface
@@ -528,11 +528,11 @@ function Page() {
   </div>
 </div>
 
-// ✅ Correct: Exception - Modal on different plane
+// ✅ Correct: Exception - Modal on different plandy
 <div className="bg-canvas">
   <div className="bg-surface-1">Page content</div>
   <div className="fixed inset-0 z-50">
-    <div className="bg-surface-1">Modal (different plane)</div>
+    <div className="bg-surface-1">Modal (different plandy)</div>
   </div>
 </div>
 ```
@@ -595,7 +595,7 @@ function Page() {
 
 1. **Canvas is Application Root Only**: Canvas should only appear once in your entire application - at the root level (App.tsx or root layout). All pages use surfaces, not canvas.
 
-2. **Use Surfaces for Pages and Top-Level Containers**: Surfaces are siblings, not nested (except modals/overlays on different planes)
+2. **Use Surfaces for Pages and Top-Level Containers**: Surfaces are siblings, not nested (except modals/overlays on different plandys)
 
 3. **Match Layers to Surfaces**: surface-1 → layer-1, surface-2 → layer-2, etc. (Very rare exception: form elements can go one level above for visual separation)
 
@@ -643,7 +643,7 @@ When reviewing components, ensure:
 
 - [ ] Canvas is only used at the application root (one place in entire app)
 - [ ] Pages use surfaces, not canvas
-- [ ] Surfaces are siblings, not nested (except modals/overlays on different planes)
+- [ ] Surfaces are siblings, not nested (except modals/overlays on different plandys)
 - [ ] Layers match their surface (surface-1 → layer-1) - except rare cases for form elements
 - [ ] Sidebar menu items use transparent backgrounds with hover states
 - [ ] Hover states match base layers

@@ -6,7 +6,7 @@ import type {
   TPublishEntityType,
   TProjectPublishSettings,
   TProjectPublishViewProps,
-} from "@plane/types";
+} from "@plandy/types";
 // store
 import type { RootStore } from "../root.store";
 

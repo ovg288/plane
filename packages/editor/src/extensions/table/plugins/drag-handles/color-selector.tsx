@@ -1,10 +1,10 @@
 import type { Editor } from "@tiptap/core";
-// plane imports
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/elements/icon-button";
-import { MenuLabel, MenuLabelTitle } from "@makeplane/propel/elements/menu";
-import { DeactivatedOutline, PaletteOutline } from "@makeplane/propel/icons";
+// plandy imports
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/elements/icon-button";
+import { MenuLabel, MenuLabelTitle } from "@makeplandy/propel/elements/menu";
+import { DeactivatedOutline, PaletteOutline } from "@makeplandy/propel/icons";
 // constants
 import { COLORS_LIST } from "@/constants/common";
 import { CORE_EXTENSIONS } from "@/constants/extension";

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,7 +8,7 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import Project, ProjectMember, State, User, WorkspaceMember
+from plandy.db.models import Project, ProjectMember, State, User, WorkspaceMember
 
 
 @pytest.fixture
@@ -16,7 +16,7 @@ def other_workspace_member(db, workspace):
     """Create another user that is a member of the workspace, distinct from the creator."""
     unique_id = uuid4().hex[:8]
     other = User.objects.create(
-        email=f"other-{unique_id}@plane.so",
+        email=f"other-{unique_id}@plandy.so",
         username=f"other_user_{unique_id}",
         first_name="Other",
         last_name="User",
@@ -32,7 +32,7 @@ def outsider_user(db):
     """Create a user that is NOT a member of any workspace under test."""
     unique_id = uuid4().hex[:8]
     outsider = User.objects.create(
-        email=f"outsider-{unique_id}@plane.so",
+        email=f"outsider-{unique_id}@plandy.so",
         username=f"outsider_{unique_id}",
         first_name="Out",
         last_name="Sider",
@@ -193,10 +193,10 @@ class TestProjectListCreateAPIEndpoint:
 
         with (
             mock.patch(
-                "plane.api.views.project.State.objects.bulk_create",
+                "plandy.api.views.project.State.objects.bulk_create",
                 side_effect=forced_error,
             ),
-            mock.patch("plane.api.views.project.model_activity") as mocked_activity,
+            mock.patch("plandy.api.views.project.model_activity") as mocked_activity,
         ):
             response = api_key_client.post(url, payload, format="json")
 
@@ -275,7 +275,7 @@ class TestProjectListCreateAPIEndpoint:
             "project_lead": str(create_user.id),
         }
 
-        with mock.patch("plane.api.views.project.model_activity") as mocked_activity:
+        with mock.patch("plandy.api.views.project.model_activity") as mocked_activity:
             mocked_activity.delay.side_effect = RuntimeError("broker unavailable")
             response = api_key_client.post(url, payload, format="json")
 
@@ -294,7 +294,7 @@ class TestProjectListCreateAPIEndpoint:
 class TestProjectListExpand:
     """Contract tests for ``?expand=`` on GET /api/v1/workspaces/{slug}/projects/.
 
-    Regression for https://github.com/makeplane/plane/issues/4639. ``updated_by``
+    Regression for https://github.com/makeplandy/plandy/issues/4639. ``updated_by``
     originally came back as a bare UUID because it was missing from the expansion
     mapper. Adding it was not enough: ``BaseModel.save`` leaves ``updated_by`` NULL
     until a record is first updated, and expanding a null relation emitted ``{}``

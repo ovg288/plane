@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -58,29 +58,29 @@ LOGGING = {
         }
     },
     "loggers": {
-        "plane.api.request": {
+        "plandy.api.request": {
             "level": "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.api": {"level": "INFO", "handlers": ["console"], "propagate": False},
-        "plane.worker": {"level": "INFO", "handlers": ["console"], "propagate": False},
-        "plane.exception": {
+        "plandy.api": {"level": "INFO", "handlers": ["console"], "propagate": False},
+        "plandy.worker": {"level": "INFO", "handlers": ["console"], "propagate": False},
+        "plandy.exception": {
             "level": "ERROR",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.external": {
+        "plandy.external": {
             "level": "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.authentication": {
+        "plandy.authentication": {
             "level": "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.migrations": {
+        "plandy.migrations": {
             "level": "INFO",
             "handlers": ["console"],
             "propagate": False,

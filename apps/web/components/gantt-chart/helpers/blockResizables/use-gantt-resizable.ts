@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
-// Plane
-import { setToast } from "@plane/blocks/toast";
-import type { IBlockUpdateDependencyData, IGanttBlock } from "@plane/types";
+// Plandy
+import { setToast } from "@plandy/blocks/toast";
+import type { IBlockUpdateDependencyData, IGanttBlock } from "@plandy/types";
 // hooks
 import { useTimeLineChartStore } from "@/hooks/use-timeline-chart";
 //

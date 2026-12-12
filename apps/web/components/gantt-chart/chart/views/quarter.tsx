@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-// plane utils
-import { cn } from "@plane/utils";
+// plandy utils
+import { cn } from "@plandy/utils";
 // hooks
 import { useTimeLineChartStore } from "@/hooks/use-timeline-chart";
 //

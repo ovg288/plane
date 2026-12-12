@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,11 +16,11 @@ from django.http import HttpRequest
 from rest_framework.request import Request
 
 # Module imports
-from plane.utils.ip_address import get_client_ip
-from plane.utils.exception_logger import log_exception
-from plane.bgtasks.logger_task import process_logs
+from plandy.utils.ip_address import get_client_ip
+from plandy.utils.exception_logger import log_exception
+from plandy.bgtasks.logger_task import process_logs
 
-api_logger = logging.getLogger("plane.api.request")
+api_logger = logging.getLogger("plandy.api.request")
 
 # Longest request or response body, in characters, kept in an API activity log
 MAX_LOGGED_BODY_LENGTH = 10 * 1024

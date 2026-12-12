@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// Plane imports
-import { TypeToConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { IProject } from "@plane/types";
+// Plandy imports
+import { TypeToConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { IProject } from "@plandy/types";
 // hooks
 import { useUserPermissions } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";
@@ -20,7 +20,7 @@ export const LeaveProjectModal = observer(function LeaveProjectModal(props: ILea
   // router
   const router = useAppRouter();
   const { workspaceSlug } = useParams();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { leaveProject } = useUserPermissions();

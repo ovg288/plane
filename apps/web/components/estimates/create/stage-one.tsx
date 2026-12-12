@@ -1,12 +1,12 @@
-import { InfoOutline } from "@makeplane/propel/icons";
-// plane imports
-import { EEstimateSystem, ESTIMATE_SYSTEMS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TEstimateSystemKeys } from "@plane/types";
+import { InfoOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { EEstimateSystem, ESTIMATE_SYSTEMS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TEstimateSystemKeys } from "@plandy/types";
 // helpers
 import { isEstimateSystemEnabled } from "./helper";
-import { convertMinutesToHoursMinutesString } from "@plane/utils";
+import { convertMinutesToHoursMinutesString } from "@plandy/utils";
 // components
 import { UpgradeBadge } from "@/components/workspace/upgrade-badge";
 import { RadioInput } from "../radio-select";

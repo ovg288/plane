@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,7 +16,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Intake, Issue, Project, ProjectMember, State, User, WorkspaceMember
+from plandy.db.models import Intake, Issue, Project, ProjectMember, State, User, WorkspaceMember
 
 
 @pytest.fixture(autouse=True)
@@ -42,7 +42,7 @@ def todo(project):
 @pytest.fixture
 def guest_client(project):
     unique = uuid4().hex[:8]
-    guest = User.objects.create(email=f"guest-{unique}@plane.so", username=f"guest_{unique}")
+    guest = User.objects.create(email=f"guest-{unique}@plandy.so", username=f"guest_{unique}")
     WorkspaceMember.objects.create(workspace=project.workspace, member=guest, role=5)
     ProjectMember.objects.create(project=project, member=guest, workspace=project.workspace, role=5)
     client = APIClient()

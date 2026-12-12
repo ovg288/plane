@@ -1,6 +1,6 @@
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { CopyOutline, EditOutline, GlobeOutline, UnlinkOutline } from "@makeplane/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { CopyOutline, EditOutline, GlobeOutline, UnlinkOutline } from "@makeplandy/propel/icons";
 // components
 import type { LinkViewProps, LinkViews } from "@/components/links";
 

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useTheme as useNextTheme } from "next-themes";
-import { Icon } from "@makeplane/propel/components/icon";
+import { Icon } from "@makeplandy/propel/components/icon";
 import {
   Menu,
   MenuContent,
@@ -10,14 +10,14 @@ import {
   MenuLabel,
   MenuSeparator,
   MenuTrigger,
-} from "@makeplane/propel/components/menu";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { IconButton } from "@makeplane/propel/elements/icon-button";
-import { LogOutOutline, PaletteOutline, UserCogOutline } from "@makeplane/propel/icons";
-// plane internal packages
-import { API_BASE_URL } from "@plane/constants";
-import { AuthService } from "@plane/services";
-import { getFileURL } from "@plane/utils";
+} from "@makeplandy/propel/components/menu";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { IconButton } from "@makeplandy/propel/elements/icon-button";
+import { LogOutOutline, PaletteOutline, UserCogOutline } from "@makeplandy/propel/icons";
+// plandy internal packages
+import { API_BASE_URL } from "@plandy/constants";
+import { AuthService } from "@plandy/services";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useTheme, useUser } from "@/hooks/store";
 

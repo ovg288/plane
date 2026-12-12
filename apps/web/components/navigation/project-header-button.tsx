@@ -1,7 +1,7 @@
-import type { TPartialProject } from "@plane/types";
-// plane propel imports
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import type { TPartialProject } from "@plandy/types";
+// plandy propel imports
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 
 type TProjectHeaderButtonProps = {
   project: TPartialProject;

@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { Loader } from "@plandy/blocks/skeleton";
 // store hooks
 import { usePublish } from "@/hooks/store/publish";
 // types

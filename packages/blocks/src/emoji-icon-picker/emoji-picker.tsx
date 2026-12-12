@@ -1,8 +1,8 @@
 import { useMemo, useCallback, useState } from "react";
-import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { Tab, Tabs, TabsList, TabsPanel } from "@makeplane/propel/components/tabs";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { Tab, Tabs, TabsList, TabsPanel } from "@makeplandy/propel/components/tabs";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 import type { Placement, Side, Align } from "../utils/placement";
 import { convertPlacementToSideAndAlign } from "../utils/placement";
 import { EmojiRoot } from "./emoji/emoji";
@@ -52,7 +52,7 @@ export function EmojiPicker(props: EmojiPickerProps) {
     align = "start",
     showEmojiTab = true,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const [searchQuery, setSearchQuery] = useState("");

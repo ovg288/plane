@@ -1,11 +1,11 @@
 import type { FormEvent } from "react";
 import { useState } from "react";
-import type { IconGlyph } from "@makeplane/propel/components/icon";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
 
-// plane imports
-import { ETabIndices, EPageAccess } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
+// plandy imports
+import { ETabIndices, EPageAccess } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   DialogActions,
   DialogBody,
@@ -14,14 +14,14 @@ import {
   DialogInfo,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { EmojiPicker, Logo } from "@plane/blocks/emoji-icon-picker";
-import { GlobeOutline, LockOutline, PagesOutline } from "@makeplane/propel/icons";
-import type { ISvgIcons } from "@plane/blocks/icons";
-import type { TPage } from "@plane/types";
+} from "@makeplandy/propel/components/dialog";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { EmojiPicker, Logo } from "@plandy/blocks/emoji-icon-picker";
+import { GlobeOutline, LockOutline, PagesOutline } from "@makeplandy/propel/icons";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import type { TPage } from "@plandy/types";
 
-import { getTabIndex } from "@plane/utils";
+import { getTabIndex } from "@plandy/utils";
 // components
 import { AccessField } from "@/components/common/access-field";
 // hooks

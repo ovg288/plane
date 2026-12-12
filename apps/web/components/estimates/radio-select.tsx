@@ -1,7 +1,7 @@
 import React from "react";
-import { Radio, RadioIndicator } from "@makeplane/propel/elements/radio";
+import { Radio, RadioIndicator } from "@makeplandy/propel/elements/radio";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type RadioInputProps = {
   name?: string;

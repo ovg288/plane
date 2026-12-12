@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from django.db import models, transaction
 from django.db.models import Q
 
 # Module imports
-from plane.db.mixins import AuditModel, ChangeTrackerMixin
+from plandy.db.mixins import AuditModel, ChangeTrackerMixin
 
 from .base import BaseModel
 
@@ -174,9 +174,9 @@ class Project(ChangeTrackerMixin, BaseModel):
         old zone's midnight.
         """
         # Inline imports: intake.py imports from this module (ProjectBaseModel), and
-        # timezone_converter imports plane.db.models.
-        from plane.db.models.intake import IntakeIssue, IntakeIssueStatus
-        from plane.utils.timezone_converter import project_day_start
+        # timezone_converter imports plandy.db.models.
+        from plandy.db.models.intake import IntakeIssue, IntakeIssueStatus
+        from plandy.utils.timezone_converter import project_day_start
 
         old_tz, new_tz = pytz.timezone(old_timezone), pytz.timezone(self.timezone)
         retimed = []
@@ -191,7 +191,7 @@ class Project(ChangeTrackerMixin, BaseModel):
         IntakeIssue.objects.bulk_update(retimed, ["snoozed_till"])
 
     def save(self, *args, **kwargs):
-        from plane.db.models import Workspace
+        from plandy.db.models import Workspace
 
         self.identifier = self.identifier.strip().upper()
         is_creating = self._state.adding

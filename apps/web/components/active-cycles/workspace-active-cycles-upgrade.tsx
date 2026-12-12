@@ -6,13 +6,13 @@ import {
   CircleDashedOutline,
   FolderOutline,
   SearchOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { MARKETING_PRICING_PAGE_LINK } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { ContentWrapper } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { MARKETING_PRICING_PAGE_LINK } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { ContentWrapper } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 // assets
 import ctaL1Dark from "@/app/assets/workspace-active-cycles/cta-l-1-dark.webp?url";
 import ctaL1Light from "@/app/assets/workspace-active-cycles/cta-l-1-light.webp?url";

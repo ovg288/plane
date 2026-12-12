@@ -11,8 +11,8 @@ import {
   createRealtimeEvent,
   extractTextFromHTML,
   generateTitleProsemirrorJson,
-} from "@plane/editor/server";
-import { logger } from "@plane/logger";
+} from "@plandy/editor/server";
+import { logger } from "@plandy/logger";
 import { AppError } from "@/lib/errors";
 import { REDIS_TRANSACTION_ORIGIN } from "@/lib/yjs/redis-origin";
 // helpers

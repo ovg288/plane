@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-import { ChatOutline } from "@makeplane/propel/icons";
+import { ChatOutline } from "@makeplandy/propel/icons";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // components

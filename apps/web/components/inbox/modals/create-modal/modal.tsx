@@ -1,6 +1,6 @@
 import { useState } from "react";
-// plane imports
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
+// plandy imports
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
 // local imports
 import { InboxIssueCreateRoot } from "./create-root";
 

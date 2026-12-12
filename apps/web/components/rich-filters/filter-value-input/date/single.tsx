@@ -1,9 +1,9 @@
 import React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { DateSelect } from "@plane/blocks/property-select";
-import type { TDateFilterFieldConfig, TFilterConditionNodeForDisplay, TFilterProperty } from "@plane/types";
-import { cn, getDate, renderFormattedPayloadDate } from "@plane/utils";
+// plandy imports
+import { DateSelect } from "@plandy/blocks/property-select";
+import type { TDateFilterFieldConfig, TFilterConditionNodeForDisplay, TFilterProperty } from "@plandy/types";
+import { cn, getDate, renderFormattedPayloadDate } from "@plandy/utils";
 // hooks
 import { useUserProfile } from "@/hooks/store/user";
 // local imports

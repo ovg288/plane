@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,9 +11,9 @@ import re
 # Module imports
 from .base import BaseSerializer, DynamicBaseSerializer
 from django.db.models import Max
-from plane.app.serializers.workspace import WorkspaceLiteSerializer
-from plane.app.serializers.user import UserLiteSerializer, UserAdminLiteSerializer
-from plane.db.models import (
+from plandy.app.serializers.workspace import WorkspaceLiteSerializer
+from plandy.app.serializers.user import UserLiteSerializer, UserAdminLiteSerializer
+from plandy.db.models import (
     FileAsset,
     Project,
     ProjectMember,
@@ -24,7 +24,7 @@ from plane.db.models import (
     IssueSequence,
     WorkspaceMember,
 )
-from plane.utils.content_validator import (
+from plandy.utils.content_validator import (
     validate_html_content,
 )
 

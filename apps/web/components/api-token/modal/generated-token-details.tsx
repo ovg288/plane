@@ -1,9 +1,9 @@
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { CopyOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IApiToken } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { CopyOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IApiToken } from "@plandy/types";
 import {
   DialogActions,
   DialogBody,
@@ -13,8 +13,8 @@ import {
   DialogInfo,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { renderFormattedDate, renderFormattedTime, copyTextToClipboard } from "@plane/utils";
+} from "@makeplandy/propel/components/dialog";
+import { renderFormattedDate, renderFormattedTime, copyTextToClipboard } from "@plandy/utils";
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";
 

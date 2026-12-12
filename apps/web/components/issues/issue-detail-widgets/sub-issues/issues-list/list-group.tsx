@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-import { CircleDashedOutline } from "@makeplane/propel/icons";
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { ALL_ISSUES } from "@plane/constants";
-import type { IGroupByColumn, TIssue, TIssueServiceType, TSubIssueOperations } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
+import { CircleDashedOutline } from "@makeplandy/propel/icons";
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { ALL_ISSUES } from "@plandy/constants";
+import type { IGroupByColumn, TIssue, TIssueServiceType, TSubIssueOperations } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
 import { SubIssuesListItem } from "./list-item";
 
 interface TSubIssuesListGroupProps {

@@ -1,13 +1,13 @@
 import { observer } from "mobx-react";
-import { Button } from "@makeplane/propel/components/button";
-import { IconButton } from "@makeplane/propel/components/icon-button";
+import { Button } from "@makeplandy/propel/components/button";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
 
 // components
-import type { TSupportedFilterTypeForUpdate } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { ChevronLeftOutline, ChevronRightOutline } from "@makeplane/propel/icons";
-import type { TSupportedFilterForUpdate } from "@plane/types";
-import { Row } from "@plane/blocks/layout";
+import type { TSupportedFilterTypeForUpdate } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { ChevronLeftOutline, ChevronRightOutline } from "@makeplandy/propel/icons";
+import type { TSupportedFilterForUpdate } from "@plandy/types";
+import { Row } from "@plandy/blocks/layout";
 // icons
 import { useCalendarView } from "@/hooks/store/use-calendar-view";
 import type { ICycleIssuesFilter } from "@/store/issue/cycle";

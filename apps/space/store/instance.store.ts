@@ -1,8 +1,8 @@
 import { set } from "lodash-es";
 import { observable, action, makeObservable, runInAction } from "mobx";
-// plane imports
-import { InstanceService } from "@plane/services";
-import type { IInstance, IInstanceConfig } from "@plane/types";
+// plandy imports
+import { InstanceService } from "@plandy/services";
+import type { IInstance, IInstanceConfig } from "@plandy/types";
 // store
 import type { RootStore } from "@/store/root.store";
 

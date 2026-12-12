@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,8 +19,8 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import FileAsset
-from plane.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
+from plandy.db.models import FileAsset
+from plandy.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
     _make_comment,
     foreign_issue,
     guest,
@@ -29,7 +29,7 @@ from plane.tests.contract.app.test_guest_issue_subresource_scope_app import (  #
     project,
 )
 
-S3_STORAGE_PATH = "plane.app.views.asset.v2.S3Storage"
+S3_STORAGE_PATH = "plandy.app.views.asset.v2.S3Storage"
 
 READ_URLS = [
     "/api/assets/v2/workspaces/{slug}/download/{asset_id}/",

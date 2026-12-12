@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,11 +8,11 @@ from rest_framework.response import Response
 from drf_spectacular.utils import OpenApiResponse
 
 # Module imports
-from plane.api.serializers import UserLiteSerializer
-from plane.api.views.base import BaseAPIView
-from plane.db.models import User
-from plane.utils.openapi.decorators import user_docs
-from plane.utils.openapi import USER_EXAMPLE
+from plandy.api.serializers import UserLiteSerializer
+from plandy.api.views.base import BaseAPIView
+from plandy.db.models import User
+from plandy.utils.openapi.decorators import user_docs
+from plandy.utils.openapi import USER_EXAMPLE
 
 
 class UserEndpoint(BaseAPIView):

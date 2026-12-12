@@ -16,14 +16,14 @@ import {
   useReactTable,
 } from "@tanstack/react-table";
 
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { SearchOutline } from "@makeplane/propel/icons";
-// plane package imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { Table, TableBody, TableHeader, TableRow } from "@makeplane/propel/components/table";
-import { TableCell, TableHead } from "@makeplane/propel/elements/table";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { SearchOutline } from "@makeplandy/propel/icons";
+// plandy package imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { Table, TableBody, TableHeader, TableRow } from "@makeplandy/propel/components/table";
+import { TableCell, TableHead } from "@makeplandy/propel/elements/table";
 
 interface DataTableProps<TData, TValue> {
   columns: ColumnDef<TData, TValue>[];

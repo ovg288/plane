@@ -1,4 +1,4 @@
-import type { TDeDupeIssue } from "@plane/types";
+import type { TDeDupeIssue } from "@plandy/types";
 
 export const useDebouncedDuplicateIssues = (
   _workspaceSlug: string | undefined,

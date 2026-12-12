@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,8 +8,8 @@ from typing import Dict, Optional, List, Union, Tuple, Any
 
 from django.db.models import Q
 
-from plane.db.models import ProjectMember, User
-from plane.db.models.project import ROLE
+from plandy.db.models import ProjectMember, User
+from plandy.db.models.project import ROLE
 
 
 def get_analytics_date_range(

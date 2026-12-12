@@ -1,4 +1,4 @@
-import { EIssueLayoutTypes } from "@plane/types";
+import { EIssueLayoutTypes } from "@plandy/types";
 import { WorkspaceSpreadsheetRoot } from "@/components/issues/issue-layouts/spreadsheet/roots/workspace-root";
 
 export type TWorkspaceLayoutProps = {

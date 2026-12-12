@@ -2,16 +2,16 @@
 import { observer } from "mobx-react";
 import { useParams, usePathname } from "next/navigation";
 import Link from "next/link";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 import { TopNavPowerK } from "@/components/navigation";
 import { HelpMenuRoot } from "@/components/workspace/sidebar/help-section/root";
 import { UserMenuRoot } from "@/components/workspace/sidebar/user-menu-root";
 import { WorkspaceMenuRoot } from "@/components/workspace/sidebar/workspace-menu-root";
 import { useAppRailPreferences } from "@/hooks/use-navigation-preferences";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { IconButton } from "@makeplane/propel/elements/icon-button";
-import { InboxOutline } from "@makeplane/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { IconButton } from "@makeplandy/propel/elements/icon-button";
+import { InboxOutline } from "@makeplandy/propel/icons";
 import useSWR from "swr";
 import { useWorkspaceNotifications } from "@/hooks/store/notifications";
 // local imports

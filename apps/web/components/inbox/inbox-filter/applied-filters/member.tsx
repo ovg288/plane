@@ -1,14 +1,14 @@
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 
-// plane types
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { CloseOutline } from "@makeplane/propel/icons";
-import type { TInboxIssueFilterMemberKeys } from "@plane/types";
+// plandy types
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import type { TInboxIssueFilterMemberKeys } from "@plandy/types";
 // helpers
-import { getFileURL } from "@plane/utils";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useProjectInbox } from "@/hooks/store/use-project-inbox";

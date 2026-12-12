@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,17 +16,17 @@ from rest_framework.response import Response
 
 # Module imports
 from .base import BaseViewSet
-from plane.db.models import IntakeIssue, Issue, IssueLink, FileAsset, DeployBoard, State, StateGroup
-from plane.app.serializers import (
+from plandy.db.models import IntakeIssue, Issue, IssueLink, FileAsset, DeployBoard, State, StateGroup
+from plandy.app.serializers import (
     IssueSerializer,
     IntakeIssueSerializer,
     IssueCreateSerializer,
     IssueStateIntakeSerializer,
 )
-from plane.utils.content_validator import validate_html_content
-from plane.utils.issue_filters import issue_filters
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models.intake import SourceType
+from plandy.utils.content_validator import validate_html_content
+from plandy.utils.issue_filters import issue_filters
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models.intake import SourceType
 
 
 class IntakeIssuePublicViewSet(BaseViewSet):

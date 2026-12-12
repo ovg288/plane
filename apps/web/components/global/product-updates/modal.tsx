@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
 // ui
-import { Dialog, DialogBody, DialogContent, DialogMain } from "@makeplane/propel/components/dialog";
-import { useTranslation } from "@plane/i18n";
+import { Dialog, DialogBody, DialogContent, DialogMain } from "@makeplandy/propel/components/dialog";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { ProductUpdatesFooter } from "@/components/global";
-// plane web components
+// plandy web components
 import { ProductUpdatesChangelog } from "@/components/global/product-updates/changelog";
 import { ProductUpdatesHeader } from "@/components/global/product-updates/header";
 
@@ -15,7 +15,7 @@ export type ProductUpdatesModalProps = {
 
 export const ProductUpdatesModal = observer(function ProductUpdatesModal(props: ProductUpdatesModalProps) {
   const { isOpen, handleClose } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   return (

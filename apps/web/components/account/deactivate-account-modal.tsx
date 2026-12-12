@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useUser } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";

@@ -1,17 +1,17 @@
 import type { MutableRefObject } from "react";
 import { Fragment, forwardRef, useRef, useState } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-// plane types
+import { useTranslation } from "@plandy/i18n";
+// plandy types
 import type {
   IGroupByColumn,
   TIssueGroupByOptions,
   IIssueDisplayProperties,
   TPaginationData,
   TLoader,
-} from "@plane/types";
-// plane utils
-import { cn } from "@plane/utils";
+} from "@plandy/types";
+// plandy utils
+import { cn } from "@plandy/utils";
 // hooks
 import { useIntersectionObserver } from "@/hooks/use-intersection-observer";
 //

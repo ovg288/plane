@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-import { DueDateOutline, StartDateOutline } from "@makeplane/propel/icons";
-// plane imports
-import { DateSelect } from "@plane/blocks/property-select";
-import type { SelectVariant } from "@plane/blocks/select";
-import { useTranslation } from "@plane/i18n";
-import { cn, getDate, getIssueDueDateClassName } from "@plane/utils";
+import { DueDateOutline, StartDateOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { DateSelect } from "@plandy/blocks/property-select";
+import type { SelectVariant } from "@plandy/blocks/select";
+import { useTranslation } from "@plandy/i18n";
+import { cn, getDate, getIssueDueDateClassName } from "@plandy/utils";
 // hooks
 import { useStates } from "@/hooks/store/use-state";
 

@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { PagesOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { BreadcrumbNavigationItem } from "@plane/blocks/breadcrumb";
-import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plane/blocks/breadcrumb";
-import { Header } from "@plane/blocks/layout";
-import { getPageName } from "@plane/utils";
+// plandy imports
+import { PagesOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { BreadcrumbNavigationItem } from "@plandy/blocks/breadcrumb";
+import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plandy/blocks/breadcrumb";
+import { Header } from "@plandy/blocks/layout";
+import { getPageName } from "@plandy/utils";
 // components
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
 import { PageAccessIcon } from "@/components/common/page-access-icon";
@@ -27,7 +27,7 @@ export interface IPagesHeaderProps {
 const storeType = EPageStoreType.PROJECT;
 
 export const PageDetailsHeader = observer(function PageDetailsHeader() {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // router
   const router = useAppRouter();

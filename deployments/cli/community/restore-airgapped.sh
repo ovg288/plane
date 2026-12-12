@@ -82,10 +82,10 @@ function restoreData() {
     echo ""
 
     # ask for current install path
-    AIRGAPPED_INSTALL_PATH="$HOME/planeairgapped"
+    AIRGAPPED_INSTALL_PATH="$HOME/plandyairgapped"
     read -p "Enter the airgapped instance install path [$AIRGAPPED_INSTALL_PATH]: " AIRGAPPED_INSTALL_PATH
     if [ -z "$AIRGAPPED_INSTALL_PATH" ]; then
-        AIRGAPPED_INSTALL_PATH="$HOME/planeairgapped"
+        AIRGAPPED_INSTALL_PATH="$HOME/plandyairgapped"
     fi
 
     # check if the airgapped instance install path exists
@@ -106,13 +106,13 @@ function restoreData() {
 
     local dockerServiceStatus compose_output
     if command -v jq &> /dev/null; then
-        if ! compose_output=$($COMPOSE_CMD ls --filter name=plane-airgapped --format=json); then
+        if ! compose_output=$($COMPOSE_CMD ls --filter name=plandy-airgapped --format=json); then
             echo "Error: Failed to query Docker Compose services"
             exit 1
         fi
         dockerServiceStatus=$(printf '%s\n' "$compose_output" | jq -r '.[0].Status // empty')
     else
-        if ! compose_output=$($COMPOSE_CMD ls --filter name=plane-airgapped); then
+        if ! compose_output=$($COMPOSE_CMD ls --filter name=plandy-airgapped); then
             echo "Error: Failed to query Docker Compose services"
             exit 1
         fi
@@ -120,7 +120,7 @@ function restoreData() {
     fi
 
     if [[ "$dockerServiceStatus" == running* ]]; then
-        echo "Plane Airgapped is running. Please STOP the Plane Airgapped before restoring data."
+        echo "Plandy Airgapped is running. Please STOP the Plandy Airgapped before restoring data."
         exit 1
     fi
 

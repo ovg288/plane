@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ from django.urls import reverse
 from rest_framework import status
 from unittest.mock import patch
 
-from plane.db.models import Workspace, WorkspaceMember
+from plandy.db.models import Workspace, WorkspaceMember
 
 
 @pytest.mark.contract
@@ -24,7 +24,7 @@ class TestWorkspaceAPI:
         assert response.status_code == status.HTTP_400_BAD_REQUEST
 
     @pytest.mark.django_db
-    @patch("plane.bgtasks.workspace_seed_task.workspace_seed.delay")
+    @patch("plandy.bgtasks.workspace_seed_task.workspace_seed.delay")
     def test_create_workspace_valid_data(self, mock_workspace_seed, session_client, create_user):
         """Test creating a workspace with valid data"""
         url = reverse("workspace")
@@ -32,9 +32,9 @@ class TestWorkspaceAPI:
 
         # Test with valid data - include all required fields
         workspace_data = {
-            "name": "Plane",
+            "name": "Plandy",
             "slug": "pla-ne-test",
-            "company_name": "Plane Inc.",
+            "company_name": "Plandy Inc.",
         }
 
         # Make the request
@@ -59,16 +59,16 @@ class TestWorkspaceAPI:
         mock_workspace_seed.assert_called_once_with(response.data["id"])
 
     @pytest.mark.django_db
-    @patch("plane.bgtasks.workspace_seed_task.workspace_seed.delay")
+    @patch("plandy.bgtasks.workspace_seed_task.workspace_seed.delay")
     def test_create_duplicate_workspace(self, mock_workspace_seed, session_client):
         """Test creating a duplicate workspace"""
         url = reverse("workspace")
 
         # Create first workspace
-        session_client.post(url, {"name": "Plane", "slug": "pla-ne"}, format="json")
+        session_client.post(url, {"name": "Plandy", "slug": "pla-ne"}, format="json")
 
         # Try to create a workspace with the same slug
-        response = session_client.post(url, {"name": "Plane", "slug": "pla-ne"}, format="json")
+        response = session_client.post(url, {"name": "Plandy", "slug": "pla-ne"}, format="json")
 
         # The API returns 400 BAD REQUEST for duplicate slugs, not 409 CONFLICT
         assert response.status_code == status.HTTP_400_BAD_REQUEST

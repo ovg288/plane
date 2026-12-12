@@ -1,5 +1,5 @@
 import type * as React from "react";
-// plane imports
+// plandy imports
 import {
   AlertDialog,
   AlertDialogActions,
@@ -11,12 +11,12 @@ import {
   AlertDialogIcon,
   AlertDialogIntro,
   AlertDialogTitle,
-} from "@makeplane/propel/components/alert-dialog";
-import type { AlertDialogIconVariant } from "@makeplane/propel/components/alert-dialog";
-import type { ButtonVariant } from "@makeplane/propel/components/button";
-import { Button } from "@makeplane/propel/components/button";
-import { AlertDialogIcon as AlertDialogIconSlot } from "@makeplane/propel/elements/alert-dialog";
-import { useTranslation } from "@plane/i18n";
+} from "@makeplandy/propel/components/alert-dialog";
+import type { AlertDialogIconVariant } from "@makeplandy/propel/components/alert-dialog";
+import type { ButtonVariant } from "@makeplandy/propel/components/button";
+import { Button } from "@makeplandy/propel/components/button";
+import { AlertDialogIcon as AlertDialogIconSlot } from "@makeplandy/propel/elements/alert-dialog";
+import { useTranslation } from "@plandy/i18n";
 
 /**
  * The intents the confirmation dialog ships with. `danger` is destructive, `primary` is
@@ -88,7 +88,7 @@ const BUTTON_VARIANTS: Record<TConfirmDialogVariant, ButtonVariant> = {
 };
 
 /**
- * The confirmation dialog every destructive action in Plane funnels through — a titled alert with a
+ * The confirmation dialog every destructive action in Plandy funnels through — a titled alert with a
  * single confirm and a cancel.
  */
 export function ConfirmDialog(props: ConfirmDialogProps) {
@@ -106,7 +106,7 @@ export function ConfirmDialog(props: ConfirmDialogProps) {
     variant = "danger",
     customIcon,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const confirmLabels = primaryButtonText ?? { loading: t("deleting"), default: t("delete") };

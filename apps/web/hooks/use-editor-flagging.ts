@@ -1,5 +1,5 @@
 // editor
-import type { TExtensions } from "@plane/editor";
+import type { TExtensions } from "@plandy/editor";
 import type { EPageStoreType } from "@/hooks/store";
 
 export type TEditorFlaggingHookReturnType = {

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,7 +12,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Project, ProjectMember, User, WorkspaceMember
 
 ADMIN = 20
 MEMBER = 15
@@ -29,7 +29,7 @@ def project(db, workspace):
 
 @pytest.fixture
 def joiner(db, workspace):
-    user = User.objects.create(email="joiner@plane.so", username="joiner", first_name="joiner")
+    user = User.objects.create(email="joiner@plandy.so", username="joiner", first_name="joiner")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=MEMBER, is_active=True)
     return user
 

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,11 +15,11 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import WorkSpaceAdminPermission
-from plane.app.serializers import AnalyticViewSerializer
-from plane.app.views.base import BaseAPIView, BaseViewSet
-from plane.bgtasks.analytic_plot_export import analytic_export_task
-from plane.db.models import (
+from plandy.app.permissions import WorkSpaceAdminPermission
+from plandy.app.serializers import AnalyticViewSerializer
+from plandy.app.views.base import BaseAPIView, BaseViewSet
+from plandy.bgtasks.analytic_plot_export import analytic_export_task
+from plandy.db.models import (
     AnalyticView,
     Issue,
     Workspace,
@@ -30,10 +30,10 @@ from plane.db.models import (
     Module,
 )
 
-from plane.utils.analytics_plot import build_graph_plot, VALID_ANALYTICS_FIELDS, VALID_YAXIS
-from plane.utils.issue_filters import issue_filters
-from plane.app.permissions import allow_permission, ROLE
-from plane.app.permissions.base import visible_issue_q
+from plandy.utils.analytics_plot import build_graph_plot, VALID_ANALYTICS_FIELDS, VALID_YAXIS
+from plandy.utils.issue_filters import issue_filters
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.app.permissions.base import visible_issue_q
 
 
 class AnalyticsEndpoint(BaseAPIView):

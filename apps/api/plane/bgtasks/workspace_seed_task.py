@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -21,7 +21,7 @@ from django.contrib.auth.hashers import make_password
 from celery import shared_task
 
 # Module imports
-from plane.db.models import (
+from plandy.db.models import (
     Workspace,
     WorkspaceMember,
     Project,
@@ -44,7 +44,7 @@ from plane.db.models import (
     BotTypeEnum,
 )
 
-logger = logging.getLogger("plane.worker")
+logger = logging.getLogger("plandy.worker")
 
 
 def read_seed_file(filename):
@@ -522,12 +522,12 @@ def workspace_seed(workspace_id: uuid.UUID) -> None:
         # Create a bot user for creating all the workspace data
         bot_user = User.objects.create(
             username=f"bot_user_{workspace.id}",
-            display_name="Plane",
-            first_name="Plane",
+            display_name="Plandy",
+            first_name="Plandy",
             last_name="",
             is_bot=True,
             bot_type=BotTypeEnum.WORKSPACE_SEED,
-            email=f"bot_user_{workspace.id}@{urlparse(settings.WEB_URL or 'https://plane.so').hostname or 'plane.so'}",
+            email=f"bot_user_{workspace.id}@{urlparse(settings.WEB_URL or 'https://plandy.so').hostname or 'plandy.so'}",
             password=make_password(uuid.uuid4().hex),
             is_password_autoset=True,
         )

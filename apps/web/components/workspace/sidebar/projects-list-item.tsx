@@ -18,20 +18,20 @@ import {
   MoreHorizontalOutline,
   SettingsOutline,
   ShareAltOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { ControlLink } from "@plane/blocks/layout";
-import { ListItem, ListItemLabel, ListItemLink } from "@makeplane/propel/elements/list";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { DropIndicator } from "@plane/blocks/common";
-import { cn } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { ControlLink } from "@plandy/blocks/layout";
+import { ListItem, ListItemLabel, ListItemLink } from "@makeplandy/propel/elements/list";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { DropIndicator } from "@plandy/blocks/common";
+import { cn } from "@plandy/utils";
 // components
 import { DEFAULT_TAB_KEY, getTabUrl } from "@/components/navigation/tab-navigation-utils";
 import { useTabPreferences } from "@/components/navigation/use-tab-preferences";

@@ -1,13 +1,13 @@
 import { observer } from "mobx-react";
-// plane types
-import { PriorityIcon, StateGroupIcon } from "@plane/blocks/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { WorkItemsOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TActivityEntityData, TIssueEntityData } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
-// plane ui
-import { calculateTimeAgo, generateWorkItemLink } from "@plane/utils";
+// plandy types
+import { PriorityIcon, StateGroupIcon } from "@plandy/blocks/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { WorkItemsOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TActivityEntityData, TIssueEntityData } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
+// plandy ui
+import { calculateTimeAgo, generateWorkItemLink } from "@plandy/utils";
 // components
 import { ListItem } from "@/components/core/list";
 import { ButtonAvatars } from "@/components/dropdowns/member/avatar";

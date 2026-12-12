@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -21,12 +21,12 @@ from rest_framework.response import Response
 
 # Module imports
 from .base import BaseAPIView
-from plane.license.api.permissions import InstanceAdminPermission
-from plane.license.models import InstanceConfiguration
-from plane.license.api.serializers import InstanceConfigurationSerializer
-from plane.license.utils.encryption import encrypt_data
-from plane.utils.cache import cache_response, invalidate_cache
-from plane.license.utils.instance_value import get_email_configuration
+from plandy.license.api.permissions import InstanceAdminPermission
+from plandy.license.models import InstanceConfiguration
+from plandy.license.api.serializers import InstanceConfigurationSerializer
+from plandy.license.utils.encryption import encrypt_data
+from plandy.utils.cache import cache_response, invalidate_cache
+from plandy.license.utils.instance_value import get_email_configuration
 
 
 class InstanceConfigurationEndpoint(BaseAPIView):
@@ -114,8 +114,8 @@ class EmailCredentialCheckEndpoint(BaseAPIView):
             use_ssl=EMAIL_USE_SSL == "1",
         )
         # Prepare email details
-        subject = "Email Notification from Plane"
-        message = "This is a sample email notification sent from Plane application."
+        subject = "Email Notification from Plandy"
+        message = "This is a sample email notification sent from Plandy application."
         # Send the email
         try:
             msg = EmailMultiAlternatives(

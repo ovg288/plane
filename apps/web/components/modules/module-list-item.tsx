@@ -2,14 +2,14 @@ import React, { useRef } from "react";
 import { observer } from "mobx-react";
 import { useParams, usePathname, useSearchParams } from "next/navigation";
 // icons
-import { InfoOutline, TickOutline } from "@makeplane/propel/icons";
+import { InfoOutline, TickOutline } from "@makeplandy/propel/icons";
 // ui
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { useTranslation } from "@plane/i18n";
-import { ProgressRing } from "@plane/blocks/progress";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { useTranslation } from "@plandy/i18n";
+import { ProgressRing } from "@plandy/blocks/progress";
 // components
-import { generateQueryParams } from "@plane/utils";
+import { generateQueryParams } from "@plandy/utils";
 import { ListItem } from "@/components/core/list";
 import { ModuleListItemAction, ModuleQuickActions } from "@/components/modules";
 // helpers

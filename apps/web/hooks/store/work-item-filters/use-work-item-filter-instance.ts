@@ -1,6 +1,6 @@
-// plane imports
-import type { IWorkItemFilterInstance } from "@plane/shared-state";
-import type { EIssuesStoreType } from "@plane/types";
+// plandy imports
+import type { IWorkItemFilterInstance } from "@plandy/shared-state";
+import type { EIssuesStoreType } from "@plandy/types";
 // local imports
 import { useWorkItemFilters } from "./use-work-item-filters";
 

@@ -1,17 +1,17 @@
 import React, { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 // icons
-import { NewTabArrowOutline } from "@makeplane/propel/icons";
+import { NewTabArrowOutline } from "@makeplandy/propel/icons";
 // propel
-import { Combobox, ComboboxItem, ComboboxList } from "@makeplane/propel/components/combobox";
-import { Dialog, DialogContent, DialogTitle } from "@makeplane/propel/components/dialog";
+import { Combobox, ComboboxItem, ComboboxList } from "@makeplandy/propel/components/combobox";
+import { Dialog, DialogContent, DialogTitle } from "@makeplandy/propel/components/dialog";
 // i18n
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { ISearchIssueResponse } from "@plane/types";
+import type { ISearchIssueResponse } from "@plandy/types";
 // ui
-import { Loader } from "@plane/blocks/skeleton";
-import { generateWorkItemLink, getTabIndex } from "@plane/utils";
+import { Loader } from "@plandy/blocks/skeleton";
+import { generateWorkItemLink, getTabIndex } from "@plandy/utils";
 // components
 import { SelectionDialogList, SelectionDialogSearch } from "@/components/common/selection-dialog-layout";
 import { IssueSearchModalEmptyState } from "@/components/core/modals/issue-search-modal-empty-state";

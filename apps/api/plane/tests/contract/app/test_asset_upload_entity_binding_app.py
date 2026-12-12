@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,8 +17,8 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import FileAsset, Issue, ProjectMember, Workspace
-from plane.tests.factories import ProjectFactory, UserFactory
+from plandy.db.models import FileAsset, Issue, ProjectMember, Workspace
+from plandy.tests.factories import ProjectFactory, UserFactory
 
 ENTITY = FileAsset.EntityTypeContext
 
@@ -65,7 +65,7 @@ def _upload(client, url, entity_type, entity_identifier):
         "entity_type": entity_type,
         "entity_identifier": str(entity_identifier),
     }
-    with patch("plane.app.views.asset.v2.S3Storage") as storage:
+    with patch("plandy.app.views.asset.v2.S3Storage") as storage:
         storage.return_value.generate_presigned_post.return_value = {}
         return client.post(url, payload, format="json")
 
@@ -160,7 +160,7 @@ class TestAssetUploadEntityBinding:
                 "entity_id": str(entity_id),
                 "project_id": str(project.id),
             }
-            with patch("plane.app.views.asset.v2.S3Storage"):
+            with patch("plandy.app.views.asset.v2.S3Storage"):
                 return session_client.post(url, payload, format="json")
 
         response = duplicate(other_project_issue.id)

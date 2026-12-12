@@ -1,21 +1,21 @@
 import { useEffect, useRef } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Badge } from "@makeplane/propel/components/badge";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { EditOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IUserProfileProjectSegregation } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
-import { cn, renderFormattedDate, getFileURL } from "@plane/utils";
+// plandy imports
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { EditOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IUserProfileProjectSegregation } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
+import { cn, renderFormattedDate, getFileURL } from "@plandy/utils";
 // components
 import { CoverImage } from "@/components/common/cover-image";
 // hooks

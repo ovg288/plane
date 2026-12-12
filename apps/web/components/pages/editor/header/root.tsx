@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-import { ReactionOutline } from "@makeplane/propel/icons";
-// plane imports
-import { EmojiPicker } from "@plane/blocks/emoji-icon-picker";
-import { cn } from "@plane/utils";
+import { ReactionOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { EmojiPicker } from "@plandy/blocks/emoji-icon-picker";
+import { cn } from "@plandy/utils";
 // store
 import type { TPageInstance } from "@/store/pages/base-page";
 // local imports

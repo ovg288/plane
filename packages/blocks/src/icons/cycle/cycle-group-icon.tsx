@@ -4,7 +4,7 @@ import { CycleIcon } from "../project/cycle-icon";
 import { CircleDotFullIcon } from "./circle-dot-full-icon";
 import type { CycleGroup } from "./helper";
 import { CYCLE_GROUP_COLORS } from "./helper";
-import { CycleUpcoming, CircleOutline } from "@makeplane/propel/icons";
+import { CycleUpcoming, CircleOutline } from "@makeplandy/propel/icons";
 
 export type CycleGroupIconProps = {
   className?: string;

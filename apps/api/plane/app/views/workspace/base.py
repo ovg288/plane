@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -25,17 +25,17 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.response import Response
 
-from plane.app.permissions import (
+from plandy.app.permissions import (
     WorkSpaceAdminPermission,
     WorkSpaceBasePermission,
     WorkspaceEntityPermission,
 )
 
 # Module imports
-from plane.app.serializers import WorkSpaceSerializer, WorkspaceThemeSerializer
-from plane.app.views.base import BaseAPIView, BaseViewSet
-from plane.app.views.workspace.user import _visible_issues_q
-from plane.db.models import (
+from plandy.app.serializers import WorkSpaceSerializer, WorkspaceThemeSerializer
+from plandy.app.views.base import BaseAPIView, BaseViewSet
+from plandy.app.views.workspace.user import _visible_issues_q
+from plandy.db.models import (
     Issue,
     IssueActivity,
     Workspace,
@@ -43,12 +43,12 @@ from plane.db.models import (
     WorkspaceTheme,
     Profile,
 )
-from plane.app.permissions import ROLE, allow_permission
-from plane.utils.constants import RESTRICTED_WORKSPACE_SLUGS
-from plane.license.utils.instance_value import get_configuration_value
-from plane.bgtasks.workspace_seed_task import workspace_seed
-from plane.utils.url import contains_url
-from plane.utils.csv_utils import sanitize_csv_row
+from plandy.app.permissions import ROLE, allow_permission
+from plandy.utils.constants import RESTRICTED_WORKSPACE_SLUGS
+from plandy.license.utils.instance_value import get_configuration_value
+from plandy.bgtasks.workspace_seed_task import workspace_seed
+from plandy.utils.url import contains_url
+from plandy.utils.csv_utils import sanitize_csv_row
 
 
 class WorkSpaceViewSet(BaseViewSet):

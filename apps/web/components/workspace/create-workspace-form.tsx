@@ -2,16 +2,16 @@ import type { Dispatch, SetStateAction } from "react";
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { Field } from "@makeplane/propel/components/field";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspace } from "@plane/types";
+import { Field } from "@makeplandy/propel/components/field";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspace } from "@plandy/types";
 // ui
-import { Select } from "@plane/blocks/select";
-import { validateWorkspaceName, validateSlug } from "@plane/utils";
+import { Select } from "@plandy/blocks/select";
+import { validateWorkspaceName, validateSlug } from "@plandy/utils";
 // hooks
 import { useWorkspace } from "@/hooks/store/use-workspace";
 import { useAppRouter } from "@/hooks/use-app-router";

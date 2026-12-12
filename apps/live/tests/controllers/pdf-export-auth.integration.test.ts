@@ -4,9 +4,9 @@ import type { AddressInfo } from "node:net";
 import { Effect, Layer } from "effect";
 import express from "express";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
-import { registerController } from "@plane/decorators";
+import { registerController } from "@plandy/decorators";
 
-// A stand-in for the Plane API, answering as Django does: 401 for a bad session, and an empty row (200) from
+// A stand-in for the Plandy API, answering as Django does: 401 for a bad session, and an empty row (200) from
 // workspace-members/me/ when the user is not a member.
 const api = vi.hoisted(() => ({ port: 0 }));
 vi.mock("@/env", () => ({

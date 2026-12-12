@@ -1,8 +1,8 @@
 import { useEffect, useId, useRef, useState } from "react";
 import type { ChangeEvent, FocusEvent } from "react";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 
 import { DEFAULT_SWATCH_COLORS } from "./default-swatches";
 import { normalizeHex, parseHexColor } from "./hex";
@@ -34,7 +34,7 @@ export type ColorSwatchPickerProps = {
  */
 export function ColorSwatchPicker(props: ColorSwatchPickerProps) {
   const { value = "", colors = DEFAULT_SWATCH_COLORS, onChange, labels } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   const swatchesLabel = labels?.swatches ?? t("aria_labels.color_picker.swatches");
   const hexLabel = labels?.hexInput ?? t("aria_labels.color_picker.hex_input");

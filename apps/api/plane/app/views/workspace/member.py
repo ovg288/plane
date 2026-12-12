@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,18 +12,18 @@ from django.db.models.functions import Coalesce
 from rest_framework import status
 from rest_framework.response import Response
 
-from plane.app.permissions import WorkspaceEntityPermission, allow_permission, ROLE
+from plandy.app.permissions import WorkspaceEntityPermission, allow_permission, ROLE
 
 # Module imports
-from plane.app.serializers import (
+from plandy.app.serializers import (
     ProjectMemberRoleSerializer,
     WorkspaceMemberAdminSerializer,
     WorkspaceMemberMeSerializer,
     WorkSpaceMemberSerializer,
 )
-from plane.app.views.base import BaseAPIView
-from plane.db.models import Project, ProjectMember, WorkspaceMember, DraftIssue
-from plane.utils.cache import invalidate_cache
+from plandy.app.views.base import BaseAPIView
+from plandy.db.models import Project, ProjectMember, WorkspaceMember, DraftIssue
+from plandy.utils.cache import invalidate_cache
 
 from .. import BaseViewSet
 

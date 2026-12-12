@@ -1,11 +1,11 @@
 import type { MouseEvent } from "react";
 import React from "react";
 import { useLinkClickHandler } from "react-router";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import type { IconGlyph } from "@makeplane/propel/components/icon";
-import { ListItem, ListItemButton, ListItemLink } from "@makeplane/propel/components/list";
-import type { ISvgIcons } from "@plane/blocks/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
+import { ListItem, ListItemButton, ListItemLink } from "@makeplandy/propel/components/list";
+import type { ISvgIcons } from "@plandy/blocks/icons";
 // helpers
 import { ensureTrailingSlash } from "@/app/compat/next/helper";
 

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -6,7 +6,7 @@
 from django.core.management import BaseCommand, CommandError
 
 # Module imports
-from plane.db.models import ProjectMember, User, Workspace, WorkspaceMember
+from plandy.db.models import ProjectMember, User, Workspace, WorkspaceMember
 
 
 class Command(BaseCommand):

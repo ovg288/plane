@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,7 +20,7 @@ from django.contrib.auth.models import AnonymousUser
 from django.http import HttpResponse
 from django.test import RequestFactory
 
-from plane.middleware.logger import APITokenLogMiddleware
+from plandy.middleware.logger import APITokenLogMiddleware
 
 
 @pytest.fixture
@@ -35,7 +35,7 @@ def middleware():
 
 @pytest.mark.unit
 class TestAPITokenLogMiddleware:
-    API_KEY = "plane_api_supersecretvalue"
+    API_KEY = "plandy_api_supersecretvalue"
     AUTHORIZATION = "Bearer secret-bearer-token"
     COOKIE = "sessionid=secret-session-value"
 
@@ -49,7 +49,7 @@ class TestAPITokenLogMiddleware:
         request.user = AnonymousUser()
         request.api_key_authenticated = True
         response = HttpResponse(b"{}")
-        with patch("plane.middleware.logger.process_logs") as process_logs:
+        with patch("plandy.middleware.logger.process_logs") as process_logs:
             middleware.process_request(request, response, request_body=b"")
             assert process_logs.delay.called
             return process_logs.delay.call_args.kwargs["log_data"]
@@ -75,6 +75,6 @@ class TestAPITokenLogMiddleware:
     def test_no_log_without_api_key(self, middleware, request_factory):
         request = request_factory.get("/api/v1/workspaces/")
         request.user = AnonymousUser()
-        with patch("plane.middleware.logger.process_logs") as process_logs:
+        with patch("plandy.middleware.logger.process_logs") as process_logs:
             middleware.process_request(request, HttpResponse(b"{}"), request_body=b"")
             assert not process_logs.delay.called

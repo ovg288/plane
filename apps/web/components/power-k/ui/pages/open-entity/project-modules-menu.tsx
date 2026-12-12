@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane types
-import type { IModule } from "@plane/types";
-import { Spinner } from "@plane/blocks/spinner";
+// plandy types
+import type { IModule } from "@plandy/types";
+import { Spinner } from "@plandy/blocks/spinner";
 // components
 import type { TPowerKContext } from "@/components/power-k/core/types";
 import { PowerKModulesMenu } from "@/components/power-k/menus/modules";

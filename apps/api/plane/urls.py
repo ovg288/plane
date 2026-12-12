@@ -1,8 +1,8 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
-"""plane URL Configuration"""
+"""plandy URL Configuration"""
 
 from django.apps import apps
 from django.conf import settings
@@ -13,15 +13,15 @@ from drf_spectacular.views import (
     SpectacularSwaggerView,
 )
 
-handler404 = "plane.app.views.error_404.custom_404_view"
+handler404 = "plandy.app.views.error_404.custom_404_view"
 
 urlpatterns = [
-    path("api/", include("plane.app.urls")),
-    path("api/public/", include("plane.space.urls")),
-    path("api/instances/", include("plane.license.urls")),
-    path("api/v1/", include("plane.api.urls")),
-    path("auth/", include("plane.authentication.urls")),
-    path("", include("plane.web.urls")),
+    path("api/", include("plandy.app.urls")),
+    path("api/public/", include("plandy.space.urls")),
+    path("api/instances/", include("plandy.license.urls")),
+    path("api/v1/", include("plandy.api.urls")),
+    path("auth/", include("plandy.authentication.urls")),
+    path("", include("plandy.web.urls")),
 ]
 
 if settings.ENABLE_DRF_SPECTACULAR:

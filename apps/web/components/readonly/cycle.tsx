@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { CyclesOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { CyclesOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 // hooks
 import { useCycle } from "@/hooks/store/use-cycle";
 

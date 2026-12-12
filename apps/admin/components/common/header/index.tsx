@@ -4,11 +4,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useHref } from "react-router";
 // icons
-import { MenuOutline, SettingsOutline } from "@makeplane/propel/icons";
-// plane internal packages
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Breadcrumbs } from "@plane/blocks/breadcrumb";
+import { MenuOutline, SettingsOutline } from "@makeplandy/propel/icons";
+// plandy internal packages
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Breadcrumbs } from "@plandy/blocks/breadcrumb";
 // hooks
 import { useTheme } from "@/hooks/store";
 // local imports

@@ -1,8 +1,8 @@
 import React, { useEffect, useState, useCallback } from "react";
-import type { EditorRefApi } from "@plane/editor";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem } from "@makeplane/propel/components/menu";
+import type { EditorRefApi } from "@plandy/editor";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem } from "@makeplandy/propel/components/menu";
 import {
   Toolbar,
   ToolbarButton,
@@ -10,11 +10,11 @@ import {
   ToolbarMenuTrigger,
   ToolbarSeparator,
   ToolbarToggle,
-} from "@makeplane/propel/components/toolbar";
-import { Tooltip, TooltipProvider } from "@makeplane/propel/components/tooltip";
+} from "@makeplandy/propel/components/toolbar";
+import { Tooltip, TooltipProvider } from "@makeplandy/propel/components/tooltip";
 // constants
-import type { ToolbarMenuItem } from "@plane/editor";
-import { TOOLBAR_ITEMS, TYPOGRAPHY_ITEMS } from "@plane/editor";
+import type { ToolbarMenuItem } from "@plandy/editor";
+import { TOOLBAR_ITEMS, TYPOGRAPHY_ITEMS } from "@plandy/editor";
 // local imports
 import { ColorDropdown } from "./color-dropdown";
 

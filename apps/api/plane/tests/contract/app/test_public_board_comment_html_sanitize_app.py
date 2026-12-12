@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,7 +8,7 @@ from unittest import mock
 
 import pytest
 
-from plane.db.models import DeployBoard, Issue, IssueComment, Project, ProjectMember, State
+from plandy.db.models import DeployBoard, Issue, IssueComment, Project, ProjectMember, State
 
 UNSAFE = '<script>alert(1)</script><img src="x" onerror="alert(2)"><a href="javascript:alert(3)">x</a>'
 
@@ -21,7 +21,7 @@ def assert_clean(html, text):
 
 @pytest.fixture(autouse=True)
 def _no_activity(mock_celery):
-    with mock.patch("plane.space.views.issue.issue_activity"):
+    with mock.patch("plandy.space.views.issue.issue_activity"):
         yield
 
 

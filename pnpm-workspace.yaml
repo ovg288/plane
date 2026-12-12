@@ -23,7 +23,7 @@ catalog:
   "@hocuspocus/provider": "3.4.4"
   "@hocuspocus/server": "3.4.4"
   "@hypermod/utils": "^0.7.1"
-  "@makeplane/propel": "0.9.7"
+  "@makeplandy/propel": "0.9.7"
   "@radix-ui/react-scroll-area": "^1.2.3"
   "@react-pdf/renderer": "^4.8.1"
   "@react-pdf/types": "^2.13.1"
@@ -201,7 +201,7 @@ overrides:
   react-is: "catalog:"
   "@types/react": "catalog:"
   "@types/react-dom": "catalog:"
-  # @makeplane/propel and @plane/blocks must share one Base UI copy: two copies mean
+  # @makeplandy/propel and @plandy/blocks must share one Base UI copy: two copies mean
   # two React contexts, so a blocks part rendered inside a propel root cannot see it.
   "@base-ui/react": "catalog:"
   # EXACT pin, bump with the @tiptap/* catalog. @tiptap/react's optional menu deps use ^
@@ -335,7 +335,7 @@ minimumReleaseAgeExclude:
   - "@storybook/react-vite@10.4.6"
   - "@storybook/react@10.4.6"
   - storybook@10.4.6
-  - "@makeplane/propel@0.9.7"
+  - "@makeplandy/propel@0.9.7"
 
 peerDependencyRules:
   allowedVersions:

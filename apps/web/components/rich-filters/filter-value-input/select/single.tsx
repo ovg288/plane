@@ -1,15 +1,15 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import type {
   IFilterOption,
   TFilterProperty,
   TSingleSelectFilterFieldConfig,
   TFilterConditionNodeForDisplay,
-} from "@plane/types";
-import { useTranslation } from "@plane/i18n";
-import { Select } from "@plane/blocks/select";
-import { cn, toFilterArray } from "@plane/utils";
+} from "@plandy/types";
+import { useTranslation } from "@plandy/i18n";
+import { Select } from "@plandy/blocks/select";
+import { cn, toFilterArray } from "@plandy/utils";
 // local imports
 import { SelectedOptionsDisplay } from "./selected-options-display";
 import { loadOptions } from "./shared";
@@ -25,7 +25,7 @@ export const SingleSelectFilterValueInput = observer(function SingleSelectFilter
   props: TSingleSelectFilterValueInputProps<P>
 ) {
   const { config, condition, onChange, isDisabled } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [options, setOptions] = useState<IFilterOption<string>[]>([]);

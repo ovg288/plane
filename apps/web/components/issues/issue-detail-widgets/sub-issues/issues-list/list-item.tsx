@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 import {
   ChevronRightOutline,
   CloseOutline,
@@ -7,16 +7,16 @@ import {
   EditOutline,
   LinkOutline,
   MoreHorizontalOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TIssue, TIssueServiceType, TSubIssueOperations } from "@plane/types";
-import { EIssueServiceType, EIssuesStoreType } from "@plane/types";
-import { ControlLink } from "@plane/blocks/layout";
-import { cn, generateWorkItemLink } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TIssue, TIssueServiceType, TSubIssueOperations } from "@plandy/types";
+import { EIssueServiceType, EIssuesStoreType } from "@plandy/types";
+import { ControlLink } from "@plandy/blocks/layout";
+import { cn, generateWorkItemLink } from "@plandy/utils";
 // helpers
 import { useSubIssueOperations } from "@/components/issues/issue-detail-widgets/sub-issues/helper";
 import { WithDisplayPropertiesHOC } from "@/components/issues/issue-layouts/properties/with-display-properties-HOC";

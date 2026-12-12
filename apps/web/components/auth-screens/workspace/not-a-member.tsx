@@ -1,6 +1,6 @@
 import Link from "next/link";
 // ui
-import { Button } from "@makeplane/propel/components/button";
+import { Button } from "@makeplandy/propel/components/button";
 // layouts
 import DefaultLayout from "@/layouts/default-layout";
 

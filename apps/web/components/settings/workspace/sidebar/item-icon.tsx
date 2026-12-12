@@ -1,14 +1,14 @@
-import type { IconGlyph } from "@makeplane/propel/components/icon";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
 import {
   BillingsOutline,
   BuildingOutline,
   ExportOutline,
   MembersOutline,
   WebhooksOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import type { ISvgIcons } from "@plane/blocks/icons";
-import type { TWorkspaceSettingsTabs } from "@plane/types";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import type { TWorkspaceSettingsTabs } from "@plandy/types";
 
 export const WORKSPACE_SETTINGS_ICONS: Record<TWorkspaceSettingsTabs, IconGlyph | React.FC<ISvgIcons>> = {
   general: BuildingOutline,

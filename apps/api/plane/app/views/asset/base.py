@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,9 +10,9 @@ from rest_framework.parsers import MultiPartParser, FormParser, JSONParser
 
 # Module imports
 from ..base import BaseAPIView, BaseViewSet
-from plane.app.permissions import WorkspaceMemberPermission
-from plane.db.models import FileAsset, Workspace
-from plane.app.serializers import FileAssetSerializer
+from plandy.app.permissions import WorkspaceMemberPermission
+from plandy.db.models import FileAsset, Workspace
+from plandy.app.serializers import FileAssetSerializer
 from .v2 import can_modify_asset
 
 

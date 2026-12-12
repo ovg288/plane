@@ -1,7 +1,7 @@
 import type { Control } from "react-hook-form";
 import { Controller } from "react-hook-form";
-import { CheckboxField } from "@makeplane/propel/components/checkbox-field";
-import type { IWebhook } from "@plane/types";
+import { CheckboxField } from "@makeplandy/propel/components/checkbox-field";
+import type { IWebhook } from "@plandy/types";
 
 export const INDIVIDUAL_WEBHOOK_OPTIONS: {
   key: keyof IWebhook;

@@ -1,8 +1,8 @@
 import { useId, useState } from "react";
 import type { ReactNode } from "react";
-// plane imports
-import { TriangleFilled } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+// plandy imports
+import { TriangleFilled } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 
 type Props = {
   label: string;

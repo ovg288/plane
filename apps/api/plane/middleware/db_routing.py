@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,12 +13,12 @@ from typing import Callable, Optional
 
 from django.http import HttpRequest, HttpResponse
 
-from plane.utils.core import (
+from plandy.utils.core import (
     set_use_read_replica,
     clear_read_replica_context,
 )
 
-logger = logging.getLogger("plane.api")
+logger = logging.getLogger("plandy.api")
 
 
 class ReadReplicaRoutingMiddleware:

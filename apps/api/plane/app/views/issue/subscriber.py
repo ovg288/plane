@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,9 +9,9 @@ from rest_framework.exceptions import PermissionDenied, ValidationError
 
 # Module imports
 from .. import BaseViewSet
-from plane.app.serializers import IssueSubscriberSerializer, ProjectMemberLiteSerializer
-from plane.app.permissions import ProjectEntityPermission, ProjectLitePermission, issue_hidden_from_guest
-from plane.db.models import Issue, IssueSubscriber, ProjectMember
+from plandy.app.serializers import IssueSubscriberSerializer, ProjectMemberLiteSerializer
+from plandy.app.permissions import ProjectEntityPermission, ProjectLitePermission, issue_hidden_from_guest
+from plandy.db.models import Issue, IssueSubscriber, ProjectMember
 
 
 class IssueSubscriberViewSet(BaseViewSet):

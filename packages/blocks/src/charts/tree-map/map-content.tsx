@@ -1,7 +1,7 @@
 import React, { useMemo } from "react";
-// plane imports
-import type { TBottomSectionConfig, TContentVisibility, TTopSectionConfig } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import type { TBottomSectionConfig, TContentVisibility, TTopSectionConfig } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 const LAYOUT = {
   PADDING: 2,

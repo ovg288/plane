@@ -1,18 +1,18 @@
 import type React from "react";
-import type { IconGlyph } from "@makeplane/propel/components/icon";
-import { KeyOutline, LockOutline, SettingsOutline, SubscribeOutline, UserOutline } from "@makeplane/propel/icons";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
+import { KeyOutline, LockOutline, SettingsOutline, SubscribeOutline, UserOutline } from "@makeplandy/propel/icons";
 import { observer } from "mobx-react";
 import { useParams } from "react-router";
-// plane imports
-import { List } from "@makeplane/propel/components/list";
+// plandy imports
+import { List } from "@makeplandy/propel/components/list";
 import {
   GROUPED_PROFILE_SETTINGS,
   PROFILE_SETTINGS_CATEGORIES,
   PROFILE_SETTINGS_CATEGORY_LABELS,
-} from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { ISvgIcons } from "@plane/blocks/icons";
-import type { TProfileSettingsTabs } from "@plane/types";
+} from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import type { TProfileSettingsTabs } from "@plandy/types";
 // local imports
 import { SettingsSidebarItem } from "../../sidebar/item";
 import { SettingsSidebarSectionHeading } from "../../sidebar/section-heading";

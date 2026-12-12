@@ -1,20 +1,20 @@
 import { useMemo, useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { HideOutline, ShowOutline } from "@makeplane/propel/icons";
-import { Field } from "@makeplane/propel/components/field";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { E_PASSWORD_STRENGTH } from "@plane/constants";
+import { HideOutline, ShowOutline } from "@makeplandy/propel/icons";
+import { Field } from "@makeplandy/propel/components/field";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { E_PASSWORD_STRENGTH } from "@plandy/constants";
 // types
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/elements/button";
-import { setToast } from "@plane/blocks/toast";
-import type { IUser, TUserProfile, TOnboardingSteps } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/elements/button";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUser, TUserProfile, TOnboardingSteps } from "@plandy/types";
 // ui
-import { PasswordStrengthIndicator } from "@plane/blocks/auth";
-import { Spinner } from "@plane/blocks/spinner";
+import { PasswordStrengthIndicator } from "@plandy/blocks/auth";
+import { Spinner } from "@plandy/blocks/spinner";
 // components
-import { cn, getFileURL, getPasswordStrength, validatePersonName } from "@plane/utils";
+import { cn, getFileURL, getPasswordStrength, validatePersonName } from "@plandy/utils";
 import { UserImageUploadModal } from "@/components/core/modals/user-image-upload-modal";
 // hooks
 import { useUser, useUserProfile } from "@/hooks/store/user";
@@ -83,7 +83,7 @@ export const ProfileSetup = observer(function ProfileSetup(props: Props) {
     password: false,
     retypePassword: false,
   });
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { updateCurrentUser } = useUser();

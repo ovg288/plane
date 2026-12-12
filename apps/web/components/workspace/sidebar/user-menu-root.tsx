@@ -1,16 +1,16 @@
 import { useState, useEffect } from "react";
 import { observer } from "mobx-react";
-import { LogOutOutline, PreferencesOutline, SettingsOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { IconButton } from "@makeplane/propel/elements/icon-button";
-import { GOD_MODE_URL } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import { getFileURL } from "@plane/utils";
+import { LogOutOutline, PreferencesOutline, SettingsOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { IconButton } from "@makeplandy/propel/elements/icon-button";
+import { GOD_MODE_URL } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import { getFileURL } from "@plandy/utils";
 // components
 import { CoverImage } from "@/components/common/cover-image";
 import { ensureTrailingSlash } from "@/app/compat/next/helper";

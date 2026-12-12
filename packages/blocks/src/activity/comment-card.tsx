@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { ChatOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+import { ChatOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 import { ActivityTimelineConnector, ActivityTimelineIcon } from "./timeline";
 
 export type ActivityCommentHeaderProps = {

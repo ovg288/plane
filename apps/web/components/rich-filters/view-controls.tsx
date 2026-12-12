@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
 // Element tier on purpose: the menu trigger is the native button, so only its styling is borrowed.
-import { Button as ButtonElement, ButtonLabel } from "@makeplane/propel/elements/button";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+import { Button as ButtonElement, ButtonLabel } from "@makeplandy/propel/elements/button";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 // local imports
 import { ElementTransition } from "./transition-components";
 
@@ -27,7 +27,7 @@ type Props = {
  */
 export const RichFiltersViewControls = observer(function RichFiltersViewControls(props: Props) {
   const { save, update } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const saveLabel = save.label ?? t("rich_filters.view_controls.save_as");

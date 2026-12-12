@@ -1,8 +1,8 @@
 import { useState, useEffect, useCallback, useMemo } from "react";
-import type { TDocumentEventsServer } from "@plane/editor";
-import type { TDocumentEventsClient } from "@plane/editor/lib";
-import { DocumentCollaborativeEvents, getServerEventName } from "@plane/editor/lib";
-import { setToast } from "@plane/blocks/toast";
+import type { TDocumentEventsServer } from "@plandy/editor";
+import type { TDocumentEventsClient } from "@plandy/editor/lib";
+import { DocumentCollaborativeEvents, getServerEventName } from "@plandy/editor/lib";
+import { setToast } from "@plandy/blocks/toast";
 // store
 import type { TPageInstance } from "@/store/pages/base-page";
 

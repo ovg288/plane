@@ -1,7 +1,7 @@
-// plane imports
-import { AnchorButton } from "@makeplane/propel/components/anchor-button";
-import { Button } from "@makeplane/propel/components/button";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
+// plandy imports
+import { AnchorButton } from "@makeplandy/propel/components/anchor-button";
+import { Button } from "@makeplandy/propel/components/button";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
 // layouts
 import DefaultLayout from "@/layouts/default-layout";
 
@@ -9,17 +9,17 @@ const linkMap = [
   {
     key: "mail_to",
     label: "Contact Support",
-    value: "mailto:support@plane.so",
+    value: "mailto:support@plandy.so",
   },
   {
     key: "status",
     label: "Status Page",
-    value: "https://status.plane.so/",
+    value: "https://status.plandy.so/",
   },
   {
     key: "twitter_handle",
-    label: "@planepowers",
-    value: "https://x.com/planepowers",
+    label: "@plandypowers",
+    value: "https://x.com/plandypowers",
   },
 ];
 

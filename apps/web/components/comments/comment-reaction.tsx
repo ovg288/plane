@@ -1,10 +1,10 @@
 import { useMemo, useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { stringToEmoji } from "@plane/blocks/emoji-icon-picker";
-import { EmojiReactionButton, EmojiReactionGroup, EmojiReactionPicker } from "@plane/blocks/emoji-reaction";
-import type { EmojiReactionType } from "@plane/blocks/emoji-reaction";
-import type { TCommentsOperations, TIssueComment } from "@plane/types";
+// plandy imports
+import { stringToEmoji } from "@plandy/blocks/emoji-icon-picker";
+import { EmojiReactionButton, EmojiReactionGroup, EmojiReactionPicker } from "@plandy/blocks/emoji-reaction";
+import type { EmojiReactionType } from "@plandy/blocks/emoji-reaction";
+import type { TCommentsOperations, TIssueComment } from "@plandy/types";
 // helpers
 // local imports
 

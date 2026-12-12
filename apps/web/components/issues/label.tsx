@@ -1,6 +1,6 @@
 import React from "react";
 // components
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 import { usePlatformOS } from "@/hooks/use-platform-os";
 type Props = {
   labelDetails: any[];

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,9 +15,9 @@ from django.utils import timezone
 
 
 # Module imports
-from plane.app.serializers import IssueActivitySerializer
-from plane.bgtasks.notification_task import notifications
-from plane.db.models import (
+from plandy.app.serializers import IssueActivitySerializer
+from plandy.bgtasks.notification_task import notifications
+from plandy.db.models import (
     CommentReaction,
     Cycle,
     Issue,
@@ -32,10 +32,10 @@ from plane.db.models import (
     User,
     EstimatePoint,
 )
-from plane.settings.redis import redis_instance
-from plane.utils.exception_logger import log_exception
-from plane.utils.issue_relation_mapper import get_inverse_relation
-from plane.utils.uuid import is_valid_uuid
+from plandy.settings.redis import redis_instance
+from plandy.utils.exception_logger import log_exception
+from plandy.utils.issue_relation_mapper import get_inverse_relation
+from plandy.utils.uuid import is_valid_uuid
 
 
 def extract_ids(data: dict | None, primary_key: str, fallback_key: str) -> set[str]:
@@ -535,7 +535,7 @@ def track_archive_at(
             )
         else:
             if requested_data.get("automation"):
-                comment = "Plane has archived the issue"
+                comment = "Plandy has archived the issue"
                 new_value = "archive"
             else:
                 comment = "Actor has archived the issue"
@@ -578,7 +578,7 @@ def track_closed_to(
                 field="state",
                 project_id=project_id,
                 workspace_id=workspace_id,
-                comment="Plane updated the state to ",
+                comment="Plandy updated the state to ",
                 old_identifier=None,
                 new_identifier=updated_state.id,
                 epoch=epoch,

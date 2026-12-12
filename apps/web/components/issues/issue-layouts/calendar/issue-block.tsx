@@ -1,15 +1,15 @@
 import { useState, useRef, forwardRef } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { MoreHorizontalOutline } from "@makeplane/propel/icons";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-// plane imports
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { Popover, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import type { TIssue } from "@plane/types";
-import { ControlLink } from "@plane/blocks/layout";
-import { cn, generateWorkItemLink } from "@plane/utils";
+import { MoreHorizontalOutline } from "@makeplandy/propel/icons";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+// plandy imports
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { Popover, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import type { TIssue } from "@plandy/types";
+import { ControlLink } from "@plandy/blocks/layout";
+import { cn, generateWorkItemLink } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useIssues } from "@/hooks/store/use-issues";

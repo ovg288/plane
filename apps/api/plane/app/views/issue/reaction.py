@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,11 +16,11 @@ from rest_framework import status
 
 # Module imports
 from .. import BaseViewSet
-from plane.app.serializers import IssueReactionSerializer
-from plane.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
-from plane.db.models import Issue, IssueReaction
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.utils.host import base_host
+from plandy.app.serializers import IssueReactionSerializer
+from plandy.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
+from plandy.db.models import Issue, IssueReaction
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.utils.host import base_host
 
 
 class IssueReactionViewSet(BaseViewSet):

@@ -1,6 +1,6 @@
-// plane imports
-import { AnchorButton } from "@makeplane/propel/components/anchor-button";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { AnchorButton } from "@makeplandy/propel/components/anchor-button";
+import { useTranslation } from "@plandy/i18n";
 
 type Props = {
   href: string;

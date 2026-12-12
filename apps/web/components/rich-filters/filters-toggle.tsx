@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { FilterOutline, SelectedFilterOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
-import type { IFilterInstance } from "@plane/shared-state";
-import type { TExternalFilter, TFilterProperty } from "@plane/types";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { FilterOutline, SelectedFilterOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
+import type { IFilterInstance } from "@plandy/shared-state";
+import type { TExternalFilter, TFilterProperty } from "@plandy/types";
 // components
 import { AddFilterButton } from "@/components/rich-filters/add-filters/button";
 
@@ -18,7 +18,7 @@ export const FiltersToggle = observer(function FiltersToggle<P extends TFilterPr
   props: TFiltersToggleProps<P, E>
 ) {
   const { filter } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const hasAnyConditions = (filter?.allConditionsForDisplay.length ?? 0) > 0;

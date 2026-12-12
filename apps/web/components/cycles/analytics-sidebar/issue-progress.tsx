@@ -2,16 +2,16 @@ import { useMemo } from "react";
 import { isEmpty } from "lodash-es";
 import { observer } from "mobx-react";
 import { useSearchParams } from "next/navigation";
-// plane imports
+// plandy imports
 import { Collapsible } from "@base-ui/react/collapsible";
-import { ChevronDownOutline, ChevronUpOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { ICycle, TCyclePlotType, TProgressSnapshot } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
-import { getDate } from "@plane/utils";
+import { ChevronDownOutline, ChevronUpOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { ICycle, TCyclePlotType, TProgressSnapshot } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
+import { getDate } from "@plandy/utils";
 // hooks
 import { useCycle } from "@/hooks/store/use-cycle";
-// plane web components
+// plandy web components
 import { useWorkItemFilters } from "@/hooks/store/work-item-filters/use-work-item-filters";
 // local imports
 import { CycleProgressStats } from "./progress-stats";
@@ -57,7 +57,7 @@ export const CycleAnalyticsProgress = observer(function CycleAnalyticsProgress(p
   // router
   const searchParams = useSearchParams();
   const peekCycle = searchParams.get("peekCycle") || undefined;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getPlotTypeByCycleId, getEstimateTypeByCycleId, getCycleById } = useCycle();

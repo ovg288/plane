@@ -1,10 +1,10 @@
 import { useMemo } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { ISSUE_LAYOUT_MAP } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EIssueLayoutTypes } from "@plane/types";
-import { Select } from "@plane/blocks/select";
+// plandy imports
+import { ISSUE_LAYOUT_MAP } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EIssueLayoutTypes } from "@plandy/types";
+import { Select } from "@plandy/blocks/select";
 // components
 import { IssueLayoutIcon } from "@/components/issues/issue-layouts/layout-icon";
 
@@ -18,7 +18,7 @@ type TLayoutDropDown = {
 
 export const LayoutDropDown = observer(function LayoutDropDown(props: TLayoutDropDown) {
   const { onChange, value = EIssueLayoutTypes.LIST, disabledLayouts = [] } = props;
-  // plane i18n
+  // plandy i18n
   const { t } = useTranslation();
   // derived values
   const options = useMemo<TLayoutOption[]>(() => {

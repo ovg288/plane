@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
 // components
 import { PageHead } from "@/components/core/page-title";
 import { ProjectDetailsForm } from "@/components/project/form";

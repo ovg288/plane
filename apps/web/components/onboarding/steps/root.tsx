@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
-// plane imports
-import type { IWorkspaceMemberInvitation } from "@plane/types";
-import { EOnboardingSteps } from "@plane/types";
+// plandy imports
+import type { IWorkspaceMemberInvitation } from "@plandy/types";
+import { EOnboardingSteps } from "@plandy/types";
 // local components
 import { ProfileSetupStep } from "./profile";
 import { RoleSetupStep } from "./role";

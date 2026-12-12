@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-// plane imports
-import type { TCycleFilters, TCycleGroups } from "@plane/types";
+// plandy imports
+import type { TCycleFilters, TCycleGroups } from "@plandy/types";
 // local imports
 import { FilterEndDate } from "./end-date";
 import { FilterStartDate } from "./start-date";

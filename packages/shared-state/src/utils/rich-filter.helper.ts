@@ -1,7 +1,7 @@
-// plane imports
-import type { TBuildFilterExpressionParams, TExternalFilter, TFilterProperty, TFilterValue } from "@plane/types";
-import { LOGICAL_OPERATOR } from "@plane/types";
-import { getOperatorForPayload } from "@plane/utils";
+// plandy imports
+import type { TBuildFilterExpressionParams, TExternalFilter, TFilterProperty, TFilterValue } from "@plandy/types";
+import { LOGICAL_OPERATOR } from "@plandy/types";
+import { getOperatorForPayload } from "@plandy/utils";
 // local imports
 import { FilterInstance } from "../store/rich-filters/filter";
 

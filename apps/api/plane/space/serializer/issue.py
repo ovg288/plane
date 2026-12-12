@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ from django.utils import timezone
 
 # Third Party imports
 from rest_framework import serializers
-from plane.utils.content_validator import validate_reaction_value
+from plandy.utils.content_validator import validate_reaction_value
 
 # Module imports
 from .base import BaseSerializer
@@ -17,7 +17,7 @@ from .project import ProjectLiteSerializer
 from .cycle import CycleBaseSerializer
 from .module import ModuleBaseSerializer
 from .workspace import WorkspaceLiteSerializer
-from plane.db.models import (
+from plandy.db.models import (
     User,
     Issue,
     IssueComment,
@@ -33,7 +33,7 @@ from plane.db.models import (
     IssueVote,
     IssueRelation,
 )
-from plane.utils.content_validator import (
+from plandy.utils.content_validator import (
     validate_html_content,
     validate_binary_data,
 )

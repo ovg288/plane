@@ -1,5 +1,5 @@
-import { RANDOM_EMOJI_CODES } from "@plane/constants";
-import type { IProject } from "@plane/types";
+import { RANDOM_EMOJI_CODES } from "@plandy/constants";
+import type { IProject } from "@plandy/types";
 import { getRandomCoverImage } from "@/helpers/cover-image.helper";
 
 export const getProjectFormValues = (): Partial<IProject> => ({

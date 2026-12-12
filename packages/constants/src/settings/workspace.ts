@@ -1,6 +1,6 @@
-// plane imports
-import type { TWorkspaceSettingsItem, TWorkspaceSettingsTabs } from "@plane/types";
-import { EUserWorkspaceRoles } from "@plane/types";
+// plandy imports
+import type { TWorkspaceSettingsItem, TWorkspaceSettingsTabs } from "@plandy/types";
+import { EUserWorkspaceRoles } from "@plandy/types";
 
 export enum WORKSPACE_SETTINGS_CATEGORY {
   ADMINISTRATION = "administration",

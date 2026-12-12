@@ -1,9 +1,9 @@
 import React, { useState } from "react";
 // types
-import { useTranslation } from "@plane/i18n";
-import type { TIssue } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssue } from "@plandy/types";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 

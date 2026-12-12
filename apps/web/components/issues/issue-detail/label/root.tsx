@@ -1,9 +1,9 @@
 import { useMemo } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { TIssue, TIssueServiceType } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssue, TIssueServiceType } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // components
 import { LabelSelect } from "@/components/dropdowns/label/label-select";
 // hooks

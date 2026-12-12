@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { CalendarOutline } from "@makeplane/propel/icons";
+import { CalendarOutline } from "@makeplandy/propel/icons";
 // hooks
-import { renderFormattedDate } from "@plane/utils";
+import { renderFormattedDate } from "@plandy/utils";
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // components
 import { IssueActivityBlockComponent, IssueLink } from "./";

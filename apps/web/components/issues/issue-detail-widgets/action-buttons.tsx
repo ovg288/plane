@@ -1,16 +1,16 @@
 import React from "react";
-import { TooltipProvider } from "@makeplane/propel/components/tooltip";
-import { AttachOutline, LinkOutline, RelationsOutline, SubWorkItemsOutline } from "@makeplane/propel/icons";
-// plane imports
+import { TooltipProvider } from "@makeplandy/propel/components/tooltip";
+import { AttachOutline, LinkOutline, RelationsOutline, SubWorkItemsOutline } from "@makeplandy/propel/icons";
+// plandy imports
 import {
   EntityDetailWidgetToolbar,
   EntityDetailWidgetToolbarGroup,
   EntityDetailWidgetToolbarIconButton,
   EntityDetailWidgetToolbarMenuButton,
   EntityDetailWidgetToolbarTextButton,
-} from "@plane/blocks/entity-detail";
-import { useTranslation } from "@plane/i18n";
-import type { TIssueServiceType, TWorkItemWidgets } from "@plane/types";
+} from "@plandy/blocks/entity-detail";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssueServiceType, TWorkItemWidgets } from "@plandy/types";
 // local imports
 import { IssueAttachmentActionButton } from "./attachments";
 import { IssueLinksActionButton } from "./links";

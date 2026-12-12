@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,7 +16,7 @@ from django.db.models.fields.related import OneToOneRel
 # Third party imports
 from celery import shared_task
 
-logger = logging.getLogger("plane.worker")
+logger = logging.getLogger("plandy.worker")
 
 
 @shared_task
@@ -117,7 +117,7 @@ def restore_related_objects(app_label, model_name, instance_pk, using=None):
 
 @shared_task
 def hard_delete():
-    from plane.db.models import (
+    from plandy.db.models import (
         Workspace,
         Project,
         Cycle,

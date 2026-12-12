@@ -4,7 +4,7 @@ from django.conf import settings
 import django.core.validators
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.user
+import plandy.db.models.user
 import uuid
 
 
@@ -80,7 +80,7 @@ class Migration(migrations.Migration):
             model_name="user",
             name="onboarding_step",
             field=models.JSONField(
-                default=plane.db.models.user.get_default_onboarding
+                default=plandy.db.models.user.get_default_onboarding
             ),
         ),
         migrations.RunPython(onboarding_default_steps),

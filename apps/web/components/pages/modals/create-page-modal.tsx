@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 // constants
-import type { EPageAccess } from "@plane/constants";
-import type { TPage } from "@plane/types";
+import type { EPageAccess } from "@plandy/constants";
+import type { TPage } from "@plandy/types";
 // ui
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
 // hooks
 import { useAppRouter } from "@/hooks/use-app-router";
-// plane web hooks
+// plandy web hooks
 import type { EPageStoreType } from "@/hooks/store";
 import { usePageStore } from "@/hooks/store";
 // local imports

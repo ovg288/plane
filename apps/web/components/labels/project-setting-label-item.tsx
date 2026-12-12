@@ -1,10 +1,10 @@
 import type { Dispatch, SetStateAction } from "react";
 import { useState } from "react";
 import { useParams } from "next/navigation";
-import { CloseOutline, EditOutline } from "@makeplane/propel/icons";
+import { CloseOutline, EditOutline } from "@makeplandy/propel/icons";
 // types
-import type { IIssueLabel } from "@plane/types";
-import { cn } from "@plane/utils";
+import type { IIssueLabel } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // hooks
 import { useLabel } from "@/hooks/store/use-label";
 // components

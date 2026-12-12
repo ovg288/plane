@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,11 +12,11 @@ from rest_framework.response import Response
 from drf_spectacular.utils import OpenApiResponse, OpenApiRequest
 
 # Module imports
-from plane.api.serializers import StateSerializer
-from plane.app.permissions import ProjectAdminPermission, ProjectEntityPermission
-from plane.db.models import Issue, State
+from plandy.api.serializers import StateSerializer
+from plandy.app.permissions import ProjectAdminPermission, ProjectEntityPermission
+from plandy.db.models import Issue, State
 from .base import BaseAPIView
-from plane.utils.openapi import (
+from plandy.utils.openapi import (
     state_docs,
     STATE_ID_PARAMETER,
     CURSOR_PARAMETER,

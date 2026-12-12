@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // PLane
-import { GANTT_TIMELINE_TYPE } from "@plane/types";
-import type { IBlockUpdateData, IBlockUpdateDependencyData, IModule } from "@plane/types";
+import { GANTT_TIMELINE_TYPE } from "@plandy/types";
+import type { IBlockUpdateData, IBlockUpdateDependencyData, IModule } from "@plandy/types";
 // components
 import { GanttChartRoot, ModuleGanttSidebar } from "@/components/gantt-chart";
 import { TimeLineTypeContext } from "@/components/gantt-chart/contexts";

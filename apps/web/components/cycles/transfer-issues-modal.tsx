@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { CloseOutline, CyclesOutline, SearchOutline, WarningCircleOutline } from "@makeplane/propel/icons";
+import { CloseOutline, CyclesOutline, SearchOutline, WarningCircleOutline } from "@makeplandy/propel/icons";
 import {
   Dialog,
   DialogBody,
@@ -12,11 +12,11 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import { EIssuesStoreType } from "@plane/types";
+} from "@makeplandy/propel/components/dialog";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import { EIssuesStoreType } from "@plandy/types";
 import { useCycle } from "@/hooks/store/use-cycle";
 import { useIssues } from "@/hooks/store/use-issues";
 
@@ -30,7 +30,7 @@ export const TransferIssuesModal = observer(function TransferIssuesModal(props: 
   const { isOpen, handleClose, cycleId } = props;
   // states
   const [query, setQuery] = useState("");
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   // store hooks

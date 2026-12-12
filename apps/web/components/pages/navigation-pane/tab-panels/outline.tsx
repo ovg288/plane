@@ -1,5 +1,5 @@
-// plane imports
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
+// plandy imports
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
 // store
 import type { TPageInstance } from "@/store/pages/base-page";
 // local imports

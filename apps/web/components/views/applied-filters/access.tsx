@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
 // icons
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // constants
 // helpers
-import type { EViewAccess } from "@plane/types";
+import type { EViewAccess } from "@plandy/types";
 import { VIEW_ACCESS_SPECIFIERS } from "@/helpers/views.helper";
 import { RemovableChip } from "@/components/common/removable-chip";
 

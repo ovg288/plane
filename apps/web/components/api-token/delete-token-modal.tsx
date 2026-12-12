@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { mutate } from "swr";
 // types
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import { APITokenService } from "@plane/services";
-import type { IApiToken } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import { APITokenService } from "@plandy/services";
+import type { IApiToken } from "@plandy/types";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
 // fetch-keys
-import { API_TOKENS_LIST } from "@plane/constants";
+import { API_TOKENS_LIST } from "@plandy/constants";
 
 type Props = {
   isOpen: boolean;

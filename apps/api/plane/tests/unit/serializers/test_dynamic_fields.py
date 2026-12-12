@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,16 +13,16 @@ from uuid import uuid4
 
 import pytest
 
-from plane.app.serializers import WorkSpaceMemberSerializer
-from plane.app.serializers.project import ProjectListSerializer
-from plane.app.serializers.base import DynamicBaseSerializer
-from plane.app.serializers.webhook import WebhookSerializer
-from plane.db.models import Project, User, Webhook, Workspace, WorkspaceMember
+from plandy.app.serializers import WorkSpaceMemberSerializer
+from plandy.app.serializers.project import ProjectListSerializer
+from plandy.app.serializers.base import DynamicBaseSerializer
+from plandy.app.serializers.webhook import WebhookSerializer
+from plandy.db.models import Project, User, Webhook, Workspace, WorkspaceMember
 
 
 def build_member():
     workspace = Workspace(id=uuid4(), name="WS", slug="ws")
-    user = User(id=uuid4(), email="ada@plane.so", first_name="Ada", display_name="ada")
+    user = User(id=uuid4(), email="ada@plandy.so", first_name="Ada", display_name="ada")
     return WorkspaceMember(id=uuid4(), workspace=workspace, member=user, role=5, view_props={"a": 1})
 
 
@@ -48,7 +48,7 @@ class TestDynamicFields:
         assert WorkSpaceMemberSerializer(build_member(), fields=[]).data == {}
 
     def test_fields_with_expand(self):
-        user = User(id=uuid4(), email="ada@plane.so", first_name="Ada", display_name="ada")
+        user = User(id=uuid4(), email="ada@plandy.so", first_name="Ada", display_name="ada")
         project = Project(
             id=uuid4(),
             name="P",

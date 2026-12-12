@@ -1,6 +1,6 @@
 // types
-import { logger } from "@plane/logger";
-import type { IUser } from "@plane/types";
+import { logger } from "@plandy/logger";
+import type { IUser } from "@plandy/types";
 // services
 import { AppError } from "@/lib/errors";
 import { APIService } from "@/services/api.service";

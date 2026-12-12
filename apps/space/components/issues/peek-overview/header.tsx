@@ -1,5 +1,5 @@
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
 import type { ComponentType } from "react";
 import { observer } from "mobx-react";
 import {
@@ -8,12 +8,12 @@ import {
   LinkOutline,
   ModalPeekOutline,
   SidePeekOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { Select } from "@plane/blocks/select";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { Select } from "@plandy/blocks/select";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // helpers
 import { copyTextToClipboard } from "@/helpers/string.helper";
 // hooks
@@ -49,7 +49,7 @@ const PEEK_MODES: TPeekModeOption[] = [
 
 export const PeekOverviewHeader = observer(function PeekOverviewHeader(props: Props) {
   const { handleClose } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const { peekMode, setPeekMode } = useIssueDetails();

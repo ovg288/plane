@@ -5,7 +5,7 @@ import {
   ModuleInProgress,
   ModulePaused,
   ModulePlanned,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 
 export type ModuleStatus = "backlog" | "planned" | "in-progress" | "paused" | "completed" | "cancelled";
 

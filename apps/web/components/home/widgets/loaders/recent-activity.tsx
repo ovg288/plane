@@ -1,6 +1,6 @@
 import { range } from "lodash-es";
 // ui
-import { Loader } from "@plane/blocks/skeleton";
+import { Loader } from "@plandy/blocks/skeleton";
 
 export function RecentActivityWidgetLoader() {
   return (

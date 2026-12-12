@@ -1,6 +1,6 @@
-// plane imports
-import { CyclesOutline, ModuleOutline, PagesOutline, ViewsOutline, WorkItemsOutline } from "@makeplane/propel/icons";
-import type { ISvgIcons } from "@plane/blocks/icons";
+// plandy imports
+import { CyclesOutline, ModuleOutline, PagesOutline, ViewsOutline, WorkItemsOutline } from "@makeplandy/propel/icons";
+import type { ISvgIcons } from "@plandy/blocks/icons";
 // types
 import type { TTourSteps } from "./root";
 
@@ -47,7 +47,7 @@ export function TourSidebar({ step, setStep }: Props) {
       <h3 className="text-h6-medium">
         Let{"'"}s get started!
         <br />
-        Get more out of Plane.
+        Get more out of Plandy.
       </h3>
       <div className="mt-8 space-y-5">
         {sidebarOptions.map((option) => (

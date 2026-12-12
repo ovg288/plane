@@ -1,6 +1,6 @@
 import type { KeyboardEvent } from "react";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { cn } from "@plane/utils";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { cn } from "@plandy/utils";
 
 export type SegmentedProgressSegment = {
   id: string | number;

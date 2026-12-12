@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,10 +7,10 @@ from uuid import uuid4
 
 from rest_framework import serializers
 
-from plane.api.serializers import WorkspaceLiteSerializer
-from plane.app.serializers import WorkSpaceSerializer
-from plane.license.api.serializers import WorkspaceSerializer as InstanceWorkspaceSerializer
-from plane.db.models import Workspace, User
+from plandy.api.serializers import WorkspaceLiteSerializer
+from plandy.app.serializers import WorkSpaceSerializer
+from plandy.license.api.serializers import WorkspaceSerializer as InstanceWorkspaceSerializer
+from plandy.db.models import Workspace, User
 
 # Names with no letter or digit — must be rejected (issue #9255)
 SYMBOL_ONLY_NAMES = ["-_________-", "---", "___", "- - -", "   ", "  -_ "]

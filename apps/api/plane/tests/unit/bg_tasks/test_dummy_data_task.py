@@ -1,10 +1,10 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 
-from plane.bgtasks import dummy_data_task
+from plandy.bgtasks import dummy_data_task
 
 
 class _ParentIssues:

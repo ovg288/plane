@@ -1,12 +1,12 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
 import { useRouter, useSearchParams } from "next/navigation";
-// plane imports
-import type { TPageVersion } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import type { TPageVersion } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // hooks
 import { useQueryParams } from "@/hooks/use-query-params";
-// plane web imports
+// plandy web imports
 import type { EPageStoreType } from "@/hooks/store";
 // local imports
 import { PAGE_NAVIGATION_PANE_VERSION_QUERY_PARAM, PAGE_NAVIGATION_PANE_WIDTH } from "../navigation-pane";

@@ -1,6 +1,6 @@
 // types
-import { API_BASE_URL } from "@plane/constants";
-import type { ICsrfTokenData, IEmailCheckData, IEmailCheckResponse } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { ICsrfTokenData, IEmailCheckData, IEmailCheckResponse } from "@plandy/types";
 // helpers
 // services
 import { APIService } from "@/services/api.service";

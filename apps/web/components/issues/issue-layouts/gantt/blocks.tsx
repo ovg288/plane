@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { Popover, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { ControlLink } from "@plane/blocks/layout";
-import { findTotalDaysInRange, generateWorkItemLink } from "@plane/utils";
+// plandy imports
+import { Popover, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { ControlLink } from "@plandy/blocks/layout";
+import { findTotalDaysInRange, generateWorkItemLink } from "@plandy/utils";
 // components
 import { SIDEBAR_WIDTH } from "@/components/gantt-chart/constants";
 import { IssueIdentifier } from "@/components/issues/issue-detail/issue-identifier";

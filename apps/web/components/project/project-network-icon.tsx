@@ -1,7 +1,7 @@
-import type { TNetworkChoiceIconKey } from "@plane/constants";
-// plane imports
-import { GlobeOutline, LockOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+import type { TNetworkChoiceIconKey } from "@plandy/constants";
+// plandy imports
+import { GlobeOutline, LockOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 
 type Props = {
   iconKey: TNetworkChoiceIconKey;

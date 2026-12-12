@@ -1,6 +1,6 @@
-// plane imports
-import type { TActivityFilters, TActivityFilterOption } from "@plane/constants";
-import { ACTIVITY_FILTER_TYPE_OPTIONS } from "@plane/constants";
+// plandy imports
+import type { TActivityFilters, TActivityFilterOption } from "@plandy/constants";
+import { ACTIVITY_FILTER_TYPE_OPTIONS } from "@plandy/constants";
 // components
 import { ActivityFilter } from "@/components/issues/issue-detail/issue-activity";
 

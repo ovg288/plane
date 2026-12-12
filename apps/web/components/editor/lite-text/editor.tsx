@@ -1,12 +1,12 @@
 import React, { useState } from "react";
-// plane constants
-import type { EIssueCommentAccessSpecifier } from "@plane/constants";
-// plane imports
-import { LiteTextEditorWithRef } from "@plane/editor";
-import type { EditorRefApi, ILiteTextEditorProps, TFileHandler } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import type { MakeOptional } from "@plane/types";
-import { cn, isCommentEmpty } from "@plane/utils";
+// plandy constants
+import type { EIssueCommentAccessSpecifier } from "@plandy/constants";
+// plandy imports
+import { LiteTextEditorWithRef } from "@plandy/editor";
+import type { EditorRefApi, ILiteTextEditorProps, TFileHandler } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import type { MakeOptional } from "@plandy/types";
+import { cn, isCommentEmpty } from "@plandy/utils";
 // components
 import { EditorMentionsRoot } from "@/components/editor/embeds/mentions";
 import { IssueCommentToolbar } from "@/components/editor/lite-text/toolbar";
@@ -14,9 +14,9 @@ import { IssueCommentToolbar } from "@/components/editor/lite-text/toolbar";
 import { useEditorConfig, useEditorMention } from "@/hooks/editor";
 import { useMember } from "@/hooks/store/use-member";
 import { useParseEditorContent } from "@/hooks/use-parse-editor-content";
-// plane web hooks
+// plandy web hooks
 import { useEditorFlagging } from "@/hooks/use-editor-flagging";
-// plane web service
+// plandy web service
 import { WorkspaceService } from "@/services/workspace.service";
 import { LiteToolbar } from "./lite-toolbar";
 const workspaceService = new WorkspaceService();

@@ -1,6 +1,6 @@
 import type { ComponentProps } from "react";
-import { FilterOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+import { FilterOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { FiltersDropdown } from "@/components/issues/issue-layouts/filters";
 // local imports

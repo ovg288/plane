@@ -1,5 +1,5 @@
-// plane imports
-import type { IFavorite } from "@plane/types";
+// plandy imports
+import type { IFavorite } from "@plandy/types";
 // components
 import { FavoriteItemIcon } from "@/components/workspace/sidebar/favorites/favorite-items/common";
 

@@ -1,6 +1,6 @@
-// plane imports
-import type { IMarking } from "@plane/editor";
-import { cn } from "@plane/utils";
+// plandy imports
+import type { IMarking } from "@plandy/editor";
+import { cn } from "@plandy/utils";
 
 export type THeadingComponentProps = {
   marking: IMarking;

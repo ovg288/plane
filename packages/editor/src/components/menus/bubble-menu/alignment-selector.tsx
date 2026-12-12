@@ -1,9 +1,9 @@
 import type { Editor } from "@tiptap/core";
 import type { ComponentType, SVGProps } from "react";
-import { AlignCenterOutline, AlignLeftOutline, AlignRightOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { ToolbarButton, ToolbarGroup } from "@makeplane/propel/elements/toolbar";
+import { AlignCenterOutline, AlignLeftOutline, AlignRightOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ToolbarButton, ToolbarGroup } from "@makeplandy/propel/elements/toolbar";
 // components
 import { TextAlignItem } from "@/components/menus";
 // types

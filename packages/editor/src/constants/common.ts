@@ -21,8 +21,8 @@ import {
   TextOutline,
   ToDoOutline,
   UnderlineOutline,
-} from "@makeplane/propel/icons";
-import { MonospaceIcon, SansSerifIcon, SerifIcon } from "@plane/blocks/icons";
+} from "@makeplandy/propel/icons";
+import { MonospaceIcon, SansSerifIcon, SerifIcon } from "@plandy/blocks/icons";
 import type { TCommandExtraProps, TEditorCommands, TEditorFontStyle } from "@/types";
 
 export type TEditorTypes = "lite" | "document" | "sticky";

@@ -6,9 +6,9 @@ import type {
   EInboxIssueSource,
   TIssue,
   TInboxDuplicateIssueDetails,
-} from "@plane/types";
-import { EInboxIssueStatus } from "@plane/types";
-import { renderFormattedPayloadDate } from "@plane/utils";
+} from "@plandy/types";
+import { EInboxIssueStatus } from "@plandy/types";
+import { renderFormattedPayloadDate } from "@plandy/utils";
 // helpers
 // services
 import { InboxIssueService } from "@/services/inbox";

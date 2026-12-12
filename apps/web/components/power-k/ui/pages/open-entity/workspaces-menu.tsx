@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane types
-import type { IWorkspace } from "@plane/types";
-import { Spinner } from "@plane/blocks/spinner";
+// plandy types
+import type { IWorkspace } from "@plandy/types";
+import { Spinner } from "@plandy/blocks/spinner";
 // components
 import { PowerKWorkspacesMenu } from "@/components/power-k/menus/workspaces";
 // hooks

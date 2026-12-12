@@ -1,7 +1,7 @@
-// plane types
-import { useTranslation } from "@plane/i18n";
-import type { IUser } from "@plane/types";
-// plane ui
+// plandy types
+import { useTranslation } from "@plandy/i18n";
+import type { IUser } from "@plandy/types";
+// plandy ui
 // hooks
 import { useCurrentTime } from "@/hooks/use-current-time";
 

@@ -1,11 +1,11 @@
 import { useCallback, useMemo, useState } from "react";
 import { isEqual, cloneDeep } from "lodash-es";
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissionsLevel } from "@plane/constants";
-import { setToast } from "@plane/blocks/toast";
-import type { IProjectView, TWorkItemFilterExpression } from "@plane/types";
-import { EUserProjectRoles, EViewAccess } from "@plane/types";
+// plandy imports
+import { EUserPermissionsLevel } from "@plandy/constants";
+import { setToast } from "@plandy/blocks/toast";
+import type { IProjectView, TWorkItemFilterExpression } from "@plandy/types";
+import { EUserProjectRoles, EViewAccess } from "@plandy/types";
 // components
 import { removeNilKeys } from "@/components/issues/issue-layouts/utils";
 import { CreateUpdateProjectViewModal } from "@/components/views/modal";

@@ -1,9 +1,9 @@
 import { Command } from "cmdk";
 import { observer } from "mobx-react";
-// plane types
+// plandy types
 import { useParams } from "next/navigation";
-import type { TIssue } from "@plane/types";
-import { Spinner } from "@plane/blocks/spinner";
+import type { TIssue } from "@plandy/types";
+import { Spinner } from "@plandy/blocks/spinner";
 // hooks
 import { useProjectState } from "@/hooks/store/use-project-state";
 // local imports

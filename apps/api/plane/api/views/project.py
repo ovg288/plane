@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -21,7 +21,7 @@ from drf_spectacular.types import OpenApiTypes
 
 
 # Module imports
-from plane.db.models import (
+from plandy.db.models import (
     Cycle,
     Intake,
     Module,
@@ -39,24 +39,24 @@ from plane.db.models import (
     IntakeIssue,
     ProjectPage,
 )
-from plane.bgtasks.webhook_task import model_activity, webhook_activity
-from plane.utils.exception_logger import log_exception
+from plandy.bgtasks.webhook_task import model_activity, webhook_activity
+from plandy.utils.exception_logger import log_exception
 from .base import BaseAPIView
-from plane.utils.host import base_host
-from plane.utils.order_queryset import PROJECT_ORDER_BY_ALLOWLIST, sanitize_order_by
-from plane.api.serializers import (
+from plandy.utils.host import base_host
+from plandy.utils.order_queryset import PROJECT_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.api.serializers import (
     ProjectSerializer,
     ProjectLiteSerializer,
     ProjectCreateSerializer,
     ProjectUpdateSerializer,
 )
-from plane.app.permissions import (
+from plandy.app.permissions import (
     ROLE,
     ProjectArchiveUnarchivePermission,
     ProjectBasePermission,
     WorkSpaceAdminPermission,
 )
-from plane.utils.openapi import (
+from plandy.utils.openapi import (
     project_docs,
     PROJECT_ID_PARAMETER,
     PROJECT_PK_PARAMETER,

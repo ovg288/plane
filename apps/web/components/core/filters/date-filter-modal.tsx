@@ -1,6 +1,6 @@
 import { Controller, useForm } from "react-hook-form";
-import { Button } from "@makeplane/propel/components/button";
-import { Calendar } from "@makeplane/propel/components/calendar";
+import { Button } from "@makeplandy/propel/components/button";
+import { Calendar } from "@makeplandy/propel/components/calendar";
 import {
   Dialog,
   DialogActions,
@@ -9,12 +9,12 @@ import {
   DialogCloseGroup,
   DialogContent,
   DialogMain,
-} from "@makeplane/propel/components/dialog";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { renderFormattedPayloadDate, renderFormattedDate, getDate } from "@plane/utils";
+} from "@makeplandy/propel/components/dialog";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { renderFormattedPayloadDate, renderFormattedDate, getDate } from "@plandy/utils";
 import { DateFilterSelect } from "./date-filter-select";
 type Props = {
   title: string;
@@ -36,7 +36,7 @@ const defaultValues: TFormValues = {
 };
 
 export function DateFilterModal({ title, handleClose, isOpen, onSelect }: Props) {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   const { handleSubmit, watch, control } = useForm<TFormValues>({
     defaultValues,

@@ -1,6 +1,6 @@
-// plane imports
-import { Loader } from "@plane/blocks/skeleton";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Loader } from "@plandy/blocks/skeleton";
+import { cn } from "@plandy/utils";
 
 type Props = {
   className?: string;

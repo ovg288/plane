@@ -10,9 +10,9 @@ import {
   Legend,
   CartesianGrid,
 } from "recharts";
-// plane imports
-import { AXIS_LABEL_CLASSNAME } from "@plane/constants";
-import type { TBarChartProps } from "@plane/types";
+// plandy imports
+import { AXIS_LABEL_CLASSNAME } from "@plandy/constants";
+import type { TBarChartProps } from "@plandy/types";
 // local components
 import { getLegendProps } from "../components/legend";
 import { CustomXAxisTick, CustomYAxisTick } from "../components/tick";

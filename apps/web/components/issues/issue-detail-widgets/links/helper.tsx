@@ -1,8 +1,8 @@
 import { useMemo } from "react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { TIssueLink, TIssueServiceType } from "@plane/types";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssueLink, TIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // local imports

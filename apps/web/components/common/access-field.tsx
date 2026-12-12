@@ -1,10 +1,10 @@
-import type { IconGlyph } from "@makeplane/propel/components/icon";
-// plane ui
-import { useTranslation } from "@plane/i18n";
-import type { ISvgIcons } from "@plane/blocks/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-// plane utils
-import { cn } from "@plane/utils";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
+// plandy ui
+import { useTranslation } from "@plandy/i18n";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+// plandy utils
+import { cn } from "@plandy/utils";
 
 type Props = {
   onChange: (value: number) => void;

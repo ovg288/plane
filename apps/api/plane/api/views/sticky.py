@@ -1,20 +1,20 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 from rest_framework.response import Response
 from rest_framework import status
 
-from plane.api.views.base import BaseViewSet
-from plane.app.permissions import WorkspaceUserPermission
-from plane.db.models import Sticky, Workspace
-from plane.api.serializers import StickySerializer
+from plandy.api.views.base import BaseViewSet
+from plandy.app.permissions import WorkspaceUserPermission
+from plandy.db.models import Sticky, Workspace
+from plandy.api.serializers import StickySerializer
 
 # OpenAPI imports
-from plane.utils.openapi.decorators import sticky_docs
+from plandy.utils.openapi.decorators import sticky_docs
 
 from drf_spectacular.utils import OpenApiRequest, OpenApiResponse
-from plane.utils.openapi import (
+from plandy.utils.openapi import (
     STICKY_EXAMPLE,
     create_paginated_response,
     DELETED_RESPONSE,

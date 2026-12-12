@@ -2,24 +2,24 @@ import { useState, useEffect, useId } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
-import { WEB_BASE_URL, ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplane/propel/components/select";
-import { InstanceWorkspaceService } from "@plane/services";
-import type { IWorkspace } from "@plane/types";
-import { validateSlug, validateWorkspaceName } from "@plane/utils";
+// plandy imports
+import { WEB_BASE_URL, ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplandy/propel/components/select";
+import { InstanceWorkspaceService } from "@plandy/services";
+import type { IWorkspace } from "@plandy/types";
+import { validateSlug, validateWorkspaceName } from "@plandy/utils";
 // components
-import { setToast } from "@plane/blocks/toast";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useWorkspace } from "@/hooks/store";
 
 const instanceWorkspaceService = new InstanceWorkspaceService();
 
 export function WorkspaceCreateForm() {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   const organizationSizeLabelId = useId();
   const organizationSizeErrorId = useId();

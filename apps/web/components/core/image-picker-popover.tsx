@@ -5,16 +5,16 @@ import { useDropzone } from "react-dropzone";
 import type { Control, FieldPath, FieldValues } from "react-hook-form";
 import { Controller } from "react-hook-form";
 import useSWR from "swr";
-// plane imports
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { Tab, Tabs, TabsList, TabsPanel } from "@makeplane/propel/components/tabs";
-import { ACCEPTED_COVER_IMAGE_MIME_TYPES_FOR_REACT_DROPZONE, MAX_FILE_SIZE } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import { setToast } from "@plane/blocks/toast";
-import { EFileAssetType } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { Tab, Tabs, TabsList, TabsPanel } from "@makeplandy/propel/components/tabs";
+import { ACCEPTED_COVER_IMAGE_MIME_TYPES_FOR_REACT_DROPZONE, MAX_FILE_SIZE } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import { setToast } from "@plandy/blocks/toast";
+import { EFileAssetType } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
 // helpers
 import { STATIC_COVER_IMAGES, getCoverImageDisplayURL } from "@/helpers/cover-image.helper";
 // hooks

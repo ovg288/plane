@@ -10,22 +10,22 @@ import type {
 } from "react-hook-form";
 import { Controller, useFieldArray, useForm } from "react-hook-form";
 // icons
-import { AddOutline, CloseCircleOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Field } from "@makeplane/propel/components/field";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import type { EUserPermissions } from "@plane/constants";
-import { ROLE, ROLE_DETAILS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+import { AddOutline, CloseCircleOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Field } from "@makeplandy/propel/components/field";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import type { EUserPermissions } from "@plandy/constants";
+import { ROLE, ROLE_DETAILS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import { setToast } from "@plane/blocks/toast";
-import type { IUser, IWorkspace } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUser, IWorkspace } from "@plandy/types";
 // ui
-import { Select, SelectDropdownPlacementContext } from "@plane/blocks/select";
-import { Spinner } from "@plane/blocks/spinner";
-import { cn } from "@plane/utils";
+import { Select, SelectDropdownPlacementContext } from "@plandy/blocks/select";
+import { Spinner } from "@plandy/blocks/spinner";
+import { cn } from "@plandy/utils";
 // services
 import { WorkspaceService } from "@/services/workspace.service";
 // components
@@ -300,7 +300,7 @@ export function InviteMembers(props: Props) {
           <div className="mx-auto w-4/5 space-y-1 py-4 text-center">
             <h3 className="text-h3-bold text-primary">Invite your teammates</h3>
             <p className="font-medium text-placeholder">
-              Work in plane happens best with your team. Invite them now to use Plane to its potential.
+              Work in plandy happens best with your team. Invite them now to use Plandy to its potential.
             </p>
           </div>
           <form

@@ -1,5 +1,5 @@
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   name: string;

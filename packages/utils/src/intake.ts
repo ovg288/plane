@@ -1,6 +1,6 @@
 import { subDays } from "date-fns";
-// plane imports
-import { EPastDurationFilters } from "@plane/constants";
+// plandy imports
+import { EPastDurationFilters } from "@plandy/constants";
 // local imports
 import { renderFormattedPayloadDate } from "./datetime";
 

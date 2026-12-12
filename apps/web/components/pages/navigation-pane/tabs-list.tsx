@@ -1,7 +1,7 @@
-// plane imports
-import { Tab, TabsList } from "@makeplane/propel/components/tabs";
-import { useTranslation } from "@plane/i18n";
-// plane web components
+// plandy imports
+import { Tab, TabsList } from "@makeplandy/propel/components/tabs";
+import { useTranslation } from "@plandy/i18n";
+// plandy web components
 import { ORDERED_PAGE_NAVIGATION_TABS_LIST } from "@/components/pages/navigation-pane/tab-panels";
 
 export function PageNavigationPaneTabsList() {

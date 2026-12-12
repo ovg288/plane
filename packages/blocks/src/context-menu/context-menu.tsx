@@ -1,8 +1,8 @@
 import type * as React from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
-// plane imports
-import { ContextMenu as PropelContextMenu, ContextMenuContent } from "@makeplane/propel/components/context-menu";
-import { usePlatformOS } from "@plane/hooks";
+// plandy imports
+import { ContextMenu as PropelContextMenu, ContextMenuContent } from "@makeplandy/propel/components/context-menu";
+import { usePlatformOS } from "@plandy/hooks";
 // local imports
 import { ContextMenuItem } from "./context-menu-item";
 import { getRenderableItems, stopClickPropagation } from "./helpers";
@@ -16,7 +16,7 @@ export type ContextMenuProps = {
 };
 
 /**
- * The right-click menu Plane's boards, lists and tables share. Takes the same `{ parentRef, items }`
+ * The right-click menu Plandy's boards, lists and tables share. Takes the same `{ parentRef, items }`
  * contract as the retired UI package's `ContextMenu` and renders it with Propel's context-menu parts.
  *
  * Propel's `ContextMenuTrigger` wants to own its right-click target, but this contract hands us a

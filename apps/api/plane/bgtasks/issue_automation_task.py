@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,12 +15,12 @@ from django.db.models import Q
 from django.utils import timezone
 
 # Module imports
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import IntakeIssue, Issue, Project, State
-from plane.db.models.intake import IntakeIssueStatus
-from plane.utils.exception_logger import log_exception
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import IntakeIssue, Issue, Project, State
+from plandy.db.models.intake import IntakeIssueStatus
+from plandy.utils.exception_logger import log_exception
 
-logger = logging.getLogger("plane.worker")
+logger = logging.getLogger("plandy.worker")
 
 
 @shared_task

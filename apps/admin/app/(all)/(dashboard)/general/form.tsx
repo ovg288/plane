@@ -1,14 +1,14 @@
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { UsageOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Switch } from "@makeplane/propel/components/switch";
-import type { IInstance, IInstanceAdmin } from "@plane/types";
+import { UsageOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Switch } from "@makeplandy/propel/components/switch";
+import type { IInstance, IInstanceAdmin } from "@plandy/types";
 // components
 import { ControllerInput } from "@/components/common/controller-input";
-import { setToast } from "@plane/blocks/toast";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useInstance } from "@/hooks/store";
 
@@ -104,12 +104,12 @@ export const GeneralConfigurationForm = observer(function GeneralConfigurationFo
               </div>
             </div>
             <div className="grow">
-              <div className="text-body-sm-medium leading-5 text-primary">Let Plane collect anonymous usage data</div>
+              <div className="text-body-sm-medium leading-5 text-primary">Let Plandy collect anonymous usage data</div>
               <div className="text-body-xs-regular leading-5 text-tertiary">
-                No PII is collected.This anonymized data is used to understand how you use Plane and build new features
+                No PII is collected.This anonymized data is used to understand how you use Plandy and build new features
                 in line with{" "}
                 <a
-                  href="https://developers.plane.so/self-hosting/telemetry"
+                  href="https://developers.plandy.so/self-hosting/telemetry"
                   target="_blank"
                   className="text-accent-primary hover:underline"
                   rel="noreferrer"
@@ -125,7 +125,7 @@ export const GeneralConfigurationForm = observer(function GeneralConfigurationFo
               name="is_telemetry_enabled"
               render={({ field: { value, onChange } }) => (
                 <Switch
-                  aria-label="Let Plane collect anonymous usage data"
+                  aria-label="Let Plandy collect anonymous usage data"
                   checked={value ?? false}
                   onCheckedChange={onChange}
                   size="sm"

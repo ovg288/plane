@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,7 +8,7 @@
 from django.db import models
 
 # Module imports
-from plane.db.models.project import ProjectBaseModel
+from plandy.db.models.project import ProjectBaseModel
 
 
 class GithubRepository(ProjectBaseModel):

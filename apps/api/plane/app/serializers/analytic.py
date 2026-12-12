@@ -1,10 +1,10 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 from .base import BaseSerializer
-from plane.db.models import AnalyticView
-from plane.utils.issue_filters import issue_filters
+from plandy.db.models import AnalyticView
+from plandy.utils.issue_filters import issue_filters
 
 
 class AnalyticViewSerializer(BaseSerializer):

@@ -1,13 +1,13 @@
-// plane imports
+// plandy imports
 import type { SyntheticEvent } from "react";
 import { useMemo } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { DueDateOutline, StartDateOutline } from "@makeplane/propel/icons";
-import type { DateRangeValue } from "@plane/blocks/property-select";
-import { DateRangeSelect, DateSelect } from "@plane/blocks/property-select";
-import type { IIssueDisplayProperties, TIssue } from "@plane/types";
-import { getDate, getIssueDueDateClassName, renderFormattedPayloadDate } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { DueDateOutline, StartDateOutline } from "@makeplandy/propel/icons";
+import type { DateRangeValue } from "@plandy/blocks/property-select";
+import { DateRangeSelect, DateSelect } from "@plandy/blocks/property-select";
+import type { IIssueDisplayProperties, TIssue } from "@plandy/types";
+import { getDate, getIssueDueDateClassName, renderFormattedPayloadDate } from "@plandy/utils";
 // components
 import { EstimateSelect } from "@/components/dropdowns/estimate/estimate-select";
 import { MemberSelect } from "@/components/dropdowns/member/member-select";

@@ -1,17 +1,17 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { AddOutline, CircleDashedOutline } from "@makeplane/propel/icons";
+import { AddOutline, CircleDashedOutline } from "@makeplandy/propel/icons";
 // types
-import { setToast } from "@plane/blocks/toast";
-import type { TIssue, ISearchIssueResponse, TIssueGroupByOptions } from "@plane/types";
-import { useTranslation } from "@plane/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssue, ISearchIssueResponse, TIssueGroupByOptions } from "@plandy/types";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
 // components
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { ExistingIssuesListModal } from "@/components/core/modals/existing-issues-list-modal";
 import { MultipleSelectGroupAction } from "@/components/core/multiple-select";
 import { CreateUpdateIssueModal } from "@/components/issues/issue-modal/modal";
@@ -51,7 +51,7 @@ export const HeaderGroupByCard = observer(function HeaderGroupByCard(props: IHea
     isExpanded,
     isEpic = false,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [isOpen, setIsOpen] = useState(false);

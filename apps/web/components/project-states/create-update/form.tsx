@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Popover, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { TextAreaField } from "@makeplane/propel/components/text-area-field";
-import { Button } from "@makeplane/propel/components/button";
-import { ColorSwatchPicker } from "@plane/blocks/common";
-import { useTranslation } from "@plane/i18n";
-import { StateGroupIcon } from "@plane/blocks/icons";
-import type { IState, TStateGroups } from "@plane/types";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Popover, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { TextAreaField } from "@makeplandy/propel/components/text-area-field";
+import { Button } from "@makeplandy/propel/components/button";
+import { ColorSwatchPicker } from "@plandy/blocks/common";
+import { useTranslation } from "@plandy/i18n";
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import type { IState, TStateGroups } from "@plandy/types";
 
 type TStateForm = {
   data: Partial<IState>;
@@ -30,7 +30,7 @@ function PopoverButton({ color, group }: { color?: string; group?: TStateGroups 
 
 export function StateForm(props: TStateForm) {
   const { data, onSubmit, onCancel, buttonDisabled, buttonTitle } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [formData, setFromData] = useState<Partial<IState> | undefined>(undefined);

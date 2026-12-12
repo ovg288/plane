@@ -1,4 +1,4 @@
-import { initPromise } from "@plane/i18n";
+import { initPromise } from "@plandy/i18n";
 import { startTransition, StrictMode } from "react";
 import { hydrateRoot } from "react-dom/client";
 import { HydratedRouter } from "react-router/dom";

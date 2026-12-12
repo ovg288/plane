@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-import { STATE_GROUPS } from "@plane/constants";
-import { StateGroupIcon } from "@plane/blocks/icons";
+import { STATE_GROUPS } from "@plandy/constants";
+import { StateGroupIcon } from "@plandy/blocks/icons";
 // components
 import { FilterSubmenu } from "@/components/common/filters/filter-submenu";
 

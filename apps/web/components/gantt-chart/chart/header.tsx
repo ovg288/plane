@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
-import { Button } from "@makeplane/propel/components/button";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Tab, Tabs, TabsList } from "@makeplane/propel/components/tabs";
-import { ArrowCollapseOutline, ArrowExpandOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-// plane
-import type { TGanttViews } from "@plane/types";
-import { Row } from "@plane/blocks/layout";
+import { Button } from "@makeplandy/propel/components/button";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Tab, Tabs, TabsList } from "@makeplandy/propel/components/tabs";
+import { ArrowCollapseOutline, ArrowExpandOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+// plandy
+import type { TGanttViews } from "@plandy/types";
+import { Row } from "@plandy/blocks/layout";
 // components
 import { VIEWS_LIST } from "@/components/gantt-chart/data";
 // helpers

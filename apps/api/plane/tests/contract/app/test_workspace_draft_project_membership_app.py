@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -18,7 +18,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     Cycle,
     CycleIssue,
     DraftIssue,
@@ -51,9 +51,9 @@ def draft_to_issue_url(slug, draft_id):
 @pytest.fixture(autouse=True)
 def _no_activity(db):
     with (
-        mock.patch("plane.app.views.workspace.draft.issue_activity"),
-        mock.patch("plane.app.views.workspace.draft.base_host", return_value="http://testserver"),
-        mock.patch("plane.db.mixins.soft_delete_related_objects"),
+        mock.patch("plandy.app.views.workspace.draft.issue_activity"),
+        mock.patch("plandy.app.views.workspace.draft.base_host", return_value="http://testserver"),
+        mock.patch("plandy.db.mixins.soft_delete_related_objects"),
     ):
         yield
 
@@ -68,7 +68,7 @@ def _project(workspace, identifier, owner):
 def member(db, workspace):
     """A workspace MEMBER (role 15)."""
     uid = uuid4().hex[:8]
-    user = User.objects.create(email=f"member-{uid}@plane.so", username=f"member_{uid}")
+    user = User.objects.create(email=f"member-{uid}@plandy.so", username=f"member_{uid}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     return user
 
@@ -413,7 +413,7 @@ class TestDraftWorkspaceAdminProjectGuest:
     @pytest.fixture
     def admin(self, db, workspace):
         uid = uuid4().hex[:8]
-        user = User.objects.create(email=f"admin-{uid}@plane.so", username=f"admin_{uid}")
+        user = User.objects.create(email=f"admin-{uid}@plandy.so", username=f"admin_{uid}")
         WorkspaceMember.objects.create(workspace=workspace, member=user, role=20)
         return user
 

@@ -1,9 +1,9 @@
 import { useState } from "react";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
-import { ShowOutline, HideOutline } from "@makeplane/propel/icons";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
+import { ShowOutline, HideOutline } from "@makeplandy/propel/icons";
 
 type TPasswordInputProps = {
   id: string;
@@ -28,7 +28,7 @@ export function PasswordInput({
   error = false,
   autoComplete = "off",
 }: TPasswordInputProps) {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [showPassword, setShowPassword] = useState(false);

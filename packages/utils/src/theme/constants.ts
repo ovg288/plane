@@ -7,7 +7,7 @@
  * Alpha mapping for 14-shade palette system.
  *
  * Must mirror the --alpha-white-* / --alpha-black-* ladder in
- * @makeplane/propel (styles/variables.css), which is the source of truth for
+ * @makeplandy/propel (styles/variables.css), which is the source of truth for
  * the default themes. These values are only applied for custom themes, so any
  * drift shows up as custom themes rendering differently from the default one —
  * silently, with no build error. Rungs 100-300 are deliberately much lighter

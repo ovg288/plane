@@ -3,10 +3,10 @@ import type { PageProps } from "@react-pdf/renderer";
 import { pdf } from "@react-pdf/renderer";
 import { Controller, useForm } from "react-hook-form";
 import { useParams } from "react-router";
-// plane editor
-import type { EditorRefApi } from "@plane/editor";
-// plane ui
-import { Button } from "@makeplane/propel/components/button";
+// plandy editor
+import type { EditorRefApi } from "@plandy/editor";
+// plandy ui
+import { Button } from "@makeplandy/propel/components/button";
 import {
   Dialog,
   DialogActions,
@@ -16,9 +16,9 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { Select, SelectDropdownPlacementContext } from "@plane/blocks/select";
-import { setToast } from "@plane/blocks/toast";
+} from "@makeplandy/propel/components/dialog";
+import { Select, SelectDropdownPlacementContext } from "@plandy/blocks/select";
+import { setToast } from "@plandy/blocks/toast";
 // components
 import { PDFDocument } from "@/components/editor/pdf";
 // hooks

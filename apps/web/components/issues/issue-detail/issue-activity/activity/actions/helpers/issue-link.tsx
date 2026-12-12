@@ -1,5 +1,5 @@
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { generateWorkItemLink } from "@plane/utils";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { generateWorkItemLink } from "@plandy/utils";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { usePlatformOS } from "@/hooks/use-platform-os";

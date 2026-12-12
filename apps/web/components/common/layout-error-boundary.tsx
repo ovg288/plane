@@ -1,8 +1,8 @@
 import { Component, Fragment } from "react";
 import type { ErrorInfo, ReactNode } from "react";
-import { WarningTriangleOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
+import { WarningTriangleOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
 
 type Props = {
   children: ReactNode;

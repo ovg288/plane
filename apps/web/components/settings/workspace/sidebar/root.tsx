@@ -1,6 +1,6 @@
-// plane imports
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { cn } from "@plane/utils";
+// plandy imports
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { cn } from "@plandy/utils";
 // local imports
 import { WorkspaceSettingsSidebarHeader } from "./header";
 import { WorkspaceSettingsSidebarItemCategories } from "./item-categories";

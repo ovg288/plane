@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,7 +17,7 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Cycle, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Cycle, Project, ProjectMember, User, WorkspaceMember
 
 
 @pytest.fixture(autouse=True)
@@ -35,7 +35,7 @@ def project(db, workspace, create_user):
 @pytest.fixture
 def member_client(workspace, project):
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"member-{unique}@plane.so", username=f"member_{unique}")
+    user = User.objects.create(email=f"member-{unique}@plandy.so", username=f"member_{unique}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=15)
     client = APIClient()

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,12 +16,12 @@ from rest_framework import status
 
 # Module imports
 from .. import BaseViewSet
-from plane.app.serializers import IssueLinkSerializer
-from plane.app.permissions import ProjectEntityPermission, issue_hidden_from_guest
-from plane.db.models import Issue, IssueLink
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.bgtasks.work_item_link_task import crawl_work_item_link_title
-from plane.utils.host import base_host
+from plandy.app.serializers import IssueLinkSerializer
+from plandy.app.permissions import ProjectEntityPermission, issue_hidden_from_guest
+from plandy.db.models import Issue, IssueLink
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.bgtasks.work_item_link_task import crawl_work_item_link_title
+from plandy.utils.host import base_host
 
 
 class IssueLinkViewSet(BaseViewSet):

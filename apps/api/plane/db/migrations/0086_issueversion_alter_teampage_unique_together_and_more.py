@@ -5,7 +5,7 @@ import django.contrib.postgres.fields
 from django.db import migrations, models
 import django.db.models.deletion
 import django.utils.timezone
-import plane.db.models.webhook
+import plandy.db.models.webhook
 import uuid
 
 
@@ -228,8 +228,8 @@ class Migration(migrations.Migration):
             field=models.URLField(
                 max_length=1024,
                 validators=[
-                    plane.db.models.webhook.validate_schema,
-                    plane.db.models.webhook.validate_domain,
+                    plandy.db.models.webhook.validate_schema,
+                    plandy.db.models.webhook.validate_domain,
                 ],
             ),
         ),

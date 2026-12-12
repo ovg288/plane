@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
-// plane package imports
-import type { ICycle, IModule, IProject } from "@plane/types";
-import { Spinner } from "@plane/blocks/spinner";
+// plandy package imports
+import type { ICycle, IModule, IProject } from "@plandy/types";
+import { Spinner } from "@plandy/blocks/spinner";
 // hooks
 import { useAnalytics } from "@/hooks/store/use-analytics";
-// plane web components
+// plandy web components
 import TotalInsights from "../../total-insights";
 import CreatedVsResolved from "../created-vs-resolved";
 import CustomizedInsights from "../customized-insights";

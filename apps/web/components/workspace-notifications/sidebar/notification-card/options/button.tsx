@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { IconButton } from "@makeplane/propel/components/icon-button";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
 // helpers
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";

@@ -3,7 +3,7 @@ import type { Server } from "node:http";
 import { Effect, Layer } from "effect";
 import express from "express";
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
-import { registerController } from "@plane/decorators";
+import { registerController } from "@plandy/decorators";
 
 const SECRET = "test-live-secret";
 const PAGE_ID = "11111111-1111-4111-8111-111111111111";

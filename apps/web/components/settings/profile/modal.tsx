@@ -1,14 +1,14 @@
 import { useCallback } from "react";
-import { CloseOutline } from "@makeplane/propel/icons";
+import { CloseOutline } from "@makeplandy/propel/icons";
 import { observer } from "mobx-react";
 import { useParams } from "react-router";
-// plane imports
-import { Dialog, DialogClose, DialogCloseGroup, DialogContent, DialogTitle } from "@makeplane/propel/components/dialog";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { SelectField } from "@makeplane/propel/components/select-field";
-import { GROUPED_PROFILE_SETTINGS, PROFILE_SETTINGS_CATEGORIES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { Dialog, DialogClose, DialogCloseGroup, DialogContent, DialogTitle } from "@makeplandy/propel/components/dialog";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { SelectField } from "@makeplandy/propel/components/select-field";
+import { GROUPED_PROFILE_SETTINGS, PROFILE_SETTINGS_CATEGORIES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // hooks
 import { useCommandPalette } from "@/hooks/store/use-command-palette";
 // local imports
@@ -17,7 +17,7 @@ import { ProfileSettingsSidebarRoot } from "./sidebar";
 import { ProfileSettingsSidebarWorkspaceOptions } from "./sidebar/workspace-options";
 
 export const ProfileSettingsModal = observer(function ProfileSettingsModal() {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   const { profileTabId } = useParams();
   // store hooks

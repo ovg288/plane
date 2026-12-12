@@ -1,8 +1,8 @@
 // external imports
 import { fileTypeFromBuffer } from "file-type";
-// plane imports
-import type { TFileMetaDataLite, TFileSignedURLResponse } from "@plane/types";
-import { DANGEROUS_EXTENSIONS } from "@plane/constants";
+// plandy imports
+import type { TFileMetaDataLite, TFileSignedURLResponse } from "@plandy/types";
+import { DANGEROUS_EXTENSIONS } from "@plandy/constants";
 
 /**
  * @description Filename validation - checks for double extensions and dangerous patterns

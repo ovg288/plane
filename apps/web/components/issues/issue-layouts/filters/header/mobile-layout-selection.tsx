@@ -1,10 +1,10 @@
-import { Icon as PropelIcon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Button as ButtonChrome } from "@makeplane/propel/elements/button";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
-import { ISSUE_LAYOUTS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { EIssueLayoutTypes } from "@plane/types";
+import { Icon as PropelIcon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Button as ButtonChrome } from "@makeplandy/propel/elements/button";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
+import { ISSUE_LAYOUTS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { EIssueLayoutTypes } from "@plandy/types";
 import { IssueLayoutIcon } from "../../layout-icon";
 
 export function MobileLayoutSelection({

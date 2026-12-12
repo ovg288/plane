@@ -11,11 +11,11 @@ import {
   FloatingPortal,
 } from "@floating-ui/react";
 import type { Editor } from "@tiptap/core";
-import { MenuPopup } from "@makeplane/propel/elements/menu";
-import { MoreHorizontalOutline } from "@makeplane/propel/icons";
+import { MenuPopup } from "@makeplandy/propel/elements/menu";
+import { MoreHorizontalOutline } from "@makeplandy/propel/icons";
 import { useCallback, useEffect, useRef, useState } from "react";
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 // constants
 import { CORE_EXTENSIONS } from "@/constants/extension";
 // extensions

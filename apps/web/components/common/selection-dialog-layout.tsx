@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { Combobox as BaseCombobox } from "@base-ui/react/combobox";
-import { ComboboxSearch, ComboboxSearchInput } from "@makeplane/propel/elements/combobox";
-import { InfoOutline, SearchOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+import { ComboboxSearch, ComboboxSearchInput } from "@makeplandy/propel/elements/combobox";
+import { InfoOutline, SearchOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 
 /**
  * Building blocks for a dialog whose body is an inline `Combobox` picker: a search row, an optional

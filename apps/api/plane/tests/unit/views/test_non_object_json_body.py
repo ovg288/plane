@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,7 +12,7 @@ from rest_framework.parsers import JSONParser
 from rest_framework.request import Request
 from rest_framework.test import APIRequestFactory
 
-from plane.api.views.base import BaseAPIView, BaseViewSet
+from plandy.api.views.base import BaseAPIView, BaseViewSet
 
 _VIEW_CLASSES = [BaseAPIView, BaseViewSet]
 
@@ -35,7 +35,7 @@ def test_scalar_write_body_is_rejected(view_class, method, body):
     request = _request(method, body)
 
     with (
-        patch("plane.api.views.base.TimezoneMixin.initial"),
+        patch("plandy.api.views.base.TimezoneMixin.initial"),
         pytest.raises(ParseError, match="JSON object or array"),
     ):
         view.initial(request)
@@ -49,5 +49,5 @@ def test_object_and_array_bodies_pass(view_class, method, body):
     view = view_class()
     request = _request(method, body)
 
-    with patch("plane.api.views.base.TimezoneMixin.initial"):
+    with patch("plandy.api.views.base.TimezoneMixin.initial"):
         view.initial(request)

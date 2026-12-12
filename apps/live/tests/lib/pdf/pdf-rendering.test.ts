@@ -3,7 +3,7 @@ import type { AddressInfo } from "node:net";
 import { describe, it, expect } from "vitest";
 import { PDFParse } from "pdf-parse";
 import sharp from "sharp";
-import { renderPlaneDocToPdfBuffer } from "@/lib/pdf";
+import { renderPlandyDocToPdfBuffer } from "@/lib/pdf";
 import type { TipTapDocument, PDFExportMetadata } from "@/lib/pdf";
 
 const PDF_HEADER = "%PDF-";
@@ -19,14 +19,14 @@ async function extractPdfText(buffer: Buffer): Promise<string> {
 }
 
 describe("PDF Rendering Integration", () => {
-  describe("renderPlaneDocToPdfBuffer", () => {
+  describe("renderPlandyDocToPdfBuffer", () => {
     it("should render empty document to valid PDF", async () => {
       const doc: TipTapDocument = {
         type: "doc",
         content: [],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
 
       expect(buffer).toBeInstanceOf(Buffer);
       expect(buffer.length).toBeGreaterThan(0);
@@ -44,7 +44,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc, {
+      const buffer = await renderPlandyDocToPdfBuffer(doc, {
         title: "Test Document",
       });
 
@@ -74,7 +74,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Main Heading");
@@ -92,7 +92,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("This is a test paragraph with some content.");
@@ -137,7 +137,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("First item");
@@ -177,7 +177,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Step one");
@@ -219,7 +219,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Completed task");
@@ -240,7 +240,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("const greeting");
@@ -263,7 +263,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("This is a quoted text.");
@@ -327,7 +327,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Header 1");
@@ -352,7 +352,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Before rule");
@@ -384,7 +384,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Normal");
@@ -412,7 +412,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Click");
@@ -433,8 +433,8 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const a4Buffer = await renderPlaneDocToPdfBuffer(doc, { pageSize: "A4" });
-      const letterBuffer = await renderPlaneDocToPdfBuffer(doc, { pageSize: "LETTER" });
+      const a4Buffer = await renderPlandyDocToPdfBuffer(doc, { pageSize: "A4" });
+      const letterBuffer = await renderPlandyDocToPdfBuffer(doc, { pageSize: "LETTER" });
 
       const a4Text = await extractPdfText(a4Buffer);
       const letterText = await extractPdfText(letterBuffer);
@@ -456,8 +456,8 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const portraitBuffer = await renderPlaneDocToPdfBuffer(doc, { pageOrientation: "portrait" });
-      const landscapeBuffer = await renderPlaneDocToPdfBuffer(doc, { pageOrientation: "landscape" });
+      const portraitBuffer = await renderPlandyDocToPdfBuffer(doc, { pageOrientation: "portrait" });
+      const landscapeBuffer = await renderPlandyDocToPdfBuffer(doc, { pageOrientation: "landscape" });
 
       const portraitText = await extractPdfText(portraitBuffer);
       const landscapeText = await extractPdfText(landscapeBuffer);
@@ -478,7 +478,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc, {
+      const buffer = await renderPlandyDocToPdfBuffer(doc, {
         author: "Test Author",
       });
 
@@ -501,7 +501,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc, {
+      const buffer = await renderPlandyDocToPdfBuffer(doc, {
         subject: "Technical Documentation",
       });
 
@@ -539,7 +539,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc, { metadata });
+      const buffer = await renderPlandyDocToPdfBuffer(doc, { metadata });
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Hello");
@@ -619,7 +619,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc, {
+      const buffer = await renderPlandyDocToPdfBuffer(doc, {
         title: "Project Overview",
         author: "Development Team",
         subject: "Technical Documentation",
@@ -695,7 +695,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc);
+      const buffer = await renderPlandyDocToPdfBuffer(doc);
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Level 1");
@@ -720,7 +720,7 @@ describe("PDF Rendering Integration", () => {
         ],
       };
 
-      const buffer = await renderPlaneDocToPdfBuffer(doc, { noAssets: true });
+      const buffer = await renderPlandyDocToPdfBuffer(doc, { noAssets: true });
       const text = await extractPdfText(buffer);
 
       expect(text).toContain("Text after image");
@@ -741,7 +741,7 @@ describe("PDF Rendering Integration", () => {
       await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
       const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/a.png`;
       try {
-        const buffer = await renderPlaneDocToPdfBuffer(buildDoc(url), { metadata: metadata?.(url) });
+        const buffer = await renderPlandyDocToPdfBuffer(buildDoc(url), { metadata: metadata?.(url) });
         return { requests, text: await extractPdfText(buffer) };
       } finally {
         await new Promise((resolve) => server.close(resolve));

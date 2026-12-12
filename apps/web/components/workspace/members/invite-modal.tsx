@@ -1,10 +1,10 @@
 import React from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
-import { useTranslation } from "@plane/i18n";
-import type { IWorkspaceBulkInviteFormData } from "@plane/types";
+// plandy imports
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
+import { useTranslation } from "@plandy/i18n";
+import type { IWorkspaceBulkInviteFormData } from "@plandy/types";
 // components
 import { InvitationModalActions } from "@/components/workspace/invite-modal/actions";
 import { InvitationFields } from "@/components/workspace/invite-modal/fields";

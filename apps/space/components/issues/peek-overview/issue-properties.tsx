@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { DueDateOutline, LabelsOutline, LinkOutline, PriorityOutline, StateOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
+import { DueDateOutline, LabelsOutline, LinkOutline, PriorityOutline, StateOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { IssueBlockDate } from "@/components/issues/issue-layouts/properties/due-date";
 import { IssueBlockLabels } from "@/components/issues/issue-layouts/properties/labels";

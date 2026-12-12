@@ -1,4 +1,4 @@
-import type { TCallbackMentionComponentProps } from "@plane/editor";
+import type { TCallbackMentionComponentProps } from "@plandy/editor";
 // local components
 import { EditorUserMention } from "./user";
 

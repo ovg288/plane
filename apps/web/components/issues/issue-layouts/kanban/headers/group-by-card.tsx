@@ -2,14 +2,14 @@ import React from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // icons
-import { AddOutline, ArrowCollapseOutline, ArrowExpandOutline, CircleOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { TIssue, ISearchIssueResponse, TIssueKanbanFilters, TIssueGroupByOptions } from "@plane/types";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { AddOutline, ArrowCollapseOutline, ArrowExpandOutline, CircleOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssue, ISearchIssueResponse, TIssueKanbanFilters, TIssueGroupByOptions } from "@plandy/types";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // ui
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
 // components
 import { ExistingIssuesListModal } from "@/components/core/modals/existing-issues-list-modal";
 import { CreateUpdateIssueModal } from "@/components/issues/issue-modal/modal";
@@ -46,7 +46,7 @@ export const HeaderGroupByCard = observer(function HeaderGroupByCard(props: IHea
     addIssuesToView,
     isEpic = false,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   const isCollapsed = !!collapsedGroups?.group_by.includes(column_id);
   // states

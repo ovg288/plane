@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,9 +13,9 @@ import pytest
 from django.core.serializers.json import DjangoJSONEncoder
 from django.db import connection
 
-from plane.app.serializers import IssueActivitySerializer
-from plane.bgtasks.notification_task import notifications
-from plane.db.models import (
+from plandy.app.serializers import IssueActivitySerializer
+from plandy.bgtasks.notification_task import notifications
+from plandy.db.models import (
     EmailNotificationLog,
     Issue,
     IssueActivity,
@@ -42,7 +42,7 @@ def _reraise(error):
 @pytest.fixture(autouse=True)
 def raise_task_errors():
     # The task logs and swallows errors; re-raise so "nothing was created" can't pass on a crash.
-    with patch("plane.bgtasks.notification_task.log_exception", side_effect=_reraise):
+    with patch("plandy.bgtasks.notification_task.log_exception", side_effect=_reraise):
         yield
 
 
@@ -58,7 +58,7 @@ def project(db, workspace, create_user):
 def make_member(db, workspace, project):
     def make(project_role):
         unique_id = uuid4().hex[:8]
-        user = User.objects.create(email=f"user-{unique_id}@plane.so", username=f"user_{unique_id}")
+        user = User.objects.create(email=f"user-{unique_id}@plandy.so", username=f"user_{unique_id}")
         WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
         ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=project_role)
         return user

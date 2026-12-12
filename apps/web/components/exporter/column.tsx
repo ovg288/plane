@@ -1,10 +1,10 @@
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Badge } from "@makeplane/propel/components/badge";
-import { AnchorButton } from "@makeplane/propel/components/anchor-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { DownloadOutline } from "@makeplane/propel/icons";
-import type { IExportData } from "@plane/types";
-import { getDate, getFileURL, renderFormattedDate } from "@plane/utils";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { AnchorButton } from "@makeplandy/propel/components/anchor-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { DownloadOutline } from "@makeplandy/propel/icons";
+import type { IExportData } from "@plandy/types";
+import { getDate, getFileURL, renderFormattedDate } from "@plandy/utils";
 
 type RowData = IExportData;
 const checkExpiry = (inputDateString: string) => {

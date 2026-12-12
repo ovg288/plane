@@ -1,4 +1,4 @@
-import { EViewAccess } from "@plane/types";
+import { EViewAccess } from "@plandy/types";
 
 export const VIEW_ACCESS_SPECIFIERS: {
   key: EViewAccess;

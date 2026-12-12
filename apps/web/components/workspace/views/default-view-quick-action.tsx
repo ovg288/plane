@@ -1,17 +1,17 @@
 import { observer } from "mobx-react";
 
-import { useTranslation } from "@plane/i18n";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { LinkOutline, MoreHorizontalOutline, NewTabOutline } from "@makeplane/propel/icons";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
-import { getRenderableItems, resolveItemVariant } from "@plane/blocks/context-menu";
-import { setToast } from "@plane/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { LinkOutline, MoreHorizontalOutline, NewTabOutline } from "@makeplandy/propel/icons";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
+import { getRenderableItems, resolveItemVariant } from "@plandy/blocks/context-menu";
+import { setToast } from "@plandy/blocks/toast";
 // ui
-import type { TStaticViewTypes } from "@plane/types";
-import { copyUrlToClipboard } from "@plane/utils";
+import type { TStaticViewTypes } from "@plandy/types";
+import { copyUrlToClipboard } from "@plandy/utils";
 
 type Props = {
   workspaceSlug: string;

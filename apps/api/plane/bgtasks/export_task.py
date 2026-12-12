@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,11 +19,11 @@ from django.utils import timezone
 from django.db.models import Prefetch, Q
 
 # Module imports
-from plane.app.permissions import ROLE, visible_relation_prefetches
-from plane.db.models import ExporterHistory, Issue, IssueAssignee, IssueComment, IssueSubscriber
-from plane.utils.exception_logger import log_exception
-from plane.utils.porters.exporter import DataExporter
-from plane.utils.porters.serializers.issue import IssueExportSerializer
+from plandy.app.permissions import ROLE, visible_relation_prefetches
+from plandy.db.models import ExporterHistory, Issue, IssueAssignee, IssueComment, IssueSubscriber
+from plandy.utils.exception_logger import log_exception
+from plandy.utils.porters.exporter import DataExporter
+from plandy.utils.porters.serializers.issue import IssueExportSerializer
 
 
 def create_zip_file(files: List[tuple[str, str | bytes]]) -> io.BytesIO:

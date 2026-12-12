@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import type { KeyboardEvent, ReactNode } from "react";
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 
 export type TActivityTab<K extends string = string> = {
   key: K;

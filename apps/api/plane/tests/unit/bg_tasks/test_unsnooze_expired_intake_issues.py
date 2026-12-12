@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,11 +9,11 @@ from datetime import datetime, timedelta, timezone as dt_timezone
 import pytest
 from django.utils import timezone
 
-from plane.api.serializers import IntakeIssueUpdateSerializer
-from plane.app.serializers import IntakeIssueSerializer
-from plane.bgtasks.issue_automation_task import unsnooze_expired_intake_issues
-from plane.db.models import Intake, IntakeIssue, Issue, Project, State
-from plane.db.models.intake import IntakeIssueStatus
+from plandy.api.serializers import IntakeIssueUpdateSerializer
+from plandy.app.serializers import IntakeIssueSerializer
+from plandy.bgtasks.issue_automation_task import unsnooze_expired_intake_issues
+from plandy.db.models import Intake, IntakeIssue, Issue, Project, State
+from plandy.db.models.intake import IntakeIssueStatus
 
 pytestmark = pytest.mark.unit
 

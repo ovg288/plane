@@ -1,16 +1,16 @@
 import { useMemo, useState, useRef } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel, SETTINGS_DOCS_URLS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { SearchOutline } from "@makeplane/propel/icons";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import type { IIssueLabel } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel, SETTINGS_DOCS_URLS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { SearchOutline } from "@makeplandy/propel/icons";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import type { IIssueLabel } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
 import type { TLabelOperationsCallbacks } from "@/components/labels";
 import {
   CreateUpdateLabelInline,
@@ -34,7 +34,7 @@ export const ProjectSettingsLabelList = observer(function ProjectSettingsLabelLi
   const [isUpdating, setIsUpdating] = useState(false);
   const [selectDeleteLabel, setSelectDeleteLabel] = useState<IIssueLabel | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { projectLabels, updateLabelPosition, projectLabelsTree, createLabel, updateLabel } = useLabel();

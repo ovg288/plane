@@ -1,7 +1,7 @@
-import { Swatch } from "@makeplane/propel/elements/swatch";
-import { useTranslation } from "@plane/i18n";
+import { Swatch } from "@makeplandy/propel/elements/swatch";
+import { useTranslation } from "@plandy/i18n";
 import { LabelPropertyIcon } from "../../icons/properties/label-icon";
-import type { TPaginatedResponse } from "@plane/types";
+import type { TPaginatedResponse } from "@plandy/types";
 import { Select } from "../../select/select";
 import type { SelectPaginationParams, SelectTooltip, SelectVariant } from "../../select/types";
 import { splitSelectVariant } from "../../select/utils";

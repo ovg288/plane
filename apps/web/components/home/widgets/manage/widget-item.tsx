@@ -12,14 +12,14 @@ import { attachInstruction } from "@atlaskit/pragmatic-drag-and-drop-hitbox/tree
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import { createRoot } from "react-dom/client";
-// plane types
-import { useTranslation } from "@plane/i18n";
-import type { InstructionType } from "@plane/types";
-// plane ui
-import { Switch } from "@makeplane/propel/components/switch";
-import { DropIndicator } from "@plane/blocks/common";
-// plane utils
-import { cn } from "@plane/utils";
+// plandy types
+import { useTranslation } from "@plandy/i18n";
+import type { InstructionType } from "@plandy/types";
+// plandy ui
+import { Switch } from "@makeplandy/propel/components/switch";
+import { DropIndicator } from "@plandy/blocks/common";
+// plandy utils
+import { cn } from "@plandy/utils";
 // hooks
 import { useHome } from "@/hooks/store/use-home";
 import { HOME_WIDGETS_LIST } from "../../home-dashboard-widgets";

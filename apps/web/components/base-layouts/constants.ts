@@ -1,5 +1,5 @@
-import { BoardOutline, ListOutline, TimelineOutline } from "@makeplane/propel/icons";
-import type { IBaseLayoutConfig } from "@plane/types";
+import { BoardOutline, ListOutline, TimelineOutline } from "@makeplandy/propel/icons";
+import type { IBaseLayoutConfig } from "@plandy/types";
 
 export const BASE_LAYOUTS: IBaseLayoutConfig[] = [
   {

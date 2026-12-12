@@ -48,7 +48,7 @@ We use **Turbo** for build system orchestration.
   ```
 - Or from root:
   ```bash
-  pnpm --filter @plane/codemods run test
+  pnpm --filter @plandy/codemods run test
   ```
 
 ## Docker

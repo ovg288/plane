@@ -14,22 +14,22 @@ import {
   ModuleOutline,
   StartDateOutline,
   SubWorkItemsOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 // i18n
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { LabelPropertyIcon, PriorityIcon, StateGroupIcon } from "@plane/blocks/icons";
-import type { DateRangeValue } from "@plane/blocks/property-select";
-import { DateRangeSelect, DateSelect } from "@plane/blocks/property-select";
-import type { WorkItemPropertyEntry } from "@plane/blocks/work-item-properties";
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { LabelPropertyIcon, PriorityIcon, StateGroupIcon } from "@plandy/blocks/icons";
+import type { DateRangeValue } from "@plandy/blocks/property-select";
+import { DateRangeSelect, DateSelect } from "@plandy/blocks/property-select";
+import type { WorkItemPropertyEntry } from "@plandy/blocks/work-item-properties";
 import {
   getWorkItemPropertyHidePriority,
   PropertiesOverflowRow,
   WorkItemPropertiesList,
   WorkItemPropertyCountChip,
-} from "@plane/blocks/work-item-properties";
-import { ISSUE_PRIORITIES } from "@plane/constants";
-import type { TIssue, IIssueDisplayProperties, TIssuePriorities } from "@plane/types";
+} from "@plandy/blocks/work-item-properties";
+import { ISSUE_PRIORITIES } from "@plandy/constants";
+import type { TIssue, IIssueDisplayProperties, TIssuePriorities } from "@plandy/types";
 // ui
 import {
   getDate,
@@ -37,7 +37,7 @@ import {
   renderFormattedPayloadDate,
   generateWorkItemLink,
   getIssueDueDateClassName,
-} from "@plane/utils";
+} from "@plandy/utils";
 // components
 import { CycleSelect } from "@/components/dropdowns/cycle/cycle-select";
 import { EstimateSelect, getEstimatePointDisplayValue } from "@/components/dropdowns/estimate/estimate-select";

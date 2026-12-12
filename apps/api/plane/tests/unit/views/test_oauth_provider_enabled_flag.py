@@ -1,15 +1,15 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 from django.test import RequestFactory
 
-from plane.authentication.adapter.error import AUTHENTICATION_ERROR_CODES, AuthenticationException
-from plane.authentication.provider.oauth.gitea import GiteaOAuthProvider
-from plane.authentication.provider.oauth.github import GitHubOAuthProvider
-from plane.authentication.provider.oauth.gitlab import GitLabOAuthProvider
-from plane.authentication.provider.oauth.google import GoogleOAuthProvider
+from plandy.authentication.adapter.error import AUTHENTICATION_ERROR_CODES, AuthenticationException
+from plandy.authentication.provider.oauth.gitea import GiteaOAuthProvider
+from plandy.authentication.provider.oauth.github import GitHubOAuthProvider
+from plandy.authentication.provider.oauth.gitlab import GitLabOAuthProvider
+from plandy.authentication.provider.oauth.google import GoogleOAuthProvider
 
 PROVIDERS = [
     ("GOOGLE", GoogleOAuthProvider),

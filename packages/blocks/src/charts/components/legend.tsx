@@ -1,8 +1,8 @@
 import React from "react";
 import type { LegendProps } from "recharts";
-// plane imports
-import type { TChartLegend } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import type { TChartLegend } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 export const getLegendProps = (args: TChartLegend): LegendProps => {
   const { align, layout, verticalAlign } = args;

@@ -1,12 +1,12 @@
 import { isEmpty } from "lodash-es";
 import { observer } from "mobx-react";
-import { MenuSeparator } from "@makeplane/propel/components/menu";
+import { MenuSeparator } from "@makeplandy/propel/components/menu";
 import type {
   IIssueDisplayFilterOptions,
   IIssueDisplayProperties,
   ILayoutDisplayFiltersOptions,
   TIssueGroupByOptions,
-} from "@plane/types";
+} from "@plandy/types";
 // components
 import {
   FilterDisplayProperties,

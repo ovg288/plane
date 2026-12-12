@@ -1,9 +1,9 @@
 import { action, observable, runInAction, makeObservable } from "mobx";
-// plane internal packages
-import type { TUserStatus } from "@plane/constants";
-import { EUserStatus } from "@plane/constants";
-import { AuthService, UserService } from "@plane/services";
-import type { IUser } from "@plane/types";
+// plandy internal packages
+import type { TUserStatus } from "@plandy/constants";
+import { EUserStatus } from "@plandy/constants";
+import { AuthService, UserService } from "@plandy/services";
+import type { IUser } from "@plandy/types";
 // root store
 import type { RootStore } from "@/store/root.store";
 

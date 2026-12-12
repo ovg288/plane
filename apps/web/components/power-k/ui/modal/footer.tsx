@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Switch } from "@makeplane/propel/components/switch";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Switch } from "@makeplandy/propel/components/switch";
 
 type Props = {
   isWorkspaceLevel: boolean;

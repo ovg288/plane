@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
 // hooks
-import { Switch } from "@makeplane/propel/components/switch";
-import type { TInstanceAuthenticationMethodKeys } from "@plane/types";
+import { Switch } from "@makeplandy/propel/components/switch";
+import type { TInstanceAuthenticationMethodKeys } from "@plandy/types";
 import { useInstance } from "@/hooks/store";
 // ui
 // types

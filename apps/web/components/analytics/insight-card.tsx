@@ -1,8 +1,8 @@
-// plane package imports
+// plandy package imports
 import React from "react";
-import type { IAnalyticsResponseFields } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
-import { cn } from "@plane/utils";
+import type { IAnalyticsResponseFields } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
+import { cn } from "@plandy/utils";
 
 export type InsightCardProps = {
   data?: IAnalyticsResponseFields;

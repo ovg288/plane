@@ -2,9 +2,9 @@ import { FloatingOverlay } from "@floating-ui/react";
 import type { SuggestionProps } from "@tiptap/suggestion";
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from "react";
 // propel imports
-import { SuggestionMenu, SuggestionMenuGroup, SuggestionMenuLabel } from "@makeplane/propel/elements/suggestion-menu";
-// plane imports
-import { useOutsideClickDetector } from "@plane/hooks";
+import { SuggestionMenu, SuggestionMenuGroup, SuggestionMenuLabel } from "@makeplandy/propel/elements/suggestion-menu";
+// plandy imports
+import { useOutsideClickDetector } from "@plandy/hooks";
 // helpers
 import { DROPDOWN_NAVIGATION_KEYS, getNextValidIndex } from "@/helpers/tippy";
 // types

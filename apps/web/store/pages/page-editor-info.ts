@@ -1,6 +1,6 @@
 import { action, makeObservable, observable, runInAction } from "mobx";
-// plane imports
-import type { EditorRefApi, TEditorAsset } from "@plane/editor";
+// plandy imports
+import type { EditorRefApi, TEditorAsset } from "@plandy/editor";
 
 export type TPageEditorInstance = {
   // observables

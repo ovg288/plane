@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,7 +16,7 @@ from unittest import mock
 import pytest
 from rest_framework import status
 
-from plane.db.models import Intake, IntakeIssue
+from plandy.db.models import Intake, IntakeIssue
 
 
 def _projects_url(workspace):
@@ -46,7 +46,7 @@ class TestProjectCreateIntake:
         assert not Intake.objects.filter(project_id=project_id).exists()
 
     @pytest.mark.django_db
-    @mock.patch("plane.api.views.intake.issue_activity")
+    @mock.patch("plandy.api.views.intake.issue_activity")
     def test_intake_work_item_can_be_submitted_after_create(self, activity, api_key_client, workspace):
         project_id = _create_project(api_key_client, workspace, intake_view=True)
 

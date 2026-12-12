@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,10 +8,10 @@ import ssl
 import pytest
 from redis import Connection, SSLConnection
 
-from plane.settings.common import _redis_ssl_kwargs
-from plane.settings.redis import redis_instance
+from plandy.settings.common import _redis_ssl_kwargs
+from plandy.settings.redis import redis_instance
 
-CA_BUNDLE = "/etc/plane/redis-ca.pem"
+CA_BUNDLE = "/etc/plandy/redis-ca.pem"
 
 
 @pytest.fixture
@@ -51,7 +51,7 @@ class TestRedisSslKwargs:
         redis_tls_env.setenv("REDIS_URL", "rediss://cache.example:6380/0")
         redis_tls_env.setenv("REDIS_SSL_CA_CERTS", CA_BUNDLE)
 
-        options = runpy.run_module("plane.settings.common")["CACHES"]["default"]["OPTIONS"]
+        options = runpy.run_module("plandy.settings.common")["CACHES"]["default"]["OPTIONS"]
 
         assert options["CONNECTION_POOL_KWARGS"] == {
             "ssl_cert_reqs": "required",
@@ -65,7 +65,7 @@ class TestRedisInstance:
     @pytest.mark.parametrize("scheme", ["redis", "rediss"])
     def test_preserves_and_decodes_url_credentials(self, settings, scheme):
         settings.REDIS_SSL = scheme == "rediss"
-        settings.REDIS_URL = f"{scheme}://plane%2Buser:p%40ss%2Fword%3F%23@cache.example:6380/4"
+        settings.REDIS_URL = f"{scheme}://plandy%2Buser:p%40ss%2Fword%3F%23@cache.example:6380/4"
 
         with redis_instance() as client:
             pool = client.connection_pool
@@ -73,7 +73,7 @@ class TestRedisInstance:
             assert {key: connection.get(key) for key in ("host", "port", "username", "password", "db")} == {
                 "host": "cache.example",
                 "port": 6380,
-                "username": "plane+user",
+                "username": "plandy+user",
                 "password": "p@ss/word?#",
                 "db": 4,
             }
@@ -169,7 +169,7 @@ class TestRedisInstance:
     @pytest.mark.filterwarnings("ignore::RuntimeWarning")
     def test_tls_url_options_control_verification(self, settings, redis_tls_env, query, cert_reqs):
         redis_tls_env.setenv("REDIS_URL", f"rediss://host:6380/0?{query}")
-        common = runpy.run_module("plane.settings.common")
+        common = runpy.run_module("plandy.settings.common")
         settings.REDIS_SSL = common["REDIS_SSL"]
         settings.REDIS_URL = common["REDIS_URL"]
         settings.REDIS_SSL_KWARGS = common["REDIS_SSL_KWARGS"]

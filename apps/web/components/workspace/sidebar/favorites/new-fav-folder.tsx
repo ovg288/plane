@@ -3,13 +3,13 @@ import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import type { SubmitHandler } from "react-hook-form";
 import { Controller, useForm } from "react-hook-form";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-// plane helpers
-// plane ui
-import { FavoriteFolderIcon } from "@plane/blocks/icons";
-import { setToast } from "@plane/blocks/toast";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+// plandy helpers
+// plandy ui
+import { FavoriteFolderIcon } from "@plandy/blocks/icons";
+import { setToast } from "@plandy/blocks/toast";
 
 // hooks
 import { useFavorite } from "@/hooks/store/use-favorite";

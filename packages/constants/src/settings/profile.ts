@@ -1,5 +1,5 @@
-// plane imports
-import type { TProfileSettingsTabs } from "@plane/types";
+// plandy imports
+import type { TProfileSettingsTabs } from "@plandy/types";
 
 export enum PROFILE_SETTINGS_CATEGORY {
   YOUR_PROFILE = "your profile",

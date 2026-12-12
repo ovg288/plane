@@ -1,10 +1,10 @@
-import { MailOutline, PlusCircleOutline } from "@makeplane/propel/icons";
+import { MailOutline, PlusCircleOutline } from "@makeplandy/propel/icons";
 import { observer } from "mobx-react";
-// plane imports
-import { List } from "@makeplane/propel/components/list";
-import { WorkspaceAvatar } from "@makeplane/propel/components/workspace-avatar";
-import { useTranslation } from "@plane/i18n";
-import { getFileURL } from "@plane/utils";
+// plandy imports
+import { List } from "@makeplandy/propel/components/list";
+import { WorkspaceAvatar } from "@makeplandy/propel/components/workspace-avatar";
+import { useTranslation } from "@plandy/i18n";
+import { getFileURL } from "@plandy/utils";
 // components
 import { SettingsSidebarItem } from "@/components/settings/sidebar/item";
 import { SettingsSidebarSectionHeading } from "@/components/settings/sidebar/section-heading";

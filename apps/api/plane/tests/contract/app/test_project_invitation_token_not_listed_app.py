@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,10 +19,10 @@ from django.urls import reverse
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Project, ProjectMemberInvite
-from plane.tests.factories import UserFactory
+from plandy.db.models import Project, ProjectMemberInvite
+from plandy.tests.factories import UserFactory
 
-INVITEE_EMAIL = "invitee@plane.so"
+INVITEE_EMAIL = "invitee@plandy.so"
 
 
 @pytest.mark.contract

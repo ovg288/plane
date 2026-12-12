@@ -1,19 +1,19 @@
 //ui
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
 import {
   ChevronDownOutline,
   EraserOutline,
   SortAscendingOutline,
   SortDescendingOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 // constants
-import { SPREADSHEET_PROPERTY_DETAILS } from "@plane/constants";
+import { SPREADSHEET_PROPERTY_DETAILS } from "@plandy/constants";
 // i18n
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { IIssueDisplayFilterOptions, IIssueDisplayProperties, TIssueOrderByOptions } from "@plane/types";
-import { Row } from "@plane/blocks/layout";
+import type { IIssueDisplayFilterOptions, IIssueDisplayProperties, TIssueOrderByOptions } from "@plandy/types";
+import { Row } from "@plandy/blocks/layout";
 import useLocalStorage from "@/hooks/use-local-storage";
 import { SpreadSheetPropertyIcon } from "../../utils";
 

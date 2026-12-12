@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,14 +17,14 @@ from django.views.decorators.gzip import gzip_page
 from rest_framework import status
 from rest_framework.response import Response
 
-from plane.app.permissions import ProjectEntityPermission
-from plane.app.serializers import (
+from plandy.app.permissions import ProjectEntityPermission
+from plandy.app.serializers import (
     IssueFlatSerializer,
     IssueSerializer,
     IssueDetailSerializer,
 )
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Issue,
     FileAsset,
     IssueLink,
@@ -32,22 +32,22 @@ from plane.db.models import (
     IssueReaction,
     CycleIssue,
 )
-from plane.utils.grouper import (
+from plandy.utils.grouper import (
     issue_group_values,
     issue_on_results,
     issue_queryset_grouper,
 )
-from plane.utils.issue_filters import issue_filters
-from plane.utils.order_queryset import order_issue_queryset
-from plane.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
-from plane.app.permissions import allow_permission, ROLE, visible_relation_prefetches
-from plane.utils.error_codes import ERROR_CODES
-from plane.utils.host import base_host
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.order_queryset import order_issue_queryset
+from plandy.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
+from plandy.app.permissions import allow_permission, ROLE, visible_relation_prefetches
+from plandy.utils.error_codes import ERROR_CODES
+from plandy.utils.host import base_host
 
 # Module imports
 from .. import BaseViewSet, BaseAPIView
-from plane.utils.filters import ComplexFilterBackend
-from plane.utils.filters import IssueFilterSet
+from plandy.utils.filters import ComplexFilterBackend
+from plandy.utils.filters import IssueFilterSet
 
 
 class IssueArchiveViewSet(BaseViewSet):

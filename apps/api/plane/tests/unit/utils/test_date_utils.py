@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 import pytest
 
-from plane.utils.date_utils import get_analytics_date_range, get_chart_period_range
+from plandy.utils.date_utils import get_analytics_date_range, get_chart_period_range
 
 TODAY = date(2026, 9, 14)
 WINDOW_DAYS = {"yesterday": 1, "last_7_days": 7, "last_30_days": 30, "last_3_months": 90}
@@ -21,7 +21,7 @@ def _span(start, end):
 @pytest.fixture(autouse=True)
 def frozen_today():
     with patch(
-        "plane.utils.date_utils.timezone.now",
+        "plandy.utils.date_utils.timezone.now",
         return_value=datetime(2026, 9, 14, 12, 0, tzinfo=dt_timezone.utc),
     ):
         yield

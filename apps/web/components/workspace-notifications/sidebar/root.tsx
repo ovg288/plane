@@ -1,13 +1,13 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { Tab, Tabs, TabsList, TabsPanel } from "@makeplane/propel/components/tabs";
-import type { TNotificationTab } from "@plane/constants";
-import { NOTIFICATION_TABS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { cn, getNumberCount } from "@plane/utils";
+// plandy imports
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { Tab, Tabs, TabsList, TabsPanel } from "@makeplandy/propel/components/tabs";
+import type { TNotificationTab } from "@plandy/constants";
+import { NOTIFICATION_TABS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { cn, getNumberCount } from "@plandy/utils";
 // hooks
 import { useWorkspaceNotifications } from "@/hooks/store/notifications";
 import { useWorkspace } from "@/hooks/store/use-workspace";

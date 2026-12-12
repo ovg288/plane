@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,7 +19,7 @@ from rest_framework.permissions import AllowAny
 
 # Module imports
 from ..base import BaseAPIView
-from plane.db.models import (
+from plandy.db.models import (
     DraftIssue,
     FileAsset,
     Issue,
@@ -32,12 +32,12 @@ from plane.db.models import (
     Workspace,
     WorkspaceMember,
 )
-from plane.settings.storage import S3Storage
-from plane.app.permissions import allow_permission, ROLE
-from plane.utils.cache import invalidate_cache_directly
-from plane.utils.path_validator import sanitize_filename
-from plane.bgtasks.storage_metadata_task import get_asset_object_metadata
-from plane.throttles.asset import AssetRateThrottle
+from plandy.settings.storage import S3Storage
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.utils.cache import invalidate_cache_directly
+from plandy.utils.path_validator import sanitize_filename
+from plandy.bgtasks.storage_metadata_task import get_asset_object_metadata
+from plandy.throttles.asset import AssetRateThrottle
 
 
 def get_owning_project_ids(asset):

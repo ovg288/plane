@@ -1,16 +1,16 @@
 import { useState, useRef } from "react";
 import { observer } from "mobx-react";
 
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { AddOutline, ChevronDownOutline } from "@makeplane/propel/icons";
-// plane imports
-import { StateGroupIcon } from "@plane/blocks/icons";
-import { EIconSize } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { IState, TStateGroups, TStateOperationsCallbacks } from "@plane/types";
-import { cn } from "@plane/utils";
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { AddOutline, ChevronDownOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import { EIconSize } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { IState, TStateGroups, TStateOperationsCallbacks } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // components
 import { StateList, StateCreate } from "@/components/project-states";
 
@@ -42,7 +42,7 @@ export const GroupItem = observer(function GroupItem(props: TGroupItem) {
   } = props;
   // refs
   const dropElementRef = useRef<HTMLDivElement | null>(null);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // state
   const [createState, setCreateState] = useState(false);

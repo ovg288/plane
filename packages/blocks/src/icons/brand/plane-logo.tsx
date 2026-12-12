@@ -1,8 +1,8 @@
 import * as React from "react";
 
-export type PlaneLogoProps = React.ComponentPropsWithoutRef<"svg">;
+export type PlandyLogoProps = React.ComponentPropsWithoutRef<"svg">;
 
-export function PlaneLogo({ width = "85", height = "52", className, color = "currentColor" }: PlaneLogoProps) {
+export function PlandyLogo({ width = "85", height = "52", className, color = "currentColor" }: PlandyLogoProps) {
   return (
     <svg
       width={width}

@@ -1,4 +1,4 @@
-import { API_BASE_URL } from "@plane/constants";
+import { API_BASE_URL } from "@plandy/constants";
 import type {
   GithubRepositoriesResponse,
   IProjectUserPropertiesResponse,
@@ -6,10 +6,10 @@ import type {
   TProjectAnalyticsCount,
   TProjectAnalyticsCountParams,
   TProjectIssuesSearchParams,
-} from "@plane/types";
+} from "@plandy/types";
 // helpers
-// plane web types
-import type { TProject, TPartialProject } from "@plane/types";
+// plandy web types
+import type { TProject, TPartialProject } from "@plandy/types";
 // services
 import { APIService } from "@/services/api.service";
 

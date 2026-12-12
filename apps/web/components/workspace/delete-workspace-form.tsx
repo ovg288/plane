@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// Plane Imports
-import { useTranslation } from "@plane/i18n";
-import { TypeToConfirmDialog } from "@plane/blocks/dialog";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspace } from "@plane/types";
+// Plandy Imports
+import { useTranslation } from "@plandy/i18n";
+import { TypeToConfirmDialog } from "@plandy/blocks/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspace } from "@plandy/types";
 // hooks
 import { useWorkspace } from "@/hooks/store/use-workspace";
 import { useUserSettings } from "@/hooks/store/user";

@@ -1,6 +1,6 @@
 import type { AxiosInstance } from "axios";
 import { create } from "axios";
-import { normalizeAPIRequestURL } from "@plane/services";
+import { normalizeAPIRequestURL } from "@plandy/services";
 import { env } from "@/env";
 import { AppError } from "@/lib/errors";
 

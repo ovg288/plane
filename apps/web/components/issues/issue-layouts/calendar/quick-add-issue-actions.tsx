@@ -3,14 +3,14 @@ import { differenceInCalendarDays } from "date-fns/differenceInCalendarDays";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 
-import { useTranslation } from "@plane/i18n";
-// plane imports
-import { AddOutline } from "@makeplane/propel/icons";
-import { setPromiseToast } from "@plane/blocks/toast";
-import type { ISearchIssueResponse, TIssue } from "@plane/types";
-import { EIssueLayoutTypes } from "@plane/types";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { cn } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+// plandy imports
+import { AddOutline } from "@makeplandy/propel/icons";
+import { setPromiseToast } from "@plandy/blocks/toast";
+import type { ISearchIssueResponse, TIssue } from "@plandy/types";
+import { EIssueLayoutTypes } from "@plandy/types";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { cn } from "@plandy/utils";
 // components
 import { ExistingIssuesListModal } from "@/components/core/modals/existing-issues-list-modal";
 // hooks

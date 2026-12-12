@@ -1,17 +1,17 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { Tab, Tabs, TabsList } from "@makeplane/propel/components/tabs";
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
-// plane helpers
-import { MODULE_VIEW_LAYOUTS } from "@plane/constants";
+import { Tab, Tabs, TabsList } from "@makeplandy/propel/components/tabs";
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
+// plandy helpers
+import { MODULE_VIEW_LAYOUTS } from "@plandy/constants";
 // types
-import { useTranslation } from "@plane/i18n";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TModuleFilters } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TModuleFilters } from "@plandy/types";
 // ui
-import { calculateTotalFilters } from "@plane/utils";
-// plane utils
+import { calculateTotalFilters } from "@plandy/utils";
+// plandy utils
 // components
 import { ModuleOrderByDropdown } from "@/components/modules/dropdowns";
 // constants

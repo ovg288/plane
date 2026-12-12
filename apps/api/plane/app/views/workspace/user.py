@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -29,17 +29,17 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.response import Response
 
-from plane.app.permissions import ROLE, WorkspaceEntityPermission, WorkspaceViewerPermission
+from plandy.app.permissions import ROLE, WorkspaceEntityPermission, WorkspaceViewerPermission
 
 # Module imports
-from plane.app.serializers import (
+from plandy.app.serializers import (
     IssueActivitySerializer,
     ProjectMemberSerializer,
     WorkSpaceSerializer,
     WorkspaceUserPropertiesSerializer,
 )
-from plane.app.views.base import BaseAPIView
-from plane.db.models import (
+from plandy.app.views.base import BaseAPIView
+from plandy.db.models import (
     CycleIssue,
     Issue,
     IssueActivity,
@@ -53,16 +53,16 @@ from plane.db.models import (
     WorkspaceMember,
     WorkspaceUserProperties,
 )
-from plane.utils.grouper import (
+from plandy.utils.grouper import (
     issue_group_values,
     issue_on_results,
     issue_queryset_grouper,
 )
-from plane.utils.issue_filters import issue_filters
-from plane.utils.order_queryset import ACTIVITY_ORDER_BY_ALLOWLIST, order_issue_queryset, sanitize_order_by
-from plane.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
-from plane.utils.filters import ComplexFilterBackend
-from plane.utils.filters import IssueFilterSet
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.order_queryset import ACTIVITY_ORDER_BY_ALLOWLIST, order_issue_queryset, sanitize_order_by
+from plandy.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
+from plandy.utils.filters import ComplexFilterBackend
+from plandy.utils.filters import IssueFilterSet
 
 
 def _visible_issues_q(user, prefix=""):

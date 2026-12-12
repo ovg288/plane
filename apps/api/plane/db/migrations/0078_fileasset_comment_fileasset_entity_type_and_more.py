@@ -3,7 +3,7 @@
 from django.conf import settings
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.asset
+import plandy.db.models.asset
 
 
 class Migration(migrations.Migration):
@@ -158,7 +158,7 @@ class Migration(migrations.Migration):
             model_name="fileasset",
             name="asset",
             field=models.FileField(
-                max_length=800, upload_to=plane.db.models.asset.get_upload_path
+                max_length=800, upload_to=plandy.db.models.asset.get_upload_path
             ),
         ),
         migrations.AlterField(

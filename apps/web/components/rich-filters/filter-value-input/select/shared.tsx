@@ -1,5 +1,5 @@
-// plane imports
-import type { TSupportedFilterFieldConfigs, IFilterOption, TFilterValue } from "@plane/types";
+// plandy imports
+import type { TSupportedFilterFieldConfigs, IFilterOption, TFilterValue } from "@plandy/types";
 
 type TLoadOptionsProps<V extends TFilterValue> = {
   config: TSupportedFilterFieldConfigs<V>;

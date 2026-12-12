@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { MenuCheckboxItem, MenuSeparator } from "@makeplane/propel/components/menu";
-import { PROJECT_CREATED_AT_FILTER_OPTIONS } from "@plane/constants";
-import type { TProjectDisplayFilters, TProjectFilters } from "@plane/types";
+// plandy imports
+import { MenuCheckboxItem, MenuSeparator } from "@makeplandy/propel/components/menu";
+import { PROJECT_CREATED_AT_FILTER_OPTIONS } from "@plandy/constants";
+import type { TProjectDisplayFilters, TProjectFilters } from "@plandy/types";
 // components
 import { DateFilterSubmenu, isCustomDateFilterValue } from "@/components/common/filters/date-filter-submenu";
 import { MemberFilterSubmenu } from "@/components/common/filters/member-filter-submenu";

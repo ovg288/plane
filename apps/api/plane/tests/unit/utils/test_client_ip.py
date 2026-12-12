@@ -1,11 +1,11 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 from django.test import RequestFactory, override_settings
 
-from plane.utils.ip_address import get_client_ip
+from plandy.utils.ip_address import get_client_ip
 
 
 def _req(xff=None, remote="10.0.0.1"):

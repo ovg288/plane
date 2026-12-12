@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,8 +11,8 @@ from unittest import mock
 import pytest
 from django.utils import timezone
 
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Cycle,
     Estimate,
     EstimatePoint,
@@ -39,10 +39,10 @@ def scope(db, workspace, create_user):
     ProjectMember.objects.create(project=project, member=create_user, workspace=workspace, role=20)
 
     # Same workspace, but not a member of this project
-    bystander = User.objects.create(email="bystander@plane.so", username="bystander", display_name="bystander-name")
+    bystander = User.objects.create(email="bystander@plandy.so", username="bystander", display_name="bystander-name")
     WorkspaceMember.objects.create(workspace=workspace, member=bystander, role=15)
 
-    outsider = User.objects.create(email="outsider@plane.so", username="outsider", display_name="outsider-name")
+    outsider = User.objects.create(email="outsider@plandy.so", username="outsider", display_name="outsider-name")
     other_ws = Workspace.objects.create(name="Other", owner=outsider, slug="other-ws")
     WorkspaceMember.objects.create(workspace=other_ws, member=outsider, role=20)
     other_project = Project.objects.create(name="Other", identifier="OTH", workspace=other_ws, created_by=outsider)
@@ -129,12 +129,12 @@ def test_relation_activity_skips_activity_issue_outside_project(scope):
     [
         (
             "session_client",
-            "plane.app.views.issue.relation",
+            "plandy.app.views.issue.relation",
             "/api/workspaces/{slug}/projects/{project}/issues/{issue}/issue-relation/",
         ),
         (
             "api_key_client",
-            "plane.api.views.issue",
+            "plandy.api.views.issue",
             "/api/v1/workspaces/{slug}/projects/{project}/work-items/{issue}/relations/",
         ),
     ],
@@ -233,7 +233,7 @@ def test_estimate_activity_skips_points_outside_project(scope):
 
 def test_assignee_removal_recorded_for_deactivated_member(scope):
     workspace = scope["project"].workspace
-    former = User.objects.create(email="former@plane.so", username="former", display_name="former-name")
+    former = User.objects.create(email="former@plandy.so", username="former", display_name="former-name")
     WorkspaceMember.objects.create(workspace=workspace, member=former, role=15, is_active=False)
     ProjectMember.objects.create(project=scope["project"], member=former, workspace=workspace, role=15, is_active=False)
 

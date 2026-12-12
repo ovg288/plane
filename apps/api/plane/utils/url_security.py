@@ -1,11 +1,11 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 """
 SSRF-safe outbound HTTP client.
 
-The validators in :mod:`plane.utils.ip_address` resolve a hostname and confirm
+The validators in :mod:`plandy.utils.ip_address` resolve a hostname and confirm
 that none of its addresses point at internal infrastructure. On their own they
 are vulnerable to DNS rebinding (TOCTOU): the validator resolves the name, but
 ``requests`` resolves it a *second* time when it actually connects, and an
@@ -34,7 +34,7 @@ import requests
 from requests.adapters import HTTPAdapter
 
 # Module imports
-from plane.utils.ip_address import resolve_and_validate
+from plandy.utils.ip_address import resolve_and_validate
 
 # 3xx status codes that carry a Location we may follow.
 _REDIRECT_STATUSES = {301, 302, 303, 307, 308}

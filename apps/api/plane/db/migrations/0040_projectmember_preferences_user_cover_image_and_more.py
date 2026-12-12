@@ -3,7 +3,7 @@
 from django.conf import settings
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.project
+import plandy.db.models.project
 import uuid
 
 
@@ -17,7 +17,7 @@ class Migration(migrations.Migration):
             model_name="projectmember",
             name="preferences",
             field=models.JSONField(
-                default=plane.db.models.project.get_default_preferences
+                default=plandy.db.models.project.get_default_preferences
             ),
         ),
         migrations.AddField(

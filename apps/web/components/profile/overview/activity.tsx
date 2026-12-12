@@ -2,16 +2,16 @@ import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import useSWR from "swr";
 // ui
-import { useTranslation } from "@plane/i18n";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { Card } from "@plane/blocks/card";
-import { Loader } from "@plane/blocks/skeleton";
-import { calculateTimeAgo, getFileURL } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { Card } from "@plandy/blocks/card";
+import { Loader } from "@plandy/blocks/skeleton";
+import { calculateTimeAgo, getFileURL } from "@plandy/utils";
 // components
 import { ActivityMessage, IssueLink } from "@/components/core/activity";
 // constants
-import { USER_PROFILE_ACTIVITY } from "@plane/constants";
+import { USER_PROFILE_ACTIVITY } from "@plandy/constants";
 // helpers
 // hooks
 import { useUser } from "@/hooks/store/user";

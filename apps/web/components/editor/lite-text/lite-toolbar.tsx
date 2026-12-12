@@ -1,11 +1,11 @@
 import type React from "react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { AttachOutline, TopArrowOutline } from "@makeplane/propel/icons";
-import type { ToolbarMenuItem } from "@plane/editor";
-import { IMAGE_ITEM } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { AttachOutline, TopArrowOutline } from "@makeplandy/propel/icons";
+import type { ToolbarMenuItem } from "@plandy/editor";
+import { IMAGE_ITEM } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
 
 type LiteToolbarProps = {
   onSubmit: (e: React.KeyboardEvent<HTMLDivElement> | React.MouseEvent<HTMLButtonElement>) => void;
@@ -15,7 +15,7 @@ type LiteToolbarProps = {
 };
 
 export function LiteToolbar({ onSubmit, isSubmitting, isEmpty, executeCommand }: LiteToolbarProps) {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   return (

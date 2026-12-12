@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,7 +9,7 @@ from django.urls import reverse
 from django.utils import timezone
 from rest_framework import status
 
-from plane.db.models import APIToken, User
+from plandy.db.models import APIToken, User
 
 
 @pytest.mark.contract
@@ -170,7 +170,7 @@ class TestApiTokenEndpoint:
         # Arrange
         # Create another user and their token with unique email and username
         unique_id = uuid4().hex[:8]
-        unique_email = f"other-{unique_id}@plane.so"
+        unique_email = f"other-{unique_id}@plandy.so"
         unique_username = f"other_user_{unique_id}"
         other_user = User.objects.create(email=unique_email, username=unique_username)
         other_token = APIToken.objects.create(label="Other Token", user=other_user, user_type=0)
@@ -218,7 +218,7 @@ class TestApiTokenEndpoint:
         # Arrange
         # Create another user and their token with unique email and username
         unique_id = uuid4().hex[:8]
-        unique_email = f"delete-other-{unique_id}@plane.so"
+        unique_email = f"delete-other-{unique_id}@plandy.so"
         unique_username = f"delete_other_user_{unique_id}"
         other_user = User.objects.create(email=unique_email, username=unique_username)
         other_token = APIToken.objects.create(label="Other Token", user=other_user, user_type=0)
@@ -296,7 +296,7 @@ class TestApiTokenEndpoint:
         # Arrange
         # Create another user and their token with unique email and username
         unique_id = uuid4().hex[:8]
-        unique_email = f"patch-other-{unique_id}@plane.so"
+        unique_email = f"patch-other-{unique_id}@plandy.so"
         unique_username = f"patch_other_user_{unique_id}"
         other_user = User.objects.create(email=unique_email, username=unique_username)
         other_token = APIToken.objects.create(label="Other Token", user=other_user, user_type=0)
@@ -321,7 +321,7 @@ class TestApiTokenEndpoint:
         session_client.force_authenticate(user=create_user)
         url = reverse("api-tokens-details", kwargs={"pk": create_api_token_for_user.pk})
         original_token = create_api_token_for_user.token
-        update_data = {"token": "plane_api_malicious_token_value"}
+        update_data = {"token": "plandy_api_malicious_token_value"}
 
         # Act
         response = session_client.patch(url, update_data, format="json")

@@ -1,6 +1,6 @@
-// plane imports
-import { EUserPermissions } from "@plane/constants";
-import type { EUserProjectRoles, EUserWorkspaceRoles } from "@plane/types";
+// plandy imports
+import { EUserPermissions } from "@plandy/constants";
+import type { EUserProjectRoles, EUserWorkspaceRoles } from "@plandy/types";
 
 export const getUserRole = (role: EUserPermissions | EUserWorkspaceRoles | EUserProjectRoles) => {
   switch (role) {

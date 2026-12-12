@@ -1,5 +1,5 @@
-// plane imports
-import { API_BASE_URL } from "@plane/constants";
+// plandy imports
+import { API_BASE_URL } from "@plandy/constants";
 
 /**
  * @description combine the file path with the base URL

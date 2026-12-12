@@ -10,11 +10,11 @@ import {
 } from "@floating-ui/react";
 import type { Editor } from "@tiptap/react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { CopyOutline, DeleteOutline } from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { MenuItemContent, MenuItemTitle, MenuPopup } from "@makeplane/propel/elements/menu";
-import type { ISvgIcons } from "@plane/blocks/icons";
-import { cn } from "@plane/utils";
+import { CopyOutline, DeleteOutline } from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { MenuItemContent, MenuItemTitle, MenuPopup } from "@makeplandy/propel/elements/menu";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import { cn } from "@plandy/utils";
 // constants
 import { CORE_EXTENSIONS } from "@/constants/extension";
 // types

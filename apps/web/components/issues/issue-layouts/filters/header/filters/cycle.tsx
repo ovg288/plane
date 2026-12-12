@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { CycleGroupIcon } from "@plane/blocks/icons";
-import type { TCycleGroups } from "@plane/types";
+import { CycleGroupIcon } from "@plandy/blocks/icons";
+import type { TCycleGroups } from "@plandy/types";
 // components
 import { FilterSubmenu } from "@/components/common/filters/filter-submenu";
 // hooks

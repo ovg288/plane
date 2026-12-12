@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { AddOutline } from "@makeplane/propel/icons";
-import { Button } from "@makeplane/propel/components/button";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { AddOutline } from "@makeplandy/propel/icons";
+import { Button } from "@makeplandy/propel/components/button";
 // hooks
 import { useSticky } from "@/hooks/use-stickies";
 // local imports

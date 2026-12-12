@@ -1,15 +1,15 @@
 import { observer } from "mobx-react";
-// plane imports
-import { WORKSPACE_SETTINGS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Breadcrumbs } from "@plane/blocks/breadcrumb";
+// plandy imports
+import { WORKSPACE_SETTINGS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Breadcrumbs } from "@plandy/blocks/breadcrumb";
 // components
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
 import { SettingsPageHeader } from "@/components/settings/page-header";
 import { WORKSPACE_SETTINGS_ICONS } from "@/components/settings/workspace/sidebar/item-icon";
 
 export const MembersWorkspaceSettingsHeader = observer(function MembersWorkspaceSettingsHeader() {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const settingsDetails = WORKSPACE_SETTINGS.members;

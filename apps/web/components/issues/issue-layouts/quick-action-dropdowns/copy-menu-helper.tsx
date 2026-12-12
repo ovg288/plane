@@ -1,5 +1,5 @@
-import type { ISvgIcons } from "@plane/blocks/icons";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
 
 export interface CopyMenuHelperProps {
   baseItem: {

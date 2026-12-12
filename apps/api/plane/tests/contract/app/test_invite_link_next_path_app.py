@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -23,12 +23,12 @@ from django.test import Client
 from django.urls import reverse
 from django.utils import timezone
 
-from plane.db.models import Profile, User, WorkspaceMember, WorkspaceMemberInvite
-from plane.license.models import Instance
-from plane.settings.redis import redis_instance
-from plane.tests.factories import UserFactory
+from plandy.db.models import Profile, User, WorkspaceMember, WorkspaceMemberInvite
+from plandy.license.models import Instance
+from plandy.settings.redis import redis_instance
+from plandy.tests.factories import UserFactory
 
-INVITEE_EMAIL = "invitee@plane.so"
+INVITEE_EMAIL = "invitee@plandy.so"
 PASSWORD = "a-Much-Stronger-Pass-2024!"
 
 OAUTH_PROVIDERS = {
@@ -101,7 +101,7 @@ def _magic_code(email):
     ri = redis_instance()
     # Redis outlives the test database: start from no code and no issue count
     ri.delete(f"magic_{email}", f"magic_{email}:issued")
-    with patch("plane.bgtasks.magic_link_code_task.magic_link.delay"):
+    with patch("plandy.bgtasks.magic_link_code_task.magic_link.delay"):
         response = Client().post(reverse("magic-generate"), {"email": email}, content_type="application/json")
     assert response.status_code == 200
     return json.loads(ri.get(f"magic_{email}"))["token"]
@@ -174,7 +174,7 @@ class TestInviteLinkSurvivesAuthentication:
     def test_oauth_sign_in_returns_the_link(self, client, invite_link, provider):
         user = UserFactory(email=INVITEE_EMAIL)
 
-        with patch(f"plane.authentication.views.app.{provider}.{OAUTH_PROVIDERS[provider]}") as provider_class:
+        with patch(f"plandy.authentication.views.app.{provider}.{OAUTH_PROVIDERS[provider]}") as provider_class:
             provider_class.return_value.get_auth_url.return_value = "https://idp.example.com/authorize"
             provider_class.return_value.authenticate.return_value = user
 

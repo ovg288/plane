@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
+// plandy imports
 import {
   DialogActions,
   DialogBody,
@@ -8,16 +8,16 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { TextAreaField } from "@makeplane/propel/components/text-area-field";
-import { ETabIndices } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { DateRangeSelect } from "@plane/blocks/property-select";
-import { Button } from "@makeplane/propel/components/button";
-import { CalendarOutline } from "@makeplane/propel/icons";
-import type { IModule } from "@plane/types";
-import { getDate, renderFormattedPayloadDate, getTabIndex } from "@plane/utils";
+} from "@makeplandy/propel/components/dialog";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { TextAreaField } from "@makeplandy/propel/components/text-area-field";
+import { ETabIndices } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { DateRangeSelect } from "@plandy/blocks/property-select";
+import { Button } from "@makeplandy/propel/components/button";
+import { CalendarOutline } from "@makeplandy/propel/icons";
+import type { IModule } from "@plandy/types";
+import { getDate, renderFormattedPayloadDate, getTabIndex } from "@plandy/utils";
 // components
 import { MemberSelect } from "@/components/dropdowns/member/member-select";
 import { ProjectSelect } from "@/components/dropdowns/project/project-select";

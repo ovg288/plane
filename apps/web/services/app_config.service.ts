@@ -1,10 +1,10 @@
 // services
-import { API_BASE_URL } from "@plane/constants";
+import { API_BASE_URL } from "@plandy/constants";
 import { APIService } from "@/services/api.service";
 // helper
 // types
 // FIXME:
-// import { TAppConfig } from "@plane/types";
+// import { TAppConfig } from "@plandy/types";
 
 export class AppConfigService extends APIService {
   constructor() {

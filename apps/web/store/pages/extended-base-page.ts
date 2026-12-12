@@ -1,4 +1,4 @@
-import type { TPage, TPageExtended } from "@plane/types";
+import type { TPage, TPageExtended } from "@plandy/types";
 import type { CoreRootStore } from "@/store/root.store";
 import type { TBasePageServices } from "@/store/pages/base-page";
 

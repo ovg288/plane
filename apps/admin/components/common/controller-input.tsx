@@ -2,11 +2,11 @@ import React, { useState } from "react";
 import type { Control, FieldPath, FieldValues } from "react-hook-form";
 import { Controller } from "react-hook-form";
 // icons
-import { HideOutline, ShowOutline } from "@makeplane/propel/icons";
-// plane internal packages
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
+import { HideOutline, ShowOutline } from "@makeplandy/propel/icons";
+// plandy internal packages
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
 
 // Generic over the form's values because react-hook-form's Control is invariant: its
 // `_options.validate` narrows `name` to a keyof union, so `Control<any>` no longer

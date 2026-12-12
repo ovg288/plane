@@ -1,17 +1,17 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 
-from plane.utils.filters.converters import LegacyToRichFiltersConverter
+from plandy.utils.filters.converters import LegacyToRichFiltersConverter
 
 
 @pytest.mark.unit
 class TestLegacyToRichFiltersConverterDateOrdering:
     """
     _convert_date_value must order date range bounds chronologically,
-    not lexicographically. See: https://github.com/makeplane/plane/issues/9567
+    not lexicographically. See: https://github.com/makeplandy/plandy/issues/9567
     """
 
     def setup_method(self):

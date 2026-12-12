@@ -1,5 +1,5 @@
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 
 type Props = {
   className?: string;

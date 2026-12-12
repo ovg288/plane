@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Collapsible } from "@base-ui/react/collapsible";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
 
 type Props = {
   label: string;

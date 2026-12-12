@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
-import { HierarchyOutline } from "@makeplane/propel/icons";
-// plane imports
-import { ActivityTimelineItem, ActivityTimelineTimestamp } from "@plane/blocks/activity";
-import { renderFormattedTime, renderFormattedDate, calculateTimeAgo } from "@plane/utils";
+import { HierarchyOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { ActivityTimelineItem, ActivityTimelineTimestamp } from "@plandy/blocks/activity";
+import { renderFormattedTime, renderFormattedDate, calculateTimeAgo } from "@plandy/utils";
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { usePlatformOS } from "@/hooks/use-platform-os";
 // local imports

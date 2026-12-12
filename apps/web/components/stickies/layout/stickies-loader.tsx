@@ -1,5 +1,5 @@
-// plane ui
-import { Loader } from "@plane/blocks/skeleton";
+// plandy ui
+import { Loader } from "@plandy/blocks/skeleton";
 
 export function StickiesLoader() {
   return (

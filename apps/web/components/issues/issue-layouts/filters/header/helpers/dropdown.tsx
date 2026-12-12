@@ -1,16 +1,16 @@
 import type React from "react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuTrigger } from "@makeplane/propel/components/menu";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuTrigger } from "@makeplandy/propel/components/menu";
 // Element tier on purpose: the menu trigger is the one interactive element, so the chrome inside it
 // must not render buttons of its own.
-import { Button as ButtonElement, ButtonLabel } from "@makeplane/propel/elements/button";
-import { IconButton as IconButtonElement } from "@makeplane/propel/elements/icon-button";
-import { FilterOutline, SelectedFilterOutline } from "@makeplane/propel/icons";
-import type { TPopoverMenuPlacement } from "@plane/blocks/common";
-import { toSideAndAlign } from "@plane/blocks/common";
-import type { IconElement } from "@plane/blocks/types";
-import { cn } from "@plane/utils";
+import { Button as ButtonElement, ButtonLabel } from "@makeplandy/propel/elements/button";
+import { IconButton as IconButtonElement } from "@makeplandy/propel/elements/icon-button";
+import { FilterOutline, SelectedFilterOutline } from "@makeplandy/propel/icons";
+import type { TPopoverMenuPlacement } from "@plandy/blocks/common";
+import { toSideAndAlign } from "@plandy/blocks/common";
+import type { IconElement } from "@plandy/blocks/types";
+import { cn } from "@plandy/utils";
 // components
 import { DateFilterModalHost } from "@/components/common/filters/date-filter-modal-host";
 

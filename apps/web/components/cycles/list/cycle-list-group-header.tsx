@@ -1,12 +1,12 @@
 import React from "react";
 // types
-import { CycleGroupIcon } from "@plane/blocks/icons";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
-import type { TCycleGroups } from "@plane/types";
+import { CycleGroupIcon } from "@plandy/blocks/icons";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
+import type { TCycleGroups } from "@plandy/types";
 // icons
-import { Row } from "@plane/blocks/layout";
+import { Row } from "@plandy/blocks/layout";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   type: TCycleGroups;

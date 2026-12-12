@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,7 +19,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     Project,
     ProjectMember,
     User,
@@ -68,7 +68,7 @@ def project(db, workspace, create_user):
 class TestProjectMemberIsActiveAuthz:
     def test_guest_cannot_deactivate_admin(self, workspace, project, create_user):
         """A project GUEST must not deactivate a project ADMIN via is_active."""
-        attacker = _make_user("guest-attacker@plane.so")
+        attacker = _make_user("guest-attacker@plandy.so")
         # non-workspace-admin (role 15) so is_workspace_admin bypass does not apply,
         # project GUEST (role 5)
         _add_member(workspace, project, attacker, ws_role=15, project_role=5)
@@ -88,7 +88,7 @@ class TestProjectMemberIsActiveAuthz:
 
     def test_member_cannot_deactivate_admin(self, workspace, project, create_user):
         """A project MEMBER must not deactivate a project ADMIN via is_active."""
-        attacker = _make_user("member-attacker@plane.so")
+        attacker = _make_user("member-attacker@plandy.so")
         _add_member(workspace, project, attacker, ws_role=15, project_role=15)
         victim = ProjectMember.objects.get(project=project, member=create_user)
 
@@ -106,8 +106,8 @@ class TestProjectMemberIsActiveAuthz:
 
     def test_guest_cannot_deactivate_peer_guest(self, workspace, project):
         """A GUEST cannot deactivate another GUEST either (role check applies to all)."""
-        attacker = _make_user("guest-a@plane.so")
-        peer = _make_user("guest-b@plane.so")
+        attacker = _make_user("guest-a@plandy.so")
+        peer = _make_user("guest-b@plandy.so")
         _add_member(workspace, project, attacker, ws_role=15, project_role=5)
         peer_member = _add_member(workspace, project, peer, ws_role=15, project_role=5)
 
@@ -125,8 +125,8 @@ class TestProjectMemberIsActiveAuthz:
 
     def test_project_admin_can_deactivate_member(self, workspace, project):
         """Positive control: a project ADMIN (non-workspace-admin) may deactivate a MEMBER."""
-        admin = _make_user("project-admin@plane.so")
-        target = _make_user("plain-member@plane.so")
+        admin = _make_user("project-admin@plandy.so")
+        target = _make_user("plain-member@plandy.so")
         # admin is a workspace MEMBER (15) but project ADMIN (20) — exercises the
         # role-comparison guard rather than the workspace-admin bypass.
         _add_member(workspace, project, admin, ws_role=15, project_role=20)
@@ -153,7 +153,7 @@ class TestProjectMemberIsActiveAuthz:
         is_workspace_admin short-circuits the role-comparison guard. Locks in the
         bypass so future changes don't silently remove it.
         """
-        ws_admin = _make_user("ws-admin@plane.so")
+        ws_admin = _make_user("ws-admin@plandy.so")
         # workspace ADMIN (20) but only a project GUEST (5)
         _add_member(workspace, project, ws_admin, ws_role=20, project_role=5)
         # victim is the project ADMIN (create_user) set up by the `project` fixture
@@ -179,7 +179,7 @@ class TestProjectMemberPartialUpdateScope:
 
     def test_guest_cannot_modify_other_membership(self, workspace, project, create_user):
         """A project GUEST cannot update another member's membership row."""
-        guest = _make_user("guest-other-row@plane.so")
+        guest = _make_user("guest-other-row@plandy.so")
         _add_member(workspace, project, guest, ws_role=15, project_role=5)
         admin_member = ProjectMember.objects.get(project=project, member=create_user)
 
@@ -195,8 +195,8 @@ class TestProjectMemberPartialUpdateScope:
         assert ProjectMember.objects.filter(pk=admin_member.pk, deleted_at__isnull=True).exists()
 
     def test_member_cannot_edit_other_members_row(self, workspace, project):
-        member = _make_user("member-editor@plane.so")
-        peer = _make_user("member-peer@plane.so")
+        member = _make_user("member-editor@plandy.so")
+        peer = _make_user("member-peer@plandy.so")
         _add_member(workspace, project, member, ws_role=15, project_role=15)
         peer_member = _add_member(workspace, project, peer, ws_role=15, project_role=5)
 
@@ -214,7 +214,7 @@ class TestProjectMemberPartialUpdateScope:
 
     def test_workspace_admin_without_project_membership_cannot_edit(self, workspace, project, create_user):
         """A workspace ADMIN who is not a member of the project cannot edit its membership rows."""
-        ws_admin = _make_user("ws-admin-non-member@plane.so")
+        ws_admin = _make_user("ws-admin-non-member@plandy.so")
         WorkspaceMember.objects.create(workspace=workspace, member=ws_admin, role=20, is_active=True)
         admin_member = ProjectMember.objects.get(project=project, member=create_user)
 
@@ -231,8 +231,8 @@ class TestProjectMemberPartialUpdateScope:
         assert admin_member.role == 20
 
     def test_admin_patch_ignores_system_fields(self, workspace, project, create_user):
-        admin = _make_user("admin-system-fields@plane.so")
-        target = _make_user("target-system-fields@plane.so")
+        admin = _make_user("admin-system-fields@plandy.so")
+        target = _make_user("target-system-fields@plandy.so")
         _add_member(workspace, project, admin, ws_role=15, project_role=20)
         target_member = _add_member(workspace, project, target, ws_role=15, project_role=5)
 

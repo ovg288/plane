@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,7 +11,7 @@ return the HTTP ``Response`` produced by ``handle_exception()`` -- not the raw
 exception object. Returning the exception causes Django's response pipeline to
 fail with ``TypeError: 'Exception' object is not a valid HTTP response``.
 
-See: https://github.com/makeplane/plane/issues/9157
+See: https://github.com/makeplandy/plandy/issues/9157
 """
 
 import pytest
@@ -21,10 +21,10 @@ from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.test import APIRequestFactory
 
-from plane.api.views.base import BaseAPIView as ApiBaseAPIView, BaseViewSet as ApiBaseViewSet
-from plane.app.views.base import BaseAPIView as AppBaseAPIView, BaseViewSet as AppBaseViewSet
-from plane.license.api.views.base import BaseAPIView as LicenseBaseAPIView
-from plane.space.views.base import BaseAPIView as SpaceBaseAPIView, BaseViewSet as SpaceBaseViewSet
+from plandy.api.views.base import BaseAPIView as ApiBaseAPIView, BaseViewSet as ApiBaseViewSet
+from plandy.app.views.base import BaseAPIView as AppBaseAPIView, BaseViewSet as AppBaseViewSet
+from plandy.license.api.views.base import BaseAPIView as LicenseBaseAPIView
+from plandy.space.views.base import BaseAPIView as SpaceBaseAPIView, BaseViewSet as SpaceBaseViewSet
 
 
 # Every shared base view that wraps ``super().dispatch()`` in a try/except.

@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-import { STATE_GROUPS } from "@plane/constants";
-import { setToast } from "@plane/blocks/toast";
-import type { IState, TStateGroups, TStateOperationsCallbacks } from "@plane/types";
+import { STATE_GROUPS } from "@plandy/constants";
+import { setToast } from "@plandy/blocks/toast";
+import type { IState, TStateGroups, TStateOperationsCallbacks } from "@plandy/types";
 // components
 import { StateForm } from "@/components/project-states";
 

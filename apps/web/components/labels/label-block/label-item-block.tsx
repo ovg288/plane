@@ -1,20 +1,20 @@
 import type { MutableRefObject } from "react";
 import { useRef, useState } from "react";
-import type { IconGlyph } from "@makeplane/propel/components/icon";
-// plane helpers
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { CloseOutline, MoreHorizontalOutline } from "@makeplane/propel/icons";
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import type { ISvgIcons } from "@plane/blocks/icons";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
+// plandy helpers
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { CloseOutline, MoreHorizontalOutline } from "@makeplandy/propel/icons";
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import type { ISvgIcons } from "@plandy/blocks/icons";
 // types
-import type { IIssueLabel } from "@plane/types";
+import type { IIssueLabel } from "@plandy/types";
 // ui
-import { DragHandle } from "@plane/blocks/common";
+import { DragHandle } from "@plandy/blocks/common";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // components
 import { LabelName } from "./label-name";
 
@@ -48,7 +48,7 @@ export function LabelItemBlock(props: ILabelItemBlock) {
     disabled = false,
     draggable = true,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [isMenuActive, setIsMenuActive] = useState(true);

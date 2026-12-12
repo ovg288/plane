@@ -1,19 +1,19 @@
 import { useCallback, useMemo, useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { EIssueFilterType, ISSUE_DISPLAY_FILTERS_BY_PAGE, DEFAULT_GLOBAL_VIEWS_LIST } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { LockOutline, ViewsOutline } from "@makeplane/propel/icons";
-import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plane/types";
-import { EIssuesStoreType, EIssueLayoutTypes } from "@plane/types";
-import type { BreadcrumbNavigationItem } from "@plane/blocks/breadcrumb";
-import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plane/blocks/breadcrumb";
-import { Header } from "@plane/blocks/layout";
+// plandy imports
+import { EIssueFilterType, ISSUE_DISPLAY_FILTERS_BY_PAGE, DEFAULT_GLOBAL_VIEWS_LIST } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { LockOutline, ViewsOutline } from "@makeplandy/propel/icons";
+import type { IIssueDisplayFilterOptions, IIssueDisplayProperties } from "@plandy/types";
+import { EIssuesStoreType, EIssueLayoutTypes } from "@plandy/types";
+import type { BreadcrumbNavigationItem } from "@plandy/blocks/breadcrumb";
+import { Breadcrumbs, BreadcrumbNavigationSelect } from "@plandy/blocks/breadcrumb";
+import { Header } from "@plandy/blocks/layout";
 // components
 import { BreadcrumbLink } from "@/components/common/breadcrumb-link";
 import { SwitcherLabel } from "@/components/common/switcher-label";

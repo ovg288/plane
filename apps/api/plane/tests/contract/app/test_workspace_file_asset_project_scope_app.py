@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -23,7 +23,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     FileAsset,
     Project,
     ProjectMember,
@@ -31,7 +31,7 @@ from plane.db.models import (
     WorkspaceMember,
 )
 
-S3_STORAGE_PATH = "plane.app.views.asset.v2.S3Storage"
+S3_STORAGE_PATH = "plandy.app.views.asset.v2.S3Storage"
 
 
 @pytest.fixture
@@ -54,7 +54,7 @@ def outsider_user(db):
     """A user who is a workspace member but NOT a member of ``project``."""
     unique_id = uuid4().hex[:8]
     user = User.objects.create(
-        email=f"outsider-{unique_id}@plane.so",
+        email=f"outsider-{unique_id}@plandy.so",
         username=f"outsider_{unique_id}",
         first_name="Outsider",
         last_name="User",

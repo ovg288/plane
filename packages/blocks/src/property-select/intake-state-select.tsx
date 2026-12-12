@@ -1,5 +1,5 @@
 import { IntakeStateGroupIcon } from "../icons/state/intake-state-group-icon";
-import type { TPaginatedResponse, TIntakeStateGroups } from "@plane/types";
+import type { TPaginatedResponse, TIntakeStateGroups } from "@plandy/types";
 import { Select } from "../select/select";
 import type { SelectPaginationParams, SelectVariant } from "../select/types";
 

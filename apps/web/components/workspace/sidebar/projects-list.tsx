@@ -3,19 +3,19 @@ import { combine } from "@atlaskit/pragmatic-drag-and-drop/combine";
 import { autoScrollForElements } from "@atlaskit/pragmatic-drag-and-drop-auto-scroll/element";
 import { observer } from "mobx-react";
 import { useParams, usePathname } from "next/navigation";
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { AddOutline, MoreHorizontalOutline } from "@makeplane/propel/icons";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { ListItem, ListItemLabel } from "@makeplane/propel/components/list";
-import { ListItemButton } from "@makeplane/propel/elements/list";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { Loader } from "@plane/blocks/skeleton";
-import { copyUrlToClipboard, cn, orderJoinedProjects } from "@plane/utils";
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { AddOutline, MoreHorizontalOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ListItem, ListItemLabel } from "@makeplandy/propel/components/list";
+import { ListItemButton } from "@makeplandy/propel/elements/list";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { Loader } from "@plandy/blocks/skeleton";
+import { copyUrlToClipboard, cn, orderJoinedProjects } from "@plandy/utils";
 // components
 import { CreateProjectModal } from "@/components/project/create-project-modal";
 // hooks
@@ -24,8 +24,8 @@ import { useCommandPalette } from "@/hooks/store/use-command-palette";
 import { useProject } from "@/hooks/store/use-project";
 import { useUserPermissions } from "@/hooks/store/user";
 import { useProjectNavigationPreferences } from "@/hooks/use-navigation-preferences";
-// plane web imports
-import type { TProject } from "@plane/types";
+// plandy web imports
+import type { TProject } from "@plandy/types";
 // local imports
 import { SidebarProjectsListItem } from "./projects-list-item";
 

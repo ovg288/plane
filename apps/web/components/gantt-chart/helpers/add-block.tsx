@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { addDays } from "date-fns";
 import { observer } from "mobx-react";
-import { AddOutline } from "@makeplane/propel/icons";
+import { AddOutline } from "@makeplandy/propel/icons";
 // ui
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IBlockUpdateData, IGanttBlock } from "@plane/types";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IBlockUpdateData, IGanttBlock } from "@plandy/types";
 // helpers
-import { renderFormattedDate, renderFormattedPayloadDate } from "@plane/utils";
+import { renderFormattedDate, renderFormattedPayloadDate } from "@plandy/utils";
 // hooks
 import { usePlatformOS } from "@/hooks/use-platform-os";
 import { useTimeLineChartStore } from "@/hooks/use-timeline-chart";

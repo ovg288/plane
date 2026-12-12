@@ -1,10 +1,10 @@
 import { useEffect, useEffectEvent, useState } from "react";
 
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { AddOutline, LoadingOutline } from "@makeplane/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { AddOutline, LoadingOutline } from "@makeplandy/propel/icons";
 import { setToast } from "../../toast/toast-manager";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // local imports
 import { useSelectContext } from "../../select/context";
 import type { LabelOption } from "./label-select";

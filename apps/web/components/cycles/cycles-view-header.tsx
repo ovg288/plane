@@ -1,11 +1,11 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
-import { FilterOutline } from "@makeplane/propel/icons";
-// plane imports
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
-import { useTranslation } from "@plane/i18n";
-import type { TCycleFilters } from "@plane/types";
-import { calculateTotalFilters } from "@plane/utils";
+import { FilterOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
+import { useTranslation } from "@plandy/i18n";
+import type { TCycleFilters } from "@plandy/types";
+import { calculateTotalFilters } from "@plandy/utils";
 // components
 import { FiltersDropdown } from "@/components/issues/issue-layouts/filters";
 // hooks

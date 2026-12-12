@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -22,7 +22,7 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     APIToken,
     Issue,
     IssueRelation,
@@ -49,11 +49,11 @@ RELATION_GROUPS = [
 def _activity():
     """Stub the deferred activity task and base_host (needs APP_BASE_URL, unset in tests)."""
     with (
-        mock.patch("plane.app.views.issue.relation.issue_activity") as app_activity,
-        mock.patch("plane.app.views.issue.relation.base_host", return_value="http://testserver"),
-        mock.patch("plane.api.views.issue.issue_activity"),
-        mock.patch("plane.api.views.issue.base_host", return_value="http://testserver"),
-        mock.patch("plane.app.views.issue.base.recent_visited_task"),
+        mock.patch("plandy.app.views.issue.relation.issue_activity") as app_activity,
+        mock.patch("plandy.app.views.issue.relation.base_host", return_value="http://testserver"),
+        mock.patch("plandy.api.views.issue.issue_activity"),
+        mock.patch("plandy.api.views.issue.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.base.recent_visited_task"),
     ):
         yield app_activity
 
@@ -83,7 +83,7 @@ def _relate(workspace, project, issue, related_issue, relation_type="relates_to"
 def member(db, workspace):
     """A workspace member who belongs to some projects of the workspace but not all."""
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"member-{unique_id}@plane.so", username=f"member_{unique_id}")
+    user = User.objects.create(email=f"member-{unique_id}@plandy.so", username=f"member_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     return user
 
@@ -248,7 +248,7 @@ class TestRelationCreateVisibility:
     def test_v1_create_skips_work_items_the_caller_cannot_view(
         self, workspace, home_project, home_issue, other_issue, secret_issue, guest_foreign_issue, member
     ):
-        token = APIToken.objects.create(user=member, label="relations", token=f"plane_api_{uuid4().hex}")
+        token = APIToken.objects.create(user=member, label="relations", token=f"plandy_api_{uuid4().hex}")
         client = APIClient()
         client.credentials(HTTP_X_API_KEY=token.token)
         payload = {

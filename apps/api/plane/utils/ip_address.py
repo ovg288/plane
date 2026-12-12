@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from django.conf import settings
 # Networks that must never be reachable as an outbound request target but which
 # the stdlib ``ipaddress`` flags (is_private/is_loopback/...) do NOT reliably
 # classify on every Python version. Listed explicitly so the verdict is
-# identical and fail-closed across Python 3.9 – 3.14 (Plane ships on 3.12,
+# identical and fail-closed across Python 3.9 – 3.14 (Plandy ships on 3.12,
 # where e.g. 100.64.0.0/10 is neither is_private nor is_global).
 _BLOCKED_NETWORKS = [
     ipaddress.ip_network(cidr)
@@ -156,7 +156,7 @@ def validate_url(url, allowed_ips=None, allowed_hosts=None):
 
     Note: this validates at a point in time. To defeat DNS-rebinding (TOCTOU),
     the actual request must be pinned to the validated IP — see
-    ``plane.utils.url_security.pinned_fetch``.
+    ``plandy.utils.url_security.pinned_fetch``.
 
     Args:
         url: The URL to validate.

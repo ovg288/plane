@@ -10,8 +10,8 @@ import type {
   TIssueRelationTypes,
   TIssueServiceType,
   TWorkItemWidgets,
-} from "@plane/types";
-// plane web store
+} from "@plandy/types";
+// plandy web store
 import { IssueActivityStore } from "./activity.store";
 import type { IIssueActivityStore, IIssueActivityStoreActions, TActivityLoader } from "./activity.store";
 import type { IIssueRootStore } from "../root.store";

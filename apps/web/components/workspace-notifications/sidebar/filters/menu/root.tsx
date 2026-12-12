@@ -1,13 +1,13 @@
 import { observer } from "mobx-react";
-import { FilterOutline } from "@makeplane/propel/icons";
-// plane imports
-import type { ENotificationFilterType } from "@plane/constants";
-import { FILTER_TYPE_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuCheckboxItem, MenuContent, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { FilterOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import type { ENotificationFilterType } from "@plandy/constants";
+import { FILTER_TYPE_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuCheckboxItem, MenuContent, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 // hooks
 import { useWorkspaceNotifications } from "@/hooks/store/notifications";
 import { usePlatformOS } from "@/hooks/use-platform-os";

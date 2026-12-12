@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EIconSize } from "@plane/constants";
-import { StateGroupIcon } from "@plane/blocks/icons";
-import { useTranslation } from "@plane/i18n";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
+// plandy imports
+import { EIconSize } from "@plandy/constants";
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import { useTranslation } from "@plandy/i18n";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
 // hooks
 import { useStates } from "@/hooks/store/use-state";
 

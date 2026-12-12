@@ -1,10 +1,10 @@
 import { useMemo } from "react";
 import { observer } from "mobx-react";
-// plane package imports
-import { Select } from "@plane/blocks/select";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { ProjectsOutline } from "@makeplane/propel/icons";
-import type { TLogoProps } from "@plane/types";
+// plandy package imports
+import { Select } from "@plandy/blocks/select";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { ProjectsOutline } from "@makeplandy/propel/icons";
+import type { TLogoProps } from "@plandy/types";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 

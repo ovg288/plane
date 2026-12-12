@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { useTranslation } from "@plane/i18n";
-import type { TLoader } from "@plane/types";
+// plandy imports
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { useTranslation } from "@plandy/i18n";
+import type { TLoader } from "@plandy/types";
 // components
 import { LogoSpinner } from "@/components/common/logo-spinner";
 

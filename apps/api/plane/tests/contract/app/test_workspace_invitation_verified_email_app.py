@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,12 +17,12 @@ from django.urls import reverse
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.authentication.utils.workspace_project_join import process_workspace_project_invitations
-from plane.authentication.views.app.password_management import generate_password_token
-from plane.db.models import Project, ProjectMember, ProjectMemberInvite, WorkspaceMember, WorkspaceMemberInvite
-from plane.tests.factories import UserFactory
+from plandy.authentication.utils.workspace_project_join import process_workspace_project_invitations
+from plandy.authentication.views.app.password_management import generate_password_token
+from plandy.db.models import Project, ProjectMember, ProjectMemberInvite, WorkspaceMember, WorkspaceMemberInvite
+from plandy.tests.factories import UserFactory
 
-INVITEE_EMAIL = "invitee@plane.so"
+INVITEE_EMAIL = "invitee@plandy.so"
 
 
 @pytest.fixture
@@ -36,7 +36,7 @@ def smtp(monkeypatch):
 
     def _set(configured):
         if configured:
-            monkeypatch.setenv("EMAIL_HOST", "smtp.plane.so")
+            monkeypatch.setenv("EMAIL_HOST", "smtp.plandy.so")
         else:
             monkeypatch.delenv("EMAIL_HOST", raising=False)
 

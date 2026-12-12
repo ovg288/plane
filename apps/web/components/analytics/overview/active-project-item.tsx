@@ -1,9 +1,9 @@
-// plane package imports
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { ProjectsOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { Badge } from "@makeplane/propel/components/badge";
-// plane web hooks
+// plandy package imports
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { ProjectsOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { Badge } from "@makeplandy/propel/components/badge";
+// plandy web hooks
 import { useProject } from "@/hooks/store/use-project";
 
 type Props = {

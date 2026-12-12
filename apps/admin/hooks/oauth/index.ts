@@ -1,4 +1,4 @@
-import type { TInstanceAuthenticationModes } from "@plane/types";
+import type { TInstanceAuthenticationModes } from "@plandy/types";
 import { getCoreAuthenticationModesMap } from "./core";
 import type { TGetAuthenticationModeProps } from "./types";
 

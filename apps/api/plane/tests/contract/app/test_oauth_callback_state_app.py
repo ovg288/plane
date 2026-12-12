@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,11 +10,11 @@ from django.test import Client
 from django.urls import reverse
 
 CALLBACKS = [
-    ("github-callback", "plane.authentication.views.app.github.GitHubOAuthProvider"),
-    ("gitlab-callback", "plane.authentication.views.app.gitlab.GitLabOAuthProvider"),
-    ("google-callback", "plane.authentication.views.app.google.GoogleOAuthProvider"),
-    ("gitea-callback", "plane.authentication.views.app.gitea.GiteaOAuthProvider"),
-    ("space-gitea-callback", "plane.authentication.views.space.gitea.GiteaOAuthProvider"),
+    ("github-callback", "plandy.authentication.views.app.github.GitHubOAuthProvider"),
+    ("gitlab-callback", "plandy.authentication.views.app.gitlab.GitLabOAuthProvider"),
+    ("google-callback", "plandy.authentication.views.app.google.GoogleOAuthProvider"),
+    ("gitea-callback", "plandy.authentication.views.app.gitea.GiteaOAuthProvider"),
+    ("space-gitea-callback", "plandy.authentication.views.space.gitea.GiteaOAuthProvider"),
 ]
 
 

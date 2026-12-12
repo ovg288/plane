@@ -1,17 +1,17 @@
-// plane imports
-import { API_BASE_URL } from "@plane/constants";
+// plandy imports
+import { API_BASE_URL } from "@plandy/constants";
 // local services
-import type { TFileEntityInfo, TFileSignedURLResponse } from "@plane/types";
+import type { TFileEntityInfo, TFileSignedURLResponse } from "@plandy/types";
 import { FileUploadService } from "./file-upload.service";
 // helpers
 import { FileService } from "./file.service";
 import { generateFileUploadPayload, getAssetIdFromUrl, getFileMetaDataForUpload } from "./helper";
 
 /**
- * Service class for managing file operations within plane sites application.
+ * Service class for managing file operations within plandy sites application.
  * Extends FileService to manage file-related operations.
  * @extends {FileService}
- * @remarks This service is only available for plane sites
+ * @remarks This service is only available for plandy sites
  */
 export class SitesFileService extends FileService {
   private cancelSource: any;

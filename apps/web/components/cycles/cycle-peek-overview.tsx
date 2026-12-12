@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import { usePathname, useSearchParams } from "next/navigation";
-// plane imports
-import { Drawer, DrawerPanel } from "@makeplane/propel/components/drawer";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { Drawer, DrawerPanel } from "@makeplandy/propel/components/drawer";
+import { useTranslation } from "@plandy/i18n";
 // hooks
-import { generateQueryParams } from "@plane/utils";
+import { generateQueryParams } from "@plandy/utils";
 import { useCycle } from "@/hooks/store/use-cycle";
 import { useAppRouter } from "@/hooks/use-app-router";
 // components
@@ -24,7 +24,7 @@ export const CyclePeekOverview = observer(function CyclePeekOverview(props: Prop
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const peekCycle = searchParams.get("peekCycle");
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [drawerContainer, setDrawerContainer] = useState<HTMLDivElement | null>(null);

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,19 +9,19 @@ from django.db.models import Min
 
 # Module imports
 from .base import BaseViewSet, BaseAPIView
-from plane.app.serializers import (
+from plandy.app.serializers import (
     ProjectMemberSerializer,
     ProjectMemberAdminSerializer,
     ProjectMemberRoleSerializer,
     ProjectMemberPreferenceSerializer,
 )
 
-from plane.app.permissions import WorkspaceUserPermission
+from plandy.app.permissions import WorkspaceUserPermission
 
-from plane.db.models import Project, ProjectMember, ProjectUserProperty, WorkspaceMember
-from plane.bgtasks.project_add_user_email_task import project_add_user_email
-from plane.utils.host import base_host
-from plane.app.permissions.base import allow_permission, ROLE
+from plandy.db.models import Project, ProjectMember, ProjectUserProperty, WorkspaceMember
+from plandy.bgtasks.project_add_user_email_task import project_add_user_email
+from plandy.utils.host import base_host
+from plandy.app.permissions.base import allow_permission, ROLE
 
 # Personal fields of a membership row, only returned to the member who owns it
 PERSONAL_MEMBER_FIELDS = ("preferences", "view_props", "default_props")

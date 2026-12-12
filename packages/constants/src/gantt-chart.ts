@@ -1,4 +1,4 @@
-import type { TIssueRelationTypes } from "@plane/types";
+import type { TIssueRelationTypes } from "@plandy/types";
 
 export const REVERSE_RELATIONS: { [key in TIssueRelationTypes]: TIssueRelationTypes } = {
   blocked_by: "blocking",

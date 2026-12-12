@@ -1,11 +1,11 @@
 import React, { useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useForm, Controller } from "react-hook-form";
-// plane imports
-import type { EditorRefApi } from "@plane/editor";
-import { setToast } from "@plane/blocks/toast";
-import { SitesFileService } from "@plane/services";
-import type { TIssuePublicComment } from "@plane/types";
+// plandy imports
+import type { EditorRefApi } from "@plandy/editor";
+import { setToast } from "@plandy/blocks/toast";
+import { SitesFileService } from "@plandy/services";
+import type { TIssuePublicComment } from "@plandy/types";
 // editor components
 import { LiteTextEditor } from "@/components/editor/lite-text-editor";
 // hooks

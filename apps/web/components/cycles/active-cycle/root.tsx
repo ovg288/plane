@@ -2,11 +2,11 @@ import { useState } from "react";
 import { Collapsible } from "@base-ui/react/collapsible";
 import { observer } from "mobx-react";
 import { useTheme } from "next-themes";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import type { ICycle } from "@plane/types";
-import { Row } from "@plane/blocks/layout";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import type { ICycle } from "@plandy/types";
+import { Row } from "@plandy/blocks/layout";
 // assets
 import darkActiveCycleAsset from "@/app/assets/empty-state/cycle/active-dark.webp?url";
 import lightActiveCycleAsset from "@/app/assets/empty-state/cycle/active-light.webp?url";
@@ -96,7 +96,7 @@ export const ActiveCycleRoot = observer(function ActiveCycleRoot(props: IActiveC
   const { workspaceSlug, projectId, cycleId: propsCycleId, showHeader = true } = props;
   // theme hook
   const { resolvedTheme } = useTheme();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [isExpanded, setIsExpanded] = useState(true);

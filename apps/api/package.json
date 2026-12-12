@@ -1,7 +1,7 @@
 {
-  "name": "plane-api",
+  "name": "plandy-api",
   "version": "1.5.1",
   "private": true,
-  "description": "API server powering Plane's backend",
+  "description": "API server powering Plandy's backend",
   "license": "AGPL-3.0"
 }

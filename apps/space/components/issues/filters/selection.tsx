@@ -1,10 +1,10 @@
 import React, { useState } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { CloseOutline, SearchOutline } from "@makeplane/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { CloseOutline, SearchOutline } from "@makeplandy/propel/icons";
 // types
 import type { IIssueFilterOptions, TIssueFilterKeys } from "@/types/issue";
 // local imports

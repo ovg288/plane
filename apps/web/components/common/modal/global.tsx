@@ -12,7 +12,7 @@ type TGlobalModalsProps = {
 };
 
 /**
- * GlobalModals component manages all workspace-level modals across Plane applications.
+ * GlobalModals component manages all workspace-level modals across Plandy applications.
  *
  * This includes:
  * - Profile settings modal

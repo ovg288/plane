@@ -5,7 +5,7 @@ This module provides a well-organized structure for OpenAPI/drf-spectacular util
 ## Structure
 
 ```
-plane/utils/openapi/
+plandy/utils/openapi/
 ├── __init__.py          # Main module that re-exports everything
 ├── auth.py              # Authentication extensions
 ├── parameters.py        # Common OpenAPI parameters
@@ -20,7 +20,7 @@ plane/utils/openapi/
 ### Import Everything (Recommended for backwards compatibility)
 
 ```python
-from plane.utils.openapi import (
+from plandy.utils.openapi import (
     asset_docs,
     ASSET_ID_PARAMETER,
     UNAUTHORIZED_RESPONSE,
@@ -31,16 +31,16 @@ from plane.utils.openapi import (
 ### Import from Specific Modules (Recommended for new code)
 
 ```python
-from plane.utils.openapi.decorators import asset_docs
-from plane.utils.openapi.parameters import ASSET_ID_PARAMETER
-from plane.utils.openapi.responses import UNAUTHORIZED_RESPONSE
+from plandy.utils.openapi.decorators import asset_docs
+from plandy.utils.openapi.parameters import ASSET_ID_PARAMETER
+from plandy.utils.openapi.responses import UNAUTHORIZED_RESPONSE
 ```
 
 ## Module Contents
 
 ### auth.py
 
-- `APIKeyAuthenticationExtension` - X-API-Key authentication (imported in `plane/api/apps.py` so drf-spectacular registers it)
+- `APIKeyAuthenticationExtension` - X-API-Key authentication (imported in `plandy/api/apps.py` so drf-spectacular registers it)
 
 ### parameters.py
 
@@ -70,7 +70,7 @@ One `*_docs()` decorator per resource, each wrapping `extend_schema` with the ri
 
 ## Configuration
 
-The schema is only generated when `ENABLE_DRF_SPECTACULAR=1` is set in the API environment. `plane/settings/common.py` then loads `SPECTACULAR_SETTINGS` from `plane/settings/openapi.py` (which registers the preprocessing hook) and `plane/urls.py` serves:
+The schema is only generated when `ENABLE_DRF_SPECTACULAR=1` is set in the API environment. `plandy/settings/common.py` then loads `SPECTACULAR_SETTINGS` from `plandy/settings/openapi.py` (which registers the preprocessing hook) and `plandy/urls.py` serves:
 
 - `/api/schema/` - OpenAPI schema
 - `/api/schema/swagger-ui/` - Swagger UI
@@ -78,4 +78,4 @@ The schema is only generated when `ENABLE_DRF_SPECTACULAR=1` is set in the API e
 
 ## Where it is used
 
-All public API views in `plane/api/views/` import from this module: `asset.py`, `cycle.py`, `estimate.py`, `intake.py`, `invite.py`, `issue.py`, `member.py`, `module.py`, `project.py`, `state.py`, `sticky.py` and `user.py`. The legacy `openapi_spec_helpers.py` file has been removed.
+All public API views in `plandy/api/views/` import from this module: `asset.py`, `cycle.py`, `estimate.py`, `intake.py`, `invite.py`, `issue.py`, `member.py`, `module.py`, `project.py`, `state.py`, `sticky.py` and `user.py`. The legacy `openapi_spec_helpers.py` file has been removed.

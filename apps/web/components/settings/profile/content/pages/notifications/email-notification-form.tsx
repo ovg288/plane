@@ -1,11 +1,11 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { IUserEmailNotificationSettings } from "@plane/types";
-import { Switch } from "@makeplane/propel/components/switch";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUserEmailNotificationSettings } from "@plandy/types";
+import { Switch } from "@makeplandy/propel/components/switch";
 // components
 import { SettingsControlItem } from "@/components/settings/control-item";
 // services

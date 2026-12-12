@@ -1,6 +1,6 @@
-// plane imports
-import { CORE_EXTENSIONS } from "@plane/utils";
-// plane editor imports
+// plandy imports
+import { CORE_EXTENSIONS } from "@plandy/utils";
+// plandy editor imports
 import type { ExtensionFileSetStorageKey } from "@/types/storage";
 
 export type NodeFileMapType = Partial<

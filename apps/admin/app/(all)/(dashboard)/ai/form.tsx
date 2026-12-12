@@ -1,11 +1,11 @@
 import { useForm } from "react-hook-form";
-import { ThoughtsOutline } from "@makeplane/propel/icons";
-import { Button } from "@makeplane/propel/components/button";
-import type { IFormattedInstanceConfiguration, TInstanceAIConfigurationKeys } from "@plane/types";
+import { ThoughtsOutline } from "@makeplandy/propel/icons";
+import { Button } from "@makeplandy/propel/components/button";
+import type { IFormattedInstanceConfiguration, TInstanceAIConfigurationKeys } from "@plandy/types";
 // components
 import type { TControllerInputFormField } from "@/components/common/controller-input";
 import { ControllerInput } from "@/components/common/controller-input";
-import { setToast } from "@plane/blocks/toast";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useInstance } from "@/hooks/store";
 
@@ -130,7 +130,7 @@ export function InstanceAIForm(props: IInstanceAIForm) {
           <ThoughtsOutline className="size-4" />
           <div>
             If you have a preferred AI models vendor, please get in{" "}
-            <a className="font-medium underline" href="https://plane.so/contact">
+            <a className="font-medium underline" href="https://plandy.so/contact">
               touch with us.
             </a>
           </div>

@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
-// plane imports
-import { ENotificationFilterType, FILTER_TYPE_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Pill } from "@makeplane/propel/components/pill";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { Header, EHeaderVariant } from "@plane/blocks/layout";
+// plandy imports
+import { ENotificationFilterType, FILTER_TYPE_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Pill } from "@makeplandy/propel/components/pill";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { Header, EHeaderVariant } from "@plandy/blocks/layout";
 // hooks
 import { useWorkspaceNotifications } from "@/hooks/store/notifications";
 

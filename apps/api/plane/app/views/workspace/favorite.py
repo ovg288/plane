@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,11 +11,11 @@ from django.db.models import Q
 from django.db import IntegrityError
 
 # Module imports
-from plane.app.views.base import BaseAPIView
-from plane.db.models import UserFavorite, Workspace
-from plane.app.serializers import UserFavoriteSerializer
-from plane.app.serializers.favorite import get_entity_model_and_serializer, get_favorite_entities
-from plane.app.permissions import allow_permission, ROLE
+from plandy.app.views.base import BaseAPIView
+from plandy.db.models import UserFavorite, Workspace
+from plandy.app.serializers import UserFavoriteSerializer
+from plandy.app.serializers.favorite import get_entity_model_and_serializer, get_favorite_entities
+from plandy.app.permissions import allow_permission, ROLE
 
 
 class WorkspaceFavoriteEndpoint(BaseAPIView):

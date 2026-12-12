@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,10 +10,10 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.views.base import BaseAPIView
-from plane.db.models import Cycle
-from plane.app.permissions import WorkspaceViewerPermission
-from plane.app.serializers.cycle import CycleSerializer
+from plandy.app.views.base import BaseAPIView
+from plandy.db.models import Cycle
+from plandy.app.permissions import WorkspaceViewerPermission
+from plandy.app.serializers.cycle import CycleSerializer
 
 
 class WorkspaceCyclesEndpoint(BaseAPIView):

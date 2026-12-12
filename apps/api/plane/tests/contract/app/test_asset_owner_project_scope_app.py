@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -18,9 +18,9 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import DraftIssue, FileAsset, Page, Project, ProjectMember, ProjectPage, User, WorkspaceMember
-from plane.tests.contract.app.test_guest_asset_download_scope_app import CHECK_URL, _get_all, _url
-from plane.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
+from plandy.db.models import DraftIssue, FileAsset, Page, Project, ProjectMember, ProjectPage, User, WorkspaceMember
+from plandy.tests.contract.app.test_guest_asset_download_scope_app import CHECK_URL, _get_all, _url
+from plandy.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
     _make_comment,
     foreign_issue,
     guest,
@@ -55,7 +55,7 @@ def _asset(workspace, entity_type, creator=None, **bound):
 
 @pytest.fixture
 def outsider_client(db, workspace):
-    user = User.objects.create(email=f"out-{uuid4().hex[:8]}@plane.so", username=f"out_{uuid4().hex[:8]}")
+    user = User.objects.create(email=f"out-{uuid4().hex[:8]}@plandy.so", username=f"out_{uuid4().hex[:8]}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     client = APIClient()
     client.force_authenticate(user=user)
@@ -121,7 +121,7 @@ class TestDraftAssets:
 @pytest.mark.django_db
 class TestForwardFix:
     def test_workspace_post_records_project(self, session_client, workspace, foreign_issue, project):
-        with mock.patch("plane.app.views.asset.v2.S3Storage") as storage:
+        with mock.patch("plandy.app.views.asset.v2.S3Storage") as storage:
             storage.return_value.generate_presigned_post.return_value = {"url": "u", "fields": {}}
             response = session_client.post(
                 f"/api/assets/v2/workspaces/{workspace.slug}/",
@@ -148,7 +148,7 @@ class TestReviewFollowUps:
         # A newer link to a project the uploader does not belong to must not be recorded
         other = Project.objects.create(name="Other", identifier="OT", workspace=workspace, created_by=create_user)
         ProjectPage.objects.create(workspace=workspace, project=other, page=page)
-        with mock.patch("plane.app.views.asset.v2.S3Storage") as storage:
+        with mock.patch("plandy.app.views.asset.v2.S3Storage") as storage:
             storage.return_value.generate_presigned_post.return_value = {"url": "u", "fields": {}}
             response = session_client.post(
                 f"/api/assets/v2/workspaces/{workspace.slug}/",

@@ -1,10 +1,10 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 
-from plane.utils.order_queryset import ISSUE_GROUP_BY_ALLOWLIST, sanitize_order_by
+from plandy.utils.order_queryset import ISSUE_GROUP_BY_ALLOWLIST, sanitize_order_by
 
 
 @pytest.mark.unit
@@ -12,8 +12,8 @@ class TestIssueGroupByAllowlist:
     """Regression tests for GHSA-wwgj-929g-42cm.
 
     ISSUE_GROUP_BY_ALLOWLIST must contain exactly the field names that
-    `issue_group_values()` (plane/utils/grouper.py and
-    plane/space/utils/grouper.py) knows how to resolve safely. Anything
+    `issue_group_values()` (plandy/utils/grouper.py and
+    plandy/space/utils/grouper.py) knows how to resolve safely. Anything
     outside this set must never reach the ORM as a raw field name via
     GroupedOffsetPaginator/SubGroupedOffsetPaginator.
     """

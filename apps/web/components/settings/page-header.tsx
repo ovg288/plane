@@ -1,4 +1,4 @@
-import { Header } from "@plane/blocks/layout";
+import { Header } from "@plandy/blocks/layout";
 
 type Props = {
   leftItem?: React.ReactNode;

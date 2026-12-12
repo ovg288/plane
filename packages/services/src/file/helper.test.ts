@@ -8,7 +8,7 @@ const PNG_SIGNATURE = new Uint8Array([
 describe("getFileMetaDataForUpload", () => {
   it.each([
     ["sample.txt", "plain text\n", "text/plain"],
-    ["data.csv", "id,name\n1,Plane\n", "text/csv"],
+    ["data.csv", "id,name\n1,Plandy\n", "text/csv"],
     ["config.json", '{"key": "value"}', "application/json"],
     ["notes.md", "# Title\n\n- item", "text/markdown"],
     ["NOTES.MARKDOWN", "# Title", "text/markdown"],
@@ -51,11 +51,11 @@ describe("getFileMetaDataForUpload", () => {
 
 describe("getAssetIdFromUrl", () => {
   it.each([
-    ["https://cdn.plane.so/ws-id/abc-image.png", "abc-image.png"],
-    ["https://cdn.plane.so/ws-id/image.png?id=5614&token=xyz", "image.png"],
-    ["https://cdn.plane.so/ws-id/10315?size=medium", "10315"],
-    ["https://cdn.plane.so/ws-id/thumb.png#frag", "thumb.png"],
-    ["https://cdn.plane.so/ws-id/image.png/?id=5614", "image.png"],
+    ["https://cdn.plandy.so/ws-id/abc-image.png", "abc-image.png"],
+    ["https://cdn.plandy.so/ws-id/image.png?id=5614&token=xyz", "image.png"],
+    ["https://cdn.plandy.so/ws-id/10315?size=medium", "10315"],
+    ["https://cdn.plandy.so/ws-id/thumb.png#frag", "thumb.png"],
+    ["https://cdn.plandy.so/ws-id/image.png/?id=5614", "image.png"],
     ["asset-uuid", "asset-uuid"],
   ])("extracts asset id from %j", (input, expected) => {
     expect(getAssetIdFromUrl(input)).toBe(expected);
@@ -63,13 +63,13 @@ describe("getAssetIdFromUrl", () => {
 
   // the key is placed in an API path, so it must always be a single, plain path segment
   it.each([
-    ["https://cdn.plane.so/ws-id/..", ""],
-    ["https://cdn.plane.so/ws-id/%2e%2e/", ""],
-    ["https://cdn.plane.so/ws-id/a%2Fb", ""],
-    ["https://cdn.plane.so/ws-id/a%5cb", ""],
-    ["https://cdn.plane.so/ws-id/a\\b", "b"],
-    ["https://cdn.plane.so/ws-id/a\tb.png", "ab.png"],
-    ["custom://cdn.plane.so/ws-id/a\\b", ""],
+    ["https://cdn.plandy.so/ws-id/..", ""],
+    ["https://cdn.plandy.so/ws-id/%2e%2e/", ""],
+    ["https://cdn.plandy.so/ws-id/a%2Fb", ""],
+    ["https://cdn.plandy.so/ws-id/a%5cb", ""],
+    ["https://cdn.plandy.so/ws-id/a\\b", "b"],
+    ["https://cdn.plandy.so/ws-id/a\tb.png", "ab.png"],
+    ["custom://cdn.plandy.so/ws-id/a\\b", ""],
     ["https://", ""],
   ])("keeps the key of %j to a single path segment", (input, expected) => {
     expect(getAssetIdFromUrl(input)).toBe(expected);

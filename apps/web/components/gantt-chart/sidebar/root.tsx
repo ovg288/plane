@@ -1,10 +1,10 @@
 import type { RefObject } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // components
-import type { IBlockUpdateData } from "@plane/types";
-import { Row, ERowVariant } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+import type { IBlockUpdateData } from "@plandy/types";
+import { Row, ERowVariant } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 import { MultipleSelectGroupAction } from "@/components/core/multiple-select";
 // helpers
 // hooks

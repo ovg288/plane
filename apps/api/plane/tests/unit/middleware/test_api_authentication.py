@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,8 +15,8 @@ Covers the access-control guarantees of the external API key authentication:
 import pytest
 from rest_framework.exceptions import AuthenticationFailed
 
-from plane.api.middleware.api_authentication import APIKeyAuthentication
-from plane.db.models import APIToken
+from plandy.api.middleware.api_authentication import APIKeyAuthentication
+from plandy.db.models import APIToken
 
 
 @pytest.mark.unit

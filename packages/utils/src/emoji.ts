@@ -1,5 +1,5 @@
-// plane imports
-import { RANDOM_EMOJI_CODES } from "@plane/constants";
+// plandy imports
+import { RANDOM_EMOJI_CODES } from "@plandy/constants";
 
 /**
  * Converts a hyphen-separated hexadecimal emoji code to its decimal representation

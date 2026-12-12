@@ -1,6 +1,6 @@
 import { useParams } from "next/navigation";
-// plane imports
-import { getPageName } from "@plane/utils";
+// plandy imports
+import { getPageName } from "@plandy/utils";
 // hooks
 import { EPageStoreType, usePageStore } from "@/hooks/store";
 import { useCycle } from "@/hooks/store/use-cycle";

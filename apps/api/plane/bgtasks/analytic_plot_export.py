@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -18,14 +18,14 @@ from django.db import models
 from django.db.models.functions import Cast, Concat
 
 # Module imports
-from plane.app.permissions.base import visible_issue_q
-from plane.db.models import Issue
-from plane.license.utils.instance_value import get_email_configuration
-from plane.utils.analytics_plot import build_graph_plot
-from plane.utils.email import generate_plain_text_from_html
-from plane.utils.exception_logger import log_exception
-from plane.utils.issue_filters import issue_filters
-from plane.utils.csv_utils import sanitize_csv_row
+from plandy.app.permissions.base import visible_issue_q
+from plandy.db.models import Issue
+from plandy.license.utils.instance_value import get_email_configuration
+from plandy.utils.analytics_plot import build_graph_plot
+from plandy.utils.email import generate_plain_text_from_html
+from plandy.utils.exception_logger import log_exception
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.csv_utils import sanitize_csv_row
 
 row_mapping = {
     "state__name": "State",
@@ -408,7 +408,7 @@ def analytic_export_task(email, data, slug, user_id):
 
         csv_buffer = generate_csv_from_rows(rows)
         send_export_email(email, slug, csv_buffer, rows)
-        logging.getLogger("plane.worker").info("Email sent successfully.")
+        logging.getLogger("plandy.worker").info("Email sent successfully.")
         return
     except Exception as e:
         log_exception(e)

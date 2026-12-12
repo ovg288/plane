@@ -7,7 +7,7 @@ import type {
   IWorkspace,
   IWorkspaceSidebarNavigation,
   IWorkspaceUserPropertiesResponse,
-} from "@plane/types";
+} from "@plandy/types";
 // services
 import { WorkspaceService } from "@/services/workspace.service";
 // store

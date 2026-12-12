@@ -1,8 +1,8 @@
 import { cloneDeep } from "lodash-es";
 import { action, makeObservable, observable, toJS } from "mobx";
-// plane imports
-import type { TAutoVisibilityOptions, TExpressionOptions } from "@plane/constants";
-import { DEFAULT_FILTER_EXPRESSION_OPTIONS } from "@plane/constants";
+// plandy imports
+import type { TAutoVisibilityOptions, TExpressionOptions } from "@plandy/constants";
+import { DEFAULT_FILTER_EXPRESSION_OPTIONS } from "@plandy/constants";
 import type {
   IFilterAdapter,
   TSupportedOperators,
@@ -13,9 +13,9 @@ import type {
   TExternalFilter,
   TLogicalOperator,
   TFilterConditionPayload,
-} from "@plane/types";
-import { LOGICAL_OPERATOR } from "@plane/types";
-import { addAndCondition, createConditionNode, updateNodeInExpression } from "@plane/utils";
+} from "@plandy/types";
+import { LOGICAL_OPERATOR } from "@plandy/types";
+import { addAndCondition, createConditionNode, updateNodeInExpression } from "@plandy/utils";
 // local imports
 import type { IFilterInstance } from "./filter";
 

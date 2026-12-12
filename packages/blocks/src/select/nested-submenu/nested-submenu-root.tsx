@@ -1,14 +1,14 @@
 import { useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
 
-// plane imports
+// plandy imports
 import { Popover as BasePopover } from "@base-ui/react/popover";
 // local imports
 import { MenuPanel, MenuRow } from "../menu-parts";
 import { SubmenuChildLevelContext, SubmenuSideContext, useSubmenuGroup } from "./nested-submenu.context";
 import type { SubmenuGroupContextValue } from "./nested-submenu.context";
 import { NESTED_SUBMENU_CLOSE_DELAY_MS, NESTED_SUBMENU_OPEN_DELAY_MS } from "./nested-submenu.constants";
-import { ChevronRightOutline } from "@makeplane/propel/icons";
+import { ChevronRightOutline } from "@makeplandy/propel/icons";
 
 export type NestedSubmenuProps = {
   /** Identity within the enclosing `NestedSubmenu.Group`; exclusivity is keyed on it. */

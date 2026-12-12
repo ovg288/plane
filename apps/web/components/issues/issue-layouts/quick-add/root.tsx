@@ -4,12 +4,12 @@ import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import type { UseFormRegister } from "react-hook-form";
 import { useForm } from "react-hook-form";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { AddOutline } from "@makeplane/propel/icons";
-import { setPromiseToast } from "@plane/blocks/toast";
-import type { IProject, TIssue, EIssueLayoutTypes } from "@plane/types";
-import { cn, createIssuePayload } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { AddOutline } from "@makeplandy/propel/icons";
+import { setPromiseToast } from "@plandy/blocks/toast";
+import type { IProject, TIssue, EIssueLayoutTypes } from "@plandy/types";
+import { cn, createIssuePayload } from "@plandy/utils";
 // local imports
 import { QuickAddIssueFormRoot } from "./form";
 import { useCreateIssueToastActions } from "../../create-issue-toast-action-items";

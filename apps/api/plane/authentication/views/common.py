@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,18 +12,18 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 ## Module imports
-from plane.app.serializers import UserSerializer
-from plane.authentication.utils.login import user_login
-from plane.authentication.utils.password import is_password_strong
-from plane.db.models import User
-from plane.authentication.adapter.error import (
+from plandy.app.serializers import UserSerializer
+from plandy.authentication.utils.login import user_login
+from plandy.authentication.utils.password import is_password_strong
+from plandy.db.models import User
+from plandy.authentication.adapter.error import (
     AuthenticationException,
     AUTHENTICATION_ERROR_CODES,
 )
 from django.middleware.csrf import get_token
-from plane.utils.cache import invalidate_cache
-from plane.authentication.utils.host import base_host
-from plane.authentication.rate_limit import AuthenticationThrottle
+from plandy.utils.cache import invalidate_cache
+from plandy.authentication.utils.host import base_host
+from plandy.authentication.rate_limit import AuthenticationThrottle
 
 
 class CSRFTokenEndpoint(APIView):

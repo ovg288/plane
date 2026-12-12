@@ -5,9 +5,9 @@ import { useEditorState } from "@tiptap/react";
 import { BubbleMenu } from "@tiptap/react/menus";
 import type { BubbleMenuProps } from "@tiptap/react/menus";
 import { useCallback, useEffect, useMemo, useState, useRef } from "react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarSeparator } from "@makeplane/propel/elements/toolbar";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarSeparator } from "@makeplandy/propel/elements/toolbar";
 // components
 import type { EditorMenuItem } from "@/components/menus";
 import {

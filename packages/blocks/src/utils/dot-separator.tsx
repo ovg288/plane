@@ -1,4 +1,4 @@
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 export type DotSeparatorProps = { className?: string };
 

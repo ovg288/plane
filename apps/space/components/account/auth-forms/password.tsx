@@ -1,15 +1,15 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { observer } from "mobx-react";
-import { CloseCircleOutline, HideOutline, ShowOutline } from "@makeplane/propel/icons";
-// plane imports
-import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Input } from "@makeplane/propel/components/input";
-import { AuthService } from "@plane/services";
-import { PasswordStrengthIndicator } from "@plane/blocks/auth";
-import { getPasswordStrength } from "@plane/utils";
+import { CloseCircleOutline, HideOutline, ShowOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { API_BASE_URL, E_PASSWORD_STRENGTH } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Input } from "@makeplandy/propel/components/input";
+import { AuthService } from "@plandy/services";
+import { PasswordStrengthIndicator } from "@plandy/blocks/auth";
+import { getPasswordStrength } from "@plandy/utils";
 // types
 import { EAuthModes, EAuthSteps } from "@/types/auth";
 

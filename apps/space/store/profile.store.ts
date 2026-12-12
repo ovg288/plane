@@ -1,9 +1,9 @@
 import { set } from "lodash-es";
 import { action, makeObservable, observable, runInAction } from "mobx";
-// plane imports
-import { UserService } from "@plane/services";
-import type { TUserProfile } from "@plane/types";
-import { EStartOfTheWeek } from "@plane/types";
+// plandy imports
+import { UserService } from "@plandy/services";
+import type { TUserProfile } from "@plandy/types";
+import { EStartOfTheWeek } from "@plandy/types";
 // store
 import type { RootStore } from "@/store/root.store";
 

@@ -1,6 +1,6 @@
-import { ChevronDownOutline, FilterOutline } from "@makeplane/propel/icons";
-import { Button } from "@makeplane/propel/elements/button";
-// plane imports
+import { ChevronDownOutline, FilterOutline } from "@makeplandy/propel/icons";
+import { Button } from "@makeplandy/propel/elements/button";
+// plandy imports
 // components
 import { FiltersDropdown } from "@/components/issues/issue-layouts/filters";
 // hooks

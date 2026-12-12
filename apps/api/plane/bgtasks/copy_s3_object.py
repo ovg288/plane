@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,12 +12,12 @@ from bs4 import BeautifulSoup
 from django.conf import settings
 
 # Module imports
-from plane.db.models import FileAsset, Page, Issue
-from plane.utils.exception_logger import log_exception
-from plane.settings.storage import S3Storage
+from plandy.db.models import FileAsset, Page, Issue
+from plandy.utils.exception_logger import log_exception
+from plandy.settings.storage import S3Storage
 from celery import shared_task
-from plane.utils.url import normalize_url_path
-from plane.utils.uuid import is_valid_uuid
+from plandy.utils.url import normalize_url_path
+from plandy.utils.uuid import is_valid_uuid
 
 
 def get_entity_id_field(entity_type, entity_id):

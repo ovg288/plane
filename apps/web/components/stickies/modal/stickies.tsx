@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { AddOutline, CloseOutline, MultipleStickyOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { AddOutline, CloseOutline, MultipleStickyOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 // hooks
 import { useSticky } from "@/hooks/use-stickies";
 // components
@@ -22,7 +22,7 @@ export const Stickies = observer(function Stickies(props: TProps) {
   const { handleClose } = props;
   // navigation
   const { workspaceSlug } = useParams();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { creatingSticky, toggleShowNewSticky } = useSticky();

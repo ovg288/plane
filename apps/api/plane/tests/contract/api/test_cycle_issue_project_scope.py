@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,7 +13,7 @@ from unittest import mock
 import pytest
 from rest_framework import status
 
-from plane.db.models import Cycle, CycleIssue, Issue, Project, ProjectMember
+from plandy.db.models import Cycle, CycleIssue, Issue, Project, ProjectMember
 
 
 def _project_with_cycle_issue(workspace, user, identifier):
@@ -26,7 +26,7 @@ def _project_with_cycle_issue(workspace, user, identifier):
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.api.views.cycle.issue_activity")
+@mock.patch("plandy.api.views.cycle.issue_activity")
 def test_cycle_issue_post_only_moves_url_project_work_items(activity, api_key_client, workspace, create_user):
     project, own = _project_with_cycle_issue(workspace, create_user, "PA")
     ProjectMember.objects.create(project=project, member=create_user, role=20, is_active=True)

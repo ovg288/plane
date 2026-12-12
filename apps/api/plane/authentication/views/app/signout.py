@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,8 +9,8 @@ from django.http import HttpResponseRedirect
 from django.utils import timezone
 
 # Module imports
-from plane.authentication.utils.host import user_ip, base_host
-from plane.db.models import User
+from plandy.authentication.utils.host import user_ip, base_host
+from plandy.db.models import User
 
 
 class SignOutAuthEndpoint(View):

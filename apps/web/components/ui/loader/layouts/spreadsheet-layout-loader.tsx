@@ -1,5 +1,5 @@
 import { range } from "lodash-es";
-import { Row } from "@plane/blocks/layout";
+import { Row } from "@plandy/blocks/layout";
 import { getRandomLength } from "../utils";
 
 export function SpreadsheetIssueRowLoader(props: { columnCount: number; withConfigColumn?: boolean }) {

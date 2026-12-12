@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -23,7 +23,7 @@ from django.template.loader import render_to_string
 from django.core.exceptions import ObjectDoesNotExist
 
 # Module imports
-from plane.api.serializers import (
+from plandy.api.serializers import (
     CycleIssueSerializer,
     CycleSerializer,
     IssueCommentSerializer,
@@ -34,7 +34,7 @@ from plane.api.serializers import (
     UserLiteSerializer,
     IntakeIssueSerializer,
 )
-from plane.db.models import (
+from plandy.db.models import (
     Cycle,
     CycleIssue,
     Issue,
@@ -49,10 +49,10 @@ from plane.db.models import (
     IssueLabel,
     IssueAssignee,
 )
-from plane.license.utils.instance_value import get_email_configuration
-from plane.utils.email import generate_plain_text_from_html
-from plane.utils.exception_logger import log_exception
-from plane.utils.url_security import pinned_fetch, read_capped_body
+from plandy.license.utils.instance_value import get_email_configuration
+from plandy.utils.email import generate_plain_text_from_html
+from plandy.utils.exception_logger import log_exception
+from plandy.utils.url_security import pinned_fetch, read_capped_body
 
 
 SERIALIZER_MAPPER = {
@@ -80,7 +80,7 @@ MODEL_MAPPER = {
 }
 
 
-logger = logging.getLogger("plane.worker")
+logger = logging.getLogger("plandy.worker")
 
 # Limits on how much of a webhook response is read and stored in the webhook log
 MAX_WEBHOOK_RESPONSE_BYTES = 10 * 1024
@@ -280,8 +280,8 @@ def webhook_send_task(
         headers = {
             "Content-Type": "application/json",
             "User-Agent": "Autopilot",
-            "X-Plane-Delivery": str(uuid.uuid4()),
-            "X-Plane-Event": event,
+            "X-Plandy-Delivery": str(uuid.uuid4()),
+            "X-Plandy-Event": event,
         }
 
         # # Your secret key
@@ -314,7 +314,7 @@ def webhook_send_task(
                 hashlib.sha256,
             )
             signature = hmac_signature.hexdigest()
-            headers["X-Plane-Signature"] = signature
+            headers["X-Plandy-Signature"] = signature
     except Exception as e:
         log_exception(e)
         logger.error(f"Failed to send webhook: {e}")

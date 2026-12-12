@@ -1,5 +1,5 @@
-// plane imports
-import type { TDocumentPayload, TDuplicateAssetData, TDuplicateAssetResponse, TEditorAssetType } from "@plane/types";
+// plandy imports
+import type { TDocumentPayload, TDuplicateAssetData, TDuplicateAssetResponse, TEditorAssetType } from "@plandy/types";
 // local imports
 import { convertHTMLDocumentToAllFormats } from "./yjs-utils";
 

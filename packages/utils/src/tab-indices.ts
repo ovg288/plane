@@ -1,6 +1,6 @@
-// plane imports
-import type { ETabIndices } from "@plane/constants";
-import { TAB_INDEX_MAP } from "@plane/constants";
+// plandy imports
+import type { ETabIndices } from "@plandy/constants";
+import { TAB_INDEX_MAP } from "@plandy/constants";
 
 export const getTabIndex = (type?: ETabIndices, isMobile: boolean = false) => {
   const getIndex = (key: string) =>

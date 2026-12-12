@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,8 +14,8 @@ from django.db import transaction
 from celery import shared_task
 
 # Module imports
-from plane.db.models import Issue, IssueDescriptionVersion, ProjectMember
-from plane.utils.exception_logger import log_exception
+from plandy.db.models import Issue, IssueDescriptionVersion, ProjectMember
+from plandy.utils.exception_logger import log_exception
 
 
 def get_owner_id(issue: Issue) -> Optional[int]:

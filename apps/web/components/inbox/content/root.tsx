@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import type { TNameDescriptionLoader } from "@plane/types";
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import type { TNameDescriptionLoader } from "@plandy/types";
 // components
-import { ContentWrapper } from "@plane/blocks/layout";
+import { ContentWrapper } from "@plandy/blocks/layout";
 // hooks
 import { useProjectInbox } from "@/hooks/store/use-project-inbox";
 import { useUser, useUserPermissions } from "@/hooks/store/user";

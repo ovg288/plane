@@ -1,4 +1,4 @@
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // helpers
 import { getCoverImageDisplayURL, DEFAULT_COVER_IMAGE_URL } from "@/helpers/cover-image.helper";
 

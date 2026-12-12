@@ -1,9 +1,9 @@
 import { useState } from "react";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import type { IExportData } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import type { IExportData } from "@plandy/types";
 // helpers
-import { getDate, renderFormattedDate } from "@plane/utils";
+import { getDate, renderFormattedDate } from "@plandy/utils";
 // types
 
 type Props = {

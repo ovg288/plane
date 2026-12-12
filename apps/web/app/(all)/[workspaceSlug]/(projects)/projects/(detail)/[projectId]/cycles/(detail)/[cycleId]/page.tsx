@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { cn } from "@plane/utils";
+// plandy imports
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { cn } from "@plandy/utils";
 // components
 import { PageHead } from "@/components/core/page-title";
 import useCyclesDetails from "@/components/cycles/active-cycle/use-cycles-details";

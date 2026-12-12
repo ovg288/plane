@@ -1,13 +1,13 @@
 import { useRef, useState } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-import { useTranslation } from "@plane/i18n";
-// plane types
-import { PagesOutline, ProjectsOutline, WorkItemsOutline } from "@makeplane/propel/icons";
-import type { TActivityEntityData, THomeWidgetProps, TRecentActivityFilterKeys } from "@plane/types";
-// plane ui
+import { useTranslation } from "@plandy/i18n";
+// plandy types
+import { PagesOutline, ProjectsOutline, WorkItemsOutline } from "@makeplandy/propel/icons";
+import type { TActivityEntityData, THomeWidgetProps, TRecentActivityFilterKeys } from "@plandy/types";
+// plandy ui
 // components
-// plane web services
+// plandy web services
 import { WorkspaceService } from "@/services/workspace.service";
 import { RecentsEmptyState } from "../empty-states";
 import { EWidgetKeys, WidgetLoader } from "../loaders";

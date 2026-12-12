@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,8 +9,8 @@ import pytest
 from django.core.management import call_command
 from django.core.management.commands import makemigrations as django_makemigrations
 
-from plane.db.management.commands import makemigrations
-from plane.db.management.commands.makemigrations import mismatches, parse, render
+from plandy.db.management.commands import makemigrations
+from plandy.db.management.commands.makemigrations import mismatches, parse, render
 
 pytestmark = pytest.mark.unit
 
@@ -26,7 +26,7 @@ def lockfile(tmp_path):
     path = tmp_path / "migrations_lockfile.txt"
     with (
         patch.object(django_makemigrations.Command, "handle", return_value=None),
-        patch.object(makemigrations, "plane_leaves", return_value=LEAVES),
+        patch.object(makemigrations, "plandy_leaves", return_value=LEAVES),
         patch.object(makemigrations, "LOCKFILE", path),
     ):
         yield path

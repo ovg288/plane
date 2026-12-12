@@ -1,12 +1,12 @@
 import type { Editor } from "@tiptap/react";
-import { DeactivatedOutline, TextOutline } from "@makeplane/propel/icons";
+import { DeactivatedOutline, TextOutline } from "@makeplandy/propel/icons";
 import { useMemo } from "react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/elements/icon-button";
-import { PopoverPopup } from "@makeplane/propel/elements/popover";
-import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplane/propel/elements/toolbar";
-// plane utils
-import { cn } from "@plane/utils";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/elements/icon-button";
+import { PopoverPopup } from "@makeplandy/propel/elements/popover";
+import { ToolbarMenuTriggerButton, ToolbarMenuTriggerLabel } from "@makeplandy/propel/elements/toolbar";
+// plandy utils
+import { cn } from "@plandy/utils";
 // constants
 import { COLORS_LIST } from "@/constants/common";
 // local imports

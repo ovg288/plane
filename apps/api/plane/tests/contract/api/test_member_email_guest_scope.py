@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,7 +12,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import APIToken, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import APIToken, Project, ProjectMember, User, WorkspaceMember
 
 LIST_ROUTES = ["members", "project-members", "project-members-lite"]
 
@@ -28,7 +28,7 @@ def _members(response):
 
 def _project_user(project, role, is_active=True):
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"user-{unique_id}@plane.so", username=f"user_{unique_id}")
+    user = User.objects.create(email=f"user-{unique_id}@plandy.so", username=f"user_{unique_id}")
     WorkspaceMember.objects.create(workspace=project.workspace, member=user, role=role)
     ProjectMember.objects.create(
         project=project, member=user, workspace=project.workspace, role=role, is_active=is_active

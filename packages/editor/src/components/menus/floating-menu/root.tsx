@@ -2,8 +2,8 @@ import { FloatingOverlay, FloatingPortal } from "@floating-ui/react";
 import type { UseInteractionsReturn, UseFloatingReturn } from "@floating-ui/react";
 import { useState } from "react";
 import type { ComponentPropsWithRef, ReactNode } from "react";
-import { MenuItem } from "@makeplane/propel/elements/menu";
-import type { MenuItemVariant } from "@makeplane/propel/elements/menu";
+import { MenuItem } from "@makeplandy/propel/elements/menu";
+import type { MenuItemVariant } from "@makeplandy/propel/elements/menu";
 
 type Props = {
   children: React.ReactNode;

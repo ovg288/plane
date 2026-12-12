@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { ModuleStatusIcon } from "@plane/blocks/icons";
-import type { IModule } from "@plane/types";
+// plandy imports
+import { ModuleStatusIcon } from "@plandy/blocks/icons";
+import type { IModule } from "@plandy/types";
 // local imports
 import { PowerKMenuBuilder } from "./builder";
 

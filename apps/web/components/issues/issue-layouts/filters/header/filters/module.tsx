@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { ModuleOutline } from "@makeplane/propel/icons";
+import { ModuleOutline } from "@makeplandy/propel/icons";
 // components
 import { FilterSubmenu } from "@/components/common/filters/filter-submenu";
 // hooks

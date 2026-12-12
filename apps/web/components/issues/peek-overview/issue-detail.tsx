@@ -1,10 +1,10 @@
 // oxlint-disable no-shadow
 import { useEffect } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import type { EditorRefApi } from "@plane/editor";
-import { EFileAssetType } from "@plane/types";
-import type { TNameDescriptionLoader } from "@plane/types";
+// plandy imports
+import type { EditorRefApi } from "@plandy/editor";
+import { EFileAssetType } from "@plandy/types";
+import type { TNameDescriptionLoader } from "@plandy/types";
 // components
 import { DescriptionVersionsRoot } from "@/components/core/description-versions";
 import { DescriptionInput } from "@/components/editor/rich-text/description-input";
@@ -13,9 +13,9 @@ import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useMember } from "@/hooks/store/use-member";
 import { useUser } from "@/hooks/store/user";
 import useReloadConfirmations from "@/hooks/use-reload-confirmation";
-// plane web components
+// plandy web components
 import { IssueTypeSwitcher } from "@/components/issues/issue-type-switcher";
-// plane web hooks
+// plandy web hooks
 // services
 import { WorkItemVersionService } from "@/services/issue";
 // local components

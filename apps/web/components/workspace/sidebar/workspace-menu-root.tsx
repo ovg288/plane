@@ -2,17 +2,17 @@ import { useState, useEffect } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 // icons
-import { ChevronDownOutline, LogOutOutline, MailsOutline, PlusCircleOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { WorkspaceAvatar } from "@makeplane/propel/components/workspace-avatar";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspace } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
-import { orderWorkspacesList, cn, getFileURL } from "@plane/utils";
+import { ChevronDownOutline, LogOutOutline, MailsOutline, PlusCircleOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { WorkspaceAvatar } from "@makeplandy/propel/components/workspace-avatar";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspace } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
+import { orderWorkspacesList, cn, getFileURL } from "@plandy/utils";
 // helpers
 import { AppSidebarItem } from "@/components/sidebar/sidebar-item";
 // hooks

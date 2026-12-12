@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
 import { useTheme } from "next-themes";
-// plane imports
-import { PROGRESS_STATE_GROUPS_DETAILS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TWorkItemFilterCondition } from "@plane/shared-state";
-import type { ICycle } from "@plane/types";
-import { SegmentedProgress } from "@plane/blocks/progress";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { PROGRESS_STATE_GROUPS_DETAILS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TWorkItemFilterCondition } from "@plandy/shared-state";
+import type { ICycle } from "@plandy/types";
+import { SegmentedProgress } from "@plandy/blocks/progress";
+import { Loader } from "@plandy/blocks/skeleton";
 // assets
 import darkProgressAsset from "@/app/assets/empty-state/active-cycle/progress-dark.webp?url";
 import lightProgressAsset from "@/app/assets/empty-state/active-cycle/progress-light.webp?url";
@@ -24,7 +24,7 @@ export const ActiveCycleProgress = observer(function ActiveCycleProgress(props: 
   const { handleFiltersUpdate, cycle } = props;
   // theme hook
   const { resolvedTheme } = useTheme();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const progressSegments = PROGRESS_STATE_GROUPS_DETAILS.map((group) => ({

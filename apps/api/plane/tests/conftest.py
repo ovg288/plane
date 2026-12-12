@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,10 +7,10 @@ from rest_framework.test import APIClient
 from pytest_django.fixtures import django_db_setup
 
 # conftest_external is not a conftest.py, so pytest only sees its fixtures when imported here
-from plane.tests.conftest_external import mock_celery, mock_redis  # noqa: F401
+from plandy.tests.conftest_external import mock_celery, mock_redis  # noqa: F401
 
-from plane.db.models import User, Workspace, WorkspaceMember
-from plane.db.models.api import APIToken
+from plandy.db.models import User, Workspace, WorkspaceMember
+from plandy.db.models.api import APIToken
 
 
 @pytest.fixture(scope="session")
@@ -29,7 +29,7 @@ def api_client():
 def user_data():
     """Return standard user data for tests"""
     return {
-        "email": "test@plane.so",
+        "email": "test@plandy.so",
         "password": "test-password",
         "first_name": "Test",
         "last_name": "User",
@@ -69,7 +69,7 @@ def api_key_client(api_client, api_token):
 
 @pytest.fixture
 def session_client(api_client, create_user):
-    """Return a session authenticated API client for app API testing, which is what plane.app uses"""
+    """Return a session authenticated API client for app API testing, which is what plandy.app uses"""
     api_client.force_authenticate(user=create_user)
     return api_client
 
@@ -81,7 +81,7 @@ def create_bot_user(db):
 
     unique_id = uuid4().hex[:8]
     user = User.objects.create(
-        email=f"bot-{unique_id}@plane.so",
+        email=f"bot-{unique_id}@plandy.so",
         username=f"bot_user_{unique_id}",
         first_name="Bot",
         last_name="User",
@@ -117,7 +117,7 @@ def create_api_token_for_user(db, create_user):
 
 
 @pytest.fixture
-def plane_server(live_server):
+def plandy_server(live_server):
     """
     Renamed version of live_server fixture to avoid name clashes.
     Returns a live Django server for testing HTTP requests.

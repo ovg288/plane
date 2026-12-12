@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-// plane imports
-import type { TInboxIssueFilterMemberKeys } from "@plane/types";
+// plandy imports
+import type { TInboxIssueFilterMemberKeys } from "@plandy/types";
 // components
 import { MemberFilterSubmenu } from "@/components/common/filters/member-filter-submenu";
 // hooks

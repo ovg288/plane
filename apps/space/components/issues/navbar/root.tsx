@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-import { ProjectsOutline } from "@makeplane/propel/icons";
+import { ProjectsOutline } from "@makeplandy/propel/icons";
 // components
 import { ProjectLogo } from "@/components/common/project-logo";
 // store

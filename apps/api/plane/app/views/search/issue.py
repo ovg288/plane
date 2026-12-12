@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,9 +11,9 @@ from rest_framework.response import Response
 
 # Module imports
 from .base import BaseAPIView
-from plane.app.permissions import ROLE, visible_issue_q
-from plane.db.models import Issue, IssueRelation
-from plane.utils.issue_search import search_issues
+from plandy.app.permissions import ROLE, visible_issue_q
+from plandy.db.models import Issue, IssueRelation
+from plandy.utils.issue_search import search_issues
 
 
 class IssueSearchEndpoint(BaseAPIView):

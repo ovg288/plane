@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
 // types
-import type { TIssue } from "@plane/types";
-import { Row } from "@plane/blocks/layout";
+import type { TIssue } from "@plandy/types";
+import { Row } from "@plandy/blocks/layout";
 
 type Props = {
   issue: TIssue;

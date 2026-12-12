@@ -5,10 +5,10 @@ import {
   MenuSubmenu,
   MenuSubmenuContent,
   MenuSubmenuTrigger,
-} from "@makeplane/propel/components/menu";
-import { ISSUE_GROUP_BY_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { IIssueDisplayFilterOptions, TIssueGroupByOptions } from "@plane/types";
+} from "@makeplandy/propel/components/menu";
+import { ISSUE_GROUP_BY_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { IIssueDisplayFilterOptions, TIssueGroupByOptions } from "@plandy/types";
 // local imports
 import { DisplayFilterCurrentValue } from "./current-value";
 

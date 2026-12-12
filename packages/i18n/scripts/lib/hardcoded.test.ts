@@ -7,7 +7,7 @@ const hit = (line: number, text: string) => ({ file: "a.tsx", line, text });
 
 test("isHumanText accepts copy and rejects keys, constants, URLs and identifiers", () => {
   for (const s of ["Save changes", "Cancel", "No results found.", " Delete "]) assert.ok(isHumanText(s), s);
-  for (const s of ["common.save", "work-item", "ADMIN_ROLE", "https://plane.so", "/settings", "onClick", "ok", "42"]) {
+  for (const s of ["common.save", "work-item", "ADMIN_ROLE", "https://plandy.so", "/settings", "onClick", "ok", "42"]) {
     assert.ok(!isHumanText(s), s);
   }
 });
@@ -71,16 +71,16 @@ test("scanSource matches camelCase attributes by user-facing suffix", () => {
 test("scanSource honours i18n-ignore on the same or previous line", () => {
   const src = [
     "// i18n-ignore: brand name",
-    "const a = <b>Plane Cloud</b>;",
+    "const a = <b>Plandy Cloud</b>;",
     'const c = { title: "Not ignored" };',
-    'const b = { title: "Plane Cloud" }; // i18n-ignore: brand name',
+    'const b = { title: "Plandy Cloud" }; // i18n-ignore: brand name',
     'const d = { title: "Also not ignored" };',
     "const e = (<div>",
-    "{/* i18n-ignore: brand name */}<span>Plane Cloud</span>",
+    "{/* i18n-ignore: brand name */}<span>Plandy Cloud</span>",
     "<button>Save changes</button>",
     "{/* i18n-ignore: brand name */}",
-    "<span>Plane Cloud</span>",
-    "{/* i18n-ignore: a */} <i>Plane</i> {/* b */}",
+    "<span>Plandy Cloud</span>",
+    "{/* i18n-ignore: a */} <i>Plandy</i> {/* b */}",
     "<button>Delete page</button>",
     "</div>);",
   ].join("\n");
@@ -96,7 +96,7 @@ test("scanSource does not honour i18n-ignore written as text in JSX children", (
     "  <b>Wiki</b> // i18n-ignore: product name",
     "  // i18n-ignore: product name",
     "  <b>Argus</b>",
-    "  <b>Plane</b> {/* i18n-ignore: product name */}",
+    "  <b>Plandy</b> {/* i18n-ignore: product name */}",
     "</div>);",
   ].join("\n");
   assert.deepEqual(
@@ -128,10 +128,10 @@ test("scanSource lets one i18n-ignore cover only a line with one string", () => 
 
 test("scanSource does not honour i18n-ignore without a reason", () => {
   const src = [
-    'const a = { title: "Plane Cloud" }; // i18n-ignore:',
+    'const a = { title: "Plandy Cloud" }; // i18n-ignore:',
     "const b = (<div>",
     "{/* i18n-ignore: */}",
-    "<span>Plane Cloud</span>",
+    "<span>Plandy Cloud</span>",
     "</div>);",
   ].join("\n");
   assert.deepEqual(

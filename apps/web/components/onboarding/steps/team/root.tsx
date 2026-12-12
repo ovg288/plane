@@ -9,19 +9,19 @@ import type {
   UseFormWatch,
 } from "react-hook-form";
 import { Controller, useFieldArray, useForm } from "react-hook-form";
-import { AddOutline, CloseCircleOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplane/propel/components/select";
-import type { EUserPermissions } from "@plane/constants";
-import { ROLE_DETAILS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { setToast } from "@plane/blocks/toast";
-import { EOnboardingSteps } from "@plane/types";
-import { cn } from "@plane/utils";
+import { AddOutline, CloseCircleOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplandy/propel/components/select";
+import type { EUserPermissions } from "@plandy/constants";
+import { ROLE_DETAILS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { setToast } from "@plandy/blocks/toast";
+import { EOnboardingSteps } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // hooks
 import { useWorkspace } from "@/hooks/store/use-workspace";
 // services
@@ -302,7 +302,7 @@ export const InviteTeamStep = observer(function InviteTeamStep(props: Props) {
     >
       <CommonOnboardingHeader
         title="Invite your teammates"
-        description="Work in plane happens best with your team. Invite them now to use Plane to its potential."
+        description="Work in plandy happens best with your team. Invite them now to use Plandy to its potential."
       />
       <div className="flex w-full flex-col gap-6">
         <div className="flex flex-col gap-3">

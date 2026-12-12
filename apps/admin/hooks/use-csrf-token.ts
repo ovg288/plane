@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { AuthService } from "@plane/services";
+import { AuthService } from "@plandy/services";
 
 // service initialization
 const authService = new AuthService();

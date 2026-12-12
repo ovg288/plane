@@ -1,7 +1,7 @@
 import { set } from "lodash-es";
 import { action, computed, makeObservable, observable, runInAction } from "mobx";
-// plane imports
-import { SitesMemberService } from "@plane/services";
+// plandy imports
+import { SitesMemberService } from "@plandy/services";
 import type { TPublicMember } from "@/types/member";
 import type { RootStore } from "./root.store";
 

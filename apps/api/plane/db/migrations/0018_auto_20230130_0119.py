@@ -3,7 +3,7 @@
 from django.conf import settings
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.api
+import plandy.db.models.api
 import uuid
 
 
@@ -62,7 +62,7 @@ class Migration(migrations.Migration):
                 (
                     "token",
                     models.CharField(
-                        default=plane.db.models.api.generate_token,
+                        default=plandy.db.models.api.generate_token,
                         max_length=255,
                         unique=True,
                     ),
@@ -70,7 +70,7 @@ class Migration(migrations.Migration):
                 (
                     "label",
                     models.CharField(
-                        default=plane.db.models.api.generate_label_token,
+                        default=plandy.db.models.api.generate_label_token,
                         max_length=255,
                     ),
                 ),

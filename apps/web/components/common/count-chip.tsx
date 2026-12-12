@@ -1,6 +1,6 @@
-// plane imports
-import { Badge } from "@makeplane/propel/components/badge";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Badge } from "@makeplandy/propel/components/badge";
+import { cn } from "@plandy/utils";
 
 type TCountChip = {
   count: string | number;

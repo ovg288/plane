@@ -3,27 +3,27 @@ import { observer } from "mobx-react";
 import Link from "next/link";
 
 import useSWR, { mutate } from "swr";
-import { TickCircleOutline } from "@makeplane/propel/icons";
-// plane imports
-import { ROLE } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+import { TickCircleOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { ROLE } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import { WorkspaceAvatar } from "@makeplane/propel/components/workspace-avatar";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { PlaneLogo } from "@plane/blocks/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspaceMemberInvitation } from "@plane/types";
-import { getFileURL, truncateText } from "@plane/utils";
+import { Button } from "@makeplandy/propel/components/button";
+import { WorkspaceAvatar } from "@makeplandy/propel/components/workspace-avatar";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { PlandyLogo } from "@plandy/blocks/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspaceMemberInvitation } from "@plandy/types";
+import { getFileURL, truncateText } from "@plandy/utils";
 // components
-import { USER_WORKSPACES_LIST } from "@plane/constants";
+import { USER_WORKSPACES_LIST } from "@plandy/constants";
 // hooks
 import { useWorkspace } from "@/hooks/store/use-workspace";
 import { useUser, useUserProfile } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";
 // services
 import { AuthenticationWrapper } from "@/lib/wrappers/authentication-wrapper";
-// plane web services
+// plandy web services
 import { WorkspaceService } from "@/services/workspace.service";
 
 const workspaceService = new WorkspaceService();
@@ -109,7 +109,7 @@ function UserInvitationsPage() {
             href="/"
             className="absolute top-1/2 left-5 z-10 grid -translate-y-1/2 place-items-center px-3 sm:top-12 sm:left-1/2 sm:-translate-x-[15px] sm:translate-y-0 sm:px-0 sm:py-5 md:left-1/3"
           >
-            <PlaneLogo className="h-9 w-auto text-primary" />
+            <PlandyLogo className="h-9 w-auto text-primary" />
           </Link>
           <div className="absolute top-1/4 right-4 -translate-y-1/2 text-body-xs-regular text-primary sm:fixed sm:top-12 sm:right-16 sm:translate-y-0 sm:py-5">
             {currentUser?.email}

@@ -1,8 +1,8 @@
 import type { FC } from "react";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import type { ISvgIcons } from "@plane/blocks/icons";
-import type { TLogoProps } from "@plane/types";
-import { getFileURL, truncateText } from "@plane/utils";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import type { TLogoProps } from "@plandy/types";
+import { getFileURL, truncateText } from "@plandy/utils";
 
 type TSwitcherIconProps = {
   logo_props?: TLogoProps;

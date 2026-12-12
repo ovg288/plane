@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // components
 import { CycleSelect } from "@/components/dropdowns/cycle/cycle-select";
 // hooks

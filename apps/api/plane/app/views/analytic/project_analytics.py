@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,9 +10,9 @@ from django.http import HttpRequest
 from django.db.models.functions import TruncMonth
 from django.utils import timezone
 from datetime import timedelta
-from plane.app.views.base import BaseAPIView
-from plane.app.permissions import ROLE, allow_permission
-from plane.db.models import (
+from plandy.app.views.base import BaseAPIView
+from plandy.app.permissions import ROLE, allow_permission
+from plandy.db.models import (
     Project,
     Issue,
     Cycle,
@@ -23,8 +23,8 @@ from plane.db.models import (
 from django.db import models
 from django.db.models import F, Case, When, Value
 from django.db.models.functions import Cast, Concat
-from plane.utils.build_chart import build_analytics_chart
-from plane.utils.date_utils import (
+from plandy.utils.build_chart import build_analytics_chart
+from plandy.utils.date_utils import (
     get_analytics_filters,
 )
 

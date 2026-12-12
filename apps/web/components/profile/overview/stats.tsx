@@ -2,11 +2,11 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 
 // ui
-import { useTranslation } from "@plane/i18n";
-import { AddWorkItemOutline, SubscribeOutline, UserOutline } from "@makeplane/propel/icons";
-import type { IUserProfileData } from "@plane/types";
-import { Card } from "@plane/blocks/card";
-import { Loader } from "@plane/blocks/skeleton";
+import { useTranslation } from "@plandy/i18n";
+import { AddWorkItemOutline, SubscribeOutline, UserOutline } from "@makeplandy/propel/icons";
+import type { IUserProfileData } from "@plandy/types";
+import { Card } from "@plandy/blocks/card";
+import { Loader } from "@plandy/blocks/skeleton";
 // types
 
 type Props = {

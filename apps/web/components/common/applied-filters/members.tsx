@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane ui
-import { Avatar } from "@makeplane/propel/components/avatar";
+// plandy ui
+import { Avatar } from "@makeplandy/propel/components/avatar";
 // helpers
-import { getFileURL } from "@plane/utils";
+import { getFileURL } from "@plandy/utils";
 // types
 import { useMember } from "@/hooks/store/use-member";
 import { RemovableChip } from "@/components/common/removable-chip";

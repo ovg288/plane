@@ -2,21 +2,21 @@ import type { ReactNode } from "react";
 import { useCallback, useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import { usePathname } from "next/navigation";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { ActivityCommentCard, ActivityCommentHeader, ActivityTimelineTimestamp } from "@plane/blocks/activity";
-import type { EditorRefApi } from "@plane/editor";
-import { useHashScroll } from "@plane/hooks";
-import { GlobeOutline, LockOutline } from "@makeplane/propel/icons";
-import { EIssueCommentAccessSpecifier } from "@plane/types";
-import type { TCommentsOperations, TIssueComment } from "@plane/types";
-import { calculateTimeAgo, getFileURL, renderFormattedDate, renderFormattedTime } from "@plane/utils";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { ActivityCommentCard, ActivityCommentHeader, ActivityTimelineTimestamp } from "@plandy/blocks/activity";
+import type { EditorRefApi } from "@plandy/editor";
+import { useHashScroll } from "@plandy/hooks";
+import { GlobeOutline, LockOutline } from "@makeplandy/propel/icons";
+import { EIssueCommentAccessSpecifier } from "@plandy/types";
+import type { TCommentsOperations, TIssueComment } from "@plandy/types";
+import { calculateTimeAgo, getFileURL, renderFormattedDate, renderFormattedTime } from "@plandy/utils";
 // components
 import { LiteTextEditor } from "@/components/editor/lite-text";
 // local imports
 import { CommentReactions } from "../comment-reaction";
 import { CommentCardEditForm } from "./edit-form";
-import { EmojiReactionButton, EmojiReactionPicker } from "@plane/blocks/emoji-reaction";
+import { EmojiReactionButton, EmojiReactionPicker } from "@plandy/blocks/emoji-reaction";
 import { useMember } from "@/hooks/store/use-member";
 
 export type TCommentCardDisplayProps = {

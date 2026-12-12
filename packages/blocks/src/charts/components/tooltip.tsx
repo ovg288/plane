@@ -1,7 +1,7 @@
 import React from "react";
 import type { NameType, Payload, ValueType } from "recharts/types/component/DefaultTooltipContent";
-import { TooltipPopup } from "@makeplane/propel/elements/tooltip";
-import { cn } from "@plane/utils";
+import { TooltipPopup } from "@makeplandy/propel/elements/tooltip";
+import { cn } from "@plandy/utils";
 
 type Props = {
   active: boolean | undefined;

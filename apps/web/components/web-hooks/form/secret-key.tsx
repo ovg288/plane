@@ -2,16 +2,16 @@ import { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // icons
-import { CopyOutline, HideOutline, RefreshOutline, ShowOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { setToast } from "@plane/blocks/toast";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import type { IWebhook } from "@plane/types";
+import { CopyOutline, HideOutline, RefreshOutline, ShowOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { setToast } from "@plandy/blocks/toast";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import type { IWebhook } from "@plandy/types";
 // ui
-import { csvDownload, copyTextToClipboard } from "@plane/utils";
+import { csvDownload, copyTextToClipboard } from "@plandy/utils";
 // hooks
 import { useWebhook } from "@/hooks/store/use-webhook";
 import { useWorkspace } from "@/hooks/store/use-workspace";

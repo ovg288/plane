@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ from typing import Any, Dict, List, Optional
 
 from django.db.models import F, QuerySet
 
-from plane.db.models import CycleIssue, FileAsset
+from plandy.db.models import CycleIssue, FileAsset
 
 from .base import (
     DateField,
@@ -191,7 +191,7 @@ class IssueExportSchema(ExportSchema):
 
     def prepare_relations(self, i):
         # Should show reverse relation as well
-        from plane.db.models.issue import IssueRelationChoices
+        from plandy.db.models.issue import IssueRelationChoices
 
         relations = {
             r.relation_type: f"{r.related_issue.project.identifier}-{r.related_issue.sequence_id}"

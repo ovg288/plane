@@ -1,7 +1,7 @@
 import { ThemeProvider } from "next-themes";
 import { SWRConfig } from "swr";
-import { PlaneToastProvider } from "@plane/blocks/toast";
-import { TranslationProvider } from "@plane/i18n";
+import { PlandyToastProvider } from "@plandy/blocks/toast";
+import { TranslationProvider } from "@plandy/i18n";
 import { AppProgressBar } from "@/lib/b-progress";
 // local imports
 import { StoreProvider } from "./store.provider";
@@ -24,7 +24,7 @@ export function CoreProviders({ children }: { children: React.ReactNode }) {
       {/* The toast viewport is a provider that calls `useTranslation`. Admin had no i18n provider,
           so TranslationProvider is mounted here for it. */}
       <TranslationProvider>
-        <PlaneToastProvider>
+        <PlandyToastProvider>
           <SWRConfig value={DEFAULT_SWR_CONFIG}>
             <StoreProvider>
               <InstanceProvider>
@@ -32,7 +32,7 @@ export function CoreProviders({ children }: { children: React.ReactNode }) {
               </InstanceProvider>
             </StoreProvider>
           </SWRConfig>
-        </PlaneToastProvider>
+        </PlandyToastProvider>
       </TranslationProvider>
     </ThemeProvider>
   );

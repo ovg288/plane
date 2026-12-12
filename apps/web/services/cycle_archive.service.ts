@@ -1,6 +1,6 @@
 // type
-import { API_BASE_URL } from "@plane/constants";
-import type { ICycle } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { ICycle } from "@plandy/types";
 // helpers
 // services
 import { APIService } from "@/services/api.service";

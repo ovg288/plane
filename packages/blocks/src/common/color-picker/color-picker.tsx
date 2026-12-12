@@ -1,5 +1,5 @@
 import * as React from "react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 
 interface ColorPickerProps {
   value: string;
@@ -9,7 +9,7 @@ interface ColorPickerProps {
 
 export function ColorPicker(props: ColorPickerProps) {
   const { value, onChange, className = "" } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // refs
   const inputRef = React.useRef<HTMLInputElement>(null);

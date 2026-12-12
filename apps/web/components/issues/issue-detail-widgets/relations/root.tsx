@@ -1,9 +1,9 @@
 import React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { EntityDetailWidgetSection } from "@plane/blocks/entity-detail";
-import { useTranslation } from "@plane/i18n";
-import type { TIssueServiceType } from "@plane/types";
+// plandy imports
+import { EntityDetailWidgetSection } from "@plandy/blocks/entity-detail";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // components

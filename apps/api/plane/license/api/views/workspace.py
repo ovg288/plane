@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,11 +9,11 @@ from django.db import IntegrityError
 from django.db.models import OuterRef, Func, F
 
 # Module imports
-from plane.app.views.base import BaseAPIView
-from plane.license.api.permissions import InstanceAdminPermission
-from plane.db.models import Workspace, WorkspaceMember, Project
-from plane.license.api.serializers import WorkspaceSerializer
-from plane.utils.constants import RESTRICTED_WORKSPACE_SLUGS
+from plandy.app.views.base import BaseAPIView
+from plandy.license.api.permissions import InstanceAdminPermission
+from plandy.db.models import Workspace, WorkspaceMember, Project
+from plandy.license.api.serializers import WorkspaceSerializer
+from plandy.utils.constants import RESTRICTED_WORKSPACE_SLUGS
 
 
 class InstanceWorkSpaceAvailabilityCheckEndpoint(BaseAPIView):

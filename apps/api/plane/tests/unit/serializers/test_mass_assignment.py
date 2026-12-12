@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,10 +11,10 @@ value in the request payload is ignored.
 import pytest
 from crum import set_current_user
 
-from plane.app.serializers.cycle import CycleWriteSerializer
-from plane.app.serializers.project import ProjectSerializer
-from plane.app.serializers.view import IssueViewSerializer
-from plane.db.models import Cycle, IssueView, Project, User
+from plandy.app.serializers.cycle import CycleWriteSerializer
+from plandy.app.serializers.project import ProjectSerializer
+from plandy.app.serializers.view import IssueViewSerializer
+from plandy.db.models import Cycle, IssueView, Project, User
 
 
 @pytest.fixture
@@ -27,7 +27,7 @@ def current_user(create_user):
 
 @pytest.fixture
 def other_user(db):
-    return User.objects.create(email="other-user@plane.so", username="other_user")
+    return User.objects.create(email="other-user@plandy.so", username="other_user")
 
 
 def _assert_update_ignores_audit_fields(serializer_cls, instance, current_user, other_user, **kwargs):

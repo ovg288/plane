@@ -1,6 +1,6 @@
-# Plane Tests
+# Plandy Tests
 
-This directory contains tests for the Plane application. The tests are organized using pytest.
+This directory contains tests for the Plandy application. The tests are organized using pytest.
 
 ## Test Structure
 
@@ -14,18 +14,18 @@ Tests are organized into the following categories:
 
 ## API vs App Endpoints
 
-Plane has two types of API endpoints:
+Plandy has two types of API endpoints:
 
-1. **External API** (`plane.api`):
+1. **External API** (`plandy.api`):
    - Available at `/api/v1/` endpoint
    - Uses API key authentication (X-Api-Key header)
    - Designed for external API contracts and third-party access
    - Tests use the `api_key_client` fixture for authentication
    - Test files are in `contract/api/`
 
-2. **Web App API** (`plane.app`):
+2. **Web App API** (`plandy.app`):
    - Available at `/api/` endpoint
-   - Uses session-based authentication with CSRF checks (`plane/authentication/session.py`)
+   - Uses session-based authentication with CSRF checks (`plandy/authentication/session.py`)
    - Designed for the web application frontend
    - Tests use the `session_client` fixture, which calls `force_authenticate` for the test user
    - Test files are in `contract/app/`
@@ -44,16 +44,16 @@ To run specific test categories:
 
 ```bash
 # Run unit tests
-uv run pytest plane/tests/unit/
+uv run pytest plandy/tests/unit/
 
 # Run API contract tests
-uv run pytest plane/tests/contract/api/
+uv run pytest plandy/tests/contract/api/
 
 # Run App contract tests
-uv run pytest plane/tests/contract/app/
+uv run pytest plandy/tests/contract/app/
 
 # Run smoke tests
-uv run pytest plane/tests/smoke/
+uv run pytest plandy/tests/smoke/
 ```
 
 For convenience, we also provide a helper script (`apps/api/run_tests.py`):
@@ -81,7 +81,7 @@ The following fixtures are available for testing:
 - `api_token`: API token for the test user
 - `api_key_client`: API client with API key authentication (for external API tests)
 - `session_client`: API client with session authentication (for app API tests)
-- `plane_server`: Live Django test server for HTTP-based smoke tests
+- `plandy_server`: Live Django test server for HTTP-based smoke tests
 
 ## Writing Tests
 
@@ -91,7 +91,7 @@ When writing tests, follow these guidelines:
 2. Use the correct client fixture based on the API being tested:
    - For external API (`/api/v1/`), use `api_key_client`
    - For web app API (`/api/`), use `session_client`
-   - For smoke tests with real HTTP, use `plane_server`
+   - For smoke tests with real HTTP, use `plandy_server`
 3. Reverse-resolve URLs by their plain name, e.g. `reverse("sign-in")` or `reverse("api-tokens")`; the URL confs do not use namespaces.
 4. Add the `@pytest.mark.django_db` decorator to tests that interact with the database.
 5. Add the appropriate markers (`@pytest.mark.contract`, etc.) to categorize tests.
@@ -134,7 +134,7 @@ Tests for components that interact with external services should:
 Generate a coverage report with:
 
 ```bash
-uv run pytest --cov=plane --cov-report=term --cov-report=html
+uv run pytest --cov=plandy --cov-report=term --cov-report=html
 ```
 
 This creates an HTML report in the `htmlcov/` directory.

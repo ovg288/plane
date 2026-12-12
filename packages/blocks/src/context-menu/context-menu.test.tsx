@@ -12,8 +12,8 @@ type TVirtualAnchor = { getBoundingClientRect: () => DOMRect };
 // one, so the cursor-pinned anchor can be read back without depending on jsdom's (absent) layout.
 const surface = vi.hoisted(() => ({ props: [] as Record<string, unknown>[] }));
 
-vi.mock("@makeplane/propel/components/context-menu", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("@makeplane/propel/components/context-menu")>();
+vi.mock("@makeplandy/propel/components/context-menu", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@makeplandy/propel/components/context-menu")>();
   function ContextMenuContent(props: React.ComponentProps<typeof actual.ContextMenuContent>) {
     surface.props.push(props as Record<string, unknown>);
     return <actual.ContextMenuContent {...props} />;

@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { WarningTriangleOutline } from "@makeplane/propel/icons";
+import { WarningTriangleOutline } from "@makeplandy/propel/icons";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import type { IUserLite } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import type { IUserLite } from "@plandy/types";
 // ui
 import {
   Dialog,
@@ -15,7 +15,7 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 import { useUser } from "@/hooks/store/user";

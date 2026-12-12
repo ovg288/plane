@@ -1,13 +1,13 @@
 import { useMemo, useState } from "react";
 import { observer } from "mobx-react";
-import { stringToEmoji } from "@plane/blocks/emoji-icon-picker";
-import { EmojiReactionButton, EmojiReactionGroup, EmojiReactionPicker } from "@plane/blocks/emoji-reaction";
-import type { EmojiReactionType } from "@plane/blocks/emoji-reaction";
-import { setToast } from "@plane/blocks/toast";
-import type { IUser } from "@plane/types";
+import { stringToEmoji } from "@plandy/blocks/emoji-icon-picker";
+import { EmojiReactionButton, EmojiReactionGroup, EmojiReactionPicker } from "@plandy/blocks/emoji-reaction";
+import type { EmojiReactionType } from "@plandy/blocks/emoji-reaction";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUser } from "@plandy/types";
 // hooks
 // ui
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // helpers
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 import { useMember } from "@/hooks/store/use-member";

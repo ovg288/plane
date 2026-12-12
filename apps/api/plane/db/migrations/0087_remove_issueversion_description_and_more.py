@@ -5,7 +5,7 @@ import django.core.validators
 from django.db import migrations, models
 import django.db.models.deletion
 import django.utils.timezone
-import plane.db.models.user
+import plandy.db.models.user
 import uuid
 
 
@@ -45,7 +45,7 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='profile',
             name='mobile_onboarding_step',
-            field=models.JSONField(default=plane.db.models.user.get_mobile_default_onboarding),
+            field=models.JSONField(default=plandy.db.models.user.get_mobile_default_onboarding),
         ),
         migrations.AddField(
             model_name='profile',

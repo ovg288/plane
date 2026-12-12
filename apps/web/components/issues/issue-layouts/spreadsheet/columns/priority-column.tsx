@@ -1,7 +1,7 @@
 import React from "react";
 import { observer } from "mobx-react";
 // types
-import type { TIssue } from "@plane/types";
+import type { TIssue } from "@plandy/types";
 // components
 import { PrioritySelect } from "@/components/dropdowns/priority/priority-select";
 

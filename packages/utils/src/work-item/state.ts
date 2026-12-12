@@ -1,7 +1,7 @@
-// plane imports
-import type { TDraggableData } from "@plane/constants";
-import { STATE_GROUPS } from "@plane/constants";
-import type { IState, IStateResponse } from "@plane/types";
+// plandy imports
+import type { TDraggableData } from "@plandy/constants";
+import { STATE_GROUPS } from "@plandy/constants";
+import type { IState, IStateResponse } from "@plandy/types";
 
 export const orderStateGroups = (unorderedStateGroups: IStateResponse | undefined): IStateResponse | undefined => {
   if (!unorderedStateGroups) return undefined;

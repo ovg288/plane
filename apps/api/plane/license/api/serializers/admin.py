@@ -1,12 +1,12 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 # Module imports
 from .base import BaseSerializer
-from plane.db.models import User
-from plane.app.serializers import UserAdminLiteSerializer
-from plane.license.models import InstanceAdmin
+from plandy.db.models import User
+from plandy.app.serializers import UserAdminLiteSerializer
+from plandy.license.models import InstanceAdmin
 
 
 class InstanceAdminMeSerializer(BaseSerializer):

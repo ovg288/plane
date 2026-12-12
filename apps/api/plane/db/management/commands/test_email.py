@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,8 +7,8 @@ from django.core.management import BaseCommand, CommandError
 from django.template.loader import render_to_string
 
 # Module imports
-from plane.license.utils.instance_value import get_email_configuration
-from plane.utils.email import generate_plain_text_from_html
+from plandy.license.utils.instance_value import get_email_configuration
+from plandy.utils.email import generate_plain_text_from_html
 
 
 class Command(BaseCommand):
@@ -44,7 +44,7 @@ class Command(BaseCommand):
             timeout=30,
         )
         # Prepare email details
-        subject = "Test email from Plane"
+        subject = "Test email from Plandy"
 
         html_content = render_to_string("emails/test_email.html")
         text_content = generate_plain_text_from_html(html_content)

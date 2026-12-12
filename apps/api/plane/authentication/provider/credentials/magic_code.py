@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,14 +9,14 @@ import secrets
 
 
 # Module imports
-from plane.authentication.adapter.credential import CredentialAdapter
-from plane.license.utils.instance_value import get_configuration_value
-from plane.settings.redis import redis_instance
-from plane.authentication.adapter.error import (
+from plandy.authentication.adapter.credential import CredentialAdapter
+from plandy.license.utils.instance_value import get_configuration_value
+from plandy.settings.redis import redis_instance
+from plandy.authentication.adapter.error import (
     AUTHENTICATION_ERROR_CODES,
     AuthenticationException,
 )
-from plane.db.models import User
+from plandy.db.models import User
 
 
 class MagicCodeProvider(CredentialAdapter):

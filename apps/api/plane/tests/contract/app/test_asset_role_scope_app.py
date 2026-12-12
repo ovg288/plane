@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,9 +19,9 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.app.views.asset.v2 import WorkspaceFileAssetEndpoint
-from plane.db.models import FileAsset, ProjectMember, Workspace
-from plane.tests.factories import ProjectFactory, ProjectMemberFactory, UserFactory, WorkspaceMemberFactory
+from plandy.app.views.asset.v2 import WorkspaceFileAssetEndpoint
+from plandy.db.models import FileAsset, ProjectMember, Workspace
+from plandy.tests.factories import ProjectFactory, ProjectMemberFactory, UserFactory, WorkspaceMemberFactory
 
 ADMIN, MEMBER, GUEST = 20, 15, 5
 
@@ -271,7 +271,7 @@ class TestProjectCoverBinding:
             "entity_type": FileAsset.EntityTypeContext.PROJECT_COVER,
             "entity_identifier": str(project_id),
         }
-        with patch("plane.app.views.asset.v2.S3Storage") as storage:
+        with patch("plandy.app.views.asset.v2.S3Storage") as storage:
             storage.return_value.generate_presigned_post.return_value = {}
             return client.post(f"/api/assets/v2/workspaces/{workspace.slug}/", payload, format="json")
 

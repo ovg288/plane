@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
 import { Link } from "react-router";
 import { usePathname } from "next/navigation";
-import { LockOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { useTranslation } from "@plane/i18n";
+import { LockOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { useTranslation } from "@plandy/i18n";
 // components
 import { AddComment } from "@/components/issues/peek-overview/comment/add-comment";
 import { CommentCard } from "@/components/issues/peek-overview/comment/comment-detail-card";

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -38,23 +38,23 @@ from rest_framework.permissions import AllowAny, IsAuthenticated
 from .base import BaseAPIView, BaseViewSet
 
 # fetch the space app grouper function separately
-from plane.space.serializer.issue import IssueVoteListPublicSerializer
-from plane.space.utils.grouper import (
+from plandy.space.serializer.issue import IssueVoteListPublicSerializer
+from plandy.space.utils.grouper import (
     issue_group_values,
     issue_on_results,
     issue_queryset_grouper,
 )
 
 
-from plane.utils.order_queryset import order_issue_queryset
-from plane.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
-from plane.app.serializers import (
+from plandy.utils.order_queryset import order_issue_queryset
+from plandy.utils.paginator import GroupedOffsetPaginator, SubGroupedOffsetPaginator
+from plandy.app.serializers import (
     CommentReactionSerializer,
     IssueCommentSerializer,
     IssueReactionSerializer,
     IssueVoteSerializer,
 )
-from plane.db.models import (
+from plandy.db.models import (
     Issue,
     IssueComment,
     IssueLink,
@@ -67,8 +67,8 @@ from plane.db.models import (
     FileAsset,
     CycleIssue,
 )
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.utils.issue_filters import issue_filters
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.utils.issue_filters import issue_filters
 
 
 # Public Spaces board writes must bind caller-supplied object ids to the board's

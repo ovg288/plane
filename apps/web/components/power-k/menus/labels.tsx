@@ -1,7 +1,7 @@
 import React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import type { IIssueLabel } from "@plane/types";
+// plandy imports
+import type { IIssueLabel } from "@plandy/types";
 // local imports
 import { PowerKMenuBuilder } from "./builder";
 

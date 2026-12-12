@@ -1,5 +1,5 @@
-// plane web constants
-import { EEstimateSystem } from "@plane/constants";
+// plandy web constants
+import { EEstimateSystem } from "@plandy/constants";
 
 export const isEstimatePointValuesRepeated = (
   estimatePoints: string[],

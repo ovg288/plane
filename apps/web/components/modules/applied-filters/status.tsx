@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 // ui
-import { MODULE_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { ModuleStatusIcon } from "@plane/blocks/icons";
+import { MODULE_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { ModuleStatusIcon } from "@plandy/blocks/icons";
 import { RemovableChip } from "@/components/common/removable-chip";
 // constants
 

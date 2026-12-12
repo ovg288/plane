@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -21,12 +21,12 @@ from corsheaders.defaults import default_headers
 
 
 # Module imports
-from plane.utils.url import is_valid_url
+from plandy.utils.url import is_valid_url
 
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-_logger = logging.getLogger("plane")
+_logger = logging.getLogger("plandy")
 
 # Secret Key — use `or` so an explicitly empty env var is treated the same as unset,
 # falling back to a random key rather than passing "" to Django (GHSA-cmwv-pjmw-8483).
@@ -83,7 +83,7 @@ WEBHOOK_ALLOWED_HOSTS = [
 # Webhook disallowed domains — comma-separated hostnames. Webhooks targeting
 # these domains or any of their subdomains are rejected (the request host is
 # always appended at validation time as a loop-back guard). Empty by default
-# for self-hosted deployments; set to e.g. "plane.so" to block specific domains.
+# for self-hosted deployments; set to e.g. "plandy.so" to block specific domains.
 _webhook_disallowed_domains_raw = os.environ.get("WEBHOOK_DISALLOWED_DOMAINS", "")
 WEBHOOK_DISALLOWED_DOMAINS = [
     _d.strip().rstrip(".").lower()
@@ -101,17 +101,17 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.staticfiles",
     # Inhouse apps
-    "plane.analytics",
-    "plane.app",
-    "plane.space",
-    "plane.bgtasks",
-    "plane.db",
-    "plane.utils",
-    "plane.web",
-    "plane.middleware",
-    "plane.license",
-    "plane.api",
-    "plane.authentication",
+    "plandy.analytics",
+    "plandy.app",
+    "plandy.space",
+    "plandy.bgtasks",
+    "plandy.db",
+    "plandy.utils",
+    "plandy.web",
+    "plandy.middleware",
+    "plandy.license",
+    "plandy.api",
+    "plandy.authentication",
     # Third-party things
     "rest_framework",
     "corsheaders",
@@ -123,16 +123,16 @@ MIDDLEWARE = [
     "corsheaders.middleware.CorsMiddleware",
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
-    "plane.authentication.middleware.session.SessionMiddleware",
+    "plandy.authentication.middleware.session.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
     "crum.CurrentRequestUserMiddleware",
     "django.middleware.gzip.GZipMiddleware",
-    "plane.middleware.request_body_size.RequestBodySizeLimitMiddleware",
-    "plane.middleware.logger.APITokenLogMiddleware",
-    "plane.middleware.logger.RequestLoggerMiddleware",
+    "plandy.middleware.request_body_size.RequestBodySizeLimitMiddleware",
+    "plandy.middleware.logger.APITokenLogMiddleware",
+    "plandy.middleware.logger.RequestLoggerMiddleware",
 ]
 
 # Rest Framework settings
@@ -146,7 +146,7 @@ REST_FRAMEWORK = {
     "DEFAULT_PERMISSION_CLASSES": ("rest_framework.permissions.IsAuthenticated",),
     "DEFAULT_RENDERER_CLASSES": ("rest_framework.renderers.JSONRenderer",),
     "DEFAULT_FILTER_BACKENDS": ("django_filters.rest_framework.DjangoFilterBackend",),
-    "EXCEPTION_HANDLER": "plane.authentication.adapter.exception.auth_exception_handler",
+    "EXCEPTION_HANDLER": "plandy.authentication.adapter.exception.auth_exception_handler",
     # Preserve original Django URL parameter names (pk) instead of converting to 'id'
     "SCHEMA_COERCE_PATH_PK": False,
 }
@@ -168,7 +168,7 @@ API_KEY_RATE_LIMIT = os.environ.get("API_KEY_RATE_LIMIT", "60/minute")
 AUTHENTICATION_BACKENDS = ("django.contrib.auth.backends.ModelBackend",)  # default
 
 # Root Urls
-ROOT_URLCONF = "plane.urls"
+ROOT_URLCONF = "plandy.urls"
 
 # Templates
 TEMPLATES = [
@@ -222,8 +222,8 @@ CORS_ALLOWED_ORIGINS, CORS_ALLOW_ALL_ORIGINS, CORS_ALLOW_CREDENTIALS = _cors_set
 CORS_ALLOW_HEADERS = [*default_headers, "X-API-Key"]
 
 # Application Settings
-WSGI_APPLICATION = "plane.wsgi.application"
-ASGI_APPLICATION = "plane.asgi.application"
+WSGI_APPLICATION = "plandy.wsgi.application"
+ASGI_APPLICATION = "plandy.asgi.application"
 
 # Django Sites
 SITE_ID = 1
@@ -263,9 +263,9 @@ if os.environ.get("ENABLE_READ_REPLICA", "0") == "1":
         }
 
     # Database Routers
-    DATABASE_ROUTERS = ["plane.utils.core.dbrouters.ReadReplicaRouter"]
+    DATABASE_ROUTERS = ["plandy.utils.core.dbrouters.ReadReplicaRouter"]
     # Add middleware at the end for read replica routing
-    MIDDLEWARE.append("plane.middleware.db_routing.ReadReplicaRoutingMiddleware")
+    MIDDLEWARE.append("plandy.middleware.db_routing.ReadReplicaRoutingMiddleware")
 
 
 # Redis Config
@@ -352,7 +352,7 @@ EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
 USE_MINIO = int(os.environ.get("USE_MINIO", 0)) == 1
 
 STORAGES = {"staticfiles": {"BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage"}}
-STORAGES["default"] = {"BACKEND": "plane.settings.storage.S3Storage"}
+STORAGES["default"] = {"BACKEND": "plandy.settings.storage.S3Storage"}
 # No fallback: when unset, boto3 resolves credentials through its default chain, as S3Storage does.
 AWS_ACCESS_KEY_ID = os.environ.get("AWS_ACCESS_KEY_ID")
 AWS_SECRET_ACCESS_KEY = os.environ.get("AWS_SECRET_ACCESS_KEY")
@@ -361,7 +361,7 @@ if USE_MINIO and AWS_SECRET_ACCESS_KEY == "secret-key":
     _logger.critical(
         "SECURITY: AWS_SECRET_ACCESS_KEY is set to the placeholder value from the env templates "
         "while USE_MINIO is on. Set unique object-storage credentials (the latest CLI setup.sh "
-        "generates them on install and upgrade) and restart MinIO and Plane."
+        "generates them on install and upgrade) and restart MinIO and Plandy."
     )
 AWS_STORAGE_BUCKET_NAME = os.environ.get("AWS_S3_BUCKET_NAME", "uploads")
 AWS_REGION = os.environ.get("AWS_REGION", "")
@@ -400,20 +400,20 @@ CELERY_ACCEPT_CONTENT = ["application/json"]
 
 CELERY_IMPORTS = (
     # scheduled tasks
-    "plane.bgtasks.issue_automation_task",
-    "plane.bgtasks.exporter_expired_task",
-    "plane.bgtasks.file_asset_task",
-    "plane.bgtasks.email_notification_task",
-    "plane.bgtasks.cleanup_task",
-    "plane.license.bgtasks.telemetry_metrics",
+    "plandy.bgtasks.issue_automation_task",
+    "plandy.bgtasks.exporter_expired_task",
+    "plandy.bgtasks.file_asset_task",
+    "plandy.bgtasks.email_notification_task",
+    "plandy.bgtasks.cleanup_task",
+    "plandy.license.bgtasks.telemetry_metrics",
     # management tasks
-    "plane.bgtasks.dummy_data_task",
+    "plandy.bgtasks.dummy_data_task",
     # issue version tasks
-    "plane.bgtasks.issue_version_sync",
-    "plane.bgtasks.issue_description_version_sync",
+    "plandy.bgtasks.issue_version_sync",
+    "plandy.bgtasks.issue_description_version_sync",
     # background tasks
-    "plane.bgtasks.logger_task",
-    "plane.bgtasks.webhook_task",
+    "plandy.bgtasks.logger_task",
+    "plandy.bgtasks.webhook_task",
 )
 
 FILE_SIZE_LIMIT = int(os.environ.get("FILE_SIZE_LIMIT", 5242880))
@@ -435,7 +435,7 @@ DATA_UPLOAD_MAX_MEMORY_SIZE = int(os.environ.get("FILE_SIZE_LIMIT", 5242880))
 
 def _cookies_secure(web_url, cors_allowed_origins, app_base_url=None):
     """
-    Cookies are Secure when Plane is served over https, or when every configured
+    Cookies are Secure when Plandy is served over https, or when every configured
     CORS origin is https. Plain-http installs keep non-Secure cookies.
 
     The serving URL is WEB_URL, falling back to APP_BASE_URL when WEB_URL is
@@ -451,7 +451,7 @@ SESSION_COOKIE_SECURE = _cookies_secure(
     os.environ.get("WEB_URL"), cors_allowed_origins, app_base_url=os.environ.get("APP_BASE_URL")
 )
 SESSION_COOKIE_HTTPONLY = True
-SESSION_ENGINE = "plane.db.models.session"
+SESSION_ENGINE = "plandy.db.models.session"
 SESSION_COOKIE_AGE = int(os.environ.get("SESSION_COOKIE_AGE", 604800))
 SESSION_COOKIE_NAME = os.environ.get("SESSION_COOKIE_NAME", "session-id")
 SESSION_COOKIE_DOMAIN = os.environ.get("COOKIE_DOMAIN", None)
@@ -466,7 +466,7 @@ CSRF_COOKIE_SECURE = SESSION_COOKIE_SECURE
 CSRF_COOKIE_HTTPONLY = True
 CSRF_TRUSTED_ORIGINS = cors_allowed_origins
 CSRF_COOKIE_DOMAIN = os.environ.get("COOKIE_DOMAIN", None)
-CSRF_FAILURE_VIEW = "plane.authentication.views.common.csrf_failure"
+CSRF_FAILURE_VIEW = "plandy.authentication.views.common.csrf_failure"
 
 ######  Base URLs ######
 

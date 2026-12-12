@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 // types
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspaceBulkInviteFormData } from "@plane/types";
-import { cn } from "@plane/utils";
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspaceBulkInviteFormData } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // components
 import { NotAuthorizedView } from "@/components/auth-screens/not-authorized-view";
 import { CountChip } from "@/components/common/count-chip";

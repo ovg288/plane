@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -35,23 +35,23 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import (
+from plandy.app.permissions import (
     ProjectEntityPermission,
     ProjectLitePermission,
     allow_permission,
     ROLE,
 )
 
-from plane.app.serializers import (
+from plandy.app.serializers import (
     ModuleDetailSerializer,
     ModuleLinkSerializer,
     ModuleSerializer,
     ModuleUserPropertiesSerializer,
     ModuleWriteSerializer,
 )
-from plane.app.serializers.favorite import get_favorite_entities
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.app.serializers.favorite import get_favorite_entities
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Issue,
     Module,
     UserFavorite,
@@ -61,13 +61,13 @@ from plane.db.models import (
     Project,
     UserRecentVisit,
 )
-from plane.utils.analytics_plot import burndown_plot
-from plane.utils.estimate import estimate_value_as_float
-from plane.utils.timezone_converter import user_timezone_converter
-from plane.bgtasks.webhook_task import model_activity
+from plandy.utils.analytics_plot import burndown_plot
+from plandy.utils.estimate import estimate_value_as_float
+from plandy.utils.timezone_converter import user_timezone_converter
+from plandy.bgtasks.webhook_task import model_activity
 from .. import BaseAPIView, BaseViewSet
-from plane.bgtasks.recent_visited_task import recent_visited_task
-from plane.utils.host import base_host
+from plandy.bgtasks.recent_visited_task import recent_visited_task
+from plandy.utils.host import base_host
 
 
 class ModuleViewSet(BaseViewSet):

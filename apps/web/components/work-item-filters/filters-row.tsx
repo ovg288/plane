@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import type { IWorkItemFilterInstance } from "@plane/shared-state";
-import type { TWorkItemFilterExpression, TWorkItemFilterProperty } from "@plane/types";
+// plandy imports
+import type { IWorkItemFilterInstance } from "@plandy/shared-state";
+import type { TWorkItemFilterExpression, TWorkItemFilterProperty } from "@plandy/types";
 // components
 import type { TFiltersRowProps } from "@/components/rich-filters/filters-row";
 import { FiltersRow } from "@/components/rich-filters/filters-row";

@@ -1,13 +1,13 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 # Module imports
 from ..base import BaseAPIView
-from plane.db.models.workspace import WorkspaceUserPreference
-from plane.app.serializers.workspace import WorkspaceUserPreferenceSerializer
-from plane.app.permissions import allow_permission, ROLE
-from plane.db.models import Workspace
+from plandy.db.models.workspace import WorkspaceUserPreference
+from plandy.app.serializers.workspace import WorkspaceUserPreferenceSerializer
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.db.models import Workspace
 
 
 # Third party imports

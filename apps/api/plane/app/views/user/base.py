@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -25,7 +25,7 @@ from rest_framework.response import Response
 from rest_framework.permissions import AllowAny
 
 # Module imports
-from plane.app.serializers import (
+from plandy.app.serializers import (
     AccountSerializer,
     IssueActivitySerializer,
     ProfileSerializer,
@@ -33,9 +33,9 @@ from plane.app.serializers import (
     UserMeSettingsSerializer,
     UserSerializer,
 )
-from plane.app.views.base import BaseAPIView, BaseViewSet
-from plane.app.views.workspace.user import _visible_issues_q
-from plane.db.models import (
+from plandy.app.views.base import BaseAPIView, BaseViewSet
+from plandy.app.views.workspace.user import _visible_issues_q
+from plandy.db.models import (
     Account,
     IssueActivity,
     Profile,
@@ -45,18 +45,18 @@ from plane.db.models import (
     WorkspaceMemberInvite,
     Session,
 )
-from plane.license.models import Instance, InstanceAdmin
-from plane.utils.paginator import BasePaginator
-from plane.utils.order_queryset import ACTIVITY_ORDER_BY_ALLOWLIST, sanitize_order_by
-from plane.authentication.utils.host import user_ip
-from plane.bgtasks.user_deactivation_email_task import user_deactivation_email
-from plane.utils.host import base_host
-from plane.bgtasks.user_email_update_task import send_email_update_magic_code, send_email_update_confirmation
-from plane.authentication.rate_limit import AuthenticationThrottle, EmailVerificationThrottle
-from plane.authentication.provider.credentials.magic_code import MagicCodeProvider
+from plandy.license.models import Instance, InstanceAdmin
+from plandy.utils.paginator import BasePaginator
+from plandy.utils.order_queryset import ACTIVITY_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.authentication.utils.host import user_ip
+from plandy.bgtasks.user_deactivation_email_task import user_deactivation_email
+from plandy.utils.host import base_host
+from plandy.bgtasks.user_email_update_task import send_email_update_magic_code, send_email_update_confirmation
+from plandy.authentication.rate_limit import AuthenticationThrottle, EmailVerificationThrottle
+from plandy.authentication.provider.credentials.magic_code import MagicCodeProvider
 
 
-logger = logging.getLogger("plane")
+logger = logging.getLogger("plandy")
 
 # Email-change codes issued per target address, across all accounts, per window.
 EMAIL_UPDATE_CODES_PER_TARGET = 5

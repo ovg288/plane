@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import type { IWebhook, TWebhookEventTypes } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import type { IWebhook, TWebhookEventTypes } from "@plandy/types";
 // hooks
 import {
   WebhookIndividualEventOptions,

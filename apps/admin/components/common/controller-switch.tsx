@@ -1,8 +1,8 @@
 import { useId } from "react";
 import type { Control, FieldPath, FieldValues } from "react-hook-form";
 import { Controller } from "react-hook-form";
-// plane internal packages
-import { Switch } from "@makeplane/propel/components/switch";
+// plandy internal packages
+import { Switch } from "@makeplandy/propel/components/switch";
 
 type Props<T extends FieldValues = FieldValues> = {
   control: Control<T>;

@@ -1,14 +1,14 @@
 import { useState, useEffect, useRef } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { Loader } from "@plane/blocks/skeleton";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { Loader } from "@plandy/blocks/skeleton";
+import { useTranslation } from "@plandy/i18n";
 // hooks
 import { ProductUpdatesFallback } from "@/components/global/product-updates/fallback";
 import { useInstance } from "@/hooks/store/use-instance";
 
 export const ProductUpdatesChangelog = observer(function ProductUpdatesChangelog() {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // refs
   const isLoadingRef = useRef(true);

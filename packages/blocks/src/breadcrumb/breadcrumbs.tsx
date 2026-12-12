@@ -1,20 +1,20 @@
 import * as React from "react";
-// plane imports
+// plandy imports
 import {
   Breadcrumb,
   BreadcrumbEllipsisTrigger,
   BreadcrumbItem as PropelBreadcrumbItem,
   BreadcrumbList,
   BreadcrumbSeparator as PropelBreadcrumbSeparator,
-} from "@makeplane/propel/components/breadcrumb";
+} from "@makeplandy/propel/components/breadcrumb";
 import {
   BreadcrumbLink as BreadcrumbLinkSlot,
   BreadcrumbPage as BreadcrumbPageSlot,
-} from "@makeplane/propel/elements/breadcrumb";
-import { Menu, MenuContent, MenuItem, MenuLinkItem } from "@makeplane/propel/components/menu";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+} from "@makeplandy/propel/elements/breadcrumb";
+import { Menu, MenuContent, MenuItem, MenuLinkItem } from "@makeplandy/propel/components/menu";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // local imports
 import { BreadcrumbItemContext, useBreadcrumbCurrent } from "./breadcrumb-context";
 import { getCollapsedCrumb, readCrumbLabel } from "./helpers";
@@ -254,7 +254,7 @@ function Breadcrumbs(props: BreadcrumbsProps) {
     showMoreLabel,
     collapseBreakpoint = COLLAPSE_BREAKPOINT,
   } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [isSmallScreen, setIsSmallScreen] = React.useState(false);

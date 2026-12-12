@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -17,8 +17,8 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import FileAsset, User, Workspace, WorkspaceMember
-from plane.settings.storage import S3Storage
+from plandy.db.models import FileAsset, User, Workspace, WorkspaceMember
+from plandy.settings.storage import S3Storage
 
 
 @pytest.fixture
@@ -26,7 +26,7 @@ def victim_user(db):
     """A user that owns a separate workspace the attacker is not part of."""
     unique_id = uuid4().hex[:8]
     user = User.objects.create(
-        email=f"victim-{unique_id}@plane.so",
+        email=f"victim-{unique_id}@plandy.so",
         username=f"victim_{unique_id}",
         first_name="Victim",
         last_name="User",
@@ -87,7 +87,7 @@ class TestGenericAssetCrossWorkspaceIDOR:
         presigned download URL."""
         url = self.detail_url(victim_workspace.slug, victim_asset.id)
 
-        with mock.patch("plane.api.views.asset.S3Storage") as mock_storage:
+        with mock.patch("plandy.api.views.asset.S3Storage") as mock_storage:
             mock_storage.return_value.generate_presigned_url.return_value = "https://signed.example/download"
             response = api_key_client.get(url)
 
@@ -102,7 +102,7 @@ class TestGenericAssetCrossWorkspaceIDOR:
         url = self.list_url(victim_workspace.slug)
         payload = {"name": "evil.pdf", "type": "application/pdf", "size": 1024}
 
-        with mock.patch("plane.api.views.asset.S3Storage") as mock_storage:
+        with mock.patch("plandy.api.views.asset.S3Storage") as mock_storage:
             mock_storage.return_value.generate_presigned_post.return_value = {"url": "x", "fields": {}}
             response = api_key_client.post(url, payload, format="json")
 
@@ -169,8 +169,8 @@ def test_get_asset_disposition_follows_allow_list(
 
     # Only the storage constructor is replaced; generate_presigned_url runs for real.
     with (
-        mock.patch("plane.settings.storage.boto3") as mock_boto3,
-        mock.patch("plane.api.views.asset.S3Storage") as mock_storage,
+        mock.patch("plandy.settings.storage.boto3") as mock_boto3,
+        mock.patch("plandy.api.views.asset.S3Storage") as mock_storage,
     ):
         mock_storage.return_value = S3Storage()
         s3_client = mock_boto3.client.return_value

@@ -1,17 +1,17 @@
 import { get } from "lodash-es";
-// plane imports
+// plandy imports
 import {
   DATE_OPERATOR_LABEL_I18N_KEYS_MAP,
   DATE_OPERATOR_LABELS_MAP,
   EMPTY_OPERATOR_LABEL,
   OPERATOR_LABEL_I18N_KEYS_MAP,
   OPERATOR_LABELS_MAP,
-} from "@plane/constants";
+} from "@plandy/constants";
 import type {
   TAllAvailableOperatorsForDisplay,
   TFilterValue,
   TAllAvailableDateFilterOperatorsForDisplay,
-} from "@plane/types";
+} from "@plandy/types";
 
 // -------- OPERATOR LABEL UTILITIES --------
 

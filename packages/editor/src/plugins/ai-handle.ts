@@ -1,6 +1,6 @@
 import { NodeSelection } from "@tiptap/pm/state";
 import type { EditorView } from "@tiptap/pm/view";
-import { AiStarFourOutline } from "@makeplane/propel/icons";
+import { AiStarFourOutline } from "@makeplandy/propel/icons";
 // extensions
 import type { SideMenuHandleOptions, SideMenuPluginProps } from "@/extensions";
 // plugins

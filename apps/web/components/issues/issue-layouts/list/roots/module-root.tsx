@@ -1,8 +1,8 @@
 import React from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { EIssuesStoreType } from "@plane/types";
+// plandy imports
+import { EIssuesStoreType } from "@plandy/types";
 // hooks
 import { useIssues } from "@/hooks/store/use-issues";
 // local imports

@@ -10,9 +10,9 @@ import type {
   TCycleEstimateDistribution,
   TCycleDistribution,
   TCycleEstimateType,
-} from "@plane/types";
-import type { DistributionUpdates } from "@plane/utils";
-import { orderCycles, shouldFilterCycle, getDate, updateDistribution } from "@plane/utils";
+} from "@plandy/types";
+import type { DistributionUpdates } from "@plandy/utils";
+import { orderCycles, shouldFilterCycle, getDate, updateDistribution } from "@plandy/utils";
 // helpers
 // services
 import { CycleService } from "@/services/cycle.service";

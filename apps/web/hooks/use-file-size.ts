@@ -1,5 +1,5 @@
-// plane imports
-import { MAX_FILE_SIZE } from "@plane/constants";
+// plandy imports
+import { MAX_FILE_SIZE } from "@plandy/constants";
 // hooks
 import { useInstance } from "@/hooks/store/use-instance";
 

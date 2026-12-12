@@ -1,14 +1,14 @@
 import { useMemo, useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { PROJECT_AUTOMATION_MONTHS, EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { IProject } from "@plane/types";
-import { cn } from "@plane/utils";
-import { Switch } from "@makeplane/propel/components/switch";
-import { Select } from "@plane/blocks/select";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { PROJECT_AUTOMATION_MONTHS, EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { IProject } from "@plandy/types";
+import { cn } from "@plandy/utils";
+import { Switch } from "@makeplandy/propel/components/switch";
+import { Select } from "@plandy/blocks/select";
+import { Loader } from "@plandy/blocks/skeleton";
 // component
 import { SelectMonthModal } from "@/components/automation";
 import { SettingsBoxedControlItem } from "@/components/settings/boxed-control-item";

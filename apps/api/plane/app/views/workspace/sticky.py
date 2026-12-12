@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,10 +7,10 @@ from rest_framework.response import Response
 from rest_framework import status
 
 # Module imports
-from plane.app.views.base import BaseViewSet
-from plane.app.permissions import ROLE, allow_permission
-from plane.db.models import Sticky, Workspace
-from plane.app.serializers import StickySerializer
+from plandy.app.views.base import BaseViewSet
+from plandy.app.permissions import ROLE, allow_permission
+from plandy.db.models import Sticky, Workspace
+from plandy.app.serializers import StickySerializer
 
 
 class WorkspaceStickyViewSet(BaseViewSet):

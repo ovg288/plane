@@ -1,16 +1,16 @@
 import React, { useCallback, useState } from "react";
 import { observer } from "mobx-react";
-import { AddFilterOutline, ArrowCollapseOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { useTranslation } from "@plane/i18n";
-import type { IFilterInstance } from "@plane/shared-state";
-import type { TExternalFilter, TFilterProperty } from "@plane/types";
-import { EHeaderVariant, Header } from "@plane/blocks/layout";
-import { Loader } from "@plane/blocks/skeleton";
-import { cn } from "@plane/utils";
+import { AddFilterOutline, ArrowCollapseOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { useTranslation } from "@plandy/i18n";
+import type { IFilterInstance } from "@plandy/shared-state";
+import type { TExternalFilter, TFilterProperty } from "@plandy/types";
+import { EHeaderVariant, Header } from "@plandy/blocks/layout";
+import { Loader } from "@plandy/blocks/skeleton";
+import { cn } from "@plandy/utils";
 // local imports
 import type { TAddFilterButtonProps } from "./add-filters/button";
 import { AddFilterButton } from "./add-filters/button";
@@ -31,7 +31,7 @@ export const FiltersRow = observer(function FiltersRow<K extends TFilterProperty
   const { buttonConfig, disabledAllOperations: disabledAllOperationsProp = false, filter, variant = "header" } = props;
   // states
   const [isUpdating, setIsUpdating] = useState(false);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const disabledAllOperations = disabledAllOperationsProp || !filter.configManager.areConfigsReady;

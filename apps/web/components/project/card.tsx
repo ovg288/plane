@@ -12,26 +12,26 @@ import {
   RestoreOutline,
   SettingsOutline,
   UserPlusOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel, IS_FAVORITE_MENU_OPEN } from "@plane/constants";
-import { useLocalStorage } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { AvatarGroup } from "@makeplane/propel/components/avatar-group";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { setPromiseToast, setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IProject, IUserLite } from "@plane/types";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
-import { ContextMenu, getRenderableItems, resolveItemVariant } from "@plane/blocks/context-menu";
-import { FavoriteStar } from "@plane/blocks/common";
-import { copyUrlToClipboard, cn, getFileURL } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel, IS_FAVORITE_MENU_OPEN } from "@plandy/constants";
+import { useLocalStorage } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { AvatarGroup } from "@makeplandy/propel/components/avatar-group";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { setPromiseToast, setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IProject, IUserLite } from "@plandy/types";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
+import { ContextMenu, getRenderableItems, resolveItemVariant } from "@plandy/blocks/context-menu";
+import { FavoriteStar } from "@plandy/blocks/common";
+import { copyUrlToClipboard, cn, getFileURL } from "@plandy/utils";
 // components
 // hooks
 import { useMember } from "@/hooks/store/use-member";
@@ -72,7 +72,7 @@ export const ProjectCard = observer(function ProjectCard(props: Props) {
   // router
   const router = useAppRouter();
   const { workspaceSlug } = useParams();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getUserDetails } = useMember();

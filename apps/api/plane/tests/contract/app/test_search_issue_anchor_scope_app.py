@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,7 +9,7 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import Issue, Project, ProjectMember, Workspace
+from plandy.db.models import Issue, Project, ProjectMember, Workspace
 
 URL = "/api/workspaces/{slug}/projects/{pid}/search-issues/"
 

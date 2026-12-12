@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
 // hooks
-import { ModuleOutline } from "@makeplane/propel/icons";
+import { ModuleOutline } from "@makeplandy/propel/icons";
 import { useModule } from "@/hooks/store/use-module";
 import { RemovableChip } from "@/components/common/removable-chip";
 // ui

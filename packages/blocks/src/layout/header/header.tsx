@@ -1,6 +1,6 @@
 import * as React from "react";
 import { ERowVariant, Row } from "../row/row";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import type { THeaderVariant } from "./helper";
 import { EHeaderVariant, getHeaderStyle } from "./helper";
 
@@ -71,6 +71,6 @@ function RightItem(props: HeaderProps) {
 
 Header.LeftItem = LeftItem;
 Header.RightItem = RightItem;
-Header.displayName = "plane-ui-header";
+Header.displayName = "plandy-ui-header";
 
 export { Header, EHeaderVariant };

@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
 // icons
-// plane imports
-import { EIconSize } from "@plane/constants";
-import { StateGroupIcon } from "@plane/blocks/icons";
-import type { IState } from "@plane/types";
+// plandy imports
+import { EIconSize } from "@plandy/constants";
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import type { IState } from "@plandy/types";
 import { RemovableChip } from "@/components/common/removable-chip";
 
 type Props = {

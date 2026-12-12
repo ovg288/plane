@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -24,10 +24,10 @@ from rest_framework.views import APIView
 from rest_framework.viewsets import ModelViewSet
 
 # Module imports
-from plane.db.models import DeployBoard
-from plane.utils.exception_logger import log_exception
-from plane.utils.paginator import BasePaginator
-from plane.authentication.session import BaseSessionAuthentication
+from plandy.db.models import DeployBoard
+from plandy.utils.exception_logger import log_exception
+from plandy.utils.paginator import BasePaginator
+from plandy.authentication.session import BaseSessionAuthentication
 
 
 class TimezoneMixin:

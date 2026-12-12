@@ -1,7 +1,7 @@
-// plane imports
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import type { TProfileSettingsTabs } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import type { TProfileSettingsTabs } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // local imports
 import { ProfileSettingsSidebarHeader } from "./header";
 import { ProfileSettingsSidebarItemCategories } from "./item-categories";

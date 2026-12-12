@@ -1,13 +1,13 @@
 import { useCallback } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
 // icons
-import { useTranslation } from "@plane/i18n";
-// plane helpers
+import { useTranslation } from "@plandy/i18n";
+// plandy helpers
 // types
-import type { TModuleFilters } from "@plane/types";
-import { calculateTotalFilters } from "@plane/utils";
+import type { TModuleFilters } from "@plandy/types";
+import { calculateTotalFilters } from "@plandy/utils";
 // components
 import { ArchiveTabsList } from "@/components/archives";
 import { ModuleOrderByDropdown } from "@/components/modules";

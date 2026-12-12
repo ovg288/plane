@@ -1,11 +1,11 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
 
-from plane.api.views import StickyViewSet
+from plandy.api.views import StickyViewSet
 
 
 router = DefaultRouter()

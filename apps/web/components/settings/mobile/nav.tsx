@@ -1,12 +1,12 @@
 import { useEffect, useRef } from "react";
 import { observer } from "mobx-react";
 import { usePathname } from "next/navigation";
-import { useOutsideClickDetector } from "@plane/hooks";
-import { useTranslation } from "@plane/i18n";
-import { ChevronRightOutline, MenuOutline } from "@makeplane/propel/icons";
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { useTranslation } from "@plandy/i18n";
+import { ChevronRightOutline, MenuOutline } from "@makeplandy/propel/icons";
 import { useUserSettings } from "@/hooks/store/user";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 type Props = {
   hamburgerContent: React.ComponentType<{ className?: string; isMobile?: boolean }>;

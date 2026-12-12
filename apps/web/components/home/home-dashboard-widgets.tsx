@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
 import { useParams, usePathname } from "next/navigation";
-// plane imports
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { useTranslation } from "@plane/i18n";
-import type { THomeWidgetKeys, THomeWidgetProps } from "@plane/types";
+// plandy imports
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { useTranslation } from "@plandy/i18n";
+import type { THomeWidgetKeys, THomeWidgetProps } from "@plandy/types";
 // hooks
 import { useHome } from "@/hooks/store/use-home";
 import { useProject } from "@/hooks/store/use-project";
@@ -35,10 +35,10 @@ export const HOME_WIDGETS_LIST: {
     fullWidth: false,
     title: "stickies.title",
   },
-  new_at_plane: {
+  new_at_plandy: {
     component: null,
     fullWidth: false,
-    title: "home.new_at_plane.title",
+    title: "home.new_at_plandy.title",
   },
   quick_tutorial: {
     component: null,
@@ -56,7 +56,7 @@ export const DashboardWidgets = observer(function DashboardWidgets() {
   const { toggleWidgetSettings, widgetsMap, showWidgetSettings, orderedWidgets, isAnyWidgetEnabled, loading } =
     useHome();
   const { loader } = useProject();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const isWikiApp = pathname.includes(`/${workspaceSlug.toString()}/pages`);

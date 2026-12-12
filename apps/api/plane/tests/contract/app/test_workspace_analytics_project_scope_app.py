@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -18,8 +18,8 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.bgtasks.analytic_plot_export import analytic_export_task
-from plane.db.models import (
+from plandy.bgtasks.analytic_plot_export import analytic_export_task
+from plandy.db.models import (
     AnalyticView,
     Issue,
     Project,
@@ -54,7 +54,7 @@ def issue(db, workspace, create_user):
 @pytest.fixture
 def outsider(db, workspace):
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"outsider-{unique_id}@plane.so", username=f"outsider_{unique_id}")
+    user = User.objects.create(email=f"outsider-{unique_id}@plandy.so", username=f"outsider_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     return user
 
@@ -121,7 +121,7 @@ class TestWorkspaceAnalyticsProjectScope:
 
     @pytest.mark.django_db
     def test_export_passes_requesting_user(self, outsider, workspace):
-        with patch("plane.bgtasks.analytic_plot_export.analytic_export_task.delay") as delay:
+        with patch("plandy.bgtasks.analytic_plot_export.analytic_export_task.delay") as delay:
             response = _client(outsider).post(
                 EXPORT_URL.format(slug=workspace.slug), {"x_axis": "state_id", "y_axis": "issue_count"}, format="json"
             )
@@ -135,7 +135,7 @@ class TestWorkspaceAnalyticsProjectScope:
     ):
         user = create_user if is_member else outsider
         data = {"x_axis": "state_id", "y_axis": "issue_count"}
-        with patch("plane.bgtasks.analytic_plot_export.send_export_email") as send:
+        with patch("plandy.bgtasks.analytic_plot_export.send_export_email") as send:
             analytic_export_task(email=user.email, data=data, slug=workspace.slug, user_id=str(user.id))
         rows = send.call_args.args[3]
         assert rows[1:] == expected_rows
@@ -152,6 +152,6 @@ class TestWorkspaceAnalyticsProjectScope:
         saved_url = SAVED_ANALYTICS_URL.format(slug=workspace.slug, analytic_id=analytic_view.id)
         assert session_client.get(saved_url).data["total"] == 0
         data = {"x_axis": "state_id", "y_axis": "issue_count"}
-        with patch("plane.bgtasks.analytic_plot_export.send_export_email") as send:
+        with patch("plandy.bgtasks.analytic_plot_export.send_export_email") as send:
             analytic_export_task(email=create_user.email, data=data, slug=workspace.slug, user_id=str(create_user.id))
         assert send.call_args.args[3][1:] == []

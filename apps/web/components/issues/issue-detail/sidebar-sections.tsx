@@ -1,5 +1,5 @@
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import {
   CompletedAtOutline,
   CreatedAtOutline,
@@ -10,9 +10,9 @@ import {
   ParentOutline,
   UpdatedAtOutline,
   UserOutline,
-} from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { calculateTimeAgo, cn, renderFormattedDate } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { calculateTimeAgo, cn, renderFormattedDate } from "@plandy/utils";
 // components
 import { SidebarPropertyListItem } from "@/components/common/layout/sidebar/property-list-item";
 import { EstimateSelect } from "@/components/dropdowns/estimate/estimate-select";
@@ -64,7 +64,7 @@ export const IssueDetailSidebarSections = observer(function IssueDetailSidebarSe
 
   const projectDetails = getProjectById(issue.project_id);
   const createdByDetails = getUserDetails(issue.created_by);
-  const createdByName = createdByDetails?.display_name?.includes("-intake") ? "Plane" : createdByDetails?.display_name;
+  const createdByName = createdByDetails?.display_name?.includes("-intake") ? "Plandy" : createdByDetails?.display_name;
   const hasProjectStructureProperties = !!projectDetails?.cycle_view || !!projectDetails?.module_view;
 
   const auditRows = [

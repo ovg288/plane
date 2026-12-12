@@ -1,14 +1,14 @@
 import React from "react";
-// plane imports
-import { LiteTextEditorWithRef } from "@plane/editor";
-import type { EditorRefApi, ILiteTextEditorProps, TFileHandler } from "@plane/editor";
-import type { MakeOptional } from "@plane/types";
-import { cn, isCommentEmpty } from "@plane/utils";
+// plandy imports
+import { LiteTextEditorWithRef } from "@plandy/editor";
+import type { EditorRefApi, ILiteTextEditorProps, TFileHandler } from "@plandy/editor";
+import type { MakeOptional } from "@plandy/types";
+import { cn, isCommentEmpty } from "@plandy/utils";
 // helpers
 import { getEditorFileHandlers } from "@/helpers/editor.helper";
 // hooks
 import { useParseEditorContent } from "@/hooks/use-parse-editor-content";
-// plane web imports
+// plandy web imports
 import { useEditorFlagging } from "@/hooks/use-editor-flagging";
 // local imports
 import { EditorMentionsRoot } from "./embeds/mentions";

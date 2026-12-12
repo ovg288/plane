@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane package imports
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ArrowCollapseOutline, CloseOutline, FullScreenOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { ICycle, IModule } from "@plane/types";
+// plandy package imports
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ArrowCollapseOutline, CloseOutline, FullScreenOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { ICycle, IModule } from "@plandy/types";
 // icons
 
 type Props = {

@@ -1,8 +1,8 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { cn } from "@plandy/utils";
 // hooks
 import { useLabel } from "@/hooks/store/use-label";
 import { usePlatformOS } from "@/hooks/use-platform-os";

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,7 +15,7 @@ from botocore.exceptions import ClientError
 from urllib.parse import quote
 
 # Module imports
-from plane.utils.exception_logger import log_exception
+from plandy.utils.exception_logger import log_exception
 from storages.backends.s3boto3 import S3Boto3Storage
 
 
@@ -57,7 +57,7 @@ class S3Storage(S3Boto3Storage):
             )
 
         # Presigned URLs make no network call, and with MinIO the signed URL must carry the host the
-        # browser used to reach Plane.
+        # browser used to reach Plandy.
         request_endpoint = None
         if os.environ.get("USE_MINIO") == "1" and request:
             endpoint_protocol = "https" if os.environ.get("MINIO_ENDPOINT_SSL") == "1" else request.scheme

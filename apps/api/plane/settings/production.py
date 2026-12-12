@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,7 +20,7 @@ INSTALLED_APPS += ("scout_apm.django",)  # noqa
 # Scout Settings
 SCOUT_MONITOR = os.environ.get("SCOUT_MONITOR", False)
 SCOUT_KEY = os.environ.get("SCOUT_KEY", "")
-SCOUT_NAME = "Plane"
+SCOUT_NAME = "Plandy"
 
 LOG_DIR = os.path.join(BASE_DIR, "logs")  # noqa
 
@@ -44,11 +44,11 @@ LOGGING = {
             "level": "INFO",
         },
         "file": {
-            "class": "plane.utils.logging.SizedTimedRotatingFileHandler",
+            "class": "plandy.utils.logging.SizedTimedRotatingFileHandler",
             "filename": (
-                os.path.join(BASE_DIR, "logs", "plane-debug.log")  # noqa
+                os.path.join(BASE_DIR, "logs", "plandy-debug.log")  # noqa
                 if DEBUG
-                else os.path.join(BASE_DIR, "logs", "plane-error.log")  # noqa
+                else os.path.join(BASE_DIR, "logs", "plandy-error.log")  # noqa
             ),
             "when": "s",
             "maxBytes": 1024 * 1024 * 1,
@@ -59,37 +59,37 @@ LOGGING = {
         },
     },
     "loggers": {
-        "plane.api.request": {
+        "plandy.api.request": {
             "level": "DEBUG" if DEBUG else "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.api": {
+        "plandy.api": {
             "level": "DEBUG" if DEBUG else "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.worker": {
+        "plandy.worker": {
             "level": "DEBUG" if DEBUG else "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.exception": {
+        "plandy.exception": {
             "level": "DEBUG" if DEBUG else "ERROR",
             "handlers": ["console", "file"],
             "propagate": False,
         },
-        "plane.external": {
+        "plandy.external": {
             "level": "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.authentication": {
+        "plandy.authentication": {
             "level": "DEBUG" if DEBUG else "INFO",
             "handlers": ["console"],
             "propagate": False,
         },
-        "plane.migrations": {
+        "plandy.migrations": {
             "level": "DEBUG" if DEBUG else "INFO",
             "handlers": ["console"],
             "propagate": False,

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,8 +15,8 @@ class TestUnsplashProxy:
     @pytest.mark.django_db
     def test_query_values_are_sent_as_encoded_params(self, session_client):
         with (
-            mock.patch("plane.app.views.external.base.get_configuration_value", return_value=("key",)),
-            mock.patch("plane.app.views.external.base.requests.get") as get,
+            mock.patch("plandy.app.views.external.base.get_configuration_value", return_value=("key",)),
+            mock.patch("plandy.app.views.external.base.requests.get") as get,
         ):
             get.return_value.json.return_value = {"results": []}
             get.return_value.status_code = 200

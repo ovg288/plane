@@ -1,9 +1,9 @@
 import { Suspense } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import type { TProfileSettingsTabs } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import type { TProfileSettingsTabs } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // local imports
 import { PROFILE_SETTINGS_PAGES_MAP } from "./pages";
 

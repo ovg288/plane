@@ -1,6 +1,6 @@
 import { useContext } from "react";
-import type { TIssueServiceType } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import type { TIssueServiceType } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // mobx store
 import { StoreContext } from "@/lib/store-context";
 // types

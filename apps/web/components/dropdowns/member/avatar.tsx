@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
 import type { ComponentType, SVGProps } from "react";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { AvatarGroup } from "@makeplane/propel/components/avatar-group";
-import type { AvatarGroupSize } from "@makeplane/propel/components/avatar-group";
-import { MembersOutline } from "@makeplane/propel/icons";
-import { cn, getFileURL } from "@plane/utils";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { AvatarGroup } from "@makeplandy/propel/components/avatar-group";
+import type { AvatarGroupSize } from "@makeplandy/propel/components/avatar-group";
+import { MembersOutline } from "@makeplandy/propel/icons";
+import { cn, getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 

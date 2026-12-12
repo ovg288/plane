@@ -1,4 +1,4 @@
-import type { IconGlyph } from "@makeplane/propel/components/icon";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
 
 export type TSidebarMenuItem = {
   Icon: IconGlyph;

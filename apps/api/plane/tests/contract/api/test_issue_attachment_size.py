@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from unittest import mock
 import pytest
 from rest_framework import status
 
-from plane.db.models import FileAsset, Issue, Project, ProjectMember, State
+from plandy.db.models import FileAsset, Issue, Project, ProjectMember, State
 
 
 @pytest.fixture
@@ -31,7 +31,7 @@ def url(workspace, issue):
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.api.views.issue.S3Storage")
+@mock.patch("plandy.api.views.issue.S3Storage")
 def test_string_size_is_accepted(s3, api_key_client, workspace, issue):
     s3.return_value.generate_presigned_post.return_value = {}
 

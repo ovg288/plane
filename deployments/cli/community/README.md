@@ -44,9 +44,9 @@ After installation, you can verify the installation by opening a terminal (Comma
 
 ---
 
-## Installing Plane
+## Installing Plandy
 
-Installing plane is a very easy and minimal step process.
+Installing plandy is a very easy and minimal step process.
 
 ### Prerequisite
 
@@ -58,15 +58,15 @@ Installing plane is a very easy and minimal step process.
 ### Downloading Latest Release
 
 ```
-mkdir plane-selfhost
+mkdir plandy-selfhost
 
-cd plane-selfhost
+cd plandy-selfhost
 ```
 
 #### For _Docker Compose_ based setup
 
 ```
-curl -fsSL -o setup.sh https://github.com/makeplane/plane/releases/latest/download/setup.sh
+curl -fsSL -o setup.sh https://github.com/makeplandy/plandy/releases/latest/download/setup.sh
 
 chmod +x setup.sh
 ```
@@ -74,7 +74,7 @@ chmod +x setup.sh
 #### For _Docker Swarm_ based setup
 
 ```
-curl -fsSL -o setup.sh https://github.com/makeplane/plane/releases/latest/download/swarm.sh
+curl -fsSL -o setup.sh https://github.com/makeplandy/plandy/releases/latest/download/swarm.sh
 
 chmod +x setup.sh
 ```
@@ -83,7 +83,7 @@ chmod +x setup.sh
 
 ### Proceed with setup
 
-Above steps will set you ready to install and start plane services.
+Above steps will set you ready to install and start plandy services.
 
 Lets get started by running the `./setup.sh` command.
 
@@ -107,12 +107,12 @@ Action [2]: 1
 
 For the 1st time setup, type "1" as action input.
 
-This will create a folder `plane-app` and will download 2 files inside that
+This will create a folder `plandy-app` and will download 2 files inside that
 
 - `docker-compose.yaml`
-- `plane.env`
+- `plandy.env`
 
-The script exits when the install is done. Review `plane-app/plane.env` (see below), then start the services.
+The script exits when the install is done. Review `plandy-app/plandy.env` (see below), then start the services.
 
 The script also accepts the action as an argument, so you can skip the menu: `./setup.sh install|start|stop|restart|upgrade|logs|backup`.
 
@@ -133,41 +133,41 @@ Action [3]: 1
 
 Run `docker swarm init` on the manager node first if the node is not part of a swarm yet.
 
-For the 1st time setup, type "1" as action input. The script asks for a stack name (default `plane`), creates a folder `plane-app`, downloads 2 files inside that
+For the 1st time setup, type "1" as action input. The script asks for a stack name (default `plandy`), creates a folder `plandy-app`, downloads 2 files inside that
 
 - `docker-compose.yml`
-- `plane.env`
+- `plandy.env`
 
-and deploys the stack with `docker stack deploy` right away. Review `plane-app/plane.env` and use `Redeploy Stack` to apply changes.
+and deploys the stack with `docker stack deploy` right away. Review `plandy-app/plandy.env` and use `Redeploy Stack` to apply changes.
 
 ---
 
 ### Continue with setup - Environment Settings
 
-Before proceeding, we suggest you review the `plane-app/plane.env` file and set the values.
+Before proceeding, we suggest you review the `plandy-app/plandy.env` file and set the values.
 Below are the most import keys you must refer to. _<span style="color: #fcba03">You can use any text editor to edit this file</span>_.
 
 > `LISTEN_HTTP_PORT` - This is default set to `80`. Make sure the port you choose to use is not preoccupied. (e.g `LISTEN_HTTP_PORT=8080`)
 
-> `APP_DOMAIN` - This is default set to `localhost`. Set it to the domain or IP address you will use (eg. `plane.example.com`).
+> `APP_DOMAIN` - This is default set to `localhost`. Set it to the domain or IP address you will use (eg. `plandy.example.com`).
 
-> `WEB_URL` - This is default set to `http://${APP_DOMAIN}`. Change this to the FQDN you plan to use along with LISTEN_HTTP_PORT (eg. `https://plane.example.com:8080` or `http://[IP-ADDRESS]:8080`)
+> `WEB_URL` - This is default set to `http://${APP_DOMAIN}`. Change this to the FQDN you plan to use along with LISTEN_HTTP_PORT (eg. `https://plandy.example.com:8080` or `http://[IP-ADDRESS]:8080`)
 
-> `CORS_ALLOWED_ORIGINS` - This is default set to `http://${APP_DOMAIN}`. Change this to the FQDN you plan to use along with LISTEN_HTTP_PORT (eg. `https://plane.example.com:8080` or `http://[IP-ADDRESS]:8080`)
+> `CORS_ALLOWED_ORIGINS` - This is default set to `http://${APP_DOMAIN}`. Change this to the FQDN you plan to use along with LISTEN_HTTP_PORT (eg. `https://plandy.example.com:8080` or `http://[IP-ADDRESS]:8080`)
 
 > `SECRET_KEY` and `LIVE_SERVER_SECRET_KEY` - Both ship as `change-this-key-on-deployment`. Set each to its own random value (eg. `openssl rand -hex 32`) before the first start.
 
 > HTTPS - The bundled Caddy proxy can issue certificates. Set `SITE_ADDRESS` to your domain (default `:80`, plain HTTP), `CERT_EMAIL` for the ACME account, optionally `CERT_ACME_DNS` for a DNS challenge, and keep `LISTEN_HTTPS_PORT` (default `443`) free.
 
-> External services - To use your own Postgres, Redis, RabbitMQ or S3 instead of the bundled containers, set `DATABASE_URL`, `REDIS_URL`, `AMQP_URL`, and `USE_MINIO=0` with the `AWS_*` values in `plane.env`.
+> External services - To use your own Postgres, Redis, RabbitMQ or S3 instead of the bundled containers, set `DATABASE_URL`, `REDIS_URL`, `AMQP_URL`, and `USE_MINIO=0` with the `AWS_*` values in `plandy.env`.
 
-There are many other settings you can play with. We suggest you also set up email (SMTP) so you can invite your teammates onto the platform. SMTP is not set in `plane.env`: configure it in the instance admin at `/god-mode` → Email after you start the services.
+There are many other settings you can play with. We suggest you also set up email (SMTP) so you can invite your teammates onto the platform. SMTP is not set in `plandy.env`: configure it in the instance admin at `/god-mode` → Email after you start the services.
 
 #### Client IP and rate limiting behind proxies
 
-Some endpoints are rate-limited per client IP. Two settings in `plane.env` control how that IP is determined:
+Some endpoints are rate-limited per client IP. Two settings in `plandy.env` control how that IP is determined:
 
-- **Plane directly on the internet behind the bundled proxy:** leave `NUM_PROXIES` empty (it defaults to `1`). Setting `TRUSTED_PROXIES=private_ranges` (or your load balancer's ranges) is also recommended.
+- **Plandy directly on the internet behind the bundled proxy:** leave `NUM_PROXIES` empty (it defaults to `1`). Setting `TRUSTED_PROXIES=private_ranges` (or your load balancer's ranges) is also recommended.
 - **Behind an additional load balancer or CDN:** add its ranges to `TRUSTED_PROXIES` (space-separated, e.g. `TRUSTED_PROXIES=private_ranges 203.0.113.0/24`) and raise `NUM_PROXIES` by one per extra hop (e.g. `NUM_PROXIES=2`). Otherwise every client is rate-limited as the load balancer's IP.
 
 Restart the services after changing these values.
@@ -201,13 +201,13 @@ Be patient as it might take sometime based on download speed and system configur
 
 This is the confirmation that all images were downloaded and the services are up & running.
 
-You have successfully self hosted `Plane` instance. Access the application by going to IP or domain you have configured it (e.g `https://plane.example.com:8080` or `http://[IP-ADDRESS]:8080`)
+You have successfully self hosted `Plandy` instance. Access the application by going to IP or domain you have configured it (e.g `https://plandy.example.com:8080` or `http://[IP-ADDRESS]:8080`)
 
 ---
 
 ### Stopping the Server / Remove Stack
 
-In case you want to make changes to `plane.env` variables, we suggest you to stop the services before doing that.
+In case you want to make changes to `plandy.env` variables, we suggest you to stop the services before doing that.
 
 #### Docker Compose
 
@@ -254,7 +254,7 @@ If all goes well, you will see the confirmation from docker cli
 
 ### Restarting the Server / Redeploy Stack
 
-In case you want to make changes to `plane.env` variables, without stopping the server or you noticed some abnormalies in services, you can restart the services with `RESTART` / `REDEPLOY` option.
+In case you want to make changes to `plandy.env` variables, without stopping the server or you noticed some abnormalies in services, you can restart the services with `RESTART` / `REDEPLOY` option.
 
 Lets again run the `./setup.sh` command. You will again be prompted with the below options. This time select `4` to restart the services
 
@@ -296,11 +296,11 @@ If all goes well, you will see the confirmation from docker cli
 
 ---
 
-### Upgrading Plane Version
+### Upgrading Plandy Version
 
-It is always advised to keep Plane up to date with the latest release.
+It is always advised to keep Plandy up to date with the latest release.
 
-> Download the latest `setup.sh` (see [Downloading Latest Release](#downloading-latest-release)) before upgrading. The upgrade runs your local copy of the script, and newer versions generate or rotate the object-storage (MinIO) credentials in `plane.env`.
+> Download the latest `setup.sh` (see [Downloading Latest Release](#downloading-latest-release)) before upgrading. The upgrade runs your local copy of the script, and newer versions generate or rotate the object-storage (MinIO) credentials in `plandy.env`.
 
 Lets again run the `./setup.sh` command. You will again be prompted with the below options. This time select `5` to upgrade the release.
 
@@ -320,7 +320,7 @@ Select a Action you want to perform:
 Action [2]: 5
 ```
 
-By choosing this, it will stop the services and then will download the latest `docker-compose.yaml` and `plane.env`.
+By choosing this, it will stop the services and then will download the latest `docker-compose.yaml` and `plandy.env`.
 
 You must expect the below message
 
@@ -328,9 +328,9 @@ You must expect the below message
 
 The script exits when the upgrade is done.
 
-> It is very important for you to validate the `plane.env` for the new changes.
+> It is very important for you to validate the `plandy.env` for the new changes.
 
-Once done with making changes in `plane.env` file, jump on to `Start Server`
+Once done with making changes in `plandy.env` file, jump on to `Start Server`
 
 #### Docker Swarm
 
@@ -348,9 +348,9 @@ Lets again run the `./setup.sh` command. You will again be prompted with the bel
 Action [3]: 5
 ```
 
-By choosing this, it asks for confirmation, downloads the latest `docker-compose.yml` and `plane.env` (your previous `plane.env` is kept as `plane.env.bak`), and redeploys the stack automatically.
+By choosing this, it asks for confirmation, downloads the latest `docker-compose.yml` and `plandy.env` (your previous `plandy.env` is kept as `plandy.env.bak`), and redeploys the stack automatically.
 
-> It is very important for you to validate the `plane.env` for the new changes. If you change it, run `Redeploy Stack` again.
+> It is very important for you to validate the `plandy.env` for the new changes. If you change it, run `Redeploy Stack` again.
 
 ---
 
@@ -414,7 +414,7 @@ Select a Service you want to view the logs for:
 Service: 3
 ```
 
-The Docker Swarm sub-menu lists services 1-9 (no Minio or RabbitMQ). The `admin` and `live` services have no menu entry; view them with `docker compose -f plane-app/docker-compose.yaml logs -f admin` (or `live`).
+The Docker Swarm sub-menu lists services 1-9 (no Minio or RabbitMQ). The `admin` and `live` services have no menu entry; view them with `docker compose -f plandy-app/docker-compose.yaml logs -f admin` (or `live`).
 Select any of the service to view the logs e.g. `3`. Expect something similar to this
 
 ```bash
@@ -471,7 +471,7 @@ Similarly, you can view the logs of other services.
 
 There would a time when you might want to backup your data from docker volumes to external storage like S3 or drives.
 
-The services must be **running**: the backup copies data out of the running `plane-db`, `plane-minio`, `plane-mq` and `plane-redis` containers.
+The services must be **running**: the backup copies data out of the running `plandy-db`, `plandy-minio`, `plandy-mq` and `plandy-redis` containers.
 
 Lets again run the `./setup.sh` command. You will again be prompted with the below options. This time select `7` to Backup the data.
 
@@ -492,12 +492,12 @@ Action [2]: 7
 In response, you can find the backup folder. It holds `pgdata.tar.gz`, `uploads.tar.gz`, `rabbitmq_data.tar.gz` and `redisdata.tar.gz`.
 
 ```bash
-Backing up plane-db data...
-Backing up plane-minio data...
-Backing up plane-mq data...
-Backing up plane-redis data...
+Backing up plandy-db data...
+Backing up plandy-minio data...
+Backing up plandy-mq data...
+Backing up plandy-redis data...
 
-Backup completed successfully. Backup files are stored in /....../plane-app/backup/20240502-1120
+Backup completed successfully. Backup files are stored in /....../plandy-app/backup/20240502-1120
 ```
 
 ---
@@ -506,12 +506,12 @@ Backup completed successfully. Backup files are stored in /....../plane-app/back
 
 When you want to restore the previously backed-up data, follow the instructions below.
 
-1. Make sure that Plane-CE is installed, started, and then stopped. This ensures that the Docker volumes are created. The restore script needs `jq` installed to check that Plane is stopped.
+1. Make sure that Plandy-CE is installed, started, and then stopped. This ensures that the Docker volumes are created. The restore script needs `jq` installed to check that Plandy is stopped.
 
 1. Download the restore script using the command below. We suggest downloading it in the same folder as `setup.sh`.
 
    ```bash
-   curl -fsSL -o restore.sh https://github.com/makeplane/plane/releases/latest/download/restore.sh
+   curl -fsSL -o restore.sh https://github.com/makeplandy/plandy/releases/latest/download/restore.sh
    chmod +x restore.sh
    ```
 
@@ -521,7 +521,7 @@ When you want to restore the previously backed-up data, follow the instructions 
    ./restore.sh <path to backup folder containing *.tar.gz files>
    ```
 
-   As an example, for a backup folder `/opt/plane-selfhost/plane-app/backup/20240722-0914`, expect the response below:
+   As an example, for a backup folder `/opt/plandy-selfhost/plandy-app/backup/20240722-0914`, expect the response below:
 
    ```bash
    --------------------------------------------
@@ -534,44 +534,44 @@ When you want to restore the previously backed-up data, follow the instructions 
    --------------------------------------------
    Project management tool from the future
    --------------------------------------------
-   Found /opt/plane-selfhost/plane-app/backup/20240722-0914/pgdata.tar.gz
-   .....Restoring plane-app_pgdata
-   .....Successfully restored volume plane-app_pgdata from pgdata.tar.gz
+   Found /opt/plandy-selfhost/plandy-app/backup/20240722-0914/pgdata.tar.gz
+   .....Restoring plandy-app_pgdata
+   .....Successfully restored volume plandy-app_pgdata from pgdata.tar.gz
 
-   Found /opt/plane-selfhost/plane-app/backup/20240722-0914/redisdata.tar.gz
-   .....Restoring plane-app_redisdata
-   .....Successfully restored volume plane-app_redisdata from redisdata.tar.gz
+   Found /opt/plandy-selfhost/plandy-app/backup/20240722-0914/redisdata.tar.gz
+   .....Restoring plandy-app_redisdata
+   .....Successfully restored volume plandy-app_redisdata from redisdata.tar.gz
 
-   Found /opt/plane-selfhost/plane-app/backup/20240722-0914/uploads.tar.gz
-   .....Restoring plane-app_uploads
-   .....Successfully restored volume plane-app_uploads from uploads.tar.gz
+   Found /opt/plandy-selfhost/plandy-app/backup/20240722-0914/uploads.tar.gz
+   .....Restoring plandy-app_uploads
+   .....Successfully restored volume plandy-app_uploads from uploads.tar.gz
 
-   Found /opt/plane-selfhost/plane-app/backup/20240722-0914/rabbitmq_data.tar.gz
-   .....Restoring plane-app_rabbitmq_data
-   .....Successfully restored volume plane-app_rabbitmq_data from rabbitmq_data.tar.gz
+   Found /opt/plandy-selfhost/plandy-app/backup/20240722-0914/rabbitmq_data.tar.gz
+   .....Restoring plandy-app_rabbitmq_data
+   .....Successfully restored volume plandy-app_rabbitmq_data from rabbitmq_data.tar.gz
 
 
    Restore completed successfully.
    ```
 
-1. Start the Plane instance using `./setup.sh start`.
+1. Start the Plandy instance using `./setup.sh start`.
 
 ---
 
 ### Restore for Commercial Air-Gapped (Docker Compose)
 
-When you want to restore the previously backed-up data on Plane Commercial Air-Gapped version, follow the instructions below.
+When you want to restore the previously backed-up data on Plandy Commercial Air-Gapped version, follow the instructions below.
 
 1. Download the restore script using the command below
 
    ```bash
-   curl -fsSL -o restore-airgapped.sh https://github.com/makeplane/plane/releases/latest/download/restore-airgapped.sh
+   curl -fsSL -o restore-airgapped.sh https://github.com/makeplandy/plandy/releases/latest/download/restore-airgapped.sh
    chmod +x restore-airgapped.sh
    ```
 
 1. Copy the backup folder and the `restore-airgapped.sh` to `Commercial Airgapped Edition` server
 
-1. Make sure that Plane Commercial (Airgapped) is extracted and ready to get started. In case it is running, you would need to stop that.
+1. Make sure that Plandy Commercial (Airgapped) is extracted and ready to get started. In case it is running, you would need to stop that.
 
 1. Execute the command below to restore your data.
 
@@ -579,9 +579,9 @@ When you want to restore the previously backed-up data on Plane Commercial Air-G
    ./restore-airgapped.sh <path to backup folder containing *.tar.gz files>
    ```
 
-   The script asks for the install path of the Air-Gapped edition (default `$HOME/planeairgapped`); that folder must contain its `docker-compose.yml`.
+   The script asks for the install path of the Air-Gapped edition (default `$HOME/plandyairgapped`); that folder must contain its `docker-compose.yml`.
 
-1. After restoration, you are ready to start Plane Commercial (Airgapped) will all your previously saved data.
+1. After restoration, you are ready to start Plandy Commercial (Airgapped) will all your previously saved data.
 
 ---
 
@@ -598,7 +598,7 @@ Begin with downloading the migration script using below command
 
 ```
 
-curl -fsSL -o migrate.sh https://raw.githubusercontent.com/makeplane/plane/master/deployments/cli/community/migration-0.13-0.14.sh
+curl -fsSL -o migrate.sh https://raw.githubusercontent.com/makeplandy/plandy/master/deployments/cli/community/migration-0.13-0.14.sh
 
 chmod +x migrate.sh
 
@@ -630,7 +630,7 @@ docker volume ls -q | grep -i "_redisdata"
 
 Given below list of REDIS volumes, identify the prefix of source and destination volumes leaving "_redisdata"
 ---------------------
-plane-app_redisdata
+plandy-app_redisdata
 v0132_redisdata
 
 Provide the Source Volume Prefix :
@@ -640,7 +640,7 @@ Provide the Source Volume Prefix :
 
 For every command you must see 2 records something like shown in above example of `redisdata`
 
-To move forward, you would need PREFIX of old setup and new setup. As per above example, `v0132` is the prefix of v0.13.2 and `plane-app` is the prefix of v0.14.0 setup
+To move forward, you would need PREFIX of old setup and new setup. As per above example, `v0132` is the prefix of v0.13.2 and `plandy-app` is the prefix of v0.14.0 setup
 
 **Back to original terminal window**, _Provide the Source Volume Prefix_ and hit ENTER.
 
@@ -648,7 +648,7 @@ Now you will be prompted to _Provide Destination Volume Prefix_. Provide the val
 
 ```
 Provide the Source Volume Prefix : v0132
-Provide the Destination Volume Prefix : plane-app
+Provide the Destination Volume Prefix : plandy-app
 ```
 
 In case the suffixes are wrong or the mentioned volumes are not found, you will receive the error shown below. The image below displays an error for source volumes.

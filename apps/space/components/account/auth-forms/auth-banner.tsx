@@ -1,4 +1,4 @@
-import { Banner } from "@makeplane/propel/components/banner";
+import { Banner } from "@makeplandy/propel/components/banner";
 // helpers
 import type { TAuthErrorInfo } from "@/helpers/authentication.helper";
 

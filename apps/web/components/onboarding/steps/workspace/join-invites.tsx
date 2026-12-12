@@ -1,10 +1,10 @@
 import { useState } from "react";
-// plane imports
-import { ROLE } from "@plane/constants";
-import { Button } from "@makeplane/propel/components/button";
-import type { IWorkspaceMemberInvitation } from "@plane/types";
-import { Checkbox } from "@makeplane/propel/components/checkbox";
-import { cn, truncateText } from "@plane/utils";
+// plandy imports
+import { ROLE } from "@plandy/constants";
+import { Button } from "@makeplandy/propel/components/button";
+import type { IWorkspaceMemberInvitation } from "@plandy/types";
+import { Checkbox } from "@makeplandy/propel/components/checkbox";
+import { cn, truncateText } from "@plandy/utils";
 // constants
 import { WorkspaceLogo } from "@/components/workspace/logo";
 // hooks

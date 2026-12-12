@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 import { mutate } from "swr";
 // types
-import { setToast } from "@plane/blocks/toast";
-import type { CycleDateCheckData, ICycle, TCycleTabOptions } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import type { CycleDateCheckData, ICycle, TCycleTabOptions } from "@plandy/types";
 // ui
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
 // hooks
-import { renderFormattedPayloadDate } from "@plane/utils";
+import { renderFormattedPayloadDate } from "@plandy/utils";
 import { useCycle } from "@/hooks/store/use-cycle";
 import { useProject } from "@/hooks/store/use-project";
 import useLocalStorage from "@/hooks/use-local-storage";

@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-import { ChevronDownOutline, SortAscendingOutline, SortDescendingOutline } from "@makeplane/propel/icons";
-import { INBOX_ISSUE_ORDER_BY_OPTIONS, INBOX_ISSUE_SORT_BY_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import type { TInboxIssueSortingOrderByKeys, TInboxIssueSortingSortByKeys } from "@plane/types";
+import { ChevronDownOutline, SortAscendingOutline, SortDescendingOutline } from "@makeplandy/propel/icons";
+import { INBOX_ISSUE_ORDER_BY_OPTIONS, INBOX_ISSUE_SORT_BY_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import type { TInboxIssueSortingOrderByKeys, TInboxIssueSortingSortByKeys } from "@plandy/types";
 // hooks
 import { useProjectInbox } from "@/hooks/store/use-project-inbox";
 import useSize from "@/hooks/use-window-size";

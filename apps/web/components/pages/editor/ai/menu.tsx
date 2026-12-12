@@ -5,17 +5,17 @@ import {
   CornerRightDownOutline,
   RefreshOutline,
   WarningTriangleOutline,
-} from "@makeplane/propel/icons";
-// plane editor
-import type { EditorRefApi } from "@plane/editor";
-// plane ui
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+} from "@makeplandy/propel/icons";
+// plandy editor
+import type { EditorRefApi } from "@plandy/editor";
+// plandy ui
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 // components
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { RichTextEditor } from "@/components/editor/rich-text";
-// plane web constants
-import { AI_EDITOR_TASKS, LOADING_TEXTS } from "@plane/constants";
-// plane web services
+// plandy web constants
+import { AI_EDITOR_TASKS, LOADING_TEXTS } from "@plandy/constants";
+// plandy web services
 import type { TTaskPayload } from "@/services/ai.service";
 import { AIService } from "@/services/ai.service";
 import { AskPiMenu } from "./ask-pi-menu";

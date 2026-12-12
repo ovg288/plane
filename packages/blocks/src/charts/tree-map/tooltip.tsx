@@ -1,6 +1,6 @@
 import React from "react";
-// plane imports
-import { TooltipPopup } from "@makeplane/propel/elements/tooltip";
+// plandy imports
+import { TooltipPopup } from "@makeplandy/propel/elements/tooltip";
 
 interface TreeMapTooltipProps {
   active: boolean | undefined;

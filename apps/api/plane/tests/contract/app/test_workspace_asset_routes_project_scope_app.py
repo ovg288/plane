@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -25,9 +25,9 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import FileAsset, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import FileAsset, Project, ProjectMember, User, WorkspaceMember
 
-S3_STORAGE_PATH = "plane.app.views.asset.v2.S3Storage"
+S3_STORAGE_PATH = "plandy.app.views.asset.v2.S3Storage"
 
 
 def download_url(slug, asset_id):
@@ -49,7 +49,7 @@ def duplicate_url(slug, asset_id):
 def _user(prefix):
     unique_id = uuid4().hex[:8]
     user = User.objects.create(
-        email=f"{prefix}-{unique_id}@plane.so",
+        email=f"{prefix}-{unique_id}@plandy.so",
         username=f"{prefix}_{unique_id}",
         first_name=prefix.capitalize(),
         last_name="User",

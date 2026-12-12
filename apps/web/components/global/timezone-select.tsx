@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useFilter } from "@makeplane/propel/components/combobox";
-import { ComboboxField } from "@makeplane/propel/components/combobox-field";
-import type { ComboboxTriggerWidth, FieldSize } from "@makeplane/propel/components/combobox-field";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy imports
+import { useFilter } from "@makeplandy/propel/components/combobox";
+import { ComboboxField } from "@makeplandy/propel/components/combobox-field";
+import type { ComboboxTriggerWidth, FieldSize } from "@makeplandy/propel/components/combobox-field";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // hooks
 import useTimezone from "@/hooks/use-timezone";
 

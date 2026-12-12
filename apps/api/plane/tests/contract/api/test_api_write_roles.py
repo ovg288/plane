@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,8 +20,8 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.api.serializers import ProjectMemberSerializer
-from plane.db.models import (
+from plandy.api.serializers import ProjectMemberSerializer
+from plandy.db.models import (
     APIToken,
     FileAsset,
     Issue,
@@ -38,7 +38,7 @@ ADMIN, MEMBER, GUEST = 20, 15, 5
 
 def _make_user(workspace, project, ws_role, project_role):
     uid = uuid4().hex[:8]
-    user = User.objects.create(email=f"u-{uid}@plane.so", username=f"u_{uid}")
+    user = User.objects.create(email=f"u-{uid}@plandy.so", username=f"u_{uid}")
     user.set_password("test-password")
     user.save()
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=ws_role)
@@ -121,7 +121,7 @@ class TestCommentEditDelete:
         client = client_for(guest_user)
         comment = _comment(workspace, project, issue, guest_user)
         url = _comment_url(workspace, project, issue, comment)
-        with mock.patch("plane.api.views.issue.issue_activity"), mock.patch("plane.api.views.issue.model_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"), mock.patch("plandy.api.views.issue.model_activity"):
             resp = client.patch(url, {"comment_html": "<p>edited</p>"}, format="json")
             assert resp.status_code == status.HTTP_200_OK
             resp = client.delete(url)
@@ -156,7 +156,7 @@ class TestCommentEditDelete:
     def test_admin_can_edit_and_delete_any_comment(self, api_key_client, workspace, project, issue, member_user):
         comment = _comment(workspace, project, issue, member_user)
         url = _comment_url(workspace, project, issue, comment)
-        with mock.patch("plane.api.views.issue.issue_activity"), mock.patch("plane.api.views.issue.model_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"), mock.patch("plandy.api.views.issue.model_activity"):
             resp = api_key_client.patch(url, {"comment_html": "<p>mod</p>"}, format="json")
             assert resp.status_code == status.HTTP_200_OK
             resp = api_key_client.delete(url)
@@ -170,7 +170,7 @@ class TestCommentEditDelete:
         comment = _comment(workspace, project, issue, create_user)
         url = _comment_url(workspace, project, issue, comment)
         client = client_for(workspace_admin)
-        with mock.patch("plane.api.views.issue.issue_activity"), mock.patch("plane.api.views.issue.model_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"), mock.patch("plandy.api.views.issue.model_activity"):
             resp = client.patch(url, {"comment_html": "<p>mod</p>"}, format="json")
             assert resp.status_code == status.HTTP_200_OK
             resp = client.delete(url)
@@ -188,7 +188,7 @@ class TestCommentEditDelete:
         comment = _comment(workspace, project, issue, create_user)
         url = _comment_url(workspace, project, issue, comment)
         client = client_for(user)
-        with mock.patch("plane.api.views.issue.issue_activity"), mock.patch("plane.api.views.issue.model_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"), mock.patch("plandy.api.views.issue.model_activity"):
             resp = client.patch(url, {"comment_html": "<p>mod</p>"}, format="json")
             assert resp.status_code == (status.HTTP_200_OK if allowed else status.HTTP_404_NOT_FOUND)
             resp = client.delete(url)
@@ -245,13 +245,13 @@ class TestAttachmentDelete:
     def test_attachment_creator_can_delete(self, request, client_for, workspace, project, issue, fixture_name):
         user = request.getfixturevalue(fixture_name)
         asset = _attachment(workspace, project, issue, user)
-        with mock.patch("plane.api.views.issue.issue_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"):
             resp = client_for(user).delete(_attachment_url(workspace, project, issue, asset))
         assert resp.status_code == status.HTTP_204_NO_CONTENT
 
     def test_admin_can_delete_any_attachment(self, api_key_client, workspace, project, issue, member_user):
         asset = _attachment(workspace, project, issue, member_user)
-        with mock.patch("plane.api.views.issue.issue_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"):
             resp = api_key_client.delete(_attachment_url(workspace, project, issue, asset))
         assert resp.status_code == status.HTTP_204_NO_CONTENT
 
@@ -261,7 +261,7 @@ class TestAttachmentDelete:
     ):
         workspace_admin = _make_user(workspace, project, ADMIN, project_role)
         asset = _attachment(workspace, project, issue, create_user)
-        with mock.patch("plane.api.views.issue.issue_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"):
             resp = client_for(workspace_admin).delete(_attachment_url(workspace, project, issue, asset))
         assert resp.status_code == status.HTTP_204_NO_CONTENT
 
@@ -275,7 +275,7 @@ class TestAttachmentDelete:
         Project.objects.filter(pk=project.pk).update(guest_view_all_features=False)
         user = _make_user(workspace, project, ws_role, GUEST)
         asset = _attachment(workspace, project, issue, create_user)
-        with mock.patch("plane.api.views.issue.issue_activity"):
+        with mock.patch("plandy.api.views.issue.issue_activity"):
             resp = client_for(user).delete(_attachment_url(workspace, project, issue, asset))
         assert resp.status_code == (status.HTTP_204_NO_CONTENT if allowed else status.HTTP_404_NOT_FOUND)
         asset.refresh_from_db()
@@ -310,8 +310,8 @@ class TestAttachmentDelete:
         url = _attachment_url(workspace, project, issue, asset)
         client = client_for(member_user)
         with (
-            mock.patch("plane.api.views.issue.issue_activity"),
-            mock.patch("plane.api.views.issue.get_asset_object_metadata"),
+            mock.patch("plandy.api.views.issue.issue_activity"),
+            mock.patch("plandy.api.views.issue.get_asset_object_metadata"),
         ):
             resp = client.patch(url, {"is_uploaded": True}, format="json")
         assert resp.status_code == status.HTTP_204_NO_CONTENT
@@ -337,7 +337,7 @@ class TestAttachmentUploadCreatorMembership:
         return issue
 
     @pytest.mark.parametrize("is_active, expected", [(True, status.HTTP_200_OK), (False, status.HTTP_403_FORBIDDEN)])
-    @mock.patch("plane.api.views.issue.S3Storage")
+    @mock.patch("plandy.api.views.issue.S3Storage")
     def test_upload(self, s3, client_for, workspace, project, own_issue, member_user, is_active, expected):
         s3.return_value.generate_presigned_post.return_value = {}
         client = client_for(member_user)
@@ -351,7 +351,7 @@ class TestAttachmentUploadCreatorMembership:
         asset = _attachment(workspace, project, own_issue, member_user, is_uploaded=False)
         client = client_for(member_user)
         ProjectMember.objects.filter(project=project, member=member_user).update(is_active=False)
-        with mock.patch("plane.api.views.issue.issue_activity") as activity:
+        with mock.patch("plandy.api.views.issue.issue_activity") as activity:
             resp = client.patch(
                 _attachment_url(workspace, project, own_issue, asset), {"is_uploaded": True}, format="json"
             )

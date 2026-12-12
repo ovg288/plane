@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
-import { AlertOctagonOutline } from "@makeplane/propel/icons";
-// plane imports
-import type { IWorkspaceMemberInvitation, TOnboardingSteps } from "@plane/types";
+import { AlertOctagonOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import type { IWorkspaceMemberInvitation, TOnboardingSteps } from "@plandy/types";
 // components
 import { LogoSpinner } from "@/components/common/logo-spinner";
 // hooks

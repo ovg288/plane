@@ -1,16 +1,16 @@
 import type React from "react";
 import { useEffect, useEffectEvent, useState, useRef } from "react";
 import { Controller, useForm } from "react-hook-form"; // services
-import { WarningCircleOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import type { EditorRefApi } from "@plane/editor";
-import { Button } from "@makeplane/propel/components/button";
-import { setToast } from "@plane/blocks/toast";
-import { toSideAndAlign } from "@plane/blocks/common";
-import type { TPopoverMenuPlacement } from "@plane/blocks/common";
-import { cn } from "@plane/utils";
+import { WarningCircleOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import type { EditorRefApi } from "@plandy/editor";
+import { Button } from "@makeplandy/propel/components/button";
+import { setToast } from "@plandy/blocks/toast";
+import { toSideAndAlign } from "@plandy/blocks/common";
+import type { TPopoverMenuPlacement } from "@plandy/blocks/common";
+import { cn } from "@plandy/utils";
 
 // components
 import { RichTextEditor } from "@/components/editor/rich-text";

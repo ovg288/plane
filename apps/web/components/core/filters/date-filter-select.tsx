@@ -1,8 +1,8 @@
 import React from "react";
-import { CalendarOutline } from "@makeplane/propel/icons";
+import { CalendarOutline } from "@makeplandy/propel/icons";
 // ui
-import { CalendarAfterIcon, CalendarBeforeIcon } from "@plane/blocks/icons";
-import { Select } from "@plane/blocks/select";
+import { CalendarAfterIcon, CalendarBeforeIcon } from "@plandy/blocks/icons";
+import { Select } from "@plandy/blocks/select";
 
 type Props = {
   title: string;

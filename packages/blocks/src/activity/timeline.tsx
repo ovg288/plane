@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { cn } from "@plane/utils";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { cn } from "@plandy/utils";
 import { DotSeparator } from "../utils/dot-separator";
 
 /** Vertical rail joining consecutive timeline entries, centred under the 28px icon box. */

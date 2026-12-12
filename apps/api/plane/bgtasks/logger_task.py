@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,11 +10,11 @@ from typing import Dict, Any
 from celery import shared_task
 
 # Django imports
-from plane.utils.exception_logger import log_exception
-from plane.db.models import APIActivityLog
+from plandy.utils.exception_logger import log_exception
+from plandy.db.models import APIActivityLog
 
 
-logger = logging.getLogger("plane.worker")
+logger = logging.getLogger("plandy.worker")
 
 
 def log_to_postgres(log_data: Dict[str, Any]) -> bool:

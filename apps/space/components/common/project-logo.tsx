@@ -1,7 +1,7 @@
 // types
-import type { TLogoProps } from "@plane/types";
+import type { TLogoProps } from "@plandy/types";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   className?: string;

@@ -1,6 +1,6 @@
-// plane imports
-import type { IUserLite, TFilterProperty } from "@plane/types";
-import { EQUALITY_OPERATOR } from "@plane/types";
+// plandy imports
+import type { IUserLite, TFilterProperty } from "@plandy/types";
+import { EQUALITY_OPERATOR } from "@plandy/types";
 // local imports
 import type { TCreateFilterConfig } from "../shared";
 import { createFilterConfig, createOperatorConfigEntry } from "../shared";

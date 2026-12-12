@@ -1,6 +1,6 @@
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { substringMatch } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { substringMatch } from "@plandy/utils";
 // components
 import type { TPowerKCommandConfig, TPowerKCommandGroup } from "@/components/power-k/core/types";
 import { KeySequenceBadge, ShortcutBadge } from "@/components/power-k/ui/modal/command-item-shortcut-badge";

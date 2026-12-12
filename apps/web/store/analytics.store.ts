@@ -1,6 +1,6 @@
 import { action, computed, makeObservable, observable, runInAction } from "mobx";
-import { ANALYTICS_DURATION_FILTER_OPTIONS } from "@plane/constants";
-import type { TAnalyticsTabsBase } from "@plane/types";
+import { ANALYTICS_DURATION_FILTER_OPTIONS } from "@plandy/constants";
+import type { TAnalyticsTabsBase } from "@plandy/types";
 
 type DurationType = (typeof ANALYTICS_DURATION_FILTER_OPTIONS)[number]["value"];
 

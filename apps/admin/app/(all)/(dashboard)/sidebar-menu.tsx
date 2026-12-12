@@ -2,12 +2,12 @@ import type { MouseEvent } from "react";
 import { observer } from "mobx-react";
 import { usePathname } from "next/navigation";
 import { useHref, useLinkClickHandler } from "react-router";
-// plane internal packages
-import { Icon } from "@makeplane/propel/components/icon";
-import { List, ListItem, ListItemLink } from "@makeplane/propel/components/list";
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { cn } from "@plane/utils";
+// plandy internal packages
+import { Icon } from "@makeplandy/propel/components/icon";
+import { List, ListItem, ListItemLink } from "@makeplandy/propel/components/list";
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { cn } from "@plandy/utils";
 // hooks
 import { useTheme } from "@/hooks/store";
 import { useSidebarMenu } from "@/hooks/use-sidebar-menu";

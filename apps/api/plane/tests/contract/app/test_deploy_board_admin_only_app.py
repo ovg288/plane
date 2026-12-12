@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,7 +16,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import DeployBoard, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import DeployBoard, Project, ProjectMember, User, WorkspaceMember
 
 
 def _boards_url(slug, project_id):
@@ -35,7 +35,7 @@ def project(db, workspace):
 def _client_with_project_role(workspace, project, role):
     """Session client for a workspace MEMBER holding ``role`` on ``project``."""
     unique_id = uuid4().hex[:8]
-    user = User.objects.create(email=f"user-{unique_id}@plane.so", username=f"user_{unique_id}")
+    user = User.objects.create(email=f"user-{unique_id}@plandy.so", username=f"user_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=role)
     client = APIClient()

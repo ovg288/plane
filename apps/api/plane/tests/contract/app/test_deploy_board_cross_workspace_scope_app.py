@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import DeployBoard, Project, ProjectMember, User, Workspace, WorkspaceMember
+from plandy.db.models import DeployBoard, Project, ProjectMember, User, Workspace, WorkspaceMember
 
 
 def _board_url(slug, project_id, pk):
@@ -59,7 +59,7 @@ def sibling_board(db, workspace, create_user):
 def other_workspace_board(db):
     """A published board in a DIFFERENT workspace the caller has no relation to."""
     unique = uuid4().hex[:8]
-    owner = User.objects.create(email=f"other-{unique}@plane.so", username=f"other_{unique}")
+    owner = User.objects.create(email=f"other-{unique}@plandy.so", username=f"other_{unique}")
     owner.set_password("test-password")
     owner.save()
     ws = Workspace.objects.create(name="Other WS", slug=f"other-{unique}", owner=owner)

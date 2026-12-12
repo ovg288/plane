@@ -2,11 +2,11 @@ import { useState } from "react";
 import { observer } from "mobx-react";
 // ui
 import { useParams } from "next/navigation";
-import { setToast } from "@plane/blocks/toast";
-import { ConfirmDialog } from "@plane/blocks/dialog";
-import { getPageName } from "@plane/utils";
+import { setToast } from "@plandy/blocks/toast";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
+import { getPageName } from "@plandy/utils";
 // constants
-// plane web hooks
+// plandy web hooks
 import { useAppRouter } from "@/hooks/use-app-router";
 import type { EPageStoreType } from "@/hooks/store";
 import { usePageStore } from "@/hooks/store";

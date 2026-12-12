@@ -16,14 +16,14 @@ import {
   UnsubscribeOutline,
   UserMinusOutline,
   UserPlusOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
-import type { ICycle, IIssueLabel, IModule, TIssue, TIssuePriorities } from "@plane/types";
-import { EIssueServiceType, EUserPermissions } from "@plane/types";
-import { copyTextToClipboard } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
+import type { ICycle, IIssueLabel, IModule, TIssue, TIssuePriorities } from "@plandy/types";
+import { EIssueServiceType, EUserPermissions } from "@plandy/types";
+import { copyTextToClipboard } from "@plandy/utils";
 // components
 import type { TPowerKCommandConfig } from "@/components/power-k/core/types";
 // hooks

@@ -4,18 +4,18 @@ import { combine } from "@atlaskit/pragmatic-drag-and-drop/combine";
 import { draggable, dropTargetForElements } from "@atlaskit/pragmatic-drag-and-drop/element/adapter";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane helpers
-import { MoreHorizontalOutline } from "@makeplane/propel/icons";
-import { useOutsideClickDetector } from "@plane/hooks";
+// plandy helpers
+import { MoreHorizontalOutline } from "@makeplandy/propel/icons";
+import { useOutsideClickDetector } from "@plandy/hooks";
 // types
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TIssue, IIssueDisplayProperties, IIssueMap } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TIssue, IIssueDisplayProperties, IIssueMap } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // ui
-import { ControlLink } from "@plane/blocks/layout";
-import { DropIndicator } from "@plane/blocks/common";
-import { cn, generateWorkItemLink } from "@plane/utils";
+import { ControlLink } from "@plandy/blocks/layout";
+import { DropIndicator } from "@plandy/blocks/common";
+import { cn, generateWorkItemLink } from "@plandy/utils";
 // components
 import RenderIfVisible from "@/components/core/render-if-visible-HOC";
 import { HIGHLIGHT_CLASS, getIssueBlockId } from "@/components/issues/issue-layouts/utils";

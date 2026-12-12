@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
-import { CloudOffOutline, DotFilled } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Icon } from "@makeplane/propel/components/icon";
+import { CloudOffOutline, DotFilled } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 type Props = {
   syncStatus: "syncing" | "synced" | "error";

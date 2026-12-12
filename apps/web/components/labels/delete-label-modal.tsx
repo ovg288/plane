@@ -2,10 +2,10 @@ import { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // types
-import { setToast } from "@plane/blocks/toast";
-import type { IIssueLabel } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import type { IIssueLabel } from "@plandy/types";
 // ui
-import { ConfirmDialog } from "@plane/blocks/dialog";
+import { ConfirmDialog } from "@plandy/blocks/dialog";
 // hooks
 import { useLabel } from "@/hooks/store/use-label";
 

@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Badge } from "@makeplane/propel/components/badge";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { WebDisabledOutline } from "@makeplane/propel/icons";
+// plandy imports
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { WebDisabledOutline } from "@makeplandy/propel/icons";
 // hooks
 import useOnlineStatus from "@/hooks/use-online-status";
 // store

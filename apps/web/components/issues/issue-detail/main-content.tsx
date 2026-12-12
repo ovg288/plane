@@ -1,13 +1,13 @@
 // oxlint-disable no-shadow
 import { useEffect, useRef, useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Loader } from "@plane/blocks/skeleton";
-import type { EditorRefApi } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import type { TNameDescriptionLoader } from "@plane/types";
-import { EFileAssetType, EIssueServiceType } from "@plane/types";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Loader } from "@plandy/blocks/skeleton";
+import type { EditorRefApi } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import type { TNameDescriptionLoader } from "@plandy/types";
+import { EFileAssetType, EIssueServiceType } from "@plandy/types";
 // components
 import { DescriptionVersionsRoot } from "@/components/core/description-versions";
 import { DescriptionInput } from "@/components/editor/rich-text/description-input";

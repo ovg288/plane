@@ -1,16 +1,16 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 """A points estimate value counts as a number only when it is a plain non-negative decimal.
 
 The SQL side of the same rule (``estimate_value_as_float``) needs Postgres and is covered in
-``plane/tests/contract/app/test_points_estimate_numeric_app.py``.
+``plandy/tests/contract/app/test_points_estimate_numeric_app.py``.
 """
 
 import pytest
 
-from plane.utils.estimate import estimate_to_float, is_numeric_estimate
+from plandy.utils.estimate import estimate_to_float, is_numeric_estimate
 
 
 @pytest.mark.unit

@@ -1,9 +1,9 @@
 import React from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
-import { ListItemLink } from "@makeplane/propel/elements/list";
-import { ListItemLabel } from "@makeplane/propel/components/list";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { ListItemLink } from "@makeplandy/propel/elements/list";
+import { ListItemLabel } from "@makeplandy/propel/components/list";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 import { useAppTheme } from "@/hooks/store/use-app-theme";
 import { usePlatformOS } from "@/hooks/use-platform-os";
 

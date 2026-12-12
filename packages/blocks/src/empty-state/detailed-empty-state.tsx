@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 // local imports
 import { EmptyStateActionButton } from "./action-button";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import type { Align } from "../utils/placement";
 import { getDetailedAsset } from "./assets/asset-registry";
 import type { CompactAssetType, DetailedAssetType } from "./assets/asset-types";

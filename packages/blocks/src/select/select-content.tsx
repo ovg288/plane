@@ -1,8 +1,8 @@
 import * as React from "react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
 import type { IconElement } from "../types/icon";
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { SelectContext } from "./context";
 import type { SelectChromeSize } from "./types";
 

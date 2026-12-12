@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-import { DeleteOutline } from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { useTranslation } from "@plane/i18n";
+import { DeleteOutline } from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { useTranslation } from "@plandy/i18n";
 
 type TEstimateListItem = {
   estimateId: string;

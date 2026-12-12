@@ -1,8 +1,8 @@
 import type * as React from "react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Pill } from "@makeplane/propel/components/pill";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { Pill as PillElement, PillLabel } from "@makeplane/propel/elements/pill";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Pill } from "@makeplandy/propel/components/pill";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { Pill as PillElement, PillLabel } from "@makeplandy/propel/elements/pill";
 
 export type WorkItemPropertyCountChipProps = {
   /** The property glyph, e.g. `SubWorkItemsOutline`; rendered at the chip's icon size. */

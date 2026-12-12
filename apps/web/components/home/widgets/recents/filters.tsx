@@ -1,10 +1,10 @@
 import { observer } from "mobx-react";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Pill } from "@makeplane/propel/components/pill";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { TRecentActivityFilterKeys } from "@plane/types";
-import { cn } from "@plane/utils";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Pill } from "@makeplandy/propel/components/pill";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { TRecentActivityFilterKeys } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 export type TFiltersDropdown = {
   className?: string;

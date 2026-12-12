@@ -1,14 +1,14 @@
 import { useMemo, useState } from "react";
 import { observer } from "mobx-react";
-import { ClipboardOutline, ExportOutline, HistoryOutline } from "@makeplane/propel/icons";
-// plane imports
-import { setToast } from "@plane/blocks/toast";
-import { Switch } from "@makeplane/propel/components/switch";
+import { ClipboardOutline, ExportOutline, HistoryOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { setToast } from "@plandy/blocks/toast";
+import { Switch } from "@makeplandy/propel/components/switch";
 // hooks
 import { useAppRouter } from "@/hooks/use-app-router";
 import { usePageFilters } from "@/hooks/use-page-filters";
 import { useQueryParams } from "@/hooks/use-query-params";
-// plane web imports
+// plandy web imports
 import type { TPageNavigationPaneTab } from "@/components/pages/navigation-pane/tab-panels";
 import type { EPageStoreType } from "@/hooks/store";
 // store

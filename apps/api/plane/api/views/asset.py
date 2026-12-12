@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,20 +15,20 @@ from rest_framework.response import Response
 from drf_spectacular.utils import OpenApiExample, OpenApiRequest
 
 # Module Imports
-from plane.bgtasks.storage_metadata_task import get_asset_object_metadata
-from plane.settings.storage import S3Storage
-from plane.utils.path_validator import sanitize_filename
-from plane.db.models import FileAsset, Project, ProjectMember, User, Workspace
-from plane.app.permissions import WorkspaceUserPermission
-from plane.api.views.base import BaseAPIView
-from plane.app.views.asset.v2 import can_modify_asset
-from plane.api.serializers import (
+from plandy.bgtasks.storage_metadata_task import get_asset_object_metadata
+from plandy.settings.storage import S3Storage
+from plandy.utils.path_validator import sanitize_filename
+from plandy.db.models import FileAsset, Project, ProjectMember, User, Workspace
+from plandy.app.permissions import WorkspaceUserPermission
+from plandy.api.views.base import BaseAPIView
+from plandy.app.views.asset.v2 import can_modify_asset
+from plandy.api.serializers import (
     UserAssetUploadSerializer,
     AssetUpdateSerializer,
     GenericAssetUploadSerializer,
     GenericAssetUpdateSerializer,
 )
-from plane.utils.openapi import (
+from plandy.utils.openapi import (
     ASSET_ID_PARAMETER,
     WORKSPACE_SLUG_PARAMETER,
     PRESIGNED_URL_SUCCESS_RESPONSE,
@@ -45,7 +45,7 @@ from plane.utils.openapi import (
     UNAUTHORIZED_RESPONSE,
     asset_docs,
 )
-from plane.utils.exception_logger import log_exception
+from plandy.utils.exception_logger import log_exception
 
 
 class UserAssetEndpoint(BaseAPIView):

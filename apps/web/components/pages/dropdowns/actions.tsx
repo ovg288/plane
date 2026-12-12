@@ -14,21 +14,21 @@ import {
   NewTabOutline,
   RestoreOutline,
   UnlockedOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 // constants
-import { EPageAccess } from "@plane/constants";
-// plane ui
-import { useTranslation } from "@plane/i18n";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
-import { ContextMenu, getRenderableItems, resolveItemVariant } from "@plane/blocks/context-menu";
+import { EPageAccess } from "@plandy/constants";
+// plandy ui
+import { useTranslation } from "@plandy/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
+import { ContextMenu, getRenderableItems, resolveItemVariant } from "@plandy/blocks/context-menu";
 // components
 import { DeletePageModal } from "@/components/pages/modals/delete-page-modal";
 // hooks
 import { usePageOperations } from "@/hooks/use-page-operations";
-// plane web hooks
+// plandy web hooks
 import type { EPageStoreType } from "@/hooks/store";
 import { usePageFlag } from "@/hooks/use-page-flag";
 // store types
@@ -59,7 +59,7 @@ type Props = {
 
 export const PageActions = observer(function PageActions(props: Props) {
   const { extraOptions, optionsOrder, page, parentRef, storeType } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [deletePageModal, setDeletePageModal] = useState(false);

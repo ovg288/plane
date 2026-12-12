@@ -4,7 +4,7 @@ from django.conf import settings
 import django.core.validators
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.issue
+import plandy.db.models.issue
 import uuid
 
 
@@ -137,8 +137,8 @@ class Migration(migrations.Migration):
                 (
                     "asset",
                     models.FileField(
-                        upload_to=plane.db.models.issue.get_upload_path,
-                        validators=[plane.db.models.issue.file_size],
+                        upload_to=plandy.db.models.issue.get_upload_path,
+                        validators=[plandy.db.models.issue.file_size],
                     ),
                 ),
                 (

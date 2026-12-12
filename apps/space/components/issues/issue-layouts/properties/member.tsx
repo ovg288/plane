@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-// plane imports
-import { MemberSelect } from "@plane/blocks/property-select";
-import type { MemberOption, MemberSelectVariant } from "@plane/blocks/property-select";
-import { useTranslation } from "@plane/i18n";
-import { cn, getFileURL } from "@plane/utils";
+// plandy imports
+import { MemberSelect } from "@plandy/blocks/property-select";
+import type { MemberOption, MemberSelectVariant } from "@plandy/blocks/property-select";
+import { useTranslation } from "@plandy/i18n";
+import { cn, getFileURL } from "@plandy/utils";
 // helpers
 import { READ_ONLY_SELECT_CLASSNAME, toSinglePage } from "@/helpers/select.helper";
 // hooks

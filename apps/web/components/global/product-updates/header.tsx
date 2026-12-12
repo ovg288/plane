@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 import packageJson from "package.json";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 export const ProductUpdatesHeader = observer(function ProductUpdatesHeader() {
   const { t } = useTranslation();

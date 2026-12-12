@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { ISSUE_PRIORITIES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { PriorityIcon } from "@plane/blocks/icons";
+import { ISSUE_PRIORITIES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { PriorityIcon } from "@plandy/blocks/icons";
 // components
 import { FilterSubmenu } from "@/components/common/filters/filter-submenu";
 

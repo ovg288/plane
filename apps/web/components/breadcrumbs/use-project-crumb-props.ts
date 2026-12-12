@@ -1,5 +1,5 @@
-// plane imports
-import type { TCrumbLabelProps } from "@plane/blocks/breadcrumb";
+// plandy imports
+import type { TCrumbLabelProps } from "@plandy/blocks/breadcrumb";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 

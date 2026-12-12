@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane types
-// plane ui
-import { useTranslation } from "@plane/i18n";
+// plandy types
+// plandy ui
+import { useTranslation } from "@plandy/i18n";
 import {
   Dialog,
   DialogBody,
@@ -10,7 +10,7 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 import { WidgetList } from "./widget-list";
 
 export type TProps = {

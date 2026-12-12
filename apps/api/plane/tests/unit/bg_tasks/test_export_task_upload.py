@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,8 +10,8 @@ from unittest.mock import patch
 
 import pytest
 
-from plane.bgtasks.export_task import upload_to_s3
-from plane.db.models import ExporterHistory
+from plandy.bgtasks.export_task import upload_to_s3
+from plandy.db.models import ExporterHistory
 
 pytestmark = pytest.mark.unit
 
@@ -24,7 +24,7 @@ def test_export_upload_is_private_and_keyed_by_full_token(settings, workspace, c
     settings.AWS_S3_CUSTOM_DOMAIN = "localhost/uploads"
     exporter = ExporterHistory.objects.create(workspace=workspace, initiated_by=create_user, provider="json")
 
-    with patch("plane.bgtasks.export_task.boto3") as boto3:
+    with patch("plandy.bgtasks.export_task.boto3") as boto3:
         client = boto3.client.return_value
         client.generate_presigned_url.return_value = "https://example.com/export.zip"
         upload_to_s3(io.BytesIO(b"zip"), workspace.id, exporter.token, workspace.slug)
@@ -47,7 +47,7 @@ def test_export_client_with_endpoint_signs_for_the_configured_region(
     settings.AWS_REGION = aws_region
     exporter = ExporterHistory.objects.create(workspace=workspace, initiated_by=create_user, provider="json")
 
-    with patch("plane.bgtasks.export_task.boto3") as boto3:
+    with patch("plandy.bgtasks.export_task.boto3") as boto3:
         boto3.client.return_value.generate_presigned_url.return_value = "https://example.com/export.zip"
         upload_to_s3(io.BytesIO(b"zip"), workspace.id, exporter.token, workspace.slug)
 

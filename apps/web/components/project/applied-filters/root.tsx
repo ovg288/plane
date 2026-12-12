@@ -1,13 +1,13 @@
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { CloseOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TProjectAppliedDisplayFilterKeys, TProjectFilters } from "@plane/types";
-import { EHeaderVariant, Header } from "@plane/blocks/layout";
-import { replaceUnderscoreIfSnakeCase } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { CloseOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TProjectAppliedDisplayFilterKeys, TProjectFilters } from "@plandy/types";
+import { EHeaderVariant, Header } from "@plandy/blocks/layout";
+import { replaceUnderscoreIfSnakeCase } from "@plandy/utils";
 // local imports
 import { AppliedAccessFilters } from "./access";
 import { AppliedDateFilters } from "./date";

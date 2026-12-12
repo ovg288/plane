@@ -1,27 +1,27 @@
 import React, { useEffect, useState, useCallback } from "react";
-import type { IconGlyph } from "@makeplane/propel/components/icon";
+import type { IconGlyph } from "@makeplandy/propel/components/icon";
 
-import { EIssueCommentAccessSpecifier } from "@plane/constants";
+import { EIssueCommentAccessSpecifier } from "@plandy/constants";
 // editor
-import type { EditorRefApi } from "@plane/editor";
+import type { EditorRefApi } from "@plandy/editor";
 // i18n
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
 import {
   Toolbar,
   ToolbarButton,
   ToolbarGroup,
   ToolbarSeparator,
   ToolbarToggle,
-} from "@makeplane/propel/components/toolbar";
-import { GlobeOutline, LockOutline } from "@makeplane/propel/icons";
-import type { ISvgIcons } from "@plane/blocks/icons";
-import { Tooltip, TooltipProvider } from "@makeplane/propel/components/tooltip";
+} from "@makeplandy/propel/components/toolbar";
+import { GlobeOutline, LockOutline } from "@makeplandy/propel/icons";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import { Tooltip, TooltipProvider } from "@makeplandy/propel/components/tooltip";
 // constants
-import type { ToolbarMenuItem } from "@plane/editor";
-import { TOOLBAR_ITEMS } from "@plane/editor";
+import type { ToolbarMenuItem } from "@plandy/editor";
+import { TOOLBAR_ITEMS } from "@plandy/editor";
 // helpers
 
 type Props = {

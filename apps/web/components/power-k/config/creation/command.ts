@@ -5,11 +5,11 @@ import {
   ModuleOutline,
   PlusSquareOutline,
   WorkItemsOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
 // components
-import { EUserProjectRoles } from "@plane/types";
+import { EUserProjectRoles } from "@plandy/types";
 import type { TPowerKCommandConfig, TPowerKContext } from "@/components/power-k/core/types";
 // hooks
 import { useCommandPalette } from "@/hooks/store/use-command-palette";

@@ -2,10 +2,10 @@ import React from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 // types
-import type { TIssue } from "@plane/types";
+import type { TIssue } from "@plandy/types";
 // helpers
-import { Row } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+import { Row } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 // hooks
 import { useAppRouter } from "@/hooks/use-app-router";
 

@@ -1,5 +1,5 @@
-import { EIssueGroupByToServerOptions, EServerGroupByToFilterOptions } from "@plane/constants";
-import type { IssuePaginationOptions, TIssueParams } from "@plane/types";
+import { EIssueGroupByToServerOptions, EServerGroupByToFilterOptions } from "@plandy/constants";
+import type { IssuePaginationOptions, TIssueParams } from "@plandy/types";
 
 /**
  * This Method is used to construct the url params along with paginated values

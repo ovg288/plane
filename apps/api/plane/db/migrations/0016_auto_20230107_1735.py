@@ -2,7 +2,7 @@
 
 from django.db import migrations, models
 import django.db.models.deletion
-import plane.db.models.asset
+import plandy.db.models.asset
 
 
 class Migration(migrations.Migration):
@@ -25,8 +25,8 @@ class Migration(migrations.Migration):
             model_name="fileasset",
             name="asset",
             field=models.FileField(
-                upload_to=plane.db.models.asset.get_upload_path,
-                validators=[plane.db.models.asset.file_size],
+                upload_to=plandy.db.models.asset.get_upload_path,
+                validators=[plandy.db.models.asset.file_size],
             ),
         ),
     ]

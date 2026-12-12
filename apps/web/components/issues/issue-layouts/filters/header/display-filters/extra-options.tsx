@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { MenuCheckboxItem } from "@makeplane/propel/components/menu";
-import { useTranslation } from "@plane/i18n";
-import type { IIssueDisplayFilterOptions, TIssueExtraOptions } from "@plane/types";
+import { MenuCheckboxItem } from "@makeplandy/propel/components/menu";
+import { useTranslation } from "@plandy/i18n";
+import type { IIssueDisplayFilterOptions, TIssueExtraOptions } from "@plandy/types";
 
 // constants
 const ISSUE_EXTRA_OPTIONS: {

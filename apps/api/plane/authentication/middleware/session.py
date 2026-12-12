@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,7 +12,7 @@ from django.utils.cache import patch_vary_headers
 from django.utils.deprecation import MiddlewareMixin
 from django.utils.http import http_date
 
-from plane.authentication.utils.login import ADMIN_SESSION_KEY
+from plandy.authentication.utils.login import ADMIN_SESSION_KEY
 
 
 class SessionMiddleware(MiddlewareMixin):

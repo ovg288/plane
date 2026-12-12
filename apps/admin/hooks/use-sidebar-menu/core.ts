@@ -1,4 +1,4 @@
-// plane imports
+// plandy imports
 import {
   AiStarFourOutline,
   ImageOutline,
@@ -6,7 +6,7 @@ import {
   MailOutline,
   SettingsOutline,
   WorkspaceOutline,
-} from "@makeplane/propel/icons";
+} from "@makeplandy/propel/icons";
 // types
 import type { TSidebarMenuItem } from "./types";
 
@@ -45,7 +45,7 @@ export const coreSidebarMenuLinks: Record<TCoreSidebarMenuKey, TSidebarMenuItem>
   },
   image: {
     Icon: ImageOutline,
-    name: "Images in Plane",
+    name: "Images in Plandy",
     description: "Allow third-party image libraries.",
     href: `/image/`,
   },

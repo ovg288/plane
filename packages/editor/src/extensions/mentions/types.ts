@@ -1,5 +1,5 @@
-// plane types
-import type { TSearchEntities } from "@plane/types";
+// plandy types
+import type { TSearchEntities } from "@plandy/types";
 
 export enum EMentionComponentAttributeNames {
   ID = "id",

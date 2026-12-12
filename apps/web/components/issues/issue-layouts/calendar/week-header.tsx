@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { EStartOfTheWeek } from "@plane/types";
-import { getOrderedDays } from "@plane/utils";
-import { DAYS_LIST } from "@plane/constants";
+import { EStartOfTheWeek } from "@plandy/types";
+import { getOrderedDays } from "@plandy/utils";
+import { DAYS_LIST } from "@plandy/constants";
 // helpers
 // hooks
 import { useUserProfile } from "@/hooks/store/user";

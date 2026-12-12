@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
-// plane imports
-import type { TAuthErrorInfo } from "@plane/constants";
-import { E_PASSWORD_STRENGTH, EErrorAlertType, EAuthErrorCodes } from "@plane/constants";
+// plandy imports
+import type { TAuthErrorInfo } from "@plandy/constants";
+import { E_PASSWORD_STRENGTH, EErrorAlertType, EAuthErrorCodes } from "@plandy/constants";
 
 /**
  * @description Password strength levels

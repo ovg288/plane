@@ -6,11 +6,11 @@ import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import { FormProvider, useForm } from "react-hook-form";
 // editor
-import { ETabIndices, DEFAULT_WORK_ITEM_FORM_VALUES } from "@plane/constants";
-import type { EditorRefApi } from "@plane/editor";
+import { ETabIndices, DEFAULT_WORK_ITEM_FORM_VALUES } from "@plandy/constants";
+import type { EditorRefApi } from "@plandy/editor";
 // i18n
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   DialogActions,
   DialogBody,
@@ -18,17 +18,17 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { setToast } from "@plane/blocks/toast";
-import type { TIssue, TWorkspaceDraftIssue } from "@plane/types";
+} from "@makeplandy/propel/components/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssue, TWorkspaceDraftIssue } from "@plandy/types";
 // hooks
-import { Switch } from "@makeplane/propel/components/switch";
+import { Switch } from "@makeplandy/propel/components/switch";
 import {
   convertWorkItemDataToSearchResponse,
   getUpdateFormDataForReset,
   getChangedIssuefields,
   getTabIndex,
-} from "@plane/utils";
+} from "@plandy/utils";
 // components
 import {
   IssueDefaultProperties,

@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
-import { InputField } from "@makeplane/propel/components/input-field";
-import { TextAreaField } from "@makeplane/propel/components/text-area-field";
-import { ETabIndices, ISSUE_DISPLAY_FILTERS_BY_PAGE } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
+// plandy imports
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { TextAreaField } from "@makeplandy/propel/components/text-area-field";
+import { ETabIndices, ISSUE_DISPLAY_FILTERS_BY_PAGE } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   DialogActions,
   DialogBody,
@@ -14,18 +14,18 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { EmojiPicker, Logo } from "@plane/blocks/emoji-icon-picker";
-import { ViewsOutline } from "@makeplane/propel/icons";
+} from "@makeplandy/propel/components/dialog";
+import { EmojiPicker, Logo } from "@plandy/blocks/emoji-icon-picker";
+import { ViewsOutline } from "@makeplandy/propel/icons";
 import type {
   IIssueDisplayFilterOptions,
   IIssueDisplayProperties,
   IProjectView,
   EIssueLayoutTypes,
   IIssueFilters,
-} from "@plane/types";
-import { EViewAccess, EIssuesStoreType } from "@plane/types";
-import { getComputedDisplayFilters, getComputedDisplayProperties, getTabIndex } from "@plane/utils";
+} from "@plandy/types";
+import { EViewAccess, EIssuesStoreType } from "@plandy/types";
+import { getComputedDisplayFilters, getComputedDisplayProperties, getTabIndex } from "@plandy/utils";
 // components
 import { DisplayFiltersSelection, FiltersDropdown } from "@/components/issues/issue-layouts/filters";
 import { WorkItemFiltersRow } from "@/components/work-item-filters/filters-row";

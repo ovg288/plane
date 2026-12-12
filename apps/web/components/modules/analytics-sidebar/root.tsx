@@ -10,21 +10,21 @@ import {
   StartDateOutline,
   StateOutline,
   WorkItemsOutline,
-} from "@makeplane/propel/icons";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { MODULE_STATUS, EUserPermissions, EUserPermissionsLevel, EEstimateSystem } from "@plane/constants";
-// plane types
-import { useTranslation } from "@plane/i18n";
-import { ModuleStatusIcon } from "@plane/blocks/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { ILinkDetails, IModule, ModuleLink } from "@plane/types";
-// plane ui
-import { DateRangeSelect } from "@plane/blocks/property-select";
-import { Loader } from "@plane/blocks/skeleton";
+} from "@makeplandy/propel/icons";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { MODULE_STATUS, EUserPermissions, EUserPermissionsLevel, EEstimateSystem } from "@plandy/constants";
+// plandy types
+import { useTranslation } from "@plandy/i18n";
+import { ModuleStatusIcon } from "@plandy/blocks/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { ILinkDetails, IModule, ModuleLink } from "@plandy/types";
+// plandy ui
+import { DateRangeSelect } from "@plandy/blocks/property-select";
+import { Loader } from "@plandy/blocks/skeleton";
 // components
 // helpers
-import { getDate, renderFormattedPayloadDate } from "@plane/utils";
+import { getDate, renderFormattedPayloadDate } from "@plandy/utils";
 import { SidebarPropertyListItem } from "@/components/common/layout/sidebar/property-list-item";
 import { MemberSelect } from "@/components/dropdowns/member/member-select";
 import { CreateUpdateModuleLinkModal, ModuleAnalyticsProgress, ModuleLinksList } from "@/components/modules";
@@ -69,7 +69,7 @@ const ModuleLinksCollapsible = observer(function ModuleLinksCollapsible(props: T
   } = props;
   // states
   const [isOpen, setIsOpen] = useState(!!moduleDetails?.link_module?.length);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const linkCount = moduleDetails.link_module?.length ?? 0;

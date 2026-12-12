@@ -1,8 +1,8 @@
-import { DownloadOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { ToolbarButton } from "@makeplane/propel/elements/toolbar";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { DownloadOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { ToolbarButton } from "@makeplandy/propel/elements/toolbar";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 // local imports
 import { openImageInNewTab } from "../../utils";
 

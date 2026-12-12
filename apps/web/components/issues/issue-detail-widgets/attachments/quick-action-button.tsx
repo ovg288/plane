@@ -2,14 +2,14 @@ import React, { cloneElement, useCallback, useState } from "react";
 import { observer } from "mobx-react";
 import type { FileRejection } from "react-dropzone";
 import { useDropzone } from "react-dropzone";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { AddOutline } from "@makeplane/propel/icons";
-// plane imports
-import { setToast } from "@plane/blocks/toast";
-import type { TIssueServiceType } from "@plane/types";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { AddOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
-// plane web hooks
+// plandy web hooks
 import { useFileSize } from "@/hooks/use-file-size";
 // local imports
 import { useAttachmentOperations } from "./helper";

@@ -1,11 +1,11 @@
 import type { Dispatch, SetStateAction } from "react";
 import { useEffect, useMemo, useRef } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import type { EditorRefApi } from "@plane/editor";
-import { setToast } from "@plane/blocks/toast";
-import type { TIssue, TNameDescriptionLoader } from "@plane/types";
-import { EFileAssetType, EInboxIssueSource, EInboxIssueStatus } from "@plane/types";
+// plandy imports
+import type { EditorRefApi } from "@plandy/editor";
+import { setToast } from "@plandy/blocks/toast";
+import type { TIssue, TNameDescriptionLoader } from "@plandy/types";
+import { EFileAssetType, EInboxIssueSource, EInboxIssueStatus } from "@plandy/types";
 // components
 import { DescriptionVersionsRoot } from "@/components/core/description-versions";
 import { DescriptionInput } from "@/components/editor/rich-text/description-input";

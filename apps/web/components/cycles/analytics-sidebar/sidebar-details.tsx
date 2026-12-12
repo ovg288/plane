@@ -1,23 +1,23 @@
 import React from "react";
 import { isEmpty } from "lodash-es";
 import { observer } from "mobx-react";
-import { MembersOutline, LeadOutline, WorkItemsOutline } from "@makeplane/propel/icons";
-// plane types
-import { EEstimateSystem } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { AvatarGroup } from "@makeplane/propel/components/avatar-group";
-import { TextArea } from "@makeplane/propel/components/text-area";
-import type { ICycle } from "@plane/types";
+import { MembersOutline, LeadOutline, WorkItemsOutline } from "@makeplandy/propel/icons";
+// plandy types
+import { EEstimateSystem } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { AvatarGroup } from "@makeplandy/propel/components/avatar-group";
+import { TextArea } from "@makeplandy/propel/components/text-area";
+import type { ICycle } from "@plandy/types";
 // helpers
-import { getFileURL } from "@plane/utils";
+import { getFileURL } from "@plandy/utils";
 // components
 import { SidebarPropertyListItem } from "@/components/common/layout/sidebar/property-list-item";
 import { DescriptionOverflow } from "@/components/issues/issue-detail/description-overflow";
 // hooks
 import { useProjectEstimates } from "@/hooks/store/estimates";
 import { useMember } from "@/hooks/store/use-member";
-// plane web constants
+// plandy web constants
 
 type Props = {
   projectId: string;

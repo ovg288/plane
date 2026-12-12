@@ -2,14 +2,14 @@ import type { FormEvent } from "react";
 import { useMemo, useRef, useState } from "react";
 import { observer } from "mobx-react";
 // icons
-import { CloseCircleOutline, WarningCircleOutline } from "@makeplane/propel/icons";
+import { CloseCircleOutline, WarningCircleOutline } from "@makeplandy/propel/icons";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import type { IEmailCheckData } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import type { IEmailCheckData } from "@plandy/types";
 // ui
-import { Input } from "@makeplane/propel/components/input";
+import { Input } from "@makeplandy/propel/components/input";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { checkEmailValidity } from "@/helpers/string.helper";
 
 type TAuthEmailForm = {

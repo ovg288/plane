@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-import { StateGroupIcon } from "@plane/blocks/icons";
-import type { IState } from "@plane/types";
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import type { IState } from "@plandy/types";
 // components
 import { PowerKModalCommandItem } from "@/components/power-k/ui/modal/command-item";
 

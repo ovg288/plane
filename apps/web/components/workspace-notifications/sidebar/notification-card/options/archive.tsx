@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-import { ArchiveOutline, RestoreOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { setToast } from "@plane/blocks/toast";
+import { ArchiveOutline, RestoreOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { setToast } from "@plandy/blocks/toast";
 // store
 import type { INotification } from "@/store/notifications/notification";
 // local imports

@@ -1,16 +1,16 @@
 import { forwardRef } from "react";
-// plane imports
-import { RichTextEditorWithRef } from "@plane/editor";
-import type { EditorRefApi, IRichTextEditorProps, TFileHandler } from "@plane/editor";
-import type { MakeOptional, TSearchEntityRequestPayload, TSearchResponse } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy imports
+import { RichTextEditorWithRef } from "@plandy/editor";
+import type { EditorRefApi, IRichTextEditorProps, TFileHandler } from "@plandy/editor";
+import type { MakeOptional, TSearchEntityRequestPayload, TSearchResponse } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // components
 import { EditorMentionsRoot } from "@/components/editor/embeds/mentions";
 // hooks
 import { useEditorConfig, useEditorMention } from "@/hooks/editor";
 import { useMember } from "@/hooks/store/use-member";
 import { useParseEditorContent } from "@/hooks/use-parse-editor-content";
-// plane web hooks
+// plandy web hooks
 import { useEditorFlagging } from "@/hooks/use-editor-flagging";
 
 type RichTextEditorWrapperProps = MakeOptional<

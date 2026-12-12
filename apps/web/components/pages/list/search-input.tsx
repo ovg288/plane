@@ -1,6 +1,6 @@
-// plane imports
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
+import { useTranslation } from "@plandy/i18n";
 
 type Props = {
   searchQuery: string;
@@ -9,7 +9,7 @@ type Props = {
 
 export function PageSearchInput(props: Props) {
   const { searchQuery, updateSearchQuery } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   return (

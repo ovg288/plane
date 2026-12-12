@@ -1,4 +1,4 @@
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 
 type TIssueLabelPill = { name?: string; color?: string };
 

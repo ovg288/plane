@@ -1,14 +1,14 @@
 import { useState } from "react";
-import { InfoOutline, MoreHorizontalOutline, DeleteOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Badge } from "@makeplane/propel/components/badge";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { useTranslation } from "@plane/i18n";
-import type { IApiToken } from "@plane/types";
-import { cn, renderFormattedDate } from "@plane/utils";
+import { InfoOutline, MoreHorizontalOutline, DeleteOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { useTranslation } from "@plandy/i18n";
+import type { IApiToken } from "@plandy/types";
+import { cn, renderFormattedDate } from "@plandy/utils";
 // components
 import { DeleteApiTokenModal } from "@/components/api-token/delete-token-modal";
 import type { DataTableColumn } from "@/components/common/data-table";

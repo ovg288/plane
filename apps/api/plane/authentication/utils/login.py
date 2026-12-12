@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,10 +7,10 @@ from django.contrib.auth import login
 from django.conf import settings
 
 # Module imports
-from plane.utils.host import base_host
-from plane.utils.ip_address import get_client_ip
+from plandy.utils.host import base_host
+from plandy.utils.ip_address import get_client_ip
 
-ADMIN_SESSION_KEY = "_plane_god_mode"
+ADMIN_SESSION_KEY = "_plandy_god_mode"
 
 
 def user_login(request, user, is_app=False, is_admin=False, is_space=False):

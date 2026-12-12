@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,21 +12,21 @@ SPECTACULAR_SETTINGS = {
     # ========================================================================
     # Basic API Information
     # ========================================================================
-    "TITLE": "The Plane REST API",
+    "TITLE": "The Plandy REST API",
     "DESCRIPTION": (
-        "The Plane REST API\n\n"
+        "The Plandy REST API\n\n"
         "Visit our quick start guide and full API documentation at "
-        "[developers.plane.so](https://developers.plane.so/api-reference/introduction)."
+        "[developers.plandy.so](https://developers.plandy.so/api-reference/introduction)."
     ),
     "CONTACT": {
-        "name": "Plane",
-        "url": "https://plane.so",
-        "email": "support@plane.so",
+        "name": "Plandy",
+        "url": "https://plandy.so",
+        "email": "support@plandy.so",
     },
     "VERSION": "0.0.1",
     "LICENSE": {
         "name": "GNU AGPLv3",
-        "url": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
+        "url": "https://github.com/makeplandy/plandy/blob/preview/LICENSE.txt",
     },
     # ========================================================================
     # Schema Generation Settings
@@ -38,14 +38,14 @@ SPECTACULAR_SETTINGS = {
     # Processing Hooks
     # ========================================================================
     "PREPROCESSING_HOOKS": [
-        "plane.utils.openapi.hooks.preprocess_filter_api_v1_paths",
+        "plandy.utils.openapi.hooks.preprocess_filter_api_v1_paths",
     ],
     # ========================================================================
     # Server Configuration
     # ========================================================================
     "SERVERS": [
         {"url": "http://localhost:8000", "description": "Local"},
-        {"url": "https://api.plane.so", "description": "Production"},
+        {"url": "https://api.plandy.so", "description": "Production"},
     ],
     # ========================================================================
     # API Tag Definitions
@@ -262,7 +262,7 @@ SPECTACULAR_SETTINGS = {
     # Security & Authentication
     # ========================================================================
     "AUTHENTICATION_WHITELIST": [
-        "plane.api.middleware.api_authentication.APIKeyAuthentication",
+        "plandy.api.middleware.api_authentication.APIKeyAuthentication",
     ],
     # ========================================================================
     # Schema Generation Options
@@ -270,7 +270,7 @@ SPECTACULAR_SETTINGS = {
     "COMPONENT_NO_READ_ONLY_REQUIRED": True,
     "COMPONENT_SPLIT_REQUEST": True,
     "ENUM_NAME_OVERRIDES": {
-        "ModuleStatusEnum": "plane.db.models.module.ModuleStatus",
-        "IntakeWorkItemStatusEnum": "plane.db.models.intake.IntakeIssueStatus",
+        "ModuleStatusEnum": "plandy.db.models.module.ModuleStatus",
+        "IntakeWorkItemStatusEnum": "plandy.db.models.intake.IntakeIssueStatus",
     },
 }

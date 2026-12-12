@@ -1,7 +1,7 @@
 import { action, makeObservable, runInAction } from "mobx";
-// plane imports
-import { SitesIssueService } from "@plane/services";
-import type { IssuePaginationOptions, TLoader } from "@plane/types";
+// plandy imports
+import { SitesIssueService } from "@plandy/services";
+import type { IssuePaginationOptions, TLoader } from "@plandy/types";
 // store
 import type { RootStore } from "@/store/root.store";
 // types

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,7 +14,7 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import Estimate, EstimatePoint, Project, ProjectMember, User, WorkspaceMember
+from plandy.db.models import Estimate, EstimatePoint, Project, ProjectMember, User, WorkspaceMember
 
 
 @pytest.fixture(autouse=True)
@@ -34,7 +34,7 @@ def secret_estimate(db, workspace, create_user):
 @pytest.fixture
 def attacker(workspace):
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"member-{unique}@plane.so", username=f"member_{unique}")
+    user = User.objects.create(email=f"member-{unique}@plandy.so", username=f"member_{unique}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     project = Project.objects.create(name="Mine", identifier="MINE", workspace=workspace)
     ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=20)

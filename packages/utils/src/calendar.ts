@@ -1,6 +1,6 @@
-// plane imports
-import type { ICalendarDate, ICalendarPayload } from "@plane/types";
-import { EStartOfTheWeek } from "@plane/types";
+// plandy imports
+import type { ICalendarDate, ICalendarPayload } from "@plandy/types";
+import { EStartOfTheWeek } from "@plandy/types";
 // local imports
 import { getWeekNumberOfDate, renderFormattedPayloadDate } from "./datetime";
 

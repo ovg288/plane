@@ -1,18 +1,18 @@
 // oxlint-disable no-shadow
 import { isNil } from "lodash-es";
 // types
-import { EIconSize, ISSUE_PRIORITIES } from "@plane/constants";
-import { CycleGroupIcon, PriorityIcon, StateGroupIcon } from "@plane/blocks/icons";
-import { CyclesOutline, ModuleOutline } from "@makeplane/propel/icons";
+import { EIconSize, ISSUE_PRIORITIES } from "@plandy/constants";
+import { CycleGroupIcon, PriorityIcon, StateGroupIcon } from "@plandy/blocks/icons";
+import { CyclesOutline, ModuleOutline } from "@makeplandy/propel/icons";
 import type {
   GroupByColumnTypes,
   IGroupByColumn,
   TCycleGroups,
   IIssueDisplayProperties,
   TGroupedIssues,
-} from "@plane/types";
+} from "@plandy/types";
 // ui
-import { Avatar } from "@makeplane/propel/components/avatar";
+import { Avatar } from "@makeplandy/propel/components/avatar";
 // components
 // constants
 // stores

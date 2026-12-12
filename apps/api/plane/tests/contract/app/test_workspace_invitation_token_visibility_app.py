@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,8 +13,8 @@ from django.urls import reverse
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import WorkspaceMember, WorkspaceMemberInvite
-from plane.tests.factories import UserFactory
+from plandy.db.models import WorkspaceMember, WorkspaceMemberInvite
+from plandy.tests.factories import UserFactory
 
 ADMIN_INVITE_TOKEN = "admin-invite-token-value"
 MEMBER_INVITE_TOKEN = "member-invite-token-value"
@@ -45,14 +45,14 @@ def member_client(workspace):
 @pytest.fixture
 def admin_invite(workspace):
     return WorkspaceMemberInvite.objects.create(
-        workspace=workspace, email="new-admin@plane.so", token=ADMIN_INVITE_TOKEN, role=20
+        workspace=workspace, email="new-admin@plandy.so", token=ADMIN_INVITE_TOKEN, role=20
     )
 
 
 @pytest.fixture
 def member_invite(workspace):
     return WorkspaceMemberInvite.objects.create(
-        workspace=workspace, email="new-member@plane.so", token=MEMBER_INVITE_TOKEN, role=15
+        workspace=workspace, email="new-member@plandy.so", token=MEMBER_INVITE_TOKEN, role=15
     )
 
 
@@ -70,7 +70,7 @@ class TestWorkspaceInvitationTokenVisibility:
         response = member_client.get(_list_url(workspace.slug))
 
         assert response.status_code == status.HTTP_200_OK
-        assert {row["email"] for row in response.data} == {"new-admin@plane.so", "new-member@plane.so"}
+        assert {row["email"] for row in response.data} == {"new-admin@plandy.so", "new-member@plandy.so"}
         for row in response.data:
             assert not TOKEN_FIELDS & set(row)
         _assert_no_tokens(response)
@@ -142,11 +142,11 @@ class TestWorkspaceInvitationTokenVisibility:
     )
     def test_member_invites_up_to_own_role(self, member_client, workspace, role, expected, stored_roles):
         response = member_client.post(
-            _list_url(workspace.slug), {"emails": [{"email": "another@plane.so", "role": role}]}, format="json"
+            _list_url(workspace.slug), {"emails": [{"email": "another@plandy.so", "role": role}]}, format="json"
         )
 
         assert response.status_code == expected
-        invites = WorkspaceMemberInvite.objects.filter(workspace=workspace, email="another@plane.so")
+        invites = WorkspaceMemberInvite.objects.filter(workspace=workspace, email="another@plandy.so")
         assert list(invites.values_list("role", flat=True)) == stored_roles
 
     def test_invitee_joins_with_emailed_token(self, workspace, admin_invite):

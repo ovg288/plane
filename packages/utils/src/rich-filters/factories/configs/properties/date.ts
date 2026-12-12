@@ -1,5 +1,5 @@
-// plane imports
-import type { TFilterProperty } from "@plane/types";
+// plandy imports
+import type { TFilterProperty } from "@plandy/types";
 // local imports
 import type { TCreateDateFilterParams, TCreateFilterConfig } from "../shared";
 import { createFilterConfig } from "../shared";

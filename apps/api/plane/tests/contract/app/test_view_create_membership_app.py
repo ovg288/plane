@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,12 +10,12 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import IssueView, Project, ProjectMember, User, Workspace
+from plandy.db.models import IssueView, Project, ProjectMember, User, Workspace
 
 
 def _user(prefix):
     suffix = uuid4().hex[:8]
-    return User.objects.create(email=f"{prefix}-{suffix}@plane.so", username=f"{prefix}_{suffix}")
+    return User.objects.create(email=f"{prefix}-{suffix}@plandy.so", username=f"{prefix}_{suffix}")
 
 
 def _project(workspace, identifier, member):

@@ -1,10 +1,10 @@
-import { SortAscendingOutline, SortDescendingOutline } from "@makeplane/propel/icons";
-// plane imports
-import { VIEW_SORT_BY_OPTIONS, VIEW_SORTING_KEY_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
-import type { TViewFiltersSortBy, TViewFiltersSortKey } from "@plane/types";
+import { SortAscendingOutline, SortDescendingOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { VIEW_SORT_BY_OPTIONS, VIEW_SORTING_KEY_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
+import type { TViewFiltersSortBy, TViewFiltersSortKey } from "@plandy/types";
 
 type Props = {
   onChange: (value: { key?: TViewFiltersSortKey; order?: TViewFiltersSortBy }) => void;

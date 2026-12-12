@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import {
   Dialog,
   DialogBody,
@@ -11,12 +11,12 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Input, InputGroup } from "@makeplane/propel/components/input";
-import { CloseOutline, SearchOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+} from "@makeplandy/propel/components/dialog";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Input, InputGroup } from "@makeplandy/propel/components/input";
+import { CloseOutline, SearchOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 // hooks
 import { usePowerK } from "@/hooks/store/use-power-k";
 // local imports
@@ -31,7 +31,7 @@ export const ShortcutsModal = observer(function ShortcutsModal(props: Props) {
   const { isOpen, onClose } = props;
   // states
   const [query, setQuery] = useState("");
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { commandRegistry } = usePowerK();

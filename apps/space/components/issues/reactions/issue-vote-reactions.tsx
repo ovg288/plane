@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-// plane imports
-import { EntityDetailVotes, EntityDetailVotesModal } from "@plane/blocks/entity-detail";
-import type { TEntityDetailVoteType, TEntityDetailVoter } from "@plane/blocks/entity-detail";
-import { useTranslation } from "@plane/i18n";
-import { getFileURL } from "@plane/utils";
+// plandy imports
+import { EntityDetailVotes, EntityDetailVotesModal } from "@plandy/blocks/entity-detail";
+import type { TEntityDetailVoteType, TEntityDetailVoter } from "@plandy/blocks/entity-detail";
+import { useTranslation } from "@plandy/i18n";
+import { getFileURL } from "@plandy/utils";
 // helpers
 import { queryParamGenerator } from "@/helpers/query-param-generator";
 // hooks

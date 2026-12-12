@@ -1,7 +1,7 @@
-import type { TPaginatedResponse } from "@plane/types";
+import type { TPaginatedResponse } from "@plandy/types";
 
 /**
- * Wraps an already-loaded option list as the single page a `@plane/blocks` property select expects
+ * Wraps an already-loaded option list as the single page a `@plandy/blocks` property select expects
  * from `getValues`. The published board loads every option up front, so there is no cursor.
  */
 export const toSinglePage = <T>(options: T[] | undefined): Promise<TPaginatedResponse<T[]>> =>

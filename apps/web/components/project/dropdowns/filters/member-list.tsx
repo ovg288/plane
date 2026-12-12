@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
 import {
   Menu,
   MenuCheckboxItem,
@@ -9,10 +9,10 @@ import {
   MenuGroup,
   MenuLabel,
   MenuTrigger,
-} from "@makeplane/propel/components/menu";
-import { ChevronDownOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { EUserProjectRoles, EUserWorkspaceRoles } from "@plane/types";
+} from "@makeplandy/propel/components/menu";
+import { ChevronDownOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { EUserProjectRoles, EUserWorkspaceRoles } from "@plandy/types";
 
 interface IRoleOption {
   value: string;
@@ -41,7 +41,7 @@ const WORKSPACE_ROLE_OPTIONS: IRoleOption[] = [
 // Dropdown component for member list filters
 export const MemberListFiltersDropdown = observer(function MemberListFiltersDropdown(props: Props) {
   const { appliedFilters, handleUpdate, memberType } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const roleOptions = memberType === "project" ? PROJECT_ROLE_OPTIONS : WORKSPACE_ROLE_OPTIONS;

@@ -1,11 +1,11 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { IWorkspaceView } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
+// plandy imports
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { IWorkspaceView } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
 // hooks
 import { useGlobalView } from "@/hooks/store/use-global-view";
 import { useWorkItemFilters } from "@/hooks/store/work-item-filters/use-work-item-filters";
@@ -26,7 +26,7 @@ export const CreateUpdateWorkspaceViewModal = observer(function CreateUpdateWork
   const router = useAppRouter();
   const { workspaceSlug: routerWorkspaceSlug } = useParams();
   const workspaceSlug = routerWorkspaceSlug ? routerWorkspaceSlug.toString() : undefined;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { createGlobalView, updateGlobalView } = useGlobalView();

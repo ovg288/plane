@@ -1,6 +1,6 @@
 @import "tailwindcss";
 /*
- * Design tokens + animations come from @makeplane/propel, which supersedes the
+ * Design tokens + animations come from @makeplandy/propel, which supersedes the
  * variables.css / animations.css this package used to ship. It defines every
  * token name we had bar one — --scrollbar-thumb-surface-hover, whose consumers
  * now point at propel's --scrollbar-thumb-hover — plus every --animate-* token
@@ -13,7 +13,7 @@
  * Styles barrel (tokens + animations + `@source` of propel dist) so component
  * utilities emit. propel's CSS does not import tailwindcss itself.
  */
-@import "@makeplane/propel/styles";
+@import "@makeplandy/propel/styles";
 @source "../**/*.{ts,tsx}";
 
 * {

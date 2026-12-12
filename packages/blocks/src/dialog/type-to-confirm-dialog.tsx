@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type * as React from "react";
-// plane imports
+// plandy imports
 import {
   AlertDialog,
   AlertDialogActions,
@@ -13,13 +13,13 @@ import {
   AlertDialogIcon,
   AlertDialogIntro,
   AlertDialogTitle,
-} from "@makeplane/propel/components/alert-dialog";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { CloseOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
+} from "@makeplandy/propel/components/alert-dialog";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { CloseOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
 
 /** One value the user has to type before the destructive action unlocks. */
 export type TTypeToConfirmField = {
@@ -61,7 +61,7 @@ export type TypeToConfirmDialogProps = {
  */
 export function TypeToConfirmDialog(props: TypeToConfirmDialogProps) {
   const { isOpen, onClose, onConfirm, title, description, fields, confirmLabel, loadingLabel } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // states
   const [values, setValues] = useState<Record<string, string>>({});

@@ -1,9 +1,9 @@
-import { createToastManager } from "@makeplane/propel/components/toast";
-import type { ToastAction, ToastData, ToastVariant } from "@makeplane/propel/components/toast";
+import { createToastManager } from "@makeplandy/propel/components/toast";
+import type { ToastAction, ToastData, ToastVariant } from "@makeplandy/propel/components/toast";
 import type { ReactNode } from "react";
 
 /**
- * The imperative toast API Plane has always used, re-homed on Propel's toast manager. The exported
+ * The imperative toast API Plandy has always used, re-homed on Propel's toast manager. The exported
  * signatures deliberately mirror the previous in-repo Propel toast module one-for-one so the ~650
  * call sites change nothing but their import path.
  */
@@ -106,7 +106,7 @@ const describeActionItems = (actionItems: unknown): string => {
 /**
  * Narrows the legacy `actionItems` value to the data actions Propel can render, and splits them
  * across the two slots the component exposes: the left `actions` cluster and the right-aligned
- * `primaryAction`. Markup — which the old, plane-owned toast accepted — has no home in Propel's
+ * `primaryAction`. Markup — which the old, plandy-owned toast accepted — has no home in Propel's
  * closed surface, so it is dropped with a dev-only warning that names the offending value.
  */
 const toActionSlots = (
@@ -123,7 +123,7 @@ const toActionSlots = (
 
       if (__DEV__ && left.length > MAX_LEFT_ACTIONS) {
         console.warn(
-          `[@plane/blocks/toast] Toast passed ${actionItems.length} action items but Propel renders ` +
+          `[@plandy/blocks/toast] Toast passed ${actionItems.length} action items but Propel renders ` +
             `at most ${MAX_LEFT_ACTIONS} in the left cluster plus one \`primary\` item. ` +
             `Dropping: ${left
               .slice(MAX_LEFT_ACTIONS)
@@ -140,7 +140,7 @@ const toActionSlots = (
   }
   if (__DEV__) {
     console.warn(
-      `[@plane/blocks/toast] Dropped \`actionItems\`: got ${describeActionItems(actionItems)}. ` +
+      `[@plandy/blocks/toast] Dropped \`actionItems\`: got ${describeActionItems(actionItems)}. ` +
         "Propel's toast renders actions as data, not markup, so JSX action items cannot be shown. " +
         'Pass `ToastActionItem[]` instead, e.g. [{ label: "View cycle", href: "/…" }] or ' +
         '[{ label: "View cycle", onClick }].'

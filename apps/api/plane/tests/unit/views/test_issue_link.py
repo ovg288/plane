@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ Unit regression tests for IssueLinkViewSet.partial_update.
 
 Verifies that crawl_work_item_link_title is only scheduled when the URL
 actually changes, preventing overwriting custom link metadata and unnecessary crawls.
-See: https://github.com/makeplane/plane/issues/9674
+See: https://github.com/makeplandy/plandy/issues/9674
 """
 
 import uuid
@@ -19,8 +19,8 @@ from rest_framework.parsers import JSONParser
 from rest_framework.request import Request
 from rest_framework.test import APIRequestFactory
 
-from plane.app.views.issue.link import IssueLinkViewSet
-from plane.api.views.issue import IssueLinkDetailAPIEndpoint
+from plandy.app.views.issue.link import IssueLinkViewSet
+from plandy.api.views.issue import IssueLinkDetailAPIEndpoint
 
 
 @pytest.mark.unit
@@ -42,16 +42,16 @@ class TestIssueLinkPartialUpdate:
         request.user.id = self.user_id
         return request
 
-    @patch("plane.app.views.issue.link.base_host", return_value="https://app.plane.so")
-    @patch("plane.app.views.issue.link.issue_activity")
-    @patch("plane.app.views.issue.link.crawl_work_item_link_title")
-    @patch("plane.app.views.issue.link.IssueLinkSerializer")
-    @patch("plane.app.views.issue.link.IssueLink.objects.get")
+    @patch("plandy.app.views.issue.link.base_host", return_value="https://app.plandy.so")
+    @patch("plandy.app.views.issue.link.issue_activity")
+    @patch("plandy.app.views.issue.link.crawl_work_item_link_title")
+    @patch("plandy.app.views.issue.link.IssueLinkSerializer")
+    @patch("plandy.app.views.issue.link.IssueLink.objects.get")
     def test_partial_update_does_not_recrawl_when_url_unchanged(
         self, mock_get_link, mock_serializer_cls, mock_crawl, mock_activity, mock_base_host
     ):
         """Updating link title or metadata without changing url must NOT trigger crawler."""
-        initial_url = "https://github.com/makeplane/plane"
+        initial_url = "https://github.com/makeplandy/plandy"
         mock_instance = MagicMock()
         mock_instance.id = self.link_id
         mock_instance.url = initial_url
@@ -86,17 +86,17 @@ class TestIssueLinkPartialUpdate:
         mock_crawl.delay.assert_not_called()
         mock_activity.delay.assert_called_once()
 
-    @patch("plane.app.views.issue.link.base_host", return_value="https://app.plane.so")
-    @patch("plane.app.views.issue.link.issue_activity")
-    @patch("plane.app.views.issue.link.crawl_work_item_link_title")
-    @patch("plane.app.views.issue.link.IssueLinkSerializer")
-    @patch("plane.app.views.issue.link.IssueLink.objects.get")
+    @patch("plandy.app.views.issue.link.base_host", return_value="https://app.plandy.so")
+    @patch("plandy.app.views.issue.link.issue_activity")
+    @patch("plandy.app.views.issue.link.crawl_work_item_link_title")
+    @patch("plandy.app.views.issue.link.IssueLinkSerializer")
+    @patch("plandy.app.views.issue.link.IssueLink.objects.get")
     def test_partial_update_triggers_crawl_when_url_changed(
         self, mock_get_link, mock_serializer_cls, mock_crawl, mock_activity, mock_base_host
     ):
         """Updating url to a new value MUST trigger crawl_work_item_link_title."""
-        initial_url = "https://github.com/makeplane/plane"
-        new_url = "https://github.com/makeplane/plane/pull/123"
+        initial_url = "https://github.com/makeplandy/plandy"
+        new_url = "https://github.com/makeplandy/plandy/pull/123"
 
         mock_instance = MagicMock()
         mock_instance.id = self.link_id
@@ -150,14 +150,14 @@ class TestIssueLinkDetailPatch:
         request.user.id = self.user_id
         return request
 
-    @patch("plane.api.views.issue.issue_activity")
-    @patch("plane.api.views.issue.crawl_work_item_link_title")
-    @patch("plane.api.views.issue.IssueLinkSerializer")
-    @patch("plane.api.views.issue.IssueLink.objects.get")
+    @patch("plandy.api.views.issue.issue_activity")
+    @patch("plandy.api.views.issue.crawl_work_item_link_title")
+    @patch("plandy.api.views.issue.IssueLinkSerializer")
+    @patch("plandy.api.views.issue.IssueLink.objects.get")
     def test_patch_does_not_recrawl_when_url_unchanged(
         self, mock_get_link, mock_serializer_cls, mock_crawl, mock_activity
     ):
-        initial_url = "https://github.com/makeplane/plane"
+        initial_url = "https://github.com/makeplandy/plandy"
         mock_instance = MagicMock()
         mock_instance.id = self.link_id
         mock_instance.url = initial_url
@@ -180,15 +180,15 @@ class TestIssueLinkDetailPatch:
         mock_crawl.delay.assert_not_called()
         mock_activity.delay.assert_called_once()
 
-    @patch("plane.api.views.issue.issue_activity")
-    @patch("plane.api.views.issue.crawl_work_item_link_title")
-    @patch("plane.api.views.issue.IssueLinkSerializer")
-    @patch("plane.api.views.issue.IssueLink.objects.get")
+    @patch("plandy.api.views.issue.issue_activity")
+    @patch("plandy.api.views.issue.crawl_work_item_link_title")
+    @patch("plandy.api.views.issue.IssueLinkSerializer")
+    @patch("plandy.api.views.issue.IssueLink.objects.get")
     def test_patch_triggers_crawl_when_url_changed(
         self, mock_get_link, mock_serializer_cls, mock_crawl, mock_activity
     ):
-        initial_url = "https://github.com/makeplane/plane"
-        new_url = "https://github.com/makeplane/plane/pull/123"
+        initial_url = "https://github.com/makeplandy/plandy"
+        new_url = "https://github.com/makeplandy/plandy/pull/123"
         mock_instance = MagicMock()
         mock_instance.id = self.link_id
         mock_instance.url = initial_url

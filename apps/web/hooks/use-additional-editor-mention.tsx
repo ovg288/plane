@@ -1,8 +1,8 @@
 import { useCallback, useMemo } from "react";
-// plane editor
-import type { TMentionSection } from "@plane/editor";
-// plane types
-import type { TSearchEntities, TSearchResponse } from "@plane/types";
+// plandy editor
+import type { TMentionSection } from "@plandy/editor";
+// plandy types
+import type { TSearchEntities, TSearchResponse } from "@plandy/types";
 
 export type TUseAdditionalEditorMentionArgs = {
   enableAdvancedMentions: boolean;

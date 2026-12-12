@@ -1,12 +1,12 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { MODULE_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TModuleStatus } from "@plane/blocks/icons";
-import { ModuleStatusIcon } from "@plane/blocks/icons";
-import { Select } from "@plane/blocks/select";
-import type { SelectVariant } from "@plane/blocks/select";
-import type { IModule } from "@plane/types";
+import { MODULE_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TModuleStatus } from "@plandy/blocks/icons";
+import { ModuleStatusIcon } from "@plandy/blocks/icons";
+import { Select } from "@plandy/blocks/select";
+import type { SelectVariant } from "@plandy/blocks/select";
+import type { IModule } from "@plandy/types";
 
 type ModuleStatusOption = (typeof MODULE_STATUS)[number];
 

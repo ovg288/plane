@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import type { IWorkspaceMemberInvitation } from "@plane/types";
-import { ECreateOrJoinWorkspaceViews, EOnboardingSteps } from "@plane/types";
+// plandy imports
+import type { IWorkspaceMemberInvitation } from "@plandy/types";
+import { ECreateOrJoinWorkspaceViews, EOnboardingSteps } from "@plandy/types";
 // hooks
 import { useUser } from "@/hooks/store/user";
 // local components

@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
 // hooks
-import { CyclesOutline } from "@makeplane/propel/icons";
+import { CyclesOutline } from "@makeplandy/propel/icons";
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 // components
 import { IssueActivityBlockComponent } from "./";

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,7 +16,7 @@ import pytest
 from django.utils import timezone
 from rest_framework import status
 
-from plane.db.models import Issue, Module, ModuleIssue, Project, ProjectMember, State
+from plandy.db.models import Issue, Module, ModuleIssue, Project, ProjectMember, State
 
 # Number of issues in the module for each state group.
 ISSUES_PER_GROUP = {"backlog": 1, "unstarted": 2, "started": 0, "completed": 3, "cancelled": 2}

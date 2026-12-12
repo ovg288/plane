@@ -1,9 +1,9 @@
 import type { BaseSyntheticEvent } from "react";
 import { useForm } from "react-hook-form";
 import type { DefaultValues, UseFormReturn } from "react-hook-form";
-// plane internal packages
-import { setToast } from "@plane/blocks/toast";
-import type { IFormattedInstanceConfiguration } from "@plane/types";
+// plandy internal packages
+import { setToast } from "@plandy/blocks/toast";
+import type { IFormattedInstanceConfiguration } from "@plandy/types";
 // hooks
 import { useInstance } from "@/hooks/store";
 

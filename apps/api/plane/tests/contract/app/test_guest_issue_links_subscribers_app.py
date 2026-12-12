@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,8 +15,8 @@ Reuses the fixtures of the sibling sub-resource test module.
 import pytest
 from rest_framework import status
 
-from plane.db.models import IssueLink, IssueSubscriber
-from plane.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
+from plandy.db.models import IssueLink, IssueSubscriber
+from plandy.tests.contract.app.test_guest_issue_subresource_scope_app import (  # noqa: F401
     foreign_issue,
     guest,
     guest_client,

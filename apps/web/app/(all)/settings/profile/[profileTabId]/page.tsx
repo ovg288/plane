@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { PROFILE_SETTINGS_TABS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TProfileSettingsTabs } from "@plane/types";
+// plandy imports
+import { PROFILE_SETTINGS_TABS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TProfileSettingsTabs } from "@plandy/types";
 // components
 import { LogoSpinner } from "@/components/common/logo-spinner";
 import { PageHead } from "@/components/core/page-title";

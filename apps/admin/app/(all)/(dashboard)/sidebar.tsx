@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
-// plane internal packages
-import { TooltipProvider } from "@makeplane/propel/components/tooltip";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy internal packages
+import { TooltipProvider } from "@makeplandy/propel/components/tooltip";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 // hooks
 import { useTheme } from "@/hooks/store";
 // components
@@ -15,7 +15,7 @@ import { AdminSidebarMenu } from "./sidebar-menu";
 const isMobileViewport = () => window.innerWidth < 768;
 
 export const AdminSidebar = observer(function AdminSidebar() {
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store
   const { isSidebarCollapsed, toggleSidebar } = useTheme();

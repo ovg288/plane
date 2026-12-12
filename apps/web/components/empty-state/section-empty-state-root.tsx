@@ -1,4 +1,4 @@
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   icon: React.ReactNode;

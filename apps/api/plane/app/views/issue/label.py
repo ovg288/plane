@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,10 +14,10 @@ from rest_framework import status
 
 # Module imports
 from .. import BaseViewSet, BaseAPIView
-from plane.app.serializers import LabelSerializer
-from plane.app.permissions import allow_permission, ProjectBasePermission, ROLE
-from plane.db.models import Project, Label
-from plane.utils.cache import invalidate_cache
+from plandy.app.serializers import LabelSerializer
+from plandy.app.permissions import allow_permission, ProjectBasePermission, ROLE
+from plandy.db.models import Project, Label
+from plandy.utils.cache import invalidate_cache
 
 
 class LabelViewSet(BaseViewSet):

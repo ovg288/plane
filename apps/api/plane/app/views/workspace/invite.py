@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,18 +19,18 @@ from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import ROLE, WorkSpaceAdminPermission
-from plane.app.serializers import (
+from plandy.app.permissions import ROLE, WorkSpaceAdminPermission
+from plandy.app.serializers import (
     WorkSpaceMemberInviteSerializer,
     WorkSpaceMemberInvitePublicSerializer,
     WorkSpaceMemberSerializer,
 )
-from plane.app.views.base import BaseAPIView
-from plane.authentication.utils.workspace_project_join import can_claim_invites_by_email
-from plane.bgtasks.workspace_invitation_task import workspace_invitation
-from plane.db.models import User, Workspace, WorkspaceMember, WorkspaceMemberInvite
-from plane.utils.cache import invalidate_cache, invalidate_cache_directly
-from plane.utils.host import base_host
+from plandy.app.views.base import BaseAPIView
+from plandy.authentication.utils.workspace_project_join import can_claim_invites_by_email
+from plandy.bgtasks.workspace_invitation_task import workspace_invitation
+from plandy.db.models import User, Workspace, WorkspaceMember, WorkspaceMemberInvite
+from plandy.utils.cache import invalidate_cache, invalidate_cache_directly
+from plandy.utils.host import base_host
 from .. import BaseViewSet
 
 

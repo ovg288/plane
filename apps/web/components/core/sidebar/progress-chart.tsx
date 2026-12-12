@@ -1,8 +1,8 @@
 import React from "react";
-// plane imports
-import { AreaChart } from "@plane/blocks/charts/area-chart";
-import type { TChartData, TModuleCompletionChartDistribution } from "@plane/types";
-import { renderFormattedDateWithoutYear } from "@plane/utils";
+// plandy imports
+import { AreaChart } from "@plandy/blocks/charts/area-chart";
+import type { TChartData, TModuleCompletionChartDistribution } from "@plandy/types";
+import { renderFormattedDateWithoutYear } from "@plandy/utils";
 
 type Props = {
   distribution: TModuleCompletionChartDistribution;

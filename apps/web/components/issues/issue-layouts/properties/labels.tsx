@@ -1,8 +1,8 @@
 import type React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import type { TPopoverMenuPlacement } from "@plane/blocks/common";
-import { cn } from "@plane/utils";
+// plandy imports
+import type { TPopoverMenuPlacement } from "@plandy/blocks/common";
+import { cn } from "@plandy/utils";
 // components
 import { LabelSelect } from "@/components/dropdowns/label/label-select";
 

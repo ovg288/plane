@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
 // icons
 // types
-import { PROJECT_DISPLAY_FILTER_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TProjectAppliedDisplayFilterKeys } from "@plane/types";
+import { PROJECT_DISPLAY_FILTER_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TProjectAppliedDisplayFilterKeys } from "@plandy/types";
 import { RemovableChip } from "@/components/common/removable-chip";
 // constants
 

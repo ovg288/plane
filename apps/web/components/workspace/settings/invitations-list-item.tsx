@@ -1,20 +1,20 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { ROLE, EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { ChevronDownOutline, DeleteOutline, LinkOutline, MoreHorizontalOutline } from "@makeplane/propel/icons";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Badge } from "@makeplane/propel/components/badge";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
-import { getRenderableItems, resolveItemVariant } from "@plane/blocks/context-menu";
-import { Select, SelectDropdownPlacementContext } from "@plane/blocks/select";
-import { setToast } from "@plane/blocks/toast";
-import { copyTextToClipboard } from "@plane/utils";
+// plandy imports
+import { ROLE, EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { ChevronDownOutline, DeleteOutline, LinkOutline, MoreHorizontalOutline } from "@makeplandy/propel/icons";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
+import { getRenderableItems, resolveItemVariant } from "@plandy/blocks/context-menu";
+import { Select, SelectDropdownPlacementContext } from "@plandy/blocks/select";
+import { setToast } from "@plandy/blocks/toast";
+import { copyTextToClipboard } from "@plandy/utils";
 // components
 import { ConfirmWorkspaceMemberRemove } from "@/components/workspace/confirm-workspace-member-remove";
 // hooks
@@ -36,7 +36,7 @@ export const WorkspaceInvitationsListItem = observer(function WorkspaceInvitatio
   const { workspaceSlug } = useParams();
   // states
   const [removeMemberModal, setRemoveMemberModal] = useState(false);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { allowPermissions, workspaceInfoBySlug } = useUserPermissions();

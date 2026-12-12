@@ -1,5 +1,5 @@
 {
-  "name": "@plane/utils",
+  "name": "@plandy/utils",
   "version": "1.5.1",
   "private": true,
   "description": "Helper functions shared across multiple apps internally",
@@ -23,9 +23,9 @@
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"
   },
   "dependencies": {
-    "@makeplane/propel": "catalog:",
-    "@plane/constants": "workspace:*",
-    "@plane/types": "workspace:*",
+    "@makeplandy/propel": "catalog:",
+    "@plandy/constants": "workspace:*",
+    "@plandy/types": "workspace:*",
     "chroma-js": "catalog:",
     "clsx": "catalog:",
     "date-fns": "catalog:",
@@ -44,7 +44,7 @@
     "uuid": "catalog:"
   },
   "devDependencies": {
-    "@plane/typescript-config": "workspace:*",
+    "@plandy/typescript-config": "workspace:*",
     "@types/chroma-js": "catalog:",
     "@types/hast": "catalog:",
     "@types/lodash-es": "catalog:",

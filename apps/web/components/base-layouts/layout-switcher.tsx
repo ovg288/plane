@@ -1,7 +1,7 @@
-import { useTranslation } from "@plane/i18n";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TBaseLayoutType } from "@plane/types";
-import { cn } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TBaseLayoutType } from "@plandy/types";
+import { cn } from "@plandy/utils";
 import { usePlatformOS } from "@/hooks/use-platform-os";
 import { BASE_LAYOUTS } from "./constants";
 

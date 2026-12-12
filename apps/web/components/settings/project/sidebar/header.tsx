@@ -1,11 +1,11 @@
-import { ArrowNarrowLeftOutline } from "@makeplane/propel/icons";
+import { ArrowNarrowLeftOutline } from "@makeplandy/propel/icons";
 import { observer } from "mobx-react";
-// plane imports
-import { ROLE_DETAILS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+// plandy imports
+import { ROLE_DETAILS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 // hooks
 import { useUserPermissions } from "@/hooks/store/user";
 import { useAppRouter } from "@/hooks/use-app-router";

@@ -2,9 +2,9 @@ import { useCallback, useEffect, useMemo } from "react";
 import { debounce } from "lodash-es";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
+import { useTranslation } from "@plandy/i18n";
 // hooks
 import { useSticky } from "@/hooks/use-stickies";
 

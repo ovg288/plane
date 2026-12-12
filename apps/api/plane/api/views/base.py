@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -22,14 +22,14 @@ from rest_framework.exceptions import APIException, ParseError
 from rest_framework.generics import GenericAPIView
 
 # Module imports
-from plane.api.middleware.api_authentication import APIKeyAuthentication
-from plane.api.rate_limit import ApiKeyRateThrottle
-from plane.utils.exception_logger import log_exception
-from plane.utils.paginator import BasePaginator
-from plane.utils.core.mixins import ReadReplicaControlMixin
+from plandy.api.middleware.api_authentication import APIKeyAuthentication
+from plandy.api.rate_limit import ApiKeyRateThrottle
+from plandy.utils.exception_logger import log_exception
+from plandy.utils.paginator import BasePaginator
+from plandy.utils.core.mixins import ReadReplicaControlMixin
 
 
-logger = logging.getLogger("plane.api")
+logger = logging.getLogger("plandy.api")
 
 # Views call request.data.get()/.pop(). A scalar parses, then raises AttributeError.
 _NON_CONTAINER_BODY_ERROR = "Request body must be a JSON object or array."

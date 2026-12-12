@@ -1,11 +1,11 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { ChevronRightOutline } from "@makeplane/propel/icons";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { ChevronRightOutline } from "@makeplandy/propel/icons";
 // icons
-import { Row } from "@plane/blocks/layout";
+import { Row } from "@plandy/blocks/layout";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 import { useProject } from "@/hooks/store/use-project";
 
 type Props = {

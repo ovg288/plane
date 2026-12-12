@@ -1,5 +1,5 @@
-// plane imports
-import { EStartOfTheWeek } from "@plane/types";
+// plandy imports
+import { EStartOfTheWeek } from "@plandy/types";
 
 export const PROFILE_VIEWER_TAB = [
   {

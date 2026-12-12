@@ -1,6 +1,6 @@
-import { BoardOutline, CalendarOutline, ListOutline, TableOutline, TimelineOutline } from "@makeplane/propel/icons";
-import type { ISvgIcons } from "@plane/blocks/icons";
-import { EIssueLayoutTypes } from "@plane/types";
+import { BoardOutline, CalendarOutline, ListOutline, TableOutline, TimelineOutline } from "@makeplandy/propel/icons";
+import type { ISvgIcons } from "@plandy/blocks/icons";
+import { EIssueLayoutTypes } from "@plandy/types";
 
 export function IssueLayoutIcon({
   layout,

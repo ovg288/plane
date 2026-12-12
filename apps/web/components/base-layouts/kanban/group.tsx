@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { useTranslation } from "@plane/i18n";
-import type { IBaseLayoutsKanbanItem, IBaseLayoutsKanbanGroupProps } from "@plane/types";
-import { cn } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import type { IBaseLayoutsKanbanItem, IBaseLayoutsKanbanGroupProps } from "@plandy/types";
+import { cn } from "@plandy/utils";
 import { useGroupDropTarget } from "../hooks/use-group-drop-target";
 import { GroupHeader } from "./group-header";
 import { BaseKanbanItem } from "./item";

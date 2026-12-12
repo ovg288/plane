@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -12,7 +12,7 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import DeployBoard, FileAsset, Issue, IssueComment, Project, State
+from plandy.db.models import DeployBoard, FileAsset, Issue, IssueComment, Project, State
 
 URL = "/api/public/assets/v2/anchor/{anchor}/{pk}/"
 DESC = FileAsset.EntityTypeContext.ISSUE_DESCRIPTION
@@ -34,7 +34,7 @@ def _asset(project, entity_type, **bound):
 
 @pytest.fixture(autouse=True)
 def _no_storage():
-    with mock.patch("plane.space.views.asset.S3Storage") as storage:
+    with mock.patch("plandy.space.views.asset.S3Storage") as storage:
         storage.return_value.generate_presigned_url.return_value = "https://storage.test/signed"
         yield
 

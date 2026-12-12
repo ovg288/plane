@@ -1,6 +1,6 @@
 // helpers
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 
 type TUpgradeBadge = {
   className?: string;

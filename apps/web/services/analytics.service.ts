@@ -1,11 +1,11 @@
-// plane imports
-import { API_BASE_URL } from "@plane/constants";
+// plandy imports
+import { API_BASE_URL } from "@plandy/constants";
 import type {
   IAnalyticsResponse,
   TAnalyticsTabsBase,
   TAnalyticsGraphsBase,
   TAnalyticsFilterParams,
-} from "@plane/types";
+} from "@plandy/types";
 // services
 import { APIService } from "./api.service";
 

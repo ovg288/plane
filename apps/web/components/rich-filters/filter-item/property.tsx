@@ -1,11 +1,11 @@
 import type { ComponentPropsWithoutRef } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { Pill } from "@makeplane/propel/components/pill";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IFilterInstance } from "@plane/shared-state";
-import type { TExternalFilter, TFilterProperty, TSupportedOperators } from "@plane/types";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Pill } from "@makeplandy/propel/components/pill";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IFilterInstance } from "@plandy/shared-state";
+import type { TExternalFilter, TFilterProperty, TSupportedOperators } from "@plandy/types";
 // local imports
 import { AddFilterDropdown } from "../add-filters/dropdown";
 

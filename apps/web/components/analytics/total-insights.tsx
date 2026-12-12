@@ -1,12 +1,12 @@
-// plane package imports
+// plandy package imports
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import useSWR from "swr";
-import type { IInsightField } from "@plane/constants";
-import { ANALYTICS_INSIGHTS_FIELDS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { IAnalyticsResponse, TAnalyticsTabsBase } from "@plane/types";
-import { cn } from "@plane/utils";
+import type { IInsightField } from "@plandy/constants";
+import { ANALYTICS_INSIGHTS_FIELDS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { IAnalyticsResponse, TAnalyticsTabsBase } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // hooks
 import { useAnalytics } from "@/hooks/store/use-analytics";
 // services

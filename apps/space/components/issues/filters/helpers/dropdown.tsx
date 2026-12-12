@@ -1,9 +1,9 @@
 import type React from "react";
-// plane imports
-import { toSideAndAlign } from "@plane/blocks/common";
-import type { TPopoverMenuPlacement } from "@plane/blocks/common";
-import { Button } from "@makeplane/propel/components/button";
-import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
+// plandy imports
+import { toSideAndAlign } from "@plandy/blocks/common";
+import type { TPopoverMenuPlacement } from "@plandy/blocks/common";
+import { Button } from "@makeplandy/propel/components/button";
+import { Popover, PopoverBody, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
 
 type Props = {
   children: React.ReactNode;

@@ -1,12 +1,12 @@
 import { useCallback, useMemo } from "react";
 import { observer } from "mobx-react";
 import { useTheme } from "next-themes";
-// plane imports
-import type { I_THEME_OPTION } from "@plane/constants";
-import { THEME_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { setPromiseToast } from "@plane/blocks/toast";
-import { applyCustomTheme } from "@plane/utils";
+// plandy imports
+import type { I_THEME_OPTION } from "@plandy/constants";
+import { THEME_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { setPromiseToast } from "@plandy/blocks/toast";
+import { applyCustomTheme } from "@plandy/utils";
 // components
 import { CustomThemeSelector } from "@/components/core/theme/custom-theme-selector";
 import { ThemeSwitch } from "@/components/core/theme/theme-switch";

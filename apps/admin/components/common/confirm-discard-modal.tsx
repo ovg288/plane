@@ -1,6 +1,6 @@
 import { useRouter } from "next/navigation";
-// plane imports
-import { ConfirmDialog } from "@plane/blocks/dialog";
+// plandy imports
+import { ConfirmDialog } from "@plandy/blocks/dialog";
 
 type Props = {
   isOpen: boolean;

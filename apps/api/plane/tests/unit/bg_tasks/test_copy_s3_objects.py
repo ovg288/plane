@@ -1,13 +1,13 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import uuid
 
 import pytest
-from plane.db.models import Project, ProjectMember, Issue, FileAsset
+from plandy.db.models import Project, ProjectMember, Issue, FileAsset
 from unittest.mock import patch, MagicMock
-from plane.bgtasks.copy_s3_object import (
+from plandy.bgtasks.copy_s3_object import (
     extract_asset_ids,
     copy_s3_objects_of_description_and_assets,
     copy_assets,
@@ -53,7 +53,7 @@ class TestCopyS3Objects:
         )
 
     @pytest.mark.django_db
-    @patch("plane.bgtasks.copy_s3_object.S3Storage")
+    @patch("plandy.bgtasks.copy_s3_object.S3Storage")
     def test_copy_s3_objects_of_description_and_assets(
         self, mock_s3_storage, create_user, workspace, project, issue, file_asset
     ):
@@ -78,7 +78,7 @@ class TestCopyS3Objects:
         mock_s3_storage.return_value = mock_storage_instance
 
         # Mock the external service call to avoid actual HTTP requests
-        with patch("plane.bgtasks.copy_s3_object.sync_with_external_service") as mock_sync:
+        with patch("plandy.bgtasks.copy_s3_object.sync_with_external_service") as mock_sync:
             mock_sync.return_value = {
                 "description": "test description",
                 "description_binary": base64.b64encode(b"test binary").decode(),
@@ -102,7 +102,7 @@ class TestCopyS3Objects:
         assert new_assets.count() == 4  # 2 original + 2 copied
 
     @pytest.mark.django_db
-    @patch("plane.bgtasks.copy_s3_object.S3Storage")
+    @patch("plandy.bgtasks.copy_s3_object.S3Storage")
     def test_copy_assets_successful(self, mock_s3_storage, workspace, project, issue, file_asset):
         """Test successful copying of assets"""
         # Arrange
@@ -136,7 +136,7 @@ class TestCopyS3Objects:
         assert new_asset.is_uploaded is True
 
     @pytest.mark.django_db
-    @patch("plane.bgtasks.copy_s3_object.S3Storage")
+    @patch("plandy.bgtasks.copy_s3_object.S3Storage")
     def test_copy_assets_empty_asset_ids(self, mock_s3_storage, workspace, project, issue):
         """Test copying with empty asset_ids list"""
         # Arrange
@@ -157,7 +157,7 @@ class TestCopyS3Objects:
         mock_storage_instance.copy_object.assert_not_called()
 
     @pytest.mark.django_db
-    @patch("plane.bgtasks.copy_s3_object.S3Storage")
+    @patch("plandy.bgtasks.copy_s3_object.S3Storage")
     def test_copy_assets_nonexistent_asset(self, mock_s3_storage, workspace, project, issue):
         """Test copying with non-existent asset ID"""
         # Arrange
@@ -186,7 +186,7 @@ def test_extract_asset_ids_skips_external_urls():
     asset_id = str(uuid.uuid4())
     html = (
         f'<image-component src="{asset_id}"></image-component>'
-        '<image-component src="https://media.docs.plane.so/seed_assets/31.png"></image-component>'
+        '<image-component src="https://media.docs.plandy.so/seed_assets/31.png"></image-component>'
         "<image-component></image-component>"
     )
 
@@ -197,7 +197,7 @@ def test_extract_asset_ids_skips_external_urls():
 def test_sync_with_external_service_sends_the_live_server_secret(settings):
     settings.LIVE_URL = "http://live:3000/live/"
     settings.LIVE_SERVER_SECRET_KEY = "shared-secret"
-    with patch("plane.bgtasks.copy_s3_object.requests.post") as mock_post:
+    with patch("plandy.bgtasks.copy_s3_object.requests.post") as mock_post:
         mock_post.return_value = MagicMock(status_code=200, json=lambda: {"description_binary": "x"})
 
         assert sync_with_external_service("PAGE", "<p>hi</p>") == {"description_binary": "x"}

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -19,14 +19,14 @@ from rest_framework.parsers import MultiPartParser, FormParser
 
 # Module imports
 from .. import BaseAPIView
-from plane.app.serializers import IssueAttachmentSerializer
-from plane.db.models import FileAsset, Issue, Workspace
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
-from plane.settings.storage import S3Storage
-from plane.utils.path_validator import sanitize_filename
-from plane.bgtasks.storage_metadata_task import get_asset_object_metadata
-from plane.utils.host import base_host
+from plandy.app.serializers import IssueAttachmentSerializer
+from plandy.db.models import FileAsset, Issue, Workspace
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.app.permissions import allow_permission, issue_hidden_from_guest, ROLE
+from plandy.settings.storage import S3Storage
+from plandy.utils.path_validator import sanitize_filename
+from plandy.bgtasks.storage_metadata_task import get_asset_object_metadata
+from plandy.utils.host import base_host
 
 
 class IssueAttachmentEndpoint(BaseAPIView):

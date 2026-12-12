@@ -2,7 +2,7 @@
 
 A flexible and extensible data export utility for exporting Django model data in multiple formats (CSV, JSON, XLSX).
 
-> **Note:** the work item export background task (`plane/bgtasks/export_task.py`) uses `plane.utils.porters` (`DataExporter` with `IssueExportSerializer`), not this module. Change `plane.utils.porters` to change what users get from **Export**.
+> **Note:** the work item export background task (`plandy/bgtasks/export_task.py`) uses `plandy.utils.porters` (`DataExporter` with `IssueExportSerializer`), not this module. Change `plandy.utils.porters` to change what users get from **Export**.
 
 ## 🎯 Overview
 
@@ -19,7 +19,7 @@ The exporters module provides a schema-based approach to exporting data with sup
 ### Basic Usage
 
 ```python
-from plane.utils.exporters import Exporter, ExportSchema, StringField, NumberField
+from plandy.utils.exporters import Exporter, ExportSchema, StringField, NumberField
 
 # Define a schema
 class UserExportSchema(ExportSchema):
@@ -39,7 +39,7 @@ filename, content = exporter.export("users_export", users)
 ### Exporting Issues
 
 ```python
-from plane.utils.exporters import Exporter, IssueExportSchema
+from plandy.utils.exporters import Exporter, IssueExportSchema
 
 # Get issues with prefetched relations
 issues = Issue.objects.filter(project_id=project_id).prefetch_related(
@@ -244,7 +244,7 @@ class MySchema(ExportSchema):
     @classmethod
     def get_context_data(cls, queryset):
         """Pre-fetch all attachments in one query."""
-        attachments_dict = get_issue_attachments_dict(queryset)  # from plane.utils.exporters.schemas.issue
+        attachments_dict = get_issue_attachments_dict(queryset)  # from plandy.utils.exporters.schemas.issue
         return {"attachments_dict": attachments_dict}
 
 # The Exporter automatically uses get_context_data() when serializing
@@ -258,7 +258,7 @@ filename, content = exporter.export("data", queryset)
 Add support for new export formats:
 
 ```python
-from plane.utils.exporters import Exporter, BaseFormatter
+from plandy.utils.exporters import Exporter, BaseFormatter
 
 class XMLFormatter(BaseFormatter):
     def format(self, filename, records, schema_class, options=None):
@@ -334,7 +334,7 @@ obj_data = schema.serialize(obj)
 The `IssueExportSchema` demonstrates a complete implementation:
 
 ```python
-from plane.utils.exporters import Exporter, IssueExportSchema
+from plandy.utils.exporters import Exporter, IssueExportSchema
 
 # Simple export - just pass the queryset!
 issues = Issue.objects.filter(project_id=project_id)

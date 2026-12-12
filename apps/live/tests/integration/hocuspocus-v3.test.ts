@@ -5,7 +5,7 @@ import RedisClient from "ioredis";
 import { WebSocketServer } from "ws";
 import * as Y from "yjs";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
-import type { TDocumentPayload } from "@plane/types";
+import type { TDocumentPayload } from "@plandy/types";
 import { Database } from "@/extensions/database";
 import { Redis } from "@/extensions/redis";
 import { TitleSyncExtension } from "@/extensions/title-sync";
@@ -21,7 +21,7 @@ const V2_PAGE_WITHOUT_TITLE =
 const redisState = vi.hoisted(() => ({ client: null as RedisClient | null }));
 vi.mock("@/redis", () => ({ redisManager: { getClient: () => redisState.client } }));
 
-// Only the API boundary is replaced; Plane's codecs, persistence and title hooks run unchanged.
+// Only the API boundary is replaced; Plandy's codecs, persistence and title hooks run unchanged.
 const api = vi.hoisted(() => ({
   saved: new Map<string, Uint8Array>(),
   html: new Map<string, string>(),
@@ -46,7 +46,7 @@ vi.mock("@/services/page/handler", () => ({
 
 const REDIS_URL = process.env.TEST_REDIS_URL;
 
-describe.skipIf(!REDIS_URL)("Hocuspocus v3 with Plane's Redis extension and v2 documents", () => {
+describe.skipIf(!REDIS_URL)("Hocuspocus v3 with Plandy's Redis extension and v2 documents", () => {
   const servers: Hocuspocus[] = [];
   const sockets: WebSocketServer[] = [];
   const providers: HocuspocusProvider[] = [];

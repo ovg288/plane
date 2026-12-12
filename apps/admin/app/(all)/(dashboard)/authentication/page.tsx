@@ -2,15 +2,15 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useTheme } from "next-themes";
 import useSWR from "swr";
-// plane internal packages
-import { Switch } from "@makeplane/propel/components/switch";
-import type { TInstanceConfigurationKeys, TInstanceAuthenticationModes } from "@plane/types";
-import { cn, resolveGeneralTheme } from "@plane/utils";
+// plandy internal packages
+import { Switch } from "@makeplandy/propel/components/switch";
+import type { TInstanceConfigurationKeys, TInstanceAuthenticationModes } from "@plandy/types";
+import { cn, resolveGeneralTheme } from "@plandy/utils";
 // components
 import { PageWrapper } from "@/components/common/page-wrapper";
 import { AuthenticationMethodCard } from "@/components/authentication/authentication-method-card";
-import { Skeleton } from "@plane/blocks/skeleton";
-import { setPromiseToast, setToast } from "@plane/blocks/toast";
+import { Skeleton } from "@plandy/blocks/skeleton";
+import { setPromiseToast, setToast } from "@plandy/blocks/toast";
 // helpers
 import { canDisableAuthMethod } from "@/helpers/authentication";
 // hooks
@@ -169,6 +169,6 @@ const InstanceAuthenticationPage = observer(function InstanceAuthenticationPage(
   );
 });
 
-export const meta: Route.MetaFunction = () => [{ title: "Authentication Settings - Plane Web" }];
+export const meta: Route.MetaFunction = () => [{ title: "Authentication Settings - Plandy Web" }];
 
 export default InstanceAuthenticationPage;

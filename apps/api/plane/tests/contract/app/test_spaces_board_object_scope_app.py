@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -27,7 +27,7 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.db.models import (
+from plandy.db.models import (
     CommentReaction,
     DeployBoard,
     Intake,
@@ -87,8 +87,8 @@ def comment_reaction_detail_url(anchor, comment_id, reaction_code):
 def _no_activity(db):
     """Stub the deferred activity task so writes never touch the broker."""
     with (
-        mock.patch("plane.space.views.issue.issue_activity"),
-        mock.patch("plane.space.views.intake.issue_activity"),
+        mock.patch("plandy.space.views.issue.issue_activity"),
+        mock.patch("plandy.space.views.intake.issue_activity"),
     ):
         yield
 
@@ -170,7 +170,7 @@ def victim_other_ws(db, create_user):
     """A project in a DIFFERENT workspace — exercises the workspace_id binding
     (true cross-tenant, matching the advisory's stated impact)."""
     uid = uuid4().hex[:8]
-    owner = User.objects.create(email=f"victim-owner-{uid}@plane.so", username=f"victim_owner_{uid}")
+    owner = User.objects.create(email=f"victim-owner-{uid}@plandy.so", username=f"victim_owner_{uid}")
     owner.set_password("test-password")
     owner.save()
     other_ws = Workspace.objects.create(name="Other WS", owner=owner, slug=f"other-ws-{uid}")
@@ -219,7 +219,7 @@ def board_votes_disabled(db, workspace, create_user):
 def attacker_client(db, workspace):
     """An authenticated user who is NOT a member of the victim project."""
     uid = uuid4().hex[:8]
-    user = User.objects.create(email=f"attacker-{uid}@plane.so", username=f"attacker_{uid}")
+    user = User.objects.create(email=f"attacker-{uid}@plandy.so", username=f"attacker_{uid}")
     user.set_password("test-password")
     user.save()
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
@@ -626,7 +626,7 @@ class TestSpacesBoardCommentWritableFields:
     @pytest.fixture
     def other_user(self, db):
         uid = uuid4().hex[:8]
-        return User.objects.create(email=f"other-{uid}@plane.so", username=f"other_{uid}")
+        return User.objects.create(email=f"other-{uid}@plandy.so", username=f"other_{uid}")
 
     @pytest.mark.django_db
     def test_update_only_changes_comment_content(self, session_client, board, victim, other_user, create_user):
@@ -669,7 +669,7 @@ class TestSpacesBoardCommentWritableFields:
     @pytest.mark.django_db
     def test_update_activity_has_previous_content(self, session_client, board):
         comment = board["comment"]
-        with mock.patch("plane.space.views.issue.issue_activity") as activity:
+        with mock.patch("plandy.space.views.issue.issue_activity") as activity:
             response = session_client.patch(
                 comment_detail_url(board["anchor"], board["issue"].id, comment.id),
                 {"comment_html": "<p>edited</p>"},

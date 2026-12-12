@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -29,10 +29,10 @@ from django.utils import timezone
 # Third party imports
 from rest_framework import status
 from rest_framework.response import Response
-from plane.app.permissions import allow_permission, ROLE
-from plane.db.models import Cycle, UserFavorite, Issue, Label, User, Project
-from plane.utils.analytics_plot import burndown_plot
-from plane.utils.estimate import estimate_value_as_float
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.db.models import Cycle, UserFavorite, Issue, Label, User, Project
+from plandy.utils.analytics_plot import burndown_plot
+from plandy.utils.estimate import estimate_value_as_float
 
 # Module imports
 from .. import BaseAPIView

@@ -4,10 +4,10 @@ import {
   CopyOutline,
   TickCircleOutline,
   WarningTriangleOutline,
-} from "@makeplane/propel/icons";
-import type { TInboxIssueStatus } from "@plane/types";
-import { EInboxIssueStatus } from "@plane/types";
-import { cn } from "@plane/utils";
+} from "@makeplandy/propel/icons";
+import type { TInboxIssueStatus } from "@plandy/types";
+import { EInboxIssueStatus } from "@plandy/types";
+import { cn } from "@plandy/utils";
 
 export const ICON_PROPERTIES = {
   [EInboxIssueStatus.PENDING]: {

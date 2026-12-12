@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -6,7 +6,7 @@ import os
 from unittest.mock import Mock, patch
 import pytest
 from django.core.files.uploadedfile import SimpleUploadedFile
-from plane.settings.storage import S3Storage
+from plandy.settings.storage import S3Storage
 
 
 @pytest.mark.unit
@@ -14,7 +14,7 @@ class TestS3StorageSignedURLExpiration:
     """Test the configurable signed URL expiration in S3Storage"""
 
     @patch.dict(os.environ, {}, clear=True)
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_default_expiration_without_env_variable(self, mock_boto3):
         """Test that default expiration is 3600 seconds when env variable is not set"""
         # Mock the boto3 client
@@ -27,7 +27,7 @@ class TestS3StorageSignedURLExpiration:
         assert storage.signed_url_expiration == 3600
 
     @patch.dict(os.environ, {"SIGNED_URL_EXPIRATION": "30"}, clear=True)
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_custom_expiration_with_env_variable(self, mock_boto3):
         """Test that expiration is read from SIGNED_URL_EXPIRATION env variable"""
         # Mock the boto3 client
@@ -40,7 +40,7 @@ class TestS3StorageSignedURLExpiration:
         assert storage.signed_url_expiration == 30
 
     @patch.dict(os.environ, {"SIGNED_URL_EXPIRATION": "300"}, clear=True)
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_custom_expiration_multiple_values(self, mock_boto3):
         """Test that expiration works with different custom values"""
         # Mock the boto3 client
@@ -62,7 +62,7 @@ class TestS3StorageSignedURLExpiration:
         },
         clear=True,
     )
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_generate_presigned_post_uses_default_expiration(self, mock_boto3):
         """Test that generate_presigned_post uses the configured default expiration"""
         # Mock the boto3 client and its response
@@ -95,7 +95,7 @@ class TestS3StorageSignedURLExpiration:
         },
         clear=True,
     )
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_generate_presigned_post_uses_custom_expiration(self, mock_boto3):
         """Test that generate_presigned_post uses custom expiration from env variable"""
         # Mock the boto3 client and its response
@@ -127,7 +127,7 @@ class TestS3StorageSignedURLExpiration:
         },
         clear=True,
     )
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_generate_presigned_url_uses_default_expiration(self, mock_boto3):
         """Test that generate_presigned_url uses the configured default expiration"""
         # Mock the boto3 client and its response
@@ -157,7 +157,7 @@ class TestS3StorageSignedURLExpiration:
         },
         clear=True,
     )
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_generate_presigned_url_uses_custom_expiration(self, mock_boto3):
         """Test that generate_presigned_url uses custom expiration from env variable"""
         # Mock the boto3 client and its response
@@ -187,7 +187,7 @@ class TestS3StorageSignedURLExpiration:
         },
         clear=True,
     )
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_explicit_expiration_overrides_default(self, mock_boto3):
         """Test that explicit expiration parameter overrides the default"""
         # Mock the boto3 client and its response
@@ -216,7 +216,7 @@ class TestS3StorageDefaultStorage:
     attribute 'location'``.
     """
 
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_base_storage_attributes_are_initialised(self, mock_boto3):
         mock_boto3.client.return_value = Mock()
 
@@ -225,7 +225,7 @@ class TestS3StorageDefaultStorage:
         assert storage.location == ""
         assert storage._normalize_name("ws/file.png") == "ws/file.png"
 
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.boto3")
     def test_filefield_uploads_carry_no_acl(self, mock_boto3, settings):
         """No ACL is sent, even when the AWS_DEFAULT_ACL setting names one."""
         settings.AWS_DEFAULT_ACL = "public-read"
@@ -242,8 +242,8 @@ class TestS3StorageObjectMetadata:
     """``get_object_metadata`` returns None for a missing object without reporting it."""
 
     @pytest.mark.parametrize("code, logged", [("404", False), ("NoSuchKey", False), ("403", True)])
-    @patch("plane.settings.storage.log_exception")
-    @patch("plane.settings.storage.boto3")
+    @patch("plandy.settings.storage.log_exception")
+    @patch("plandy.settings.storage.boto3")
     def test_missing_object_is_not_logged(self, mock_boto3, mock_log, code, logged):
         from botocore.exceptions import ClientError
 

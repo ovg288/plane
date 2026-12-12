@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,7 +15,7 @@ from celery import shared_task
 from faker import Faker
 
 # Module imports
-from plane.db.models import (
+from plandy.db.models import (
     Workspace,
     User,
     Project,
@@ -38,7 +38,7 @@ from plane.db.models import (
     Intake,
     IntakeIssue,
 )
-from plane.db.models.intake import SourceType
+from plandy.db.models.intake import SourceType
 
 
 def create_project(workspace, user_id):

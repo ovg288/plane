@@ -12,12 +12,12 @@ import {
   StartDateOutline,
   StateOutline,
   UserOutline,
-} from "@makeplane/propel/icons";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { CycleGroupIcon, PriorityIcon, StateGroupIcon } from "@plane/blocks/icons";
-import { useTranslation } from "@plane/i18n";
+} from "@makeplandy/propel/icons";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { CycleGroupIcon, PriorityIcon, StateGroupIcon } from "@plandy/blocks/icons";
+import { useTranslation } from "@plandy/i18n";
 import type {
   ICycle,
   IState,
@@ -27,7 +27,7 @@ import type {
   IModule,
   IProject,
   TWorkItemFilterProperty,
-} from "@plane/types";
+} from "@plandy/types";
 
 import {
   getAssigneeFilterConfig,
@@ -47,7 +47,7 @@ import {
   getTargetDateFilterConfig,
   getUpdatedAtFilterConfig,
   isLoaderReady,
-} from "@plane/utils";
+} from "@plandy/utils";
 // store hooks
 import { useCycle } from "@/hooks/store/use-cycle";
 import { useLabel } from "@/hooks/store/use-label";
@@ -55,7 +55,7 @@ import { useMember } from "@/hooks/store/use-member";
 import { useModule } from "@/hooks/store/use-module";
 import { useProject } from "@/hooks/store/use-project";
 import { useProjectState } from "@/hooks/store/use-project-state";
-// plane web imports
+// plandy web imports
 import { useFiltersOperatorConfigs } from "@/hooks/rich-filters/use-filters-operator-configs";
 
 export type TWorkItemFiltersEntityProps = {
@@ -93,7 +93,7 @@ export const useWorkItemFiltersConfig = (props: TUseWorkItemFiltersConfigProps):
   const { getModuleById } = useModule();
   const { getStateById } = useProjectState();
   const { getUserDetails } = useMember();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const operatorConfigs = useFiltersOperatorConfigs({ workspaceSlug });

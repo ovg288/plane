@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -21,14 +21,14 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module imports
-from plane.app.permissions import allow_permission, ROLE
-from plane.app.serializers import (
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.app.serializers import (
     IssueCreateSerializer,
     DraftIssueCreateSerializer,
     DraftIssueSerializer,
     DraftIssueDetailSerializer,
 )
-from plane.db.models import (
+from plandy.db.models import (
     Issue,
     DraftIssue,
     CycleIssue,
@@ -40,9 +40,9 @@ from plane.db.models import (
     WorkspaceMember,
 )
 from .. import BaseViewSet
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.utils.issue_filters import issue_filters
-from plane.utils.host import base_host
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.host import base_host
 
 
 def can_write_project(user, slug, project_id):

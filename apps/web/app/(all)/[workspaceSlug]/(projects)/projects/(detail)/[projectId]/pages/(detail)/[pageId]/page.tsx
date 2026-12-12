@@ -2,12 +2,12 @@ import { useCallback, useEffect, useMemo } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 import useSWR from "swr";
-// plane types
-import { Button } from "@makeplane/propel/elements/button";
-import type { TSearchEntityRequestPayload, TWebhookConnectionQueryParams } from "@plane/types";
-import { EFileAssetType } from "@plane/types";
-// plane ui
-// plane utils
+// plandy types
+import { Button } from "@makeplandy/propel/elements/button";
+import type { TSearchEntityRequestPayload, TWebhookConnectionQueryParams } from "@plandy/types";
+import { EFileAssetType } from "@plandy/types";
+// plandy ui
+// plandy utils
 // components
 import { LogoSpinner } from "@/components/common/logo-spinner";
 import { PageHead } from "@/components/core/page-title";
@@ -19,9 +19,9 @@ import { useEditorConfig } from "@/hooks/editor";
 import { useEditorAsset } from "@/hooks/store/use-editor-asset";
 import { useWorkspace } from "@/hooks/store/use-workspace";
 import { useAppRouter } from "@/hooks/use-app-router";
-// plane web hooks
+// plandy web hooks
 import { EPageStoreType, usePage, usePageStore } from "@/hooks/store";
-// plane web services
+// plandy web services
 import { WorkspaceService } from "@/services/workspace.service";
 // services
 import { ProjectPageService, ProjectPageVersionService } from "@/services/page";

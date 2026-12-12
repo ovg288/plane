@@ -1,10 +1,10 @@
 import { memo } from "react";
-import { SortAscendingOutline, SortDescendingOutline } from "@makeplane/propel/icons";
-// plane package imports
-import { E_SORT_ORDER } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { SortAscendingOutline, SortDescendingOutline } from "@makeplandy/propel/icons";
+// plandy package imports
+import { E_SORT_ORDER } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 export type TActivitySortRoot = {
   sortOrder: E_SORT_ORDER;

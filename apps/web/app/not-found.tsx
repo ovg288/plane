@@ -1,7 +1,7 @@
 import Link from "next/link";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
+import { Button } from "@makeplandy/propel/components/button";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
 // types
 import type { Route } from "./+types/not-found";
 

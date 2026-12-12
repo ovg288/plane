@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -34,15 +34,15 @@ from django.core.serializers.json import DjangoJSONEncoder
 # Third party imports
 from rest_framework import status
 from rest_framework.response import Response
-from plane.app.permissions import allow_permission, ROLE
-from plane.app.serializers import (
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.app.serializers import (
     CycleSerializer,
     CycleUserPropertiesSerializer,
     CycleWriteSerializer,
 )
-from plane.app.serializers.favorite import get_favorite_entities
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.app.serializers.favorite import get_favorite_entities
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Cycle,
     CycleIssue,
     UserFavorite,
@@ -53,14 +53,14 @@ from plane.db.models import (
     Project,
     UserRecentVisit,
 )
-from plane.utils.analytics_plot import burndown_plot
-from plane.utils.estimate import estimate_value_as_float
-from plane.bgtasks.recent_visited_task import recent_visited_task
-from plane.utils.host import base_host
-from plane.utils.cycle_transfer_issues import transfer_cycle_issues
+from plandy.utils.analytics_plot import burndown_plot
+from plandy.utils.estimate import estimate_value_as_float
+from plandy.bgtasks.recent_visited_task import recent_visited_task
+from plandy.utils.host import base_host
+from plandy.utils.cycle_transfer_issues import transfer_cycle_issues
 from .. import BaseAPIView, BaseViewSet
-from plane.bgtasks.webhook_task import model_activity
-from plane.utils.timezone_converter import convert_to_utc, user_timezone_converter
+from plandy.bgtasks.webhook_task import model_activity
+from plandy.utils.timezone_converter import convert_to_utc, user_timezone_converter
 
 
 class CycleViewSet(BaseViewSet):

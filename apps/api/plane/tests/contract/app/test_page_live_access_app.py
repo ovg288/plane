@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,7 +10,7 @@ import pytest
 from django.utils import timezone
 from rest_framework import status
 
-from plane.db.models import Page, Project, ProjectMember, ProjectPage, User, Workspace, WorkspaceMember
+from plandy.db.models import Page, Project, ProjectMember, ProjectPage, User, Workspace, WorkspaceMember
 
 
 def _url(slug, page_id, action="view"):
@@ -18,7 +18,7 @@ def _url(slug, page_id, action="view"):
 
 
 def _other_user():
-    return User.objects.create(email=f"o-{uuid.uuid4().hex[:8]}@plane.so", username=uuid.uuid4().hex[:8])
+    return User.objects.create(email=f"o-{uuid.uuid4().hex[:8]}@plandy.so", username=uuid.uuid4().hex[:8])
 
 
 def _project(workspace, identifier, guest_view_all_features=False):

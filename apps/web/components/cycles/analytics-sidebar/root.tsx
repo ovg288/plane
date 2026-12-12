@@ -1,12 +1,12 @@
 import React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { DrawerBody, DrawerHeader, DrawerHeaderActions } from "@makeplane/propel/components/drawer";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ArrowNarrowRightOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { DrawerBody, DrawerHeader, DrawerHeaderActions } from "@makeplandy/propel/components/drawer";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ArrowNarrowRightOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { Loader } from "@plandy/blocks/skeleton";
 // local imports
 import useCyclesDetails from "../active-cycle/use-cycles-details";
 import { CycleAnalyticsProgress } from "./issue-progress";
@@ -24,7 +24,7 @@ type Props = {
 export const CycleDetailsSidebar = observer(function CycleDetailsSidebar(props: Props) {
   const { handleClose, isArchived, projectId, workspaceSlug, cycleId } = props;
 
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { cycle: cycleDetails } = useCyclesDetails({

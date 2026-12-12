@@ -1,13 +1,13 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 
-from plane.app.serializers import CommentReactionSerializer as AppCommentReactionSerializer
-from plane.app.serializers import IssueReactionSerializer as AppIssueReactionSerializer
-from plane.space.serializer.issue import CommentReactionSerializer as SpaceCommentReactionSerializer
-from plane.space.serializer.issue import IssueReactionSerializer as SpaceIssueReactionSerializer
+from plandy.app.serializers import CommentReactionSerializer as AppCommentReactionSerializer
+from plandy.app.serializers import IssueReactionSerializer as AppIssueReactionSerializer
+from plandy.space.serializer.issue import CommentReactionSerializer as SpaceCommentReactionSerializer
+from plandy.space.serializer.issue import IssueReactionSerializer as SpaceIssueReactionSerializer
 
 SERIALIZERS = [
     AppIssueReactionSerializer,

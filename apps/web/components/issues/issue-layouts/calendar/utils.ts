@@ -1,4 +1,4 @@
-import type { TIssue } from "@plane/types";
+import type { TIssue } from "@plandy/types";
 
 export const handleDragDrop = async (
   issueId: string,

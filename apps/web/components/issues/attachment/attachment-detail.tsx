@@ -1,13 +1,13 @@
 import { useState } from "react";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { useTranslation } from "@plane/i18n";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { useTranslation } from "@plandy/i18n";
 import { observer } from "mobx-react";
 import Link from "next/link";
-import { CloseOutline, WarningCircleOutline } from "@makeplane/propel/icons";
+import { CloseOutline, WarningCircleOutline } from "@makeplandy/propel/icons";
 // ui
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { convertBytesToSize, getFileExtension, getFileName, getFileURL, renderFormattedDate } from "@plane/utils";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { convertBytesToSize, getFileExtension, getFileName, getFileURL, renderFormattedDate } from "@plandy/utils";
 // icons
 //
 import { getFileIcon } from "@/components/icons";

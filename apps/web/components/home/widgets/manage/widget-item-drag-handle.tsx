@@ -1,9 +1,9 @@
 import React from "react";
 import { observer } from "mobx-react";
 // ui
-import { DragHandle } from "@plane/blocks/common";
+import { DragHandle } from "@plandy/blocks/common";
 // helper
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   sort_order: number | null;

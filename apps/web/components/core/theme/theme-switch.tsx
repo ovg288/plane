@@ -1,8 +1,8 @@
-// plane imports
-import { SelectField } from "@makeplane/propel/components/select-field";
-import type { I_THEME_OPTION } from "@plane/constants";
-import { THEME_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+// plandy imports
+import { SelectField } from "@makeplandy/propel/components/select-field";
+import type { I_THEME_OPTION } from "@plandy/constants";
+import { THEME_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 
 type Props = {
   value: I_THEME_OPTION | null;

@@ -4,16 +4,16 @@ import { combine } from "@atlaskit/pragmatic-drag-and-drop/combine";
 import { draggable } from "@atlaskit/pragmatic-drag-and-drop/element/adapter";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { ChevronRightOutline } from "@makeplane/propel/icons";
+import { ChevronRightOutline } from "@makeplandy/propel/icons";
 // types
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TIssue, IIssueDisplayProperties, TIssueMap } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TIssue, IIssueDisplayProperties, TIssueMap } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // ui
-import { ControlLink, Row } from "@plane/blocks/layout";
-import { Spinner } from "@plane/blocks/spinner";
-import { cn, generateWorkItemLink } from "@plane/utils";
+import { ControlLink, Row } from "@plandy/blocks/layout";
+import { Spinner } from "@plandy/blocks/spinner";
+import { cn, generateWorkItemLink } from "@plandy/utils";
 // components
 import { MultipleSelectEntityAction } from "@/components/core/multiple-select";
 import { IssueProperties } from "@/components/issues/issue-layouts/properties";

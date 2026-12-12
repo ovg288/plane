@@ -1,6 +1,6 @@
-// plane package imports
-import type { ChartYAxisMetric, IState } from "@plane/types";
-import { ChartXAxisProperty } from "@plane/types";
+// plandy package imports
+import type { ChartYAxisMetric, IState } from "@plandy/types";
+import { ChartXAxisProperty } from "@plandy/types";
 
 interface ParamsProps {
   x_axis: ChartXAxisProperty;

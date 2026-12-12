@@ -1,5 +1,5 @@
-// plane imports
-import type { EIssuesStoreType, TWorkItemFilterExpression, TWorkItemFilterProperty } from "@plane/types";
+// plandy imports
+import type { EIssuesStoreType, TWorkItemFilterExpression, TWorkItemFilterProperty } from "@plandy/types";
 // local imports
 import type { IFilterInstance } from "../rich-filters";
 

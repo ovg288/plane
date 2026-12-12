@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { Button } from "@makeplane/propel/components/button";
-import { ExpandableSearch } from "@makeplane/propel/components/expandable-search";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { Button } from "@makeplandy/propel/components/button";
+import { ExpandableSearch } from "@makeplandy/propel/components/expandable-search";
 // components
 import { MembersSettingsLoader } from "@/components/ui/loader/settings/members";
 // hooks

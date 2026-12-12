@@ -1,9 +1,9 @@
-// plane imports
-import { Tab, Tabs, TabsList } from "@makeplane/propel/components/tabs";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { ISSUE_LAYOUTS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { EIssueLayoutTypes } from "@plane/types";
+// plandy imports
+import { Tab, Tabs, TabsList } from "@makeplandy/propel/components/tabs";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { ISSUE_LAYOUTS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { EIssueLayoutTypes } from "@plandy/types";
 // components
 import { IssueLayoutIcon } from "@/components/issues/issue-layouts/layout-icon";
 // hooks

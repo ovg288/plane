@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -11,8 +11,8 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.api.serializers import UserLiteSerializer
-from plane.db.models import APIToken, Issue, IssueAssignee, Project, ProjectMember, State, User, WorkspaceMember
+from plandy.api.serializers import UserLiteSerializer
+from plandy.db.models import APIToken, Issue, IssueAssignee, Project, ProjectMember, State, User, WorkspaceMember
 
 
 @pytest.fixture
@@ -36,7 +36,7 @@ def issue(project, workspace, create_user):
 @pytest.fixture
 def guest_client(project, workspace):
     unique_id = uuid4().hex[:8]
-    guest = User.objects.create(email=f"guest-{unique_id}@plane.so", username=f"guest_{unique_id}")
+    guest = User.objects.create(email=f"guest-{unique_id}@plandy.so", username=f"guest_{unique_id}")
     WorkspaceMember.objects.create(workspace=workspace, member=guest, role=5)
     ProjectMember.objects.create(project=project, member=guest, workspace=workspace, role=5)
     token = APIToken.objects.create(user=guest, label="Guest", token=f"guest-token-{uuid4().hex}")

@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
+// plandy imports
 import {
   DialogActions,
   DialogBody,
@@ -8,17 +8,17 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { TextAreaField } from "@makeplane/propel/components/text-area-field";
-import { ETabIndices } from "@plane/constants";
+} from "@makeplandy/propel/components/dialog";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { TextAreaField } from "@makeplandy/propel/components/text-area-field";
+import { ETabIndices } from "@plandy/constants";
 // types
-import { useTranslation } from "@plane/i18n";
-import { DateRangeSelect } from "@plane/blocks/property-select";
-import { Button } from "@makeplane/propel/components/button";
-import { CalendarOutline } from "@makeplane/propel/icons";
-import type { ICycle } from "@plane/types";
-import { getDate, renderFormattedPayloadDate, getTabIndex } from "@plane/utils";
+import { useTranslation } from "@plandy/i18n";
+import { DateRangeSelect } from "@plandy/blocks/property-select";
+import { Button } from "@makeplandy/propel/components/button";
+import { CalendarOutline } from "@makeplandy/propel/icons";
+import type { ICycle } from "@plandy/types";
+import { getDate, renderFormattedPayloadDate, getTabIndex } from "@plandy/utils";
 // components
 import { ProjectSelect } from "@/components/dropdowns/project/project-select";
 // hooks
@@ -44,7 +44,7 @@ const defaultValues: Partial<ICycle> = {
 
 export function CycleForm(props: Props) {
   const { handleFormSubmit, handleClose, status, projectId, setActiveProject, data, isMobile = false } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { projectsWithCreatePermissions } = useUser();

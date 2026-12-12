@@ -2,17 +2,17 @@ import type { Dispatch, MouseEvent, MutableRefObject, SetStateAction } from "rea
 import { useRef, useState } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-import { ChevronRightOutline, MoreHorizontalOutline } from "@makeplane/propel/icons";
-import { SPREADSHEET_SELECT_GROUP } from "@plane/constants";
-// plane helpers
-import { useOutsideClickDetector } from "@plane/hooks";
+import { ChevronRightOutline, MoreHorizontalOutline } from "@makeplandy/propel/icons";
+import { SPREADSHEET_SELECT_GROUP } from "@plandy/constants";
+// plandy helpers
+import { useOutsideClickDetector } from "@plandy/hooks";
 // types
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IIssueDisplayProperties, TIssue } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IIssueDisplayProperties, TIssue } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // ui
-import { ControlLink, Row } from "@plane/blocks/layout";
-import { cn, generateWorkItemLink } from "@plane/utils";
+import { ControlLink, Row } from "@plandy/blocks/layout";
+import { cn, generateWorkItemLink } from "@plandy/utils";
 // components
 import { MultipleSelectEntityAction } from "@/components/core/multiple-select";
 import RenderIfVisible from "@/components/core/render-if-visible-HOC";

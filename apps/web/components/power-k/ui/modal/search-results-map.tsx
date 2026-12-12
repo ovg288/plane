@@ -5,16 +5,16 @@ import {
   ModuleOutline,
   ProjectsOutline,
   WorkItemsOutline,
-} from "@makeplane/propel/icons";
-// plane imports
+} from "@makeplandy/propel/icons";
+// plandy imports
 import type {
   IWorkspaceDefaultSearchResult,
   IWorkspaceIssueSearchResult,
   IWorkspacePageSearchResult,
   IWorkspaceProjectSearchResult,
   IWorkspaceSearchResult,
-} from "@plane/types";
-import { generateWorkItemLink } from "@plane/utils";
+} from "@plandy/types";
+import { generateWorkItemLink } from "@plandy/utils";
 // components
 import type { TPowerKSearchResultsKeys } from "@/components/power-k/core/types";
 import { IssueIdentifier } from "@/components/issues/issue-detail/issue-identifier";

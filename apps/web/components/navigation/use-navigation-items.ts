@@ -1,6 +1,6 @@
 import { useMemo, useCallback } from "react";
-// plane imports
-import { EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
+// plandy imports
+import { EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
 import {
   CyclesOutline,
   IntakeOutline,
@@ -8,8 +8,8 @@ import {
   PagesOutline,
   ViewsOutline,
   WorkItemsOutline,
-} from "@makeplane/propel/icons";
-import type { EUserProjectRoles, IPartialProject } from "@plane/types";
+} from "@makeplandy/propel/icons";
+import type { EUserProjectRoles, IPartialProject } from "@plandy/types";
 import type { TNavigationItem } from "@/components/navigation/tab-navigation-root";
 
 type UseNavigationItemsProps = {

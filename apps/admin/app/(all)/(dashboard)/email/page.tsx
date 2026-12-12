@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-import { Switch } from "@makeplane/propel/components/switch";
+import { Switch } from "@makeplandy/propel/components/switch";
 // components
 import { PageWrapper } from "@/components/common/page-wrapper";
-import { Skeleton } from "@plane/blocks/skeleton";
-import { setToast } from "@plane/blocks/toast";
+import { Skeleton } from "@plandy/blocks/skeleton";
+import { setToast } from "@plandy/blocks/toast";
 // hooks
 import { useInstance } from "@/hooks/store";
 // types
@@ -58,7 +58,7 @@ const InstanceEmailPage = observer(function InstanceEmailPage(_props: Route.Comp
         title: "Secure emails from your own instance",
         description: (
           <>
-            Plane can send useful emails to you and your users from your own instance without talking to the Internet.
+            Plandy can send useful emails to you and your users from your own instance without talking to the Internet.
             <div className="text-body-xs-regular text-tertiary">
               Set it up below and please test your settings before you save them.&nbsp;
               <span className="text-danger-primary">Misconfigs can lead to email bounces and errors.</span>

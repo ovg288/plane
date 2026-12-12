@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,7 +7,7 @@ from typing import Any
 from django.core.management.base import BaseCommand, CommandError
 
 # Module imports
-from plane.db.models import User, Workspace, WorkspaceMember
+from plandy.db.models import User, Workspace, WorkspaceMember
 
 
 class Command(BaseCommand):
@@ -27,7 +27,7 @@ class Command(BaseCommand):
             creator = input("Your email: ")
 
             if creator == "" or not User.objects.filter(email=creator).exists():
-                raise CommandError("User email is required and should have signed in plane")
+                raise CommandError("User email is required and should have signed in plandy")
 
             user = User.objects.get(email=creator)
 
@@ -54,7 +54,7 @@ class Command(BaseCommand):
                 pages_count = int(input("Number of pages to be created: "))
                 intake_issue_count = int(input("Number of intake issues to be created: "))
 
-                from plane.bgtasks.dummy_data_task import create_dummy_data
+                from plandy.bgtasks.dummy_data_task import create_dummy_data
 
                 create_dummy_data(
                     slug=workspace_slug,

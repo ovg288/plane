@@ -1,14 +1,14 @@
 import { useState } from "react";
-// plane imports
-import { ROLE } from "@plane/constants";
+// plandy imports
+import { ROLE } from "@plandy/constants";
 // types
-import { Button } from "@makeplane/propel/components/button";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import type { IWorkspaceMemberInvitation } from "@plane/types";
+import { Button } from "@makeplandy/propel/components/button";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import type { IWorkspaceMemberInvitation } from "@plandy/types";
 // ui
-import { Checkbox } from "@makeplane/propel/components/checkbox";
-import { Spinner } from "@plane/blocks/spinner";
-import { truncateText } from "@plane/utils";
+import { Checkbox } from "@makeplandy/propel/components/checkbox";
+import { Spinner } from "@plandy/blocks/spinner";
+import { truncateText } from "@plandy/utils";
 // constants
 // helpers
 import { WorkspaceLogo } from "@/components/workspace/logo";

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,10 +16,10 @@ from rest_framework import status
 
 # Module imports
 from .. import BaseViewSet, BaseAPIView
-from plane.app.serializers import StateSerializer
-from plane.app.permissions import ROLE, allow_permission
-from plane.db.models import State, Issue
-from plane.utils.cache import invalidate_cache
+from plandy.app.serializers import StateSerializer
+from plandy.app.permissions import ROLE, allow_permission
+from plandy.db.models import State, Issue
+from plandy.utils.cache import invalidate_cache
 
 
 class StateViewSet(BaseViewSet):

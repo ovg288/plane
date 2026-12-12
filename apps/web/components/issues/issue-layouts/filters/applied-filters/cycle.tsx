@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-import { CycleGroupIcon } from "@plane/blocks/icons";
-import type { TCycleGroups } from "@plane/types";
+import { CycleGroupIcon } from "@plandy/blocks/icons";
+import type { TCycleGroups } from "@plandy/types";
 // hooks
 import { useCycle } from "@/hooks/store/use-cycle";
 import { RemovableChip } from "@/components/common/removable-chip";

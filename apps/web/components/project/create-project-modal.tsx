@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
-import { useTranslation } from "@plane/i18n";
-import { Dialog, DialogContent } from "@makeplane/propel/components/dialog";
-import { getAssetIdFromUrl, checkURLValidity } from "@plane/utils";
-// plane ui
+import { useTranslation } from "@plandy/i18n";
+import { Dialog, DialogContent } from "@makeplandy/propel/components/dialog";
+import { getAssetIdFromUrl, checkURLValidity } from "@plandy/utils";
+// plandy ui
 // helpers
-// plane web components
+// plandy web components
 import { CreateProjectForm } from "@/components/projects/create/root";
-// plane web types
-import type { TProject } from "@plane/types";
+// plandy web types
+import type { TProject } from "@plandy/types";
 // services
 import { FileService } from "@/services/file.service";
 const fileService = new FileService();

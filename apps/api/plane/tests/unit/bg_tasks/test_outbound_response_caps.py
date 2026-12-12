@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,16 +13,16 @@ from unittest.mock import patch
 
 import pytest
 
-from plane.bgtasks import webhook_task, work_item_link_task
-from plane.bgtasks.webhook_task import MAX_WEBHOOK_RESPONSE_BYTES, webhook_send_task
-from plane.bgtasks.work_item_link_task import (
+from plandy.bgtasks import webhook_task, work_item_link_task
+from plandy.bgtasks.webhook_task import MAX_WEBHOOK_RESPONSE_BYTES, webhook_send_task
+from plandy.bgtasks.work_item_link_task import (
     DEFAULT_FAVICON,
     MAX_FAVICON_BYTES,
     MAX_TITLE_HTML_BYTES,
     crawl_work_item_link_title_and_favicon,
 )
-from plane.db.models import Webhook, WebhookLog
-from plane.utils.url_security import read_capped_body
+from plandy.db.models import Webhook, WebhookLog
+from plandy.utils.url_security import read_capped_body
 
 PAGE_URL = "https://example.com/page"
 DEFAULT_FAVICON_URI = f"data:image/svg+xml;base64,{DEFAULT_FAVICON}"
@@ -112,7 +112,7 @@ class TestWebhookResponseBodyCap:
                 event="issue",
                 event_data={"id": "1"},
                 action="POST",
-                current_site="https://plane.example.com",
+                current_site="https://plandy.example.com",
                 activity=None,
             )
         assert fetch.call_args.kwargs["stream"] is True
@@ -142,7 +142,7 @@ class TestReadCappedBody:
         response = FakeResponse(b"x" * 100_000)
 
         # The clock is read once to set the deadline, then after each chunk
-        with patch("plane.utils.url_security.time.monotonic", side_effect=[0, 5, 11]):
+        with patch("plandy.utils.url_security.time.monotonic", side_effect=[0, 5, 11]):
             content, truncated = read_capped_body(response, max_bytes=1_000_000, max_seconds=10)
 
         assert truncated is True

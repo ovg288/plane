@@ -8,10 +8,10 @@ import {
   SuggestionMenuItem,
   SuggestionMenuItemIcon,
   SuggestionMenuItemTitle,
-} from "@makeplane/propel/elements/suggestion-menu";
-// plane imports
-import { useOutsideClickDetector } from "@plane/hooks";
-import { cn } from "@plane/utils";
+} from "@makeplandy/propel/elements/suggestion-menu";
+// plandy imports
+import { useOutsideClickDetector } from "@plandy/hooks";
+import { cn } from "@plandy/utils";
 
 export type EmojiItem = {
   name: string;

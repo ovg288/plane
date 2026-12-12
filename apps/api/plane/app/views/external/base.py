@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,11 +14,11 @@ from rest_framework import status
 from rest_framework.response import Response
 
 # Module import
-from plane.app.permissions import ROLE, allow_permission
-from plane.app.serializers import ProjectLiteSerializer, WorkspaceLiteSerializer
-from plane.db.models import Project, Workspace
-from plane.license.utils.instance_value import get_configuration_value
-from plane.utils.exception_logger import log_exception
+from plandy.app.permissions import ROLE, allow_permission
+from plandy.app.serializers import ProjectLiteSerializer, WorkspaceLiteSerializer
+from plandy.db.models import Project, Workspace
+from plandy.license.utils.instance_value import get_configuration_value
+from plandy.utils.exception_logger import log_exception
 
 from ..base import BaseAPIView
 

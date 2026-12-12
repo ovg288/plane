@@ -1,5 +1,5 @@
-import { API_BASE_URL } from "@plane/constants";
-import type { TCycleDistribution, TProgressSnapshot, TCycleEstimateDistribution } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { TCycleDistribution, TProgressSnapshot, TCycleEstimateDistribution } from "@plandy/types";
 import { APIService } from "../api.service";
 
 /**

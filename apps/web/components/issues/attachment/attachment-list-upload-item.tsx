@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
 // ui
-import { CircularProgress } from "@makeplane/propel/components/circular-progress";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
+import { CircularProgress } from "@makeplandy/propel/components/circular-progress";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
 // components
-import { getFileExtension } from "@plane/utils";
+import { getFileExtension } from "@plandy/utils";
 import { getFileIcon } from "@/components/icons";
 // helpers
 // hooks

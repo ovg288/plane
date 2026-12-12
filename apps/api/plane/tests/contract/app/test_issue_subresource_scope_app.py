@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -37,8 +37,8 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.db.models import (
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.db.models import (
     Issue,
     IssueActivity,
     IssueComment,
@@ -68,11 +68,11 @@ def _no_activity(db):
     """Stub the deferred activity tasks (broker) and base_host (needs APP_BASE_URL /
     WEB_URL, unset in the test env) so the success paths run cleanly."""
     with (
-        mock.patch("plane.app.views.issue.comment.issue_activity"),
-        mock.patch("plane.app.views.issue.comment.model_activity"),
-        mock.patch("plane.app.views.issue.comment.base_host", return_value="http://testserver"),
-        mock.patch("plane.app.views.issue.relation.issue_activity"),
-        mock.patch("plane.app.views.issue.relation.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.comment.issue_activity"),
+        mock.patch("plandy.app.views.issue.comment.model_activity"),
+        mock.patch("plandy.app.views.issue.comment.base_host", return_value="http://testserver"),
+        mock.patch("plandy.app.views.issue.relation.issue_activity"),
+        mock.patch("plandy.app.views.issue.relation.base_host", return_value="http://testserver"),
     ):
         yield
 
@@ -80,7 +80,7 @@ def _no_activity(db):
 def _make_user(prefix):
     unique_id = uuid4().hex[:8]
     user = User.objects.create(
-        email=f"{prefix}-{unique_id}@plane.so",
+        email=f"{prefix}-{unique_id}@plandy.so",
         username=f"{prefix}_{unique_id}",
         first_name=prefix.title(),
         last_name="User",
@@ -238,7 +238,7 @@ class TestIssueCommentUpdateFields:
             actor=other_user,
         )
         url = f"{comments_url(attacker_workspace.slug, attacker_project.id, attacker_issue.id)}{comment.id}/"
-        with mock.patch("plane.app.views.issue.comment.issue_activity") as activity:
+        with mock.patch("plandy.app.views.issue.comment.issue_activity") as activity:
             response = attacker_client.patch(
                 url,
                 {"comment_html": "<p>edited</p>", "actor": str(other_user.id), "parent": str(other_comment.id)},
@@ -275,7 +275,7 @@ class TestIssueCommentUpdateFields:
         url = f"{comments_url(attacker_workspace.slug, attacker_project.id, attacker_issue.id)}{comment.id}/"
 
         def patch_and_run_activity(payload):
-            with mock.patch("plane.app.views.issue.comment.issue_activity") as activity:
+            with mock.patch("plandy.app.views.issue.comment.issue_activity") as activity:
                 response = attacker_client.patch(url, payload, format="json")
             assert response.status_code == status.HTTP_200_OK
             issue_activity(**{**activity.delay.call_args.kwargs, "notification": False, "origin": None})
@@ -299,7 +299,7 @@ class TestIssueCommentUpdateFields:
             workspace=victim_issue.workspace,
         )
         url = comments_url(attacker_workspace.slug, attacker_project.id, attacker_issue.id)
-        with mock.patch("plane.app.views.issue.comment.model_activity") as webhook:
+        with mock.patch("plandy.app.views.issue.comment.model_activity") as webhook:
             response = attacker_client.post(
                 url,
                 {

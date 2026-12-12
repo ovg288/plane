@@ -1,12 +1,12 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 from rest_framework import serializers
 
 from .base import BaseSerializer
-from plane.db.models import Sticky
-from plane.utils.content_validator import validate_html_content, validate_binary_data
+from plandy.db.models import Sticky
+from plandy.utils.content_validator import validate_html_content, validate_binary_data
 
 
 class StickySerializer(BaseSerializer):

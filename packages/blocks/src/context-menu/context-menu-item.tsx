@@ -7,15 +7,15 @@
  */
 
 import type * as React from "react";
-// plane imports
+// plandy imports
 import {
   ContextMenuItem as PropelContextMenuItem,
   ContextMenuSubmenu,
   ContextMenuSubmenuContent,
   ContextMenuSubmenuTrigger,
-} from "@makeplane/propel/components/context-menu";
-import type { ContextMenuItemVariant } from "@makeplane/propel/components/context-menu";
-import { Icon } from "@makeplane/propel/components/icon";
+} from "@makeplandy/propel/components/context-menu";
+import type { ContextMenuItemVariant } from "@makeplandy/propel/components/context-menu";
+import { Icon } from "@makeplandy/propel/components/icon";
 // local imports
 import { getRenderableItems, resolveItemVariant, stopClickPropagation } from "./helpers";
 import type { TContextMenuItem } from "./types";

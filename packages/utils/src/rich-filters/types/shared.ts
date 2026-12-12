@@ -1,5 +1,5 @@
-// plane imports
-import type { TFilterAndGroupNode, TFilterExpression, TFilterGroupNode, TFilterProperty } from "@plane/types";
+// plandy imports
+import type { TFilterAndGroupNode, TFilterExpression, TFilterGroupNode, TFilterProperty } from "@plandy/types";
 // local imports
 import { getAndGroupChildren, isAndGroupNode } from "./core";
 

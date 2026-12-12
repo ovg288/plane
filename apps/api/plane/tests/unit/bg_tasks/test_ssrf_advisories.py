@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -39,9 +39,9 @@ from unittest.mock import MagicMock, patch
 
 from bs4 import BeautifulSoup
 
-from plane.utils.ip_address import validate_url
-from plane.bgtasks.work_item_link_task import fetch_and_encode_favicon, DEFAULT_FAVICON
-from plane.authentication.adapter.base import Adapter
+from plandy.utils.ip_address import validate_url
+from plandy.bgtasks.work_item_link_task import fetch_and_encode_favicon, DEFAULT_FAVICON
+from plandy.authentication.adapter.base import Adapter
 
 
 def _addr(ip):
@@ -82,7 +82,7 @@ class TestWebhookUrlValidation:
         ],
     )
     def test_webhook_url_to_internal_is_rejected(self, ip):
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr(ip)]
             with pytest.raises(ValueError, match="private/internal"):
                 validate_url(
@@ -92,7 +92,7 @@ class TestWebhookUrlValidation:
                 )
 
     def test_legitimate_public_webhook_url_passes(self):
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr("93.184.216.34")]
             # Should not raise
             validate_url("https://hooks.example.com/x", allowed_ips=[], allowed_hosts=[])
@@ -106,7 +106,7 @@ class TestWebhookUrlValidation:
 @pytest.mark.unit
 class TestWebhookPatchContextGuard:
     def _serializer_with_request(self, host):
-        from plane.app.serializers import WebhookSerializer
+        from plandy.app.serializers import WebhookSerializer
 
         request = MagicMock()
         request.get_host.return_value = host
@@ -115,15 +115,15 @@ class TestWebhookPatchContextGuard:
     def test_request_host_is_blocked_when_context_present(self):
         # A webhook pointed at the instance's own host must be rejected — this
         # is the guard the PATCH endpoint silently skipped with the wrong key.
-        ser = self._serializer_with_request("myplane.example.com")
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        ser = self._serializer_with_request("myplandy.example.com")
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr("93.184.216.34")]  # public, so only the host guard can block
             with pytest.raises(Exception, match="not allowed"):
-                ser._validate_webhook_url("https://myplane.example.com/hook")
+                ser._validate_webhook_url("https://myplandy.example.com/hook")
 
     def test_unrelated_public_host_passes_with_context(self):
-        ser = self._serializer_with_request("myplane.example.com")
-        with patch("plane.utils.ip_address.socket.getaddrinfo") as dns:
+        ser = self._serializer_with_request("myplandy.example.com")
+        with patch("plandy.utils.ip_address.socket.getaddrinfo") as dns:
             dns.return_value = [_addr("93.184.216.34")]
             ser._validate_webhook_url("https://hooks.partner.com/x")  # should not raise
 
@@ -134,10 +134,10 @@ class TestWebhookPatchContextGuard:
 # ---------------------------------------------------------------------------
 @pytest.mark.unit
 class TestWebhookRebinding:
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_connection_pinned_to_validated_ip(self, mock_resolve, mock_session_cls):
-        from plane.utils.url_security import pinned_fetch
+        from plandy.utils.url_security import pinned_fetch
 
         # The validator resolves to a public IP; the connection must go to THAT
         # IP literal, so a rebind to an internal IP after validation is moot.
@@ -150,9 +150,9 @@ class TestWebhookRebinding:
         _, url = session.request.call_args.args
         assert url == "https://93.184.216.34:443/hook"  # IP literal -> no 2nd DNS lookup
 
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_rebind_to_internal_is_blocked(self, mock_resolve):
-        from plane.utils.url_security import pinned_fetch
+        from plandy.utils.url_security import pinned_fetch
 
         mock_resolve.side_effect = ValueError(_BLOCKED)
         with pytest.raises(ValueError, match="private/internal"):
@@ -165,10 +165,10 @@ class TestWebhookRebinding:
 # ---------------------------------------------------------------------------
 @pytest.mark.unit
 class TestWebhookRedirect:
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_webhook_does_not_follow_redirects(self, mock_resolve, mock_session_cls):
-        from plane.utils.url_security import pinned_fetch
+        from plandy.utils.url_security import pinned_fetch
 
         mock_resolve.return_value = ["93.184.216.34"]
         session = mock_session_cls.return_value
@@ -192,9 +192,9 @@ class TestWebhookRedirect:
 # ---------------------------------------------------------------------------
 @pytest.mark.unit
 class TestFaviconRedirect:
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
-    @patch("plane.bgtasks.work_item_link_task.socket.getaddrinfo")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
+    @patch("plandy.bgtasks.work_item_link_task.socket.getaddrinfo")
     def test_favicon_redirect_to_private_returns_default(
         self, mock_pre_dns, mock_resolve, mock_session_cls
     ):
@@ -224,9 +224,9 @@ class TestFaviconRedirect:
 # ---------------------------------------------------------------------------
 @pytest.mark.unit
 class TestFaviconRebinding:
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
-    @patch("plane.bgtasks.work_item_link_task.socket.getaddrinfo")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
+    @patch("plandy.bgtasks.work_item_link_task.socket.getaddrinfo")
     def test_favicon_rebind_to_private_returns_default(
         self, mock_pre_dns, mock_resolve, mock_session_cls
     ):
@@ -253,7 +253,7 @@ class TestOAuthAvatarSSRF:
     def _adapter(self):
         return Adapter(request=MagicMock(), provider="gitea")
 
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_avatar_to_internal_ip_is_blocked(self, mock_resolve):
         mock_resolve.side_effect = ValueError(_BLOCKED)
         result = self._adapter().download_and_upload_avatar(
@@ -262,8 +262,8 @@ class TestOAuthAvatarSSRF:
         assert result is None
         mock_resolve.assert_called()  # SSRF validation was actually attempted
 
-    @patch("plane.utils.url_security.requests.Session")
-    @patch("plane.utils.url_security.resolve_and_validate")
+    @patch("plandy.utils.url_security.requests.Session")
+    @patch("plandy.utils.url_security.resolve_and_validate")
     def test_avatar_redirect_to_internal_is_blocked(self, mock_resolve, mock_session_cls):
         # Public avatar URL that 302-redirects to the metadata service.
         mock_resolve.side_effect = [["93.184.216.34"], ValueError(_BLOCKED)]
@@ -276,7 +276,7 @@ class TestOAuthAvatarSSRF:
         )
         assert result is None
 
-    @patch("plane.authentication.adapter.base.pinned_fetch_following_redirects")
+    @patch("plandy.authentication.adapter.base.pinned_fetch_following_redirects")
     def test_avatar_uses_ssrf_safe_client(self, mock_fetch):
         # Wiring guard: the avatar path must go through the pinned client, never
         # a raw requests.get (which would re-resolve + follow redirects freely).

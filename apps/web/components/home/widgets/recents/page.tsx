@@ -1,10 +1,10 @@
 import { useRouter } from "next/navigation";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Logo } from "@plane/blocks/emoji-icon-picker";
-import { PagesOutline } from "@makeplane/propel/icons";
-// plane import
-import type { TActivityEntityData, TPageEntityData } from "@plane/types";
-import { calculateTimeAgo, getFileURL, getPageName } from "@plane/utils";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Logo } from "@plandy/blocks/emoji-icon-picker";
+import { PagesOutline } from "@makeplandy/propel/icons";
+// plandy import
+import type { TActivityEntityData, TPageEntityData } from "@plandy/types";
+import { calculateTimeAgo, getFileURL, getPageName } from "@plandy/utils";
 import { ListItem } from "@/components/core/list";
 // hooks
 import { useMember } from "@/hooks/store/use-member";

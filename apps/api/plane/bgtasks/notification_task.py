@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,9 +9,9 @@ from uuid import UUID
 
 
 # Module imports
-from plane.app.permissions import issue_hidden_from_guest_user
-from plane.utils.exception_logger import log_exception
-from plane.db.models import (
+from plandy.app.permissions import issue_hidden_from_guest_user
+from plandy.utils.exception_logger import log_exception
+from plandy.db.models import (
     IssueMention,
     IssueSubscriber,
     Project,

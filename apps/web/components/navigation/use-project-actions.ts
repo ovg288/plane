@@ -1,6 +1,6 @@
 import { useCallback, useState } from "react";
-import { setToast } from "@plane/blocks/toast";
-import { copyUrlToClipboard } from "@plane/utils";
+import { setToast } from "@plandy/blocks/toast";
+import { copyUrlToClipboard } from "@plandy/utils";
 import type { TNavigationItem } from "@/components/navigation/tab-navigation-root";
 
 type UseProjectActionsProps = {

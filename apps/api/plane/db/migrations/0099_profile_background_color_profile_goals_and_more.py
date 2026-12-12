@@ -2,7 +2,7 @@
 
 
 from django.db import migrations, models
-import plane.utils.color
+import plandy.utils.color
 
 
 class Migration(migrations.Migration):
@@ -16,7 +16,7 @@ class Migration(migrations.Migration):
             model_name="profile",
             name="background_color",
             field=models.CharField(
-                default=plane.utils.color.get_random_color, max_length=255
+                default=plandy.utils.color.get_random_color, max_length=255
             ),
         ),
         migrations.AddField(
@@ -28,7 +28,7 @@ class Migration(migrations.Migration):
             model_name="workspace",
             name="background_color",
             field=models.CharField(
-                default=plane.utils.color.get_random_color, max_length=255
+                default=plandy.utils.color.get_random_color, max_length=255
             ),
         ),
     ]

@@ -1,10 +1,10 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 
-from plane.utils.issue_filters import filter_intake_status, filter_updated_at, issue_filters
+from plandy.utils.issue_filters import filter_intake_status, filter_updated_at, issue_filters
 
 
 @pytest.mark.unit

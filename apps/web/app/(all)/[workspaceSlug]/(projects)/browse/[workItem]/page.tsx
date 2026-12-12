@@ -1,12 +1,12 @@
 import { useEffect } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import type { TIssue } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
-import { Loader } from "@plane/blocks/skeleton";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import type { TIssue } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
+import { Loader } from "@plandy/blocks/skeleton";
 // components
 import { PageHead } from "@/components/core/page-title";
 // hooks
@@ -16,7 +16,7 @@ import { useProject } from "@/hooks/store/use-project";
 import { useAppRouter } from "@/hooks/use-app-router";
 // layouts
 import { ProjectAuthWrapper } from "@/layouts/auth-layout/project-wrapper";
-// plane web imports
+// plandy web imports
 import { useWorkItemProperties } from "@/hooks/use-issue-properties";
 import { WorkItemDetailRoot } from "@/components/browse/workItem-detail";
 

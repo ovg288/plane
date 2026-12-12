@@ -1,13 +1,13 @@
-import { DefaultTabOutline, UnpinOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
+import { DefaultTabOutline, UnpinOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
 import {
   ContextMenu,
   ContextMenuContent,
   ContextMenuItem,
   ContextMenuTrigger,
-} from "@makeplane/propel/components/context-menu";
-import { Icon } from "@makeplane/propel/components/icon";
+} from "@makeplandy/propel/components/context-menu";
+import { Icon } from "@makeplandy/propel/components/icon";
 // local imports
 import type { TNavigationItem } from "./tab-navigation-root";
 import type { TTabPreferences } from "./tab-navigation-utils";

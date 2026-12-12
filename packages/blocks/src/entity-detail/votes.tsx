@@ -1,6 +1,6 @@
-import { ArrowDownOutline, TopArrowOutline } from "@makeplane/propel/icons";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { cn } from "@plane/utils";
+import { ArrowDownOutline, TopArrowOutline } from "@makeplandy/propel/icons";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { cn } from "@plandy/utils";
 
 export type TEntityDetailVoteType = "upvotes" | "downvotes";
 

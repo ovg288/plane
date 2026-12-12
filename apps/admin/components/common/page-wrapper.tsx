@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { useRef, useState } from "react";
-// plane imports
-import { ScrollArea } from "@makeplane/propel/components/scroll-area";
-import { cn } from "@plane/utils";
+// plandy imports
+import { ScrollArea } from "@makeplandy/propel/components/scroll-area";
+import { cn } from "@plandy/utils";
 
 type TPageWrapperProps = {
   children: ReactNode;

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -8,7 +8,7 @@ from django.db import models
 from django.utils import timezone
 
 # Module imports
-from plane.utils.html_processor import strip_tags
+from plandy.utils.html_processor import strip_tags
 
 from .workspace import WorkspaceBaseModel
 
@@ -84,7 +84,7 @@ class DraftIssue(WorkspaceBaseModel):
     def save(self, *args, **kwargs):
         if self.state is None:
             try:
-                from plane.db.models import State
+                from plandy.db.models import State
 
                 default_state = State.objects.filter(
                     ~models.Q(is_triage=True), project=self.project, default=True
@@ -98,7 +98,7 @@ class DraftIssue(WorkspaceBaseModel):
                 pass
         else:
             try:
-                from plane.db.models import State
+                from plandy.db.models import State
 
                 if self.state.group == "completed":
                     self.completed_at = timezone.now()

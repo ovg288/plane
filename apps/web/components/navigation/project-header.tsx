@@ -1,10 +1,10 @@
 import { useCallback, useMemo } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { ProjectsOutline } from "@makeplane/propel/icons";
-import type { TLogoProps } from "@plane/types";
-import { Select } from "@plane/blocks/select";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { ProjectsOutline } from "@makeplandy/propel/icons";
+import type { TLogoProps } from "@plandy/types";
+import { Select } from "@plandy/blocks/select";
 // hooks
 import { useProject } from "@/hooks/store/use-project";
 import { useUserPermissions } from "@/hooks/store/user";
@@ -29,7 +29,7 @@ type TProjectSwitcherOption = {
 
 export const ProjectHeader = observer(function ProjectHeader(props: TProjectHeaderProps) {
   const { workspaceSlug, projectId } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // router
   const router = useAppRouter();

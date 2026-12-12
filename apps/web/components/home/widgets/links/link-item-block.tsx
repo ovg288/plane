@@ -1,12 +1,12 @@
-// plane imports
-import { Icon as PropelIcon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { MoreVerticalOutline } from "@makeplane/propel/icons";
-import { getRenderableItems, resolveItemVariant } from "@plane/blocks/context-menu";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
-import { useTranslation } from "@plane/i18n";
-import { calculateTimeAgo, getIconForLink } from "@plane/utils";
+// plandy imports
+import { Icon as PropelIcon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { MoreVerticalOutline } from "@makeplandy/propel/icons";
+import { getRenderableItems, resolveItemVariant } from "@plandy/blocks/context-menu";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
+import { useTranslation } from "@plandy/i18n";
+import { calculateTimeAgo, getIconForLink } from "@plandy/utils";
 
 export type TLinkItemBlockProps = {
   title: string;
@@ -19,7 +19,7 @@ export type TLinkItemBlockProps = {
 export function LinkItemBlock(props: TLinkItemBlockProps) {
   // props
   const { title, url, createdAt, menuItems, onClick } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // icons
   const Icon = getIconForLink(url);

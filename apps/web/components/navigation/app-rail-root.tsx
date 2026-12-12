@@ -1,15 +1,15 @@
 "use client";
 import { observer } from "mobx-react";
 import { useParams, usePathname } from "next/navigation";
-import { SettingsOutline } from "@makeplane/propel/icons";
+import { SettingsOutline } from "@makeplandy/propel/icons";
 import {
   ContextMenu,
   ContextMenuContent,
   ContextMenuItem,
   ContextMenuSeparator,
   ContextMenuTrigger,
-} from "@makeplane/propel/components/context-menu";
-import { cn } from "@plane/utils";
+} from "@makeplandy/propel/components/context-menu";
+import { cn } from "@plandy/utils";
 // components
 import { AppSidebarItem } from "@/components/sidebar/sidebar-item";
 // hooks

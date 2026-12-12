@@ -1,9 +1,9 @@
 import { useRef } from "react";
 import type { MouseEvent, SyntheticEvent } from "react";
-import type { MenuProps } from "@makeplane/propel/components/menu";
-import { Menu, MenuContent, MenuGroup, MenuItem, MenuLabel, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Pill } from "@makeplane/propel/components/pill";
-import { ChevronRightOutline } from "@makeplane/propel/icons";
+import type { MenuProps } from "@makeplandy/propel/components/menu";
+import { Menu, MenuContent, MenuGroup, MenuItem, MenuLabel, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Pill } from "@makeplandy/propel/components/pill";
+import { ChevronRightOutline } from "@makeplandy/propel/icons";
 import { SelectDropdownPlacementContext } from "../select/dropdown-placement";
 import type { SelectDropdownPlacement } from "../select/dropdown-placement";
 import type { WorkItemPropertyEntry } from "./types";

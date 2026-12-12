@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 
-import { useTranslation } from "@plane/i18n";
-import { AddOutline } from "@makeplane/propel/icons";
-import { Row } from "@plane/blocks/layout";
+import { useTranslation } from "@plandy/i18n";
+import { AddOutline } from "@makeplandy/propel/icons";
+import { Row } from "@plandy/blocks/layout";
 import type { TQuickAddIssueButton } from "../root";
 
 export const GanttQuickAddIssueButton = observer(function GanttQuickAddIssueButton(props: TQuickAddIssueButton) {

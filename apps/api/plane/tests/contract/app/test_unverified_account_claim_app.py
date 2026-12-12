@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -22,11 +22,11 @@ from django.utils import timezone
 from django.utils.encoding import smart_bytes
 from django.utils.http import urlsafe_base64_encode
 
-from plane.db.models import APIToken, User
-from plane.license.models import Instance, InstanceAdmin
-from plane.settings.redis import redis_instance
+from plandy.db.models import APIToken, User
+from plandy.license.models import Instance, InstanceAdmin
+from plandy.settings.redis import redis_instance
 
-EMAIL = "claimed@plane.so"
+EMAIL = "claimed@plandy.so"
 SIGNUP_PASSWORD = "Sign-up-pass-123!"
 ME_URL = "/api/users/me/"
 
@@ -68,7 +68,7 @@ def signed_up(db, setup_instance):
     return user, client, APIToken.objects.create(user=user)
 
 
-@patch("plane.bgtasks.magic_link_code_task.magic_link.delay")
+@patch("plandy.bgtasks.magic_link_code_task.magic_link.delay")
 def magic_sign_in(_mock):
     redis_instance().delete(f"magic_{EMAIL}", f"magic_{EMAIL}:issued")
     browser().post(reverse("magic-generate"), {"email": EMAIL}, content_type="application/json")
@@ -147,7 +147,7 @@ class TestUnverifiedAccountClaim:
         view = "app" if prefix == "/auth/" else "space"
 
         with patch(
-            f"plane.authentication.views.{view}.password_management.end_unverified_access",
+            f"plandy.authentication.views.{view}.password_management.end_unverified_access",
             side_effect=RuntimeError,
         ):
             with pytest.raises(RuntimeError):

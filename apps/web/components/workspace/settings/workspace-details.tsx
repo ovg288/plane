@@ -1,27 +1,27 @@
 import { useEffect, useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-// Plane Imports
-import { FieldLabel } from "@makeplane/propel/elements/field";
-import { Icon } from "@makeplane/propel/components/icon";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { TextButton } from "@makeplane/propel/components/text-button";
-import { WorkspaceAvatar } from "@makeplane/propel/components/workspace-avatar";
-import { ORGANIZATION_SIZE, EUserPermissions, EUserPermissionsLevel } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { EditOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspace } from "@plane/types";
-import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplane/propel/components/select";
-import { cn, copyUrlToClipboard, getFileURL, validateWorkspaceName } from "@plane/utils";
+// Plandy Imports
+import { FieldLabel } from "@makeplandy/propel/elements/field";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { TextButton } from "@makeplandy/propel/components/text-button";
+import { WorkspaceAvatar } from "@makeplandy/propel/components/workspace-avatar";
+import { ORGANIZATION_SIZE, EUserPermissions, EUserPermissionsLevel } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { EditOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspace } from "@plandy/types";
+import { Select, SelectContent, SelectItem, SelectList, SelectTrigger } from "@makeplandy/propel/components/select";
+import { cn, copyUrlToClipboard, getFileURL, validateWorkspaceName } from "@plandy/utils";
 // components
 import { WorkspaceImageUploadModal } from "@/components/core/modals/workspace-image-upload-modal";
 import { TimezoneSelect } from "@/components/global/timezone-select";
 // hooks
 import { useWorkspace } from "@/hooks/store/use-workspace";
 import { useUserPermissions } from "@/hooks/store/user";
-// plane web components
+// plandy web components
 import { DeleteWorkspaceSection } from "@/components/workspace/delete-workspace-section";
 
 const defaultValues: Partial<IWorkspace> = {

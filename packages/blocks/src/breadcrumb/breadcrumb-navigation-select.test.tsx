@@ -9,7 +9,7 @@ const SEARCH_PLACEHOLDER = "Search projects";
 
 function makeItems(overrides: Partial<BreadcrumbNavigationItem>[] = []): BreadcrumbNavigationItem[] {
   const base: BreadcrumbNavigationItem[] = [
-    { key: "plane", label: "Plane", onClick: vi.fn() },
+    { key: "plandy", label: "Plandy", onClick: vi.fn() },
     { key: "web", label: "Web app", onClick: vi.fn() },
     { key: "api", label: "API", onClick: vi.fn() },
   ];
@@ -24,7 +24,7 @@ function renderCrumb(props: Partial<BreadcrumbNavigationSelectProps> = {}) {
   render(
     <BreadcrumbNavigationSelect
       navigationItems={navigationItems}
-      selectedItemKey="plane"
+      selectedItemKey="plandy"
       placeholder={PLACEHOLDER}
       searchPlaceholder={SEARCH_PLACEHOLDER}
       onChange={onChange}
@@ -41,10 +41,10 @@ const popup = () => within(document.body);
  * The chevron half of the crumb. It is a plain button until `lazyMount` activates base-ui, and a
  * `combobox` after — and it is named by the property plus the selection, never by its own glyph.
  */
-const chevron = (name = `${PLACEHOLDER}, Plane`) =>
+const chevron = (name = `${PLACEHOLDER}, Plandy`) =>
   screen.queryByRole("combobox", { name }) ?? screen.getByRole("button", { name });
 /** The navigating half: its own control, named by the crumb's label. */
-const navigation = (name = "Plane") => screen.getByRole("button", { name });
+const navigation = (name = "Plandy") => screen.getByRole("button", { name });
 const search = () => popup().getByRole("combobox", { name: new RegExp(SEARCH_PLACEHOLDER, "i") });
 
 async function open(user: ReturnType<typeof userEvent.setup>) {
@@ -92,8 +92,8 @@ describe("BreadcrumbNavigationSelect", () => {
   });
 
   it("prefers the caller's label over the selected item's", () => {
-    renderCrumb({ label: "Plane (staging)" });
-    expect(navigation("Plane (staging)")).toBeDefined();
+    renderCrumb({ label: "Plandy (staging)" });
+    expect(navigation("Plandy (staging)")).toBeDefined();
   });
 
   it("renders nothing when no item matches and no label is given", () => {
@@ -118,10 +118,10 @@ describe("BreadcrumbNavigationSelect", () => {
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
     const { handleOnClick } = renderCrumb({ isLast: true });
     const trigger = chevron();
-    expect(trigger.textContent).toBe("Plane");
+    expect(trigger.textContent).toBe("Plandy");
     expect(trigger.getAttribute("aria-current")).toBe("page");
-    expect(screen.queryByRole("button", { name: "Plane" })).toBeNull();
-    await user.click(within(trigger).getByText("Plane"));
+    expect(screen.queryByRole("button", { name: "Plandy" })).toBeNull();
+    await user.click(within(trigger).getByText("Plandy"));
     await popup().findByRole("option", { name: "Web app" });
     expect(handleOnClick).not.toHaveBeenCalled();
   });
@@ -148,7 +148,7 @@ describe("BreadcrumbNavigationSelect", () => {
     expect(handleOnClick).not.toHaveBeenCalled();
     expect(onChange).not.toHaveBeenCalled();
     expect(popup().queryByRole("option")).toBeNull();
-    expect(screen.queryByRole("button", { name: "Project, Plane" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Project, Plandy" })).toBeNull();
   });
 
   it("calls the chosen item's onClick and onChange, not the current row's", async () => {
@@ -240,11 +240,11 @@ describe("BreadcrumbNavigationSelect", () => {
   it("makes the label a link when the crumb only has an href", () => {
     renderCrumb({
       handleOnClick: undefined,
-      navigationItems: makeItems([{ onClick: undefined, href: "/plane" }]),
+      navigationItems: makeItems([{ onClick: undefined, href: "/plandy" }]),
     });
 
-    const link = screen.getByRole("link", { name: "Plane" });
-    expect(link.getAttribute("href")).toBe("/plane");
+    const link = screen.getByRole("link", { name: "Plandy" });
+    expect(link.getAttribute("href")).toBe("/plandy");
   });
 
   it("treats picking the current row as navigating to it", async () => {
@@ -252,7 +252,7 @@ describe("BreadcrumbNavigationSelect", () => {
     const { navigationItems, onChange, handleOnClick } = renderCrumb();
 
     await open(user);
-    await user.click(await popup().findByRole("option", { name: "Plane" }));
+    await user.click(await popup().findByRole("option", { name: "Plandy" }));
 
     expect(handleOnClick).toHaveBeenCalledTimes(1);
     expect(navigationItems[0].onClick).not.toHaveBeenCalled();

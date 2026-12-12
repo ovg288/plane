@@ -1,5 +1,5 @@
-import type { TCalendarLayouts } from "@plane/types";
-import { EStartOfTheWeek } from "@plane/types";
+import type { TCalendarLayouts } from "@plandy/types";
+import { EStartOfTheWeek } from "@plandy/types";
 
 export const MONTHS_LIST: {
   [monthNumber: number]: {

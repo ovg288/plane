@@ -1,7 +1,7 @@
 import { useParams } from "next/navigation";
 // react-hook-form
 import { Controller, useForm } from "react-hook-form";
-import { Button } from "@makeplane/propel/components/button";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   Dialog,
   DialogActions,
@@ -11,9 +11,9 @@ import {
   DialogHeading,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { InputField } from "@makeplane/propel/components/input-field";
-import type { IProject } from "@plane/types";
+} from "@makeplandy/propel/components/dialog";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import type { IProject } from "@plandy/types";
 
 // types
 type Props = {

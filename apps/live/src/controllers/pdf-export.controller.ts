@@ -1,7 +1,7 @@
 import type { Request, Response } from "express";
 import { Effect, Schema, Cause } from "effect";
-import { Controller, Middleware, Post } from "@plane/decorators";
-import { logger } from "@plane/logger";
+import { Controller, Middleware, Post } from "@plandy/decorators";
+import { logger } from "@plandy/logger";
 import { requireAuth, requireWorkspaceMembership } from "@/lib/auth-middleware";
 import { AppError } from "@/lib/errors";
 import { PdfExportRequestBody, PdfValidationError, PdfAuthenticationError } from "@/schema/pdf-export";

@@ -1,21 +1,21 @@
 import { useEffect, useState } from "react";
 import { Controller, useForm } from "react-hook-form";
-import { InfoOutline, LockOutline } from "@makeplane/propel/icons";
-import { FieldLabel } from "@makeplane/propel/elements/field";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { TextAreaField } from "@makeplane/propel/components/text-area-field";
-import type { TNetworkChoice } from "@plane/constants";
-import { NETWORK_CHOICES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { EmojiPicker, Logo } from "@plane/blocks/emoji-icon-picker";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { EFileAssetType } from "@plane/types";
-import type { IProject, IWorkspace } from "@plane/types";
-import { Select } from "@plane/blocks/select";
-import { renderFormattedDate } from "@plane/utils";
+import { InfoOutline, LockOutline } from "@makeplandy/propel/icons";
+import { FieldLabel } from "@makeplandy/propel/elements/field";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { TextAreaField } from "@makeplandy/propel/components/text-area-field";
+import type { TNetworkChoice } from "@plandy/constants";
+import { NETWORK_CHOICES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { EmojiPicker, Logo } from "@plandy/blocks/emoji-icon-picker";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { EFileAssetType } from "@plandy/types";
+import type { IProject, IWorkspace } from "@plandy/types";
+import { Select } from "@plandy/blocks/select";
+import { renderFormattedDate } from "@plandy/utils";
 import { CoverImage } from "@/components/common/cover-image";
 import { ImagePickerPopover } from "@/components/core/image-picker-popover";
 import { TimezoneSelect } from "@/components/global";

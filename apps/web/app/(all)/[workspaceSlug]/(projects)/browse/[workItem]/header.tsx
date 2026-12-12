@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
-// plane imports
-import { Header, Row } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+// plandy imports
+import { Header, Row } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 // components
 import { AppHeader } from "@/components/core/app-header";
 import { TabNavigationRoot } from "@/components/navigation";

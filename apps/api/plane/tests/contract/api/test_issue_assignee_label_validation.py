@@ -1,12 +1,12 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 from rest_framework import status
 
-from plane.celery import app as celery_app
-from plane.db.models import Issue, Label, Project, ProjectMember, State, User
+from plandy.celery import app as celery_app
+from plandy.db.models import Issue, Label, Project, ProjectMember, State, User
 
 
 @pytest.fixture(autouse=True)
@@ -52,7 +52,7 @@ def create_issue(db, project, workspace, create_user):
 @pytest.fixture
 def outsider_user(db):
     """A user who exists in the workspace/system but is NOT a member of `project`."""
-    user = User.objects.create(email="outsider@plane.so", username="outsider-user")
+    user = User.objects.create(email="outsider@plandy.so", username="outsider-user")
     user.set_password("outsider-password")
     user.save()
     return user
@@ -64,7 +64,7 @@ class TestIssueAssigneeLabelValidationContract:
     Contract: creating/updating a work item through the external REST API
     (``/api/v1/...``) must reject assignee/label ids that don't belong to the
     project with a 400, instead of silently dropping them and returning
-    200/201. See makeplane/plane#9517.
+    200/201. See makeplandy/plandy#9517.
     """
 
     def get_list_url(self, workspace_slug, project_id):

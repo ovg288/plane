@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { add } from "date-fns";
 import { Controller, useForm } from "react-hook-form";
-import { Button } from "@makeplane/propel/components/button";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   DialogActions,
   DialogBody,
@@ -10,17 +10,17 @@ import {
   DialogInfo,
   DialogMain,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { SelectField } from "@makeplane/propel/components/select-field";
-import { Switch } from "@makeplane/propel/components/switch";
-import { TextAreaField } from "@makeplane/propel/components/text-area-field";
-import { CalendarOutline } from "@makeplane/propel/icons";
-import { DateSelect } from "@plane/blocks/property-select";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { IApiToken } from "@plane/types";
-import { renderFormattedDate, renderFormattedTime } from "@plane/utils";
+} from "@makeplandy/propel/components/dialog";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { SelectField } from "@makeplandy/propel/components/select-field";
+import { Switch } from "@makeplandy/propel/components/switch";
+import { TextAreaField } from "@makeplandy/propel/components/text-area-field";
+import { CalendarOutline } from "@makeplandy/propel/icons";
+import { DateSelect } from "@plandy/blocks/property-select";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { IApiToken } from "@plandy/types";
+import { renderFormattedDate, renderFormattedTime } from "@plandy/utils";
 // hooks
 import { useUserProfile } from "@/hooks/store/user";
 // helpers

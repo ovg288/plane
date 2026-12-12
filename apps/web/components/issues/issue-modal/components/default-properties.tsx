@@ -2,18 +2,18 @@ import { useState } from "react";
 import { observer } from "mobx-react";
 import type { Control } from "react-hook-form";
 import { Controller } from "react-hook-form";
-import { Icon as PropelIcon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { Pill } from "@makeplane/propel/components/pill";
-import { Pill as PillChrome } from "@makeplane/propel/elements/pill";
-import { CalendarOutline, ParentOutline } from "@makeplane/propel/icons";
-import { ETabIndices } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+import { Icon as PropelIcon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { Pill } from "@makeplandy/propel/components/pill";
+import { Pill as PillChrome } from "@makeplandy/propel/elements/pill";
+import { CalendarOutline, ParentOutline } from "@makeplandy/propel/icons";
+import { ETabIndices } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { ISearchIssueResponse, TIssue } from "@plane/types";
+import type { ISearchIssueResponse, TIssue } from "@plandy/types";
 // ui
-import { DateSelect } from "@plane/blocks/property-select";
-import { getDate, renderFormattedPayloadDate, getTabIndex } from "@plane/utils";
+import { DateSelect } from "@plandy/blocks/property-select";
+import { getDate, renderFormattedPayloadDate, getTabIndex } from "@plandy/utils";
 // components
 import { CycleSelect } from "@/components/dropdowns/cycle/cycle-select";
 import { EstimateSelect } from "@/components/dropdowns/estimate/estimate-select";

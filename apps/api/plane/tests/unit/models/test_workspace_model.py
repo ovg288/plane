@@ -1,11 +1,11 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 import pytest
 from uuid import uuid4
 
-from plane.db.models import Workspace, WorkspaceMember
+from plandy.db.models import Workspace, WorkspaceMember
 
 
 @pytest.mark.unit

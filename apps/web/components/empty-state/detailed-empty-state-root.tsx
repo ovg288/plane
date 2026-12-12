@@ -1,10 +1,10 @@
 import React from "react";
 import { observer } from "mobx-react";
 // ui
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
 // utils
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type EmptyStateSize = "sm" | "base" | "lg";
 

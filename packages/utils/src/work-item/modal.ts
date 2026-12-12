@@ -1,7 +1,7 @@
 import { set } from "lodash-es";
-// plane imports
-import { DEFAULT_WORK_ITEM_FORM_VALUES } from "@plane/constants";
-import type { IPartialProject, ISearchIssueResponse, IState, TIssue } from "@plane/types";
+// plandy imports
+import { DEFAULT_WORK_ITEM_FORM_VALUES } from "@plandy/constants";
+import type { IPartialProject, ISearchIssueResponse, IState, TIssue } from "@plandy/types";
 
 export const getUpdateFormDataForReset = (projectId: string | null | undefined, formData: Partial<TIssue>) => ({
   ...DEFAULT_WORK_ITEM_FORM_VALUES,

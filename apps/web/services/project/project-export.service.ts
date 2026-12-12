@@ -1,5 +1,5 @@
-import { API_BASE_URL } from "@plane/constants";
-import type { TWorkItemFilterExpression } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { TWorkItemFilterExpression } from "@plandy/types";
 import { APIService } from "@/services/api.service";
 // helpers
 

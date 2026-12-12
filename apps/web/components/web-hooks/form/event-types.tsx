@@ -1,8 +1,8 @@
 import { useId } from "react";
-import { Radio, RadioGroup, RadioIndicator } from "@makeplane/propel/elements/radio";
+import { Radio, RadioGroup, RadioIndicator } from "@makeplandy/propel/elements/radio";
 // types
-import { useTranslation } from "@plane/i18n";
-import type { TWebhookEventTypes } from "@plane/types";
+import { useTranslation } from "@plandy/i18n";
+import type { TWebhookEventTypes } from "@plandy/types";
 
 type Props = {
   value: string;

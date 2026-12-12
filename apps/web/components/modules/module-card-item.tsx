@@ -3,27 +3,27 @@ import React, { useRef } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 import { useParams, usePathname, useSearchParams } from "next/navigation";
-import { CalendarOutline, InfoOutline, LeadOutline, WorkItemsOutline } from "@makeplane/propel/icons";
-// plane package imports
+import { CalendarOutline, InfoOutline, LeadOutline, WorkItemsOutline } from "@makeplandy/propel/icons";
+// plandy package imports
 import {
   MODULE_STATUS,
   EUserPermissions,
   EUserPermissionsLevel,
   IS_FAVORITE_MENU_OPEN,
   PROGRESS_STATE_GROUPS_DETAILS,
-} from "@plane/constants";
-import { useLocalStorage } from "@plane/hooks";
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { useTranslation } from "@plane/i18n";
-import { setPromiseToast, setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { IModule } from "@plane/types";
-import { Card } from "@plane/blocks/card";
-import { FavoriteStar } from "@plane/blocks/common";
-import { SegmentedProgress } from "@plane/blocks/progress";
-import { DateRangeSelect } from "@plane/blocks/property-select";
-import { getDate, renderFormattedPayloadDate, generateQueryParams } from "@plane/utils";
+} from "@plandy/constants";
+import { useLocalStorage } from "@plandy/hooks";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { useTranslation } from "@plandy/i18n";
+import { setPromiseToast, setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { IModule } from "@plandy/types";
+import { Card } from "@plandy/blocks/card";
+import { FavoriteStar } from "@plandy/blocks/common";
+import { SegmentedProgress } from "@plandy/blocks/progress";
+import { DateRangeSelect } from "@plandy/blocks/property-select";
+import { getDate, renderFormattedPayloadDate, generateQueryParams } from "@plandy/utils";
 // components
 import { handleTriggerKeyDown } from "@/components/common/trigger-guard";
 import { ButtonAvatars } from "@/components/dropdowns/member/avatar";

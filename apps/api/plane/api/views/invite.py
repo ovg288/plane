@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -14,11 +14,11 @@ from drf_spectacular.utils import (
 )
 
 # Module imports
-from plane.api.views.base import BaseViewSet
-from plane.db.models import WorkspaceMemberInvite, Workspace
-from plane.api.serializers import WorkspaceInviteSerializer
-from plane.utils.permissions import WorkspaceOwnerPermission
-from plane.utils.openapi.parameters import WORKSPACE_SLUG_PARAMETER
+from plandy.api.views.base import BaseViewSet
+from plandy.db.models import WorkspaceMemberInvite, Workspace
+from plandy.api.serializers import WorkspaceInviteSerializer
+from plandy.utils.permissions import WorkspaceOwnerPermission
+from plandy.utils.openapi.parameters import WORKSPACE_SLUG_PARAMETER
 
 
 class WorkspaceInvitationsViewset(BaseViewSet):

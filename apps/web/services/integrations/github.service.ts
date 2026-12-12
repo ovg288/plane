@@ -1,5 +1,5 @@
-import { API_BASE_URL } from "@plane/constants";
-import type { IGithubRepoInfo, IGithubServiceImportFormData } from "@plane/types";
+import { API_BASE_URL } from "@plandy/constants";
+import type { IGithubRepoInfo, IGithubServiceImportFormData } from "@plandy/types";
 import { APIService } from "@/services/api.service";
 // helpers
 // types

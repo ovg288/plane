@@ -1,9 +1,9 @@
 import { Command } from "cmdk";
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { getFileURL } from "@plane/utils";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 // local imports

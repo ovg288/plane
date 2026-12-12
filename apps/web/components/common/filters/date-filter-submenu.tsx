@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
-// plane imports
+// plandy imports
 import {
   MenuCheckboxItem,
   MenuSubmenu,
   MenuSubmenuContent,
   MenuSubmenuTrigger,
-} from "@makeplane/propel/components/menu";
-import { isInDateFormat } from "@plane/utils";
+} from "@makeplandy/propel/components/menu";
+import { isInDateFormat } from "@plandy/utils";
 // local imports
 import { useDateFilterModal } from "./date-filter-modal-context";
 import { FilterSubmenuCount } from "./filter-submenu";

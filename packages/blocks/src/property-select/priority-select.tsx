@@ -1,7 +1,7 @@
-import { ISSUE_PRIORITIES } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+import { ISSUE_PRIORITIES } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 import { PriorityIcon } from "../icons/priority-icon";
-import type { TIssuePriorities } from "@plane/types";
+import type { TIssuePriorities } from "@plandy/types";
 import { Select } from "../select/select";
 import type { SelectTooltip, SelectVariant } from "../select/types";
 

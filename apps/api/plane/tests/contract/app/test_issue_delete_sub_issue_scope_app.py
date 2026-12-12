@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,8 +16,8 @@ import pytest
 from rest_framework import status
 from rest_framework.test import APIClient
 
-from plane.celery import app as celery_app
-from plane.db.models import Issue, Project, ProjectMember, State, User, WorkspaceMember
+from plandy.celery import app as celery_app
+from plandy.db.models import Issue, Project, ProjectMember, State, User, WorkspaceMember
 
 
 @pytest.fixture(autouse=True)
@@ -26,8 +26,8 @@ def _run_cascade_in_process():
     original = (celery_app.conf.task_always_eager, celery_app.conf.task_eager_propagates)
     celery_app.conf.task_always_eager, celery_app.conf.task_eager_propagates = True, True
     with (
-        mock.patch("plane.app.views.issue.base.issue_activity"),
-        mock.patch("plane.api.views.issue.issue_activity"),
+        mock.patch("plandy.app.views.issue.base.issue_activity"),
+        mock.patch("plandy.api.views.issue.issue_activity"),
     ):
         yield
     celery_app.conf.task_always_eager, celery_app.conf.task_eager_propagates = original
@@ -47,7 +47,7 @@ def state(project):
 
 def make_user(workspace, project, role):
     unique = uuid4().hex[:8]
-    user = User.objects.create(email=f"u-{unique}@plane.so", username=f"u_{unique}")
+    user = User.objects.create(email=f"u-{unique}@plandy.so", username=f"u_{unique}")
     WorkspaceMember.objects.create(workspace=workspace, member=user, role=15)
     ProjectMember.objects.create(project=project, member=user, workspace=workspace, role=role)
     return user

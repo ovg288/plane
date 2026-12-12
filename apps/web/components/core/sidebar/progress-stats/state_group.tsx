@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { StateGroupIcon } from "@plane/blocks/icons";
-import type { TStateGroups } from "@plane/types";
+// plandy imports
+import { StateGroupIcon } from "@plandy/blocks/icons";
+import type { TStateGroups } from "@plandy/types";
 // components
 import { SingleProgressStats } from "@/components/core/sidebar/single-progress-stats";
 

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,10 +15,10 @@ from drf_spectacular.extensions import OpenApiAuthenticationExtension
 class APIKeyAuthenticationExtension(OpenApiAuthenticationExtension):
     """
     OpenAPI authentication extension for
-    plane.api.middleware.api_authentication.APIKeyAuthentication
+    plandy.api.middleware.api_authentication.APIKeyAuthentication
     """
 
-    target_class = "plane.api.middleware.api_authentication.APIKeyAuthentication"
+    target_class = "plandy.api.middleware.api_authentication.APIKeyAuthentication"
     name = "ApiKeyAuthentication"
     priority = 1
 

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -7,8 +7,8 @@ from io import BytesIO
 import pytest
 from openpyxl import load_workbook
 
-from plane.utils.exporters.formatters import XLSXFormatter as SchemaXLSXFormatter
-from plane.utils.porters.formatters import XLSXFormatter as PorterXLSXFormatter
+from plandy.utils.exporters.formatters import XLSXFormatter as SchemaXLSXFormatter
+from plandy.utils.porters.formatters import XLSXFormatter as PorterXLSXFormatter
 
 # Characters that trigger formula evaluation in spreadsheet applications.
 # See: https://owasp.org/www-community/attacks/CSV_Injection

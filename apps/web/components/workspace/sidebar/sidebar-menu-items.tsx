@@ -1,18 +1,18 @@
 import React, { useMemo } from "react";
 import { observer } from "mobx-react";
-import { Collapsible } from "@makeplane/propel/components/collapsible";
-import { MoreHorizontalOutline } from "@makeplane/propel/icons";
-// plane imports
+import { Collapsible } from "@makeplandy/propel/components/collapsible";
+import { MoreHorizontalOutline } from "@makeplandy/propel/icons";
+// plandy imports
 import {
   WORKSPACE_SIDEBAR_DYNAMIC_NAVIGATION_ITEMS_LINKS,
   WORKSPACE_SIDEBAR_STATIC_NAVIGATION_ITEMS,
   WORKSPACE_SIDEBAR_STATIC_NAVIGATION_ITEMS_LINKS,
   WORKSPACE_SIDEBAR_STATIC_PINNED_NAVIGATION_ITEMS_LINKS,
-} from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
+} from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
 // components
-import { ListItem, ListItemLabel } from "@makeplane/propel/components/list";
-import { ListItemButton } from "@makeplane/propel/elements/list";
+import { ListItem, ListItemLabel } from "@makeplandy/propel/components/list";
+import { ListItemButton } from "@makeplandy/propel/elements/list";
 // store hooks
 import { useAppTheme } from "@/hooks/store/use-app-theme";
 import useLocalStorage from "@/hooks/use-local-storage";

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -16,12 +16,12 @@ from django.db.models import Q
 from django import apps
 
 # Module imports
-from plane.utils.html_processor import strip_tags
-from plane.utils.path_validator import sanitize_filename
-from plane.db.mixins import SoftDeletionManager, ChangeTrackerMixin
-from plane.utils.exception_logger import log_exception
+from plandy.utils.html_processor import strip_tags
+from plandy.utils.path_validator import sanitize_filename
+from plandy.db.mixins import SoftDeletionManager, ChangeTrackerMixin
+from plandy.utils.exception_logger import log_exception
 from .project import ProjectBaseModel
-from plane.utils.uuid import convert_uuid_to_integer
+from plandy.utils.uuid import convert_uuid_to_integer
 from .description import Description
 from .state import StateGroup
 
@@ -230,7 +230,7 @@ class Issue(ChangeTrackerMixin, ProjectBaseModel):
         if self.state is not None:
             return
         try:
-            from plane.db.models import State
+            from plandy.db.models import State
 
             default_state = State.objects.filter(~models.Q(is_triage=True), project=self.project, default=True).first()
             self.state = default_state or State.objects.filter(~models.Q(is_triage=True), project=self.project).first()

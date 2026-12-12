@@ -1,4 +1,4 @@
-import { Button } from "@makeplane/propel/elements/button";
+import { Button } from "@makeplandy/propel/elements/button";
 
 type Props = React.ComponentProps<"button"> & {
   label: React.ReactNode;

@@ -1,7 +1,7 @@
-// plane imports
-import { API_BASE_URL } from "@plane/constants";
-import type { TInboxIssue, TIssue, TInboxIssueWithPagination } from "@plane/types";
-import { EInboxIssueSource } from "@plane/types";
+// plandy imports
+import { API_BASE_URL } from "@plandy/constants";
+import type { TInboxIssue, TIssue, TInboxIssueWithPagination } from "@plandy/types";
+import { EInboxIssueSource } from "@plandy/types";
 // helpers
 // services
 import { APIService } from "@/services/api.service";

@@ -1,5 +1,5 @@
-// plane imports
-import { cn } from "@plane/utils";
+// plandy imports
+import { cn } from "@plandy/utils";
 // local imports
 import { SettingsDocsLink } from "./docs-link";
 

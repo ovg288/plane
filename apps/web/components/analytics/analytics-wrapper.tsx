@@ -1,7 +1,7 @@
 import React from "react";
-// plane package imports
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy package imports
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 
 type Props = {
   i18nTitle: string;

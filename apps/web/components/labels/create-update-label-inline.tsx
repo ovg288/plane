@@ -2,17 +2,17 @@ import React, { forwardRef, useEffect } from "react";
 import { observer } from "mobx-react";
 import type { SubmitHandler } from "react-hook-form";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { LabelsFilled } from "@makeplane/propel/icons";
-import { getRandomLabelColor, LABEL_COLOR_OPTIONS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { Popover, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { ColorSwatchPicker } from "@plane/blocks/common";
-import { setToast } from "@plane/blocks/toast";
-import type { IIssueLabel } from "@plane/types";
+// plandy imports
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { LabelsFilled } from "@makeplandy/propel/icons";
+import { getRandomLabelColor, LABEL_COLOR_OPTIONS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { Popover, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { ColorSwatchPicker } from "@plandy/blocks/common";
+import { setToast } from "@plandy/blocks/toast";
+import type { IIssueLabel } from "@plandy/types";
 
 // error codes
 const errorCodes = {

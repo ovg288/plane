@@ -1,17 +1,17 @@
 import { useMemo, useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-import { ImageOutline } from "@makeplane/propel/icons";
-// plane imports
-import { E_PASSWORD_STRENGTH } from "@plane/constants";
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { setToast } from "@plane/blocks/toast";
-import type { IUser } from "@plane/types";
-import { EOnboardingSteps } from "@plane/types";
-import { getFileURL, getPasswordStrength, validatePersonName } from "@plane/utils";
+import { ImageOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { E_PASSWORD_STRENGTH } from "@plandy/constants";
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUser } from "@plandy/types";
+import { EOnboardingSteps } from "@plandy/types";
+import { getFileURL, getPasswordStrength, validatePersonName } from "@plandy/utils";
 // components
 import { UserImageUploadModal } from "@/components/core/modals/user-image-upload-modal";
 // hooks
@@ -144,7 +144,7 @@ export const ProfileSetupStep = observer(function ProfileSetupStep({ handleStepC
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-10">
       {/* Header */}
-      <CommonOnboardingHeader title="Create your profile." description="This is how you will appear in Plane." />
+      <CommonOnboardingHeader title="Create your profile." description="This is how you will appear in Plandy." />
 
       {/* Profile Picture Section */}
       <Controller

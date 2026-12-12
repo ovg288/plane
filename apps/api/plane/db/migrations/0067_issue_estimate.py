@@ -5,7 +5,7 @@ from uuid import uuid4
 import django.db.models.deletion
 from django.conf import settings
 from django.db import migrations, models
-import plane.db.models.deploy_board
+import plandy.db.models.deploy_board
 
 
 def issue_estimate_point(apps, schema_editor):
@@ -157,7 +157,7 @@ class Migration(migrations.Migration):
                     "anchor",
                     models.CharField(
                         db_index=True,
-                        default=plane.db.models.deploy_board.get_anchor,
+                        default=plandy.db.models.deploy_board.get_anchor,
                         max_length=255,
                         unique=True,
                     ),

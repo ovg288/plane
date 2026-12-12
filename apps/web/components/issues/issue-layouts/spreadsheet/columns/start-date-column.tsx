@@ -1,11 +1,11 @@
 import React from "react";
 import { observer } from "mobx-react";
-import { StartDateOutline } from "@makeplane/propel/icons";
-import { DateSelect } from "@plane/blocks/property-select";
-import { useTranslation } from "@plane/i18n";
+import { StartDateOutline } from "@makeplandy/propel/icons";
+import { DateSelect } from "@plandy/blocks/property-select";
+import { useTranslation } from "@plandy/i18n";
 // types
-import type { TIssue } from "@plane/types";
-import { getDate, renderFormattedPayloadDate } from "@plane/utils";
+import type { TIssue } from "@plandy/types";
+import { getDate, renderFormattedPayloadDate } from "@plandy/utils";
 // hooks
 import { useUserProfile } from "@/hooks/store/user";
 
@@ -18,7 +18,7 @@ type Props = {
 
 export const SpreadsheetStartDateColumn = observer(function SpreadsheetStartDateColumn(props: Props) {
   const { issue, onChange, disabled, onClose } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { data: userProfile } = useUserProfile();

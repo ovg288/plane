@@ -2,19 +2,19 @@ import { useCallback, useRef, useState } from "react";
 import { isEmpty } from "lodash-es";
 import { observer } from "mobx-react";
 import { useTheme } from "next-themes";
-import { CompletedAtOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { useTranslation } from "@plane/i18n";
-import { PriorityIcon } from "@plane/blocks/icons";
-import { Tabs, TabsList, Tab, TabsPanel } from "@makeplane/propel/components/tabs";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TWorkItemFilterCondition } from "@plane/shared-state";
-import type { ICycle } from "@plane/types";
-import { EIssuesStoreType } from "@plane/types";
+import { CompletedAtOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { useTranslation } from "@plandy/i18n";
+import { PriorityIcon } from "@plandy/blocks/icons";
+import { Tabs, TabsList, Tab, TabsPanel } from "@makeplandy/propel/components/tabs";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TWorkItemFilterCondition } from "@plandy/shared-state";
+import type { ICycle } from "@plandy/types";
+import { EIssuesStoreType } from "@plandy/types";
 // ui
-import { Loader } from "@plane/blocks/skeleton";
-import { renderFormattedDate, renderFormattedDateWithoutYear, getFileURL } from "@plane/utils";
+import { Loader } from "@plandy/blocks/skeleton";
+import { renderFormattedDate, renderFormattedDateWithoutYear, getFileURL } from "@plandy/utils";
 // assets
 import darkAssigneeAsset from "@/app/assets/empty-state/active-cycle/assignee-dark.webp?url";
 import lightAssigneeAsset from "@/app/assets/empty-state/active-cycle/assignee-light.webp?url";
@@ -55,7 +55,7 @@ export const ActiveCycleStats = observer(function ActiveCycleStats(props: Active
   const [issuesLoaderElement, setIssueLoaderElement] = useState<HTMLDivElement | null>(null);
   // theme hook
   const { resolvedTheme } = useTheme();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const priorityResolvedPath = resolvedTheme === "light" ? lightPriorityAsset : darkPriorityAsset;

@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { CYCLE_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TCycleGroups } from "@plane/types";
+// plandy imports
+import { CYCLE_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TCycleGroups } from "@plandy/types";
 // components
 import { FilterSubmenu } from "@/components/common/filters/filter-submenu";
 
@@ -13,7 +13,7 @@ type Props = {
 
 export const FilterStatus = observer(function FilterStatus(props: Props) {
   const { appliedFilters, handleUpdate } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // derived values
   const options = CYCLE_STATUS.map((status) => ({ value: status.value, label: t(status.i18n_title) }));

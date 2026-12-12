@@ -3,15 +3,15 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Controller, useForm } from "react-hook-form";
 // icons
-import { TickCircleOutline } from "@makeplane/propel/icons";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { AnchorButton } from "@makeplane/propel/components/anchor-button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { setToast } from "@plane/blocks/toast";
+import { TickCircleOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { AnchorButton } from "@makeplandy/propel/components/anchor-button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { setToast } from "@plandy/blocks/toast";
 
-import { checkEmailValidity } from "@plane/utils";
+import { checkEmailValidity } from "@plandy/utils";
 // hooks
 import useTimer from "@/hooks/use-timer";
 // services
@@ -35,7 +35,7 @@ export const ForgotPasswordForm = observer(function ForgotPasswordForm() {
   // search params
   const searchParams = useSearchParams();
   const email = searchParams.get("email");
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // timer
   const { timer: resendTimerCode, setTimer: setResendCodeTimer } = useTimer(0);

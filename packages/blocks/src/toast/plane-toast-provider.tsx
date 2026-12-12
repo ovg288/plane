@@ -1,12 +1,12 @@
-import { Icon as PropelIcon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ToastProvider } from "@makeplane/propel/components/toast";
-import { CloseOutline } from "@makeplane/propel/icons";
+import { Icon as PropelIcon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ToastProvider } from "@makeplandy/propel/components/toast";
+import { CloseOutline } from "@makeplandy/propel/icons";
 import type { ReactNode } from "react";
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 import { toastManager } from "./toast-manager";
 
-export type PlaneToastProviderProps = {
+export type PlandyToastProviderProps = {
   children?: ReactNode;
 };
 
@@ -15,8 +15,8 @@ export type PlaneToastProviderProps = {
  * so the imperative `setToast` / `setPromiseToast` helpers reach it from anywhere. `ToastProvider`
  * renders the portal, viewport and toast list itself — nothing else needs mounting here.
  */
-export function PlaneToastProvider({ children }: PlaneToastProviderProps) {
-  // plane hooks
+export function PlandyToastProvider({ children }: PlandyToastProviderProps) {
+  // plandy hooks
   const { t } = useTranslation();
 
   return (
@@ -28,4 +28,4 @@ export function PlaneToastProvider({ children }: PlaneToastProviderProps) {
     </ToastProvider>
   );
 }
-PlaneToastProvider.displayName = "blocks.PlaneToastProvider";
+PlandyToastProvider.displayName = "blocks.PlandyToastProvider";

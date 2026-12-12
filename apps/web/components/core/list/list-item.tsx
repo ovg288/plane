@@ -1,9 +1,9 @@
 import React from "react";
 // ui
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { ControlLink, Row } from "@plane/blocks/layout";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { ControlLink, Row } from "@plandy/blocks/layout";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 // hooks
 import { useAppRouter } from "@/hooks/use-app-router";
 

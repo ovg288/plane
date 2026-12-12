@@ -1,8 +1,8 @@
 import { Effect } from "effect";
 import sharp from "sharp";
-import { getAllDocumentFormatsFromDocumentEditorBinaryData } from "@plane/editor/server";
+import { getAllDocumentFormatsFromDocumentEditorBinaryData } from "@plandy/editor/server";
 import type { PDFExportMetadata, TipTapDocument } from "@/lib/pdf";
-import { renderPlaneDocToPdfBuffer } from "@/lib/pdf";
+import { renderPlandyDocToPdfBuffer } from "@/lib/pdf";
 import { fetchPublicImage } from "@/lib/public-image-fetch";
 import { getPageService } from "@/services/page/handler";
 import type { TDocumentTypes } from "@/types";
@@ -271,7 +271,7 @@ export class PdfExportService extends Effect.Service<PdfExportService>()("PdfExp
 
         const pdfBuffer = yield* tryAsync(
           () =>
-            renderPlaneDocToPdfBuffer(contentJSON, {
+            renderPlandyDocToPdfBuffer(contentJSON, {
               title: options.title,
               author: options.author,
               subject: options.subject,

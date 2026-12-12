@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { INBOX_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TInboxIssueStatus } from "@plane/types";
+// plandy imports
+import { INBOX_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TInboxIssueStatus } from "@plandy/types";
 // components
 import { FilterSubmenu } from "@/components/common/filters/filter-submenu";
 // hooks

@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -23,24 +23,24 @@ from rest_framework.permissions import AllowAny
 
 # Module imports
 from .base import BaseAPIView
-from plane.license.api.permissions import InstanceAdminPermission
-from plane.license.api.serializers import (
+from plandy.license.api.permissions import InstanceAdminPermission
+from plandy.license.api.serializers import (
     InstanceAdminMeSerializer,
     InstanceAdminSerializer,
 )
-from plane.license.models import Instance, InstanceAdmin
-from plane.db.models import User, Profile
-from plane.utils.cache import cache_response, invalidate_cache
-from plane.authentication.utils.login import user_login
-from plane.authentication.utils.host import base_host, user_ip
-from plane.authentication.rate_limit import throttle_auth_redirect
-from plane.authentication.utils.password import is_password_strong
-from plane.authentication.adapter.error import (
+from plandy.license.models import Instance, InstanceAdmin
+from plandy.db.models import User, Profile
+from plandy.utils.cache import cache_response, invalidate_cache
+from plandy.authentication.utils.login import user_login
+from plandy.authentication.utils.host import base_host, user_ip
+from plandy.authentication.rate_limit import throttle_auth_redirect
+from plandy.authentication.utils.password import is_password_strong
+from plandy.authentication.adapter.error import (
     AUTHENTICATION_ERROR_CODES,
     AuthenticationException,
 )
-from plane.utils.ip_address import get_client_ip
-from plane.utils.path_validator import get_safe_redirect_url
+from plandy.utils.ip_address import get_client_ip
+from plandy.utils.path_validator import get_safe_redirect_url
 
 
 class InstanceAdminEndpoint(BaseAPIView):

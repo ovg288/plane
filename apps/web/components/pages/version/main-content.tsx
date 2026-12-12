@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-import { ShowOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Badge } from "@makeplane/propel/components/badge";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import { setToast } from "@plane/blocks/toast";
-import { useTranslation } from "@plane/i18n";
-import type { TPageVersion } from "@plane/types";
-import { renderFormattedDate, renderFormattedTime } from "@plane/utils";
+import { ShowOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Badge } from "@makeplandy/propel/components/badge";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import { setToast } from "@plandy/blocks/toast";
+import { useTranslation } from "@plandy/i18n";
+import type { TPageVersion } from "@plandy/types";
+import { renderFormattedDate, renderFormattedTime } from "@plandy/utils";
 // helpers
 import type { EPageStoreType } from "@/hooks/store";
 // local imports

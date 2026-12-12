@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import useSWR from "swr";
-import { Switch } from "@makeplane/propel/components/switch";
+import { Switch } from "@makeplandy/propel/components/switch";
 // assets
 import GoogleLogo from "@/app/assets/logos/google-logo.svg?url";
 // components
 import { AuthenticationMethodCard } from "@/components/authentication/authentication-method-card";
 import { PageWrapper } from "@/components/common/page-wrapper";
-import { Skeleton } from "@plane/blocks/skeleton";
-import { setPromiseToast } from "@plane/blocks/toast";
+import { Skeleton } from "@plandy/blocks/skeleton";
+import { setPromiseToast } from "@plandy/blocks/toast";
 // hooks
 import { useInstance } from "@/hooks/store";
 // types
@@ -63,7 +63,7 @@ const InstanceGoogleAuthenticationPage = observer(function InstanceGoogleAuthent
       customHeader={
         <AuthenticationMethodCard
           name="Google"
-          description="Allow members to login or sign up to plane with their Google
+          description="Allow members to login or sign up to plandy with their Google
             accounts."
           icon={<img src={GoogleLogo} height={24} width={24} alt="Google Logo" />}
           config={

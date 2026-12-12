@@ -1,9 +1,9 @@
 import React from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import type { TIssuePriorities, TIssueServiceType } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import type { TIssuePriorities, TIssueServiceType } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // components
 import { MemberSelect } from "@/components/dropdowns/member/member-select";
 import { PrioritySelect } from "@/components/dropdowns/priority/priority-select";

@@ -1,13 +1,13 @@
 import { observer } from "mobx-react";
 import Link from "next/link";
 // icons
-import { PreferencesOutline } from "@makeplane/propel/icons";
-// plane internal packages
-import { AnchorButton } from "@makeplane/propel/components/anchor-button";
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Switch } from "@makeplane/propel/components/switch";
-import type { TInstanceAuthenticationMethodKeys } from "@plane/types";
+import { PreferencesOutline } from "@makeplandy/propel/icons";
+// plandy internal packages
+import { AnchorButton } from "@makeplandy/propel/components/anchor-button";
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Switch } from "@makeplandy/propel/components/switch";
+import type { TInstanceAuthenticationMethodKeys } from "@plandy/types";
 // hooks
 import { useInstance } from "@/hooks/store";
 

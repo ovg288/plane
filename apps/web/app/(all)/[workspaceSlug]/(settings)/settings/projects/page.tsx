@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
 // assets
 import ProjectDarkEmptyState from "@/app/assets/empty-state/project-settings/no-projects-dark.png?url";
 import ProjectLightEmptyState from "@/app/assets/empty-state/project-settings/no-projects-light.png?url";
@@ -29,7 +29,7 @@ function ProjectSettingsPage() {
           variant="secondary"
           size="sm"
           stretch="auto"
-          render={<Link href="https://plane.so/" target="_blank" />}
+          render={<Link href="https://plandy.so/" target="_blank" />}
         >
           Learn more about projects
         </ButtonElement>

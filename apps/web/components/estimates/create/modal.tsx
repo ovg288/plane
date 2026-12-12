@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { EEstimateSystem, ESTIMATE_SYSTEMS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { ChevronLeftOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { IEstimateFormData, TEstimateSystemKeys, TEstimatePointsObject, TEstimateTypeError } from "@plane/types";
+// plandy imports
+import { EEstimateSystem, ESTIMATE_SYSTEMS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { ChevronLeftOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { IEstimateFormData, TEstimateSystemKeys, TEstimatePointsObject, TEstimateTypeError } from "@plandy/types";
 import {
   Dialog,
   DialogActions,
@@ -18,7 +18,7 @@ import {
   DialogMain,
   DialogProgression,
   DialogTitle,
-} from "@makeplane/propel/components/dialog";
+} from "@makeplandy/propel/components/dialog";
 // hooks
 import { useProjectEstimates } from "@/hooks/store/estimates";
 // local imports

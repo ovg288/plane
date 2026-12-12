@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-// plane imports
-import type { IIssueDisplayProperties } from "@plane/types";
+// plandy imports
+import type { IIssueDisplayProperties } from "@plandy/types";
 
 interface IWithDisplayPropertiesHOC {
   displayProperties: IIssueDisplayProperties;

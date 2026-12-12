@@ -1,10 +1,10 @@
 import { useCallback, useRef } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import type { EditorRefApi } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import type { EditorRefApi } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
 import {
   Dialog,
   DialogActions,
@@ -14,20 +14,20 @@ import {
   DialogMain,
   DialogTitle,
   DialogToolbar,
-} from "@makeplane/propel/components/dialog";
-import { ChevronLeftOutline, ChevronRightOutline, CopyOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import type { TDescriptionVersion } from "@plane/types";
-import { Loader } from "@plane/blocks/skeleton";
-import { calculateTimeAgo, cn, getFileURL } from "@plane/utils";
+} from "@makeplandy/propel/components/dialog";
+import { ChevronLeftOutline, ChevronRightOutline, CopyOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import type { TDescriptionVersion } from "@plandy/types";
+import { Loader } from "@plandy/blocks/skeleton";
+import { calculateTimeAgo, cn, getFileURL } from "@plandy/utils";
 // components
 import { RichTextEditor } from "@/components/editor/rich-text";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { useWorkspace } from "@/hooks/store/use-workspace";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
 
 type Props = {
   activeVersionDescription: string | undefined;

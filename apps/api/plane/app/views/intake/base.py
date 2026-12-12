@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -20,8 +20,8 @@ from rest_framework.response import Response
 
 # Module imports
 from ..base import BaseViewSet
-from plane.app.permissions import allow_permission, ROLE
-from plane.db.models import (
+from plandy.app.permissions import allow_permission, ROLE
+from plandy.db.models import (
     Intake,
     IntakeIssue,
     Issue,
@@ -35,7 +35,7 @@ from plane.db.models import (
     IssueDescriptionVersion,
     WorkspaceMember,
 )
-from plane.app.serializers import (
+from plandy.app.serializers import (
     IssueCreateSerializer,
     IssueDetailSerializer,
     IntakeSerializer,
@@ -43,16 +43,16 @@ from plane.app.serializers import (
     IntakeIssueDetailSerializer,
     IssueDescriptionVersionDetailSerializer,
 )
-from plane.utils.issue_filters import issue_filters
-from plane.utils.order_queryset import INTAKE_ISSUE_ORDER_BY_ALLOWLIST, sanitize_order_by
-from plane.bgtasks.issue_activities_task import issue_activity
-from plane.bgtasks.issue_description_version_task import issue_description_version_task
-from plane.app.views.base import BaseAPIView
-from plane.utils.timezone_converter import user_timezone_converter
-from plane.utils.global_paginator import paginate
-from plane.utils.host import base_host
-from plane.utils.serializers import writable_data
-from plane.db.models.intake import SourceType
+from plandy.utils.issue_filters import issue_filters
+from plandy.utils.order_queryset import INTAKE_ISSUE_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.bgtasks.issue_activities_task import issue_activity
+from plandy.bgtasks.issue_description_version_task import issue_description_version_task
+from plandy.app.views.base import BaseAPIView
+from plandy.utils.timezone_converter import user_timezone_converter
+from plandy.utils.global_paginator import paginate
+from plandy.utils.host import base_host
+from plandy.utils.serializers import writable_data
+from plandy.db.models.intake import SourceType
 
 
 class IntakeViewSet(BaseViewSet):

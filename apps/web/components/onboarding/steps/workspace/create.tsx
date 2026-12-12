@@ -1,17 +1,17 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
-import { ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Toggle } from "@makeplane/propel/components/toggle";
-import { TickCircleOutline } from "@makeplane/propel/icons";
-import { setToast } from "@plane/blocks/toast";
-import type { IUser, IWorkspace } from "@plane/types";
-import { validateWorkspaceName, validateSlug } from "@plane/utils";
+// plandy imports
+import { ORGANIZATION_SIZE, RESTRICTED_URLS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Toggle } from "@makeplandy/propel/components/toggle";
+import { TickCircleOutline } from "@makeplandy/propel/icons";
+import { setToast } from "@plandy/blocks/toast";
+import type { IUser, IWorkspace } from "@plandy/types";
+import { validateWorkspaceName, validateSlug } from "@plandy/utils";
 // hooks
 import { useInstance } from "@/hooks/store/use-instance";
 import { useWorkspace } from "@/hooks/store/use-workspace";
@@ -39,7 +39,7 @@ export const WorkspaceCreateStep = observer(function WorkspaceCreateStep({
   // states
   const [slugError, setSlugError] = useState(false);
   const [invalidSlug, setInvalidSlug] = useState(false);
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { config } = useInstance();

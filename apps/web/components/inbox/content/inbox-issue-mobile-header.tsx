@@ -12,15 +12,15 @@ import {
   MoreHorizontalOutline,
   NewTabOutline,
   TickCircleFilled,
-} from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import type { TNameDescriptionLoader } from "@plane/types";
+} from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import type { TNameDescriptionLoader } from "@plandy/types";
 
-import { Header, EHeaderVariant } from "@plane/blocks/layout";
-import { cn, findHowManyDaysLeft, generateWorkItemLink } from "@plane/utils";
+import { Header, EHeaderVariant } from "@plandy/blocks/layout";
+import { cn, findHowManyDaysLeft, generateWorkItemLink } from "@plandy/utils";
 // components
 import { NameDescriptionUpdateStatus } from "@/components/issues/issue-update-status";
 // hooks

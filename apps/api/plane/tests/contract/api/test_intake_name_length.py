@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,7 +13,7 @@ from unittest import mock
 import pytest
 from rest_framework import status
 
-from plane.db.models import Intake, Issue, Project, ProjectMember
+from plandy.db.models import Intake, Issue, Project, ProjectMember
 
 
 @pytest.fixture
@@ -39,7 +39,7 @@ def test_name_over_limit_is_400(api_key_client, workspace, project):
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.api.views.intake.issue_activity")
+@mock.patch("plandy.api.views.intake.issue_activity")
 def test_name_at_limit_is_created(activity, api_key_client, workspace, project):
     response = api_key_client.post(url(workspace, project), {"issue": {"name": "x" * 255}}, format="json")
 

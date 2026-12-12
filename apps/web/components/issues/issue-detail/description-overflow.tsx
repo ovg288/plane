@@ -1,8 +1,8 @@
 import { useEffect, useId, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 
 const TRANSITION_MS = 300;
 

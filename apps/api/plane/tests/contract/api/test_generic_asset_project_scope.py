@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -23,7 +23,7 @@ from uuid import uuid4
 import pytest
 from rest_framework import status
 
-from plane.db.models import (
+from plandy.db.models import (
     FileAsset,
     Project,
     ProjectMember,
@@ -32,7 +32,7 @@ from plane.db.models import (
     WorkspaceMember,
 )
 
-S3_STORAGE_PATH = "plane.api.views.asset.S3Storage"
+S3_STORAGE_PATH = "plandy.api.views.asset.S3Storage"
 
 
 def asset_detail_url(slug, asset_id):
@@ -46,7 +46,7 @@ def asset_list_url(slug):
 def _user(prefix):
     unique_id = uuid4().hex[:8]
     user = User.objects.create(
-        email=f"{prefix}-{unique_id}@plane.so",
+        email=f"{prefix}-{unique_id}@plandy.so",
         username=f"{prefix}_{unique_id}",
         first_name=prefix.capitalize(),
         last_name="User",

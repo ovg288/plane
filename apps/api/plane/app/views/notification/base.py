@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -10,11 +10,11 @@ from django.utils import timezone
 from rest_framework import status
 from rest_framework.response import Response
 
-from plane.app.serializers import (
+from plandy.app.serializers import (
     NotificationSerializer,
     UserNotificationPreferenceSerializer,
 )
-from plane.db.models import (
+from plandy.db.models import (
     Issue,
     IssueAssignee,
     IssueSubscriber,
@@ -22,9 +22,9 @@ from plane.db.models import (
     UserNotificationPreference,
     WorkspaceMember,
 )
-from plane.utils.paginator import BasePaginator
-from plane.utils.order_queryset import NOTIFICATION_ORDER_BY_ALLOWLIST, sanitize_order_by
-from plane.app.permissions import allow_permission, ROLE
+from plandy.utils.paginator import BasePaginator
+from plandy.utils.order_queryset import NOTIFICATION_ORDER_BY_ALLOWLIST, sanitize_order_by
+from plandy.app.permissions import allow_permission, ROLE
 
 # Module imports
 from ..base import BaseAPIView, BaseViewSet

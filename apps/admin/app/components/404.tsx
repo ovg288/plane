@@ -1,7 +1,7 @@
 import { Link } from "react-router";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { EmptyStateDetailed } from "@plane/blocks/empty-state";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { EmptyStateDetailed } from "@plandy/blocks/empty-state";
 
 function PageNotFound() {
   return (

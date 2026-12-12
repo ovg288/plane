@@ -1,10 +1,10 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
 """Regression tests for the ``expand`` query parameter.
 
-See https://github.com/makeplane/plane/issues/4639 -- ``?expand=updated_by``
+See https://github.com/makeplandy/plandy/issues/4639 -- ``?expand=updated_by``
 returned the bare UUID instead of a user object, and once the key was added to
 the mapper it returned an empty object for the (very common) case of a record
 that has never been updated.
@@ -14,11 +14,11 @@ from uuid import uuid4
 
 import pytest
 
-from plane.api.serializers import ModuleLiteSerializer, ProjectSerializer
-from plane.app.serializers import IssueSerializer as AppIssueSerializer
-from plane.app.serializers.base import get_expansion_mapper
-from plane.app.serializers.project import ProjectListSerializer
-from plane.db.models import Issue, Module, ModuleMember, Project, User, Workspace
+from plandy.api.serializers import ModuleLiteSerializer, ProjectSerializer
+from plandy.app.serializers import IssueSerializer as AppIssueSerializer
+from plandy.app.serializers.base import get_expansion_mapper
+from plandy.app.serializers.project import ProjectListSerializer
+from plandy.db.models import Issue, Module, ModuleMember, Project, User, Workspace
 
 # The three fields from the request in issue #4639.
 AUDIT_EXPANDS = ["created_by", "updated_by", "project_lead"]
@@ -27,7 +27,7 @@ AUDIT_EXPANDS = ["created_by", "updated_by", "project_lead"]
 def build_user():
     return User(
         id=uuid4(),
-        email="ada@plane.so",
+        email="ada@plandy.so",
         first_name="Ada",
         last_name="Lovelace",
         display_name="ada",
@@ -47,7 +47,7 @@ def build_project(**kwargs):
 
 @pytest.mark.unit
 class TestPublicAPIExpand:
-    """``/api/v1/`` -- plane.api.serializers.base.BaseSerializer."""
+    """``/api/v1/`` -- plandy.api.serializers.base.BaseSerializer."""
 
     def test_updated_by_expands_to_a_user_object(self):
         """The original report: updated_by came back as a bare UUID."""
@@ -100,7 +100,7 @@ class TestPublicAPIExpand:
         guessed from the already-serialized value, so this pins that to-many
         expansion keeps working.
         """
-        user = User.objects.create(email="member@plane.so", display_name="member")
+        user = User.objects.create(email="member@plandy.so", display_name="member")
         workspace = Workspace.objects.create(name="Test Workspace", slug="test-workspace", owner=user)
         project = Project.objects.create(name="Test Project", identifier="TEST", workspace=workspace)
         module = Module.objects.create(name="Test Module", project=project, workspace=workspace)
@@ -127,7 +127,7 @@ class TestPublicAPIExpand:
 
 @pytest.mark.unit
 class TestAppAPIExpand:
-    """``/api/`` (internal) -- plane.app.serializers.base.DynamicBaseSerializer."""
+    """``/api/`` (internal) -- plandy.app.serializers.base.DynamicBaseSerializer."""
 
     def build_issue(self, created_by, updated_by):
         workspace = Workspace(id=uuid4(), name="Test Workspace", slug="test-workspace")

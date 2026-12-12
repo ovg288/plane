@@ -1,9 +1,9 @@
 import { observer } from "mobx-react";
-import { CloseCircleOutline } from "@makeplane/propel/icons";
-// plane constants
-import { FREE_PLAN_UPGRADE_FEATURES } from "@plane/constants";
+import { CloseCircleOutline } from "@makeplandy/propel/icons";
+// plandy constants
+import { FREE_PLAN_UPGRADE_FEATURES } from "@plandy/constants";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type FreePlanCardProps = {
   isOnFreePlan: boolean;

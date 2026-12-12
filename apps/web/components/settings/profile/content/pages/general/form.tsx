@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { observer } from "mobx-react";
 import { Controller, useForm } from "react-hook-form";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { InputField } from "@makeplane/propel/components/input-field";
-import { useTranslation } from "@plane/i18n";
-import { Button } from "@makeplane/propel/components/button";
-import { setPromiseToast, setToast } from "@plane/blocks/toast";
-import { EFileAssetType } from "@plane/types";
-import type { IUser, TUserProfile } from "@plane/types";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { InputField } from "@makeplandy/propel/components/input-field";
+import { useTranslation } from "@plandy/i18n";
+import { Button } from "@makeplandy/propel/components/button";
+import { setPromiseToast, setToast } from "@plandy/blocks/toast";
+import { EFileAssetType } from "@plandy/types";
+import type { IUser, TUserProfile } from "@plandy/types";
 
-import { getFileURL } from "@plane/utils";
+import { getFileURL } from "@plandy/utils";
 // components
 import { DeactivateAccountModal } from "@/components/account/deactivate-account-modal";
 import { ImagePickerPopover } from "@/components/core/image-picker-popover";
@@ -24,7 +24,7 @@ import { handleCoverImageChange } from "@/helpers/cover-image.helper";
 import { useInstance } from "@/hooks/store/use-instance";
 import { useUser, useUserProfile } from "@/hooks/store/user";
 // utils
-import { validatePersonName, validateOptionalPersonName, validateDisplayName } from "@plane/utils";
+import { validatePersonName, validateOptionalPersonName, validateDisplayName } from "@plandy/utils";
 
 type TUserProfileForm = {
   avatar_url: string;

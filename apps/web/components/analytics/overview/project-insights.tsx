@@ -2,22 +2,22 @@ import { lazy, Suspense } from "react";
 import { observer } from "mobx-react";
 import { useParams } from "next/navigation";
 import useSWR from "swr";
-// plane package imports
-import { useTranslation } from "@plane/i18n";
-import { EmptyStateCompact } from "@plane/blocks/empty-state";
-import type { TChartData } from "@plane/types";
-import { cn } from "@plane/utils";
+// plandy package imports
+import { useTranslation } from "@plandy/i18n";
+import { EmptyStateCompact } from "@plandy/blocks/empty-state";
+import type { TChartData } from "@plandy/types";
+import { cn } from "@plandy/utils";
 // hooks
 import { useAnalytics } from "@/hooks/store/use-analytics";
 // services
 import { AnalyticsService } from "@/services/analytics.service";
-// plane web components
+// plandy web components
 import AnalyticsSectionWrapper from "../analytics-section-wrapper";
 import { ANALYTICS_CHART_HEIGHT_CLASSNAME } from "../constants";
 import { ProjectInsightsLoader } from "../loaders";
 
 const RadarChart = lazy(function RadarChart() {
-  return import("@plane/blocks/charts/radar-chart").then((mod) => ({
+  return import("@plandy/blocks/charts/radar-chart").then((mod) => ({
     default: mod.RadarChart,
   }));
 });

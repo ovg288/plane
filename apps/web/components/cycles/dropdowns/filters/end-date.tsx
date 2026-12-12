@@ -1,6 +1,6 @@
 import { observer } from "mobx-react";
-// plane imports
-import { DATE_AFTER_FILTER_OPTIONS } from "@plane/constants";
+// plandy imports
+import { DATE_AFTER_FILTER_OPTIONS } from "@plandy/constants";
 // components
 import { DateFilterSubmenu, isCustomDateFilterValue } from "@/components/common/filters/date-filter-submenu";
 

@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-import { CircleOutline } from "@makeplane/propel/icons";
+import { CircleOutline } from "@makeplandy/propel/icons";
 // types
-import type { TIssueGroupByOptions } from "@plane/types";
+import type { TIssueGroupByOptions } from "@plandy/types";
 
 interface IHeaderGroupByCard {
   groupBy: TIssueGroupByOptions | undefined;

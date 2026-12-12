@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -22,18 +22,18 @@ from django.utils.http import urlsafe_base64_decode, urlsafe_base64_encode
 from django.views import View
 
 # Module imports
-from plane.bgtasks.forgot_password_task import forgot_password
-from plane.license.models import Instance, InstanceAdmin
-from plane.db.models import User
-from plane.license.utils.instance_value import get_configuration_value
-from plane.authentication.utils.host import base_host
-from plane.authentication.utils.account_claim import end_unverified_access
-from plane.authentication.utils.password import is_password_strong
-from plane.authentication.adapter.error import (
+from plandy.bgtasks.forgot_password_task import forgot_password
+from plandy.license.models import Instance, InstanceAdmin
+from plandy.db.models import User
+from plandy.license.utils.instance_value import get_configuration_value
+from plandy.authentication.utils.host import base_host
+from plandy.authentication.utils.account_claim import end_unverified_access
+from plandy.authentication.utils.password import is_password_strong
+from plandy.authentication.adapter.error import (
     AuthenticationException,
     AUTHENTICATION_ERROR_CODES,
 )
-from plane.authentication.rate_limit import AuthenticationThrottle, throttle_auth_redirect
+from plandy.authentication.rate_limit import AuthenticationThrottle, throttle_auth_redirect
 
 
 def generate_password_token(user):

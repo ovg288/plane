@@ -1,12 +1,12 @@
 import { observer } from "mobx-react";
-// plane imports
-import { CircularProgress } from "@makeplane/propel/components/circular-progress";
-import { Popover, PopoverContent, PopoverTrigger } from "@makeplane/propel/components/popover";
-import { SegmentedProgress } from "@plane/blocks/progress";
-import { STATE_GROUPS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import type { TIssueServiceType, TStateGroups } from "@plane/types";
-import { EIssueServiceType } from "@plane/types";
+// plandy imports
+import { CircularProgress } from "@makeplandy/propel/components/circular-progress";
+import { Popover, PopoverContent, PopoverTrigger } from "@makeplandy/propel/components/popover";
+import { SegmentedProgress } from "@plandy/blocks/progress";
+import { STATE_GROUPS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import type { TIssueServiceType, TStateGroups } from "@plandy/types";
+import { EIssueServiceType } from "@plandy/types";
 // hooks
 import { useIssueDetail } from "@/hooks/store/use-issue-detail";
 

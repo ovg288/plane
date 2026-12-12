@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -13,7 +13,7 @@ from unittest import mock
 import pytest
 from rest_framework import status
 
-from plane.db.models import Issue, Module, ModuleIssue, Project, ProjectMember, State
+from plandy.db.models import Issue, Module, ModuleIssue, Project, ProjectMember, State
 
 
 @pytest.fixture
@@ -32,7 +32,7 @@ def url(workspace, project, module, issue):
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.app.views.module.issue.issue_activity")
+@mock.patch("plandy.app.views.module.issue.issue_activity")
 def test_delete_missing_link_is_noop(activity, session_client, workspace, setup):
     project, issue, module = setup
 
@@ -44,7 +44,7 @@ def test_delete_missing_link_is_noop(activity, session_client, workspace, setup)
 
 @pytest.mark.contract
 @pytest.mark.django_db
-@mock.patch("plane.app.views.module.issue.issue_activity")
+@mock.patch("plandy.app.views.module.issue.issue_activity")
 def test_delete_existing_link(activity, session_client, workspace, setup):
     project, issue, module = setup
     ModuleIssue.objects.create(module=module, issue=issue, project=project, workspace=workspace)

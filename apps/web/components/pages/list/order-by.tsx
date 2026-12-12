@@ -1,10 +1,10 @@
-// plane imports
-import { useTranslation } from "@plane/i18n";
-import { Button as ButtonElement } from "@makeplane/propel/elements/button";
-import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplane/propel/components/menu";
+// plandy imports
+import { useTranslation } from "@plandy/i18n";
+import { Button as ButtonElement } from "@makeplandy/propel/elements/button";
+import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@makeplandy/propel/components/menu";
 // types
-import type { TPageFiltersSortBy, TPageFiltersSortKey } from "@plane/types";
-import { SortDescendingOutline, SortAscendingOutline } from "@makeplane/propel/icons";
+import type { TPageFiltersSortBy, TPageFiltersSortKey } from "@plandy/types";
+import { SortDescendingOutline, SortAscendingOutline } from "@makeplandy/propel/icons";
 
 type Props = {
   onChange: (value: { key?: TPageFiltersSortKey; order?: TPageFiltersSortBy }) => void;
@@ -23,7 +23,7 @@ const PAGE_SORTING_KEY_OPTIONS: {
 
 export function PageOrderByDropdown(props: Props) {
   const { onChange, sortBy, sortKey } = props;
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
 
   const orderByDetails = PAGE_SORTING_KEY_OPTIONS.find((option) => sortKey === option.key);

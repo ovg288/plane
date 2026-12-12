@@ -1,4 +1,4 @@
-// plane web imports
+// plandy web imports
 import { PAGE_NAVIGATION_PANE_TABS_LIST } from "@/components/pages/navigation-pane/tab-panels";
 
 export * from "./root";

@@ -1,7 +1,7 @@
 import React from "react";
-import { ListItem } from "@makeplane/propel/components/list";
+import { ListItem } from "@makeplandy/propel/components/list";
 // helpers
-import { cn } from "@plane/utils";
+import { cn } from "@plandy/utils";
 
 type Props = {
   children: React.ReactNode;

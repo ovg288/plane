@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -9,8 +9,8 @@ import pytz
 from django.db import models
 
 # Module imports
-from plane.db.mixins import ChangeTrackerMixin
-from plane.db.models.project import Project, ProjectBaseModel
+from plandy.db.mixins import ChangeTrackerMixin
+from plandy.db.models.project import Project, ProjectBaseModel
 
 
 class Intake(ProjectBaseModel):
@@ -102,8 +102,8 @@ class IntakeIssue(ChangeTrackerMixin, ProjectBaseModel):
         # that day in the project's timezone. Project.save() re-times it if the
         # project timezone later changes.
         if self.snoozed_till and (self._state.adding or self.has_changed("snoozed_till")):
-            # Inline import: timezone_converter imports plane.db.models.
-            from plane.utils.timezone_converter import project_day_start
+            # Inline import: timezone_converter imports plandy.db.models.
+            from plandy.utils.timezone_converter import project_day_start
 
             project_tz = pytz.timezone(Project.objects.values_list("timezone", flat=True).get(id=self.project_id))
             self.snoozed_till = project_day_start(self.snoozed_till.astimezone(project_tz).date(), project_tz)

@@ -1,7 +1,7 @@
 import { useId } from "react";
 import type { ReactNode } from "react";
-import { DropdownOutline } from "@makeplane/propel/icons";
-import { cn } from "@plane/utils";
+import { DropdownOutline } from "@makeplandy/propel/icons";
+import { cn } from "@plandy/utils";
 
 export type EntityDetailWidgetSectionProps = {
   title: string;

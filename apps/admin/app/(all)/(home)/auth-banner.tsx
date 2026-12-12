@@ -1,6 +1,6 @@
-// plane constants
-import type { TAdminAuthErrorInfo } from "@plane/constants";
-import { Banner } from "@makeplane/propel/components/banner";
+// plandy constants
+import type { TAdminAuthErrorInfo } from "@plandy/constants";
+import { Banner } from "@makeplandy/propel/components/banner";
 
 type TAuthBanner = {
   bannerData: TAdminAuthErrorInfo | undefined;

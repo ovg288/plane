@@ -2,13 +2,13 @@ import { useState } from "react";
 import { observer } from "mobx-react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
-// plane imports
-import { Icon } from "@makeplane/propel/components/icon";
-import { IconButton } from "@makeplane/propel/components/icon-button";
-import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplane/propel/components/menu";
-import { DeleteOutline, EditOutline, MoreHorizontalOutline } from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import { truncateText } from "@plane/utils";
+// plandy imports
+import { Icon } from "@makeplandy/propel/components/icon";
+import { IconButton } from "@makeplandy/propel/components/icon-button";
+import { Menu, MenuContent, MenuItem, MenuTrigger } from "@makeplandy/propel/components/menu";
+import { DeleteOutline, EditOutline, MoreHorizontalOutline } from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import { truncateText } from "@plandy/utils";
 // hooks
 import { useGlobalView } from "@/hooks/store/use-global-view";
 // local imports
@@ -24,7 +24,7 @@ export const GlobalViewListItem = observer(function GlobalViewListItem(props: Pr
   const [deleteViewModal, setDeleteViewModal] = useState(false);
   // router
   const { workspaceSlug } = useParams();
-  // plane hooks
+  // plandy hooks
   const { t } = useTranslation();
   // store hooks
   const { getViewDetailsById } = useGlobalView();

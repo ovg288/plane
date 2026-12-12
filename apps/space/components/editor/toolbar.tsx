@@ -1,18 +1,18 @@
 import React, { useEffect, useState, useCallback } from "react";
-// plane imports
-import { Button } from "@makeplane/propel/components/button";
-import { Icon } from "@makeplane/propel/components/icon";
+// plandy imports
+import { Button } from "@makeplandy/propel/components/button";
+import { Icon } from "@makeplandy/propel/components/icon";
 import {
   Toolbar,
   ToolbarButton,
   ToolbarGroup,
   ToolbarSeparator,
   ToolbarToggle,
-} from "@makeplane/propel/components/toolbar";
-import { Tooltip, TooltipProvider } from "@makeplane/propel/components/tooltip";
-import { TOOLBAR_ITEMS } from "@plane/editor";
-import type { ToolbarMenuItem, EditorRefApi } from "@plane/editor";
-import { useTranslation } from "@plane/i18n";
+} from "@makeplandy/propel/components/toolbar";
+import { Tooltip, TooltipProvider } from "@makeplandy/propel/components/tooltip";
+import { TOOLBAR_ITEMS } from "@plandy/editor";
+import type { ToolbarMenuItem, EditorRefApi } from "@plandy/editor";
+import { useTranslation } from "@plandy/i18n";
 
 type Props = {
   executeCommand: (item: ToolbarMenuItem) => void;

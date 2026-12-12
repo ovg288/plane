@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState } from "react";
 import { observer } from "mobx-react";
-// plane imports
-import { setToast } from "@plane/blocks/toast";
-import type { IWorkspaceMemberInvitation, TOnboardingStep, TOnboardingSteps, TUserProfile } from "@plane/types";
-import { EOnboardingSteps } from "@plane/types";
+// plandy imports
+import { setToast } from "@plandy/blocks/toast";
+import type { IWorkspaceMemberInvitation, TOnboardingStep, TOnboardingSteps, TUserProfile } from "@plandy/types";
+import { EOnboardingSteps } from "@plandy/types";
 // hooks
 import { useInstance } from "@/hooks/store/use-instance";
 import { useWorkspace } from "@/hooks/store/use-workspace";

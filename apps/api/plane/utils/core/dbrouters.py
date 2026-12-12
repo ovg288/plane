@@ -1,4 +1,4 @@
-# Copyright (c) 2023-present Plane Software, Inc. and contributors
+# Copyright (c) 2023-present Plandy Software, Inc. and contributors
 # SPDX-License-Identifier: AGPL-3.0-only
 # See the LICENSE file for details.
 
@@ -15,7 +15,7 @@ from django.db import models
 
 from .request_scope import should_use_read_replica
 
-logger = logging.getLogger("plane.db")
+logger = logging.getLogger("plandy.db")
 
 
 class ReadReplicaRouter:

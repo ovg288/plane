@@ -1,5 +1,5 @@
-import { Loader } from "@plane/blocks/skeleton";
-import { cn } from "@plane/utils";
+import { Loader } from "@plandy/blocks/skeleton";
+import { cn } from "@plandy/utils";
 // local imports
 import { ANALYTICS_CHART_HEIGHT_CLASSNAME } from "./constants";
 

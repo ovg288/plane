@@ -11,10 +11,10 @@ import type {
   TIssueKanbanFilters,
   TIssueGroupByOptions,
   TIssueOrderByOptions,
-} from "@plane/types";
+} from "@plandy/types";
 // constants
-import { ContentWrapper } from "@plane/blocks/layout";
-import { cn } from "@plane/utils";
+import { ContentWrapper } from "@plandy/blocks/layout";
+import { cn } from "@plandy/utils";
 // components
 import RenderIfVisible from "@/components/core/render-if-visible-HOC";
 import { KanbanColumnLoader } from "@/components/ui/loader/layouts/kanban-layout-loader";

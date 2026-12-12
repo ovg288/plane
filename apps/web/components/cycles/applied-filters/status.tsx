@@ -1,8 +1,8 @@
 import { observer } from "mobx-react";
-// plane imports
-import { CYCLE_STATUS } from "@plane/constants";
-import { useTranslation } from "@plane/i18n";
-import { cn } from "@plane/utils";
+// plandy imports
+import { CYCLE_STATUS } from "@plandy/constants";
+import { useTranslation } from "@plandy/i18n";
+import { cn } from "@plandy/utils";
 import { RemovableChip } from "@/components/common/removable-chip";
 
 type Props = {

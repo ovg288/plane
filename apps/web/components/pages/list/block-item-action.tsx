@@ -1,15 +1,15 @@
 import { observer } from "mobx-react";
-import { GlobeOutline, InfoOutline, LockOutline } from "@makeplane/propel/icons";
-// plane imports
-import { Avatar } from "@makeplane/propel/components/avatar";
-import { Icon } from "@makeplane/propel/components/icon";
-import { Tooltip } from "@makeplane/propel/components/tooltip";
-import { FavoriteStar } from "@plane/blocks/common";
-import { renderFormattedDate, getFileURL } from "@plane/utils";
+import { GlobeOutline, InfoOutline, LockOutline } from "@makeplandy/propel/icons";
+// plandy imports
+import { Avatar } from "@makeplandy/propel/components/avatar";
+import { Icon } from "@makeplandy/propel/components/icon";
+import { Tooltip } from "@makeplandy/propel/components/tooltip";
+import { FavoriteStar } from "@plandy/blocks/common";
+import { renderFormattedDate, getFileURL } from "@plandy/utils";
 // hooks
 import { useMember } from "@/hooks/store/use-member";
 import { usePageOperations } from "@/hooks/use-page-operations";
-// plane web hooks
+// plandy web hooks
 import type { EPageStoreType } from "@/hooks/store";
 // store
 import type { TPageInstance } from "@/store/pages/base-page";

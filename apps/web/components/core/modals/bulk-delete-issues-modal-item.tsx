@@ -1,7 +1,7 @@
 import { observer } from "mobx-react";
-// plane imports
-import { ComboboxItem } from "@makeplane/propel/components/combobox";
-import type { ISearchIssueResponse } from "@plane/types";
+// plandy imports
+import { ComboboxItem } from "@makeplandy/propel/components/combobox";
+import type { ISearchIssueResponse } from "@plandy/types";
 // components
 import { IssueIdentifier } from "@/components/issues/issue-detail/issue-identifier";
 

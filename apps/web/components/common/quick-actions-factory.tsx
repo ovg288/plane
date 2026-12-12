@@ -5,9 +5,9 @@ import {
   LinkOutline,
   NewTabOutline,
   RestoreOutline,
-} from "@makeplane/propel/icons";
-import { useTranslation } from "@plane/i18n";
-import type { TContextMenuItem } from "@plane/blocks/context-menu";
+} from "@makeplandy/propel/icons";
+import { useTranslation } from "@plandy/i18n";
+import type { TContextMenuItem } from "@plandy/blocks/context-menu";
 
 /**
  * Unified factory for creating menu items across all entities (cycles, modules, views, epics)

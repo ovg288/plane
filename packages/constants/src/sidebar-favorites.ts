@@ -1,4 +1,4 @@
-import type { IFavorite } from "@plane/types";
+import type { IFavorite } from "@plandy/types";
 
 export const FAVORITE_ITEM_LINKS: {
   [key: string]: {

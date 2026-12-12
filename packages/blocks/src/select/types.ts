@@ -1,9 +1,9 @@
 import type { KeyboardEvent, ReactElement, ReactNode } from "react";
-import type { ComboboxContentSizing } from "@makeplane/propel/components/combobox";
-import type { ComboboxSize } from "@makeplane/propel/elements/combobox";
+import type { ComboboxContentSizing } from "@makeplandy/propel/components/combobox";
+import type { ComboboxSize } from "@makeplandy/propel/elements/combobox";
 import type { PillButtonSize } from "../pill-button/helper";
 import type { IconElement } from "../types/icon";
-import type { TPaginatedResponse } from "@plane/types";
+import type { TPaginatedResponse } from "@plandy/types";
 
 /** Trigger chrome variants. */
 export type SelectTriggerVariant =
@@ -344,7 +344,7 @@ export type SelectTriggerProps<T> = {
   /**
    * The single source of chrome. `pill-{size}` composes Propel's `Pill` / `IconPill` elements;
    * `icon-{size}` is prepend-only (no label children) with transparent chrome — for compact attribute rows;
-   * `table-cell` keeps Plane's row geometry; `breadcrumb` uses Propel's breadcrumb element;
+   * `table-cell` keeps Plandy's row geometry; `breadcrumb` uses Propel's breadcrumb element;
    * `select-{size}` / `select-ghost-{size}` use Propel's `ComboboxTrigger` and render `SelectContent`.
    * Unrecognised values fall
    * back to `pill-sm` in `splitSelectVariant`.

@@ -4,12 +4,12 @@ import { combine } from "@atlaskit/pragmatic-drag-and-drop/combine";
 import { dropTargetForElements } from "@atlaskit/pragmatic-drag-and-drop/element/adapter";
 import { autoScrollForElements } from "@atlaskit/pragmatic-drag-and-drop-auto-scroll/element";
 import { observer } from "mobx-react";
-// plane constants
-import { DRAG_ALLOWED_GROUPS } from "@plane/constants";
+// plandy constants
+import { DRAG_ALLOWED_GROUPS } from "@plandy/constants";
 // i18n
-import { useTranslation } from "@plane/i18n";
+import { useTranslation } from "@plandy/i18n";
 //types
-import { setToast } from "@plane/blocks/toast";
+import { setToast } from "@plandy/blocks/toast";
 import type {
   TGroupedIssues,
   TIssue,
@@ -18,9 +18,9 @@ import type {
   TSubGroupedIssues,
   TIssueGroupByOptions,
   TIssueOrderByOptions,
-} from "@plane/types";
-import { EIssueLayoutTypes } from "@plane/types";
-import { cn } from "@plane/utils";
+} from "@plandy/types";
+import { EIssueLayoutTypes } from "@plandy/types";
+import { cn } from "@plandy/utils";
 import type { GroupDropLocation } from "@/components/issues/issue-layouts/utils";
 // components
 import {
