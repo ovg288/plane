@@ -1,9 +1,3 @@
-/**
- * Copyright (c) 2023-present Plane Software, Inc. and contributors
- * SPDX-License-Identifier: AGPL-3.0-only
- * See the LICENSE file for details.
- */
-
 import { FloatingFocusManager, FloatingOverlay, useFloating } from "@floating-ui/react";
 import type { KeyboardEvent as ReactKeyboardEvent, RefObject } from "react";
 import { AddOutline, CloseOutline, DownloadOutline, MinusOutline, NewTabOutline } from "@makeplane/propel/icons";

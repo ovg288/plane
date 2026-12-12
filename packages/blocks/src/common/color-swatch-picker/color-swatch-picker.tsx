@@ -1,9 +1,3 @@
-/**
- * Copyright (c) 2023-present Plane Software, Inc. and contributors
- * SPDX-License-Identifier: AGPL-3.0-only
- * See the LICENSE file for details.
- */
-
 import { useEffect, useId, useRef, useState } from "react";
 import type { ChangeEvent, FocusEvent } from "react";
 import { Input, InputGroup } from "@makeplane/propel/components/input";

@@ -1,11 +1,5 @@
 // oxlint-disable jsx_a11y/prefer-tag-over-role
 // oxlint-disable jsx_a11y/click-events-have-key-events
-/**
- * Copyright (c) 2023-present Plane Software, Inc. and contributors
- * SPDX-License-Identifier: AGPL-3.0-only
- * See the LICENSE file for details.
- */
-
 import type { FormEvent } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { observer } from "mobx-react";
